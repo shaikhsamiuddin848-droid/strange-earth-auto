@@ -1,0 +1,5 @@
+{
+ "repo": "shaikhsamiuddin848-droid/strange-earth-auto",
+ "renderIn": "cloud",
+ "note": "renderIn: cloud = delivery render + mix on GitHub Actions (matrix per scene); pc = render here. Dashboard: Cloudflare Worker strange-earth-studio (account shaikhsebt@gmail.com)."
+}

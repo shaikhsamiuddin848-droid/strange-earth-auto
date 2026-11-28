@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strange Earth Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --soil:#14110c; --soil2:#1f1a12; --soil3:#2a2318; --line:#3a3022; --moss:#2f4a2a; --sulphur:#ffc928; --lava:#ff6a1a; --parch:#f3e9d2; --parch2:#c9b996; --ok:#7fbf6a; --bad:#ff6a5a; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--soil); color:var(--parch); font:15px/1.5 'DM Sans',Arial,sans-serif; }
+header { display:flex; align-items:center; gap:18px; padding:16px 24px; border-bottom:1px solid var(--line); background:var(--soil2); position:sticky; top:0; z-index:5; flex-wrap:wrap; }
+h1 { font:34px/1 'Bebas Neue',Impact,sans-serif; letter-spacing:.04em; color:var(--sulphur); }
+.sub { color:var(--parch2); font-size:13px; }
+.week { margin-left:auto; font-family:'DM Mono',monospace; font-size:13px; color:var(--parch2); }
+.week b { color:var(--sulphur); font-size:18px; }
+main { display:grid; grid-template-columns:minmax(260px,340px) 1fr; gap:0; min-height:calc(100vh - 70px); }
+@media (max-width:860px) { main { grid-template-columns:1fr; } aside { max-height:none; border-right:0; border-bottom:1px solid var(--line); } }
+aside { border-right:1px solid var(--line); padding:14px; overflow:auto; max-height:calc(100vh - 70px); }
+.grp { font:13px 'DM Mono',monospace; color:var(--parch2); text-transform:uppercase; letter-spacing:.1em; margin:14px 4px 6px; }
+.t { padding:10px 12px; border:1px solid var(--line); border-radius:8px; margin-bottom:6px; cursor:pointer; background:var(--soil2); }
+.t:hover { border-color:var(--parch2); } .t.sel { border-color:var(--sulphur); background:var(--soil3); }
+.t .nm { font-weight:700; } .t .mt { font-size:12px; color:var(--parch2); display:flex; gap:8px; align-items:center; margin-top:3px; }
+.bar { height:4px; background:var(--line); border-radius:2px; margin-top:6px; overflow:hidden; } .bar i { display:block; height:100%; background:var(--sulphur); }
+section { padding:22px 28px; min-width:0; }
+h2 { font:40px/1 'Bebas Neue',Impact,sans-serif; letter-spacing:.02em; }
+.angle { color:var(--parch2); margin:6px 0 18px; max-width:860px; }
+.pipe { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:8px; margin-bottom:20px; }
+.st { border:1px solid var(--line); border-radius:8px; padding:9px 11px; background:var(--soil2); font-size:13px; position:relative; }
+.st .who { font:11px 'DM Mono',monospace; text-transform:uppercase; letter-spacing:.08em; color:var(--parch2); }
+.st .lb { font-weight:700; margin:2px 0; }
+.st .s { font:12px 'DM Mono',monospace; }
+.st.done { border-color:#3f5a35; } .st.done .s { color:var(--ok); }
+.st.running { border-color:var(--sulphur); } .st.running .s { color:var(--sulphur); }
+.st.waiting { border-color:var(--lava); background:#2a1a10; } .st.waiting .s { color:var(--lava); }
+.st.failed .s, .st.rejected .s { color:var(--bad); } .st.failed { border-color:var(--bad); }
+.card { border:1px solid var(--line); border-radius:10px; background:var(--soil2); padding:16px 18px; margin-bottom:16px; }
+.card h3 { font:24px/1 'Bebas Neue',Impact,sans-serif; letter-spacing:.03em; color:var(--sulphur); margin-bottom:10px; }
+button { font:600 14px 'DM Sans',sans-serif; border-radius:7px; border:1px solid var(--line); background:var(--soil3); color:var(--parch); padding:8px 14px; cursor:pointer; }
+button:hover { border-color:var(--parch2); } button:disabled { opacity:.45; cursor:default; }
+button.go { background:var(--sulphur); color:var(--soil); border-color:var(--sulphur); } button.no { border-color:var(--bad); color:#ffb4aa; }
+.row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+textarea, input { width:100%; background:var(--soil); color:var(--parch); border:1px solid var(--line); border-radius:7px; padding:9px 11px; font:14px 'DM Sans',sans-serif; margin:8px 0; }
+.files a { display:inline-block; margin:0 10px 6px 0; color:var(--sulphur); text-decoration:none; font-size:14px; }
+.files a:hover { text-decoration:underline; }
+pre { white-space:pre-wrap; font:14px/1.55 'DM Sans',sans-serif; background:var(--soil); border:1px solid var(--line); border-radius:8px; padding:14px 16px; max-height:520px; overflow:auto; }
+.err { color:#ffb4aa; font-family:'DM Mono',monospace; font-size:12px; white-space:pre-wrap; }
+.log div { font:12px 'DM Mono',monospace; color:var(--parch2); padding:3px 0; border-bottom:1px dashed var(--line); }
+video, .sheet { width:100%; max-width:960px; border-radius:8px; border:1px solid var(--line); display:block; margin:8px 0; }
+.kv { font:13px 'DM Mono',monospace; color:var(--parch2); } .kv b { color:var(--parch); }
+.pill { font:11px 'DM Mono',monospace; padding:2px 7px; border-radius:20px; border:1px solid var(--line); }
+.pill.y { color:var(--soil); background:var(--sulphur); border-color:var(--sulphur); }
+.empty { color:var(--parch2); padding:40px 0; }
+#toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--sulphur); color:var(--soil); padding:10px 18px; border-radius:8px; font-weight:700; display:none; z-index:9; }
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Strange Earth Studio</h1><div class="sub">@StrangeEarth99 · topic → script ✓ → voice → photos → plan → draft ✓ → final · real place ≥ 50%, true facts</div></div>
+  <div class="week" id="week"></div>
+</header>
+<main>
+  <aside id="list"></aside>
+  <section id="detail"><div class="empty">Pick a topic on the left.</div></section>
+</main>
+<div id="toast"></div>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let S = null, SEL = (() => { try { return localStorage.getItem("se-sel"); } catch { return null; } })(), openText = {};
+const WHO = { auto: "auto", claude: "Claude", user: "you" };
+async function api(p, body) {
+  const r = await fetch(p, body ? { method: "POST", headers: { "content-type": "application/json", "x-se": "1" }, body: JSON.stringify(body) } : {});
+  const j = await r.json(); if (!r.ok) throw new Error(j.error || r.status); return j;
+}
+function toast(t) { const e = $("#toast"); e.textContent = t; e.style.display = "block"; clearTimeout(e._t); e._t = setTimeout(() => (e.style.display = "none"), 3500); }
+const fileUrl = (p) => "/file?path=" + encodeURIComponent(p);
+const href = (f) => f.url || fileUrl(f.path); // online: big files (draft preview, final mp4) are GitHub release links
+function progress(t) { if (!t.state) return 0; const v = Object.values(t.state.stages); return Math.round(100 * v.filter((x) => x.status === "done").length / v.length); }
+function stageNow(t) {
+  if (t.running) return "▶ " + t.running;
+  if (!t.state) return t.status;
+  const w = S.stages.find((x) => ["waiting", "failed", "rejected", "running"].includes(t.state.stages[x.id].status));
+  if (w) { const s = t.state.stages[w.id].status; return (s === "waiting" ? "⏸ " : s === "failed" ? "✗ " : "") + w.label; }
+  const n = S.stages.find((x) => t.state.stages[x.id].status !== "done");
+  return n ? "next: " + n.label : "✓ ready to upload";
+}
+function renderList() {
+  const groups = { active: "In production", idea: "Topic queue", done: "Done · not uploaded", uploaded: "Uploaded", manual: "Made by hand" };
+  let h = "";
+  for (const [g, label] of Object.entries(groups)) {
+    const ts = S.topics.filter((t) => (t.status || "idea") === g); if (!ts.length) continue;
+    h += `<div class="grp">${label} (${ts.length})</div>`;
+    for (const t of ts) h += `<div class="t ${t.slug === SEL ? "sel" : ""}" data-s="${t.slug}"><div class="nm">${esc(t.state?.title || t.title || t.topic)}</div>
+      <div class="mt">${t.manual ? '<span class="pill">by hand</span>' : ""}${t.format ? `<span class="pill">${esc(t.format)}</span>` : ""}<span>${esc(t.manual ? (t.note || t.status) : stageNow(t))}</span></div>
+      ${t.state ? `<div class="bar"><i style="width:${progress(t)}%"></i></div>` : ""}</div>`;
+  }
+  $("#list").innerHTML = h;
+  $("#list").querySelectorAll(".t").forEach((e) => (e.onclick = () => { SEL = e.dataset.s; try { localStorage.setItem("se-sel", SEL); } catch {} render(); }));
+  const wk = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+  const up = S.topics.filter((t) => t.uploadedAt && t.uploadedAt >= wk).length;
+  const pc = S.online ? (S.pcSync ? ` · PC last seen ${new Date(S.pcSync).toLocaleString()}` : " · PC not seen yet") : "";
+  $("#week").innerHTML = `this week <b>${up}</b> / ${S.weeklyTarget || 2} uploaded · 1–2 better videos beat 1 a day${pc}`;
+}
+function stageCard(t) {
+  return `<div class="pipe">${S.stages.map((x) => { const v = t.state.stages[x.id]; const run = t.running && (t.running === x.id || (t.running === "next" && v.status === "running"));
+    return `<div class="st ${run ? "running" : v.status}"><div class="who">${WHO[x.who]}</div><div class="lb">${esc(x.label)}</div><div class="s">${run ? "running…" : v.status}${v.seconds ? ` · ${Math.round(v.seconds / 60)} min` : ""}</div></div>`; }).join("")}</div>`;
+}
+async function loadText(p) { if (openText[p] !== undefined) return; openText[p] = "loading…"; try { openText[p] = await (await fetch(fileUrl(p))).text(); } catch { openText[p] = "(could not load)"; } render(); }
+function renderDetail() {
+  const t = S.topics.find((x) => x.slug === SEL);
+  if (!t) { $("#detail").innerHTML = '<div class="empty">Pick a topic on the left.</div>'; return; }
+  let h = `<h2>${esc(t.state?.title || t.title || t.topic)}</h2><div class="angle">${esc(t.topic)}${t.angle ? " · " + esc(t.angle) : ""}</div>`;
+  if (t.manual) { $("#detail").innerHTML = h + `<div class="card">This video is made by hand in a Claude session (${esc(t.status)}). Folder: projects/strange-earth/${esc(t.slug)}</div>`; return; }
+  if (!t.state) {
+    h += `<div class="card"><h3>Start this video</h3><p class="sub">Runs research → script draft. Then Claude fact-checks it and you approve the script here before any paid voice is made.</p>
+      <div class="row" style="margin-top:10px"><button class="go" id="start">Start research + script</button></div></div>`;
+    $("#detail").innerHTML = h; $("#start").onclick = () => act("/api/start", { slug: t.slug }, "Started: research + script (~20 min)"); return;
+  }
+  const st = t.state.stages, F = Object.fromEntries((t.files || []).map((f) => [f.label, f.path]));
+  h += stageCard(t);
+  if ((t.pending || []).length) h += `<div class="card"><h3>Sent to the PC</h3><p class="sub">${t.pending.map((a) => esc(a.type + (a.gate ? " " + a.gate.replace("_", " ") : "") + " · " + a.at.slice(0, 16).replace("T", " "))).join("<br>")}<br>The PC picks this up on its next sync (every 10 minutes while it is on), then the next steps run by themselves.</p></div>`;
+  const failed = S.stages.filter((x) => st[x.id].status === "failed");
+  for (const x of failed) h += `<div class="card"><h3>✗ ${esc(x.label)} failed</h3><div class="err">${esc(st[x.id].error)}</div><div class="row" style="margin-top:10px"><button data-run="${x.id}">Run again</button></div></div>`;
+  // gate: script
+  if (st.factcheck.status === "waiting") h += `<div class="card"><h3>Claude is fact-checking the script</h3><p class="sub">The Claude task compares every claim with the research sources and fixes the script (factcheck.md). Then it lands here for your approval.${st.factcheck.request ? "<br>Your change request: " + esc(st.factcheck.request) : ""}</p></div>`;
+  if (st.approve_script.status !== "done" && st.factcheck.status === "done") {
+    h += `<div class="card"><h3>Approve the script</h3><p class="sub">Approving starts the paid ai33 Adam voice (~15,000 credits) and the photo search.</p>
+      <div class="row" style="margin:10px 0">${F["Script"] ? `<button data-text="${F["Script"]}">Read script</button>` : ""}${F["Claude fact check"] ? `<button data-text="${F["Claude fact check"]}">Fact check notes</button>` : ""}</div>
+      ${F["Script"] && openText[F["Script"]] ? `<pre>${esc(openText[F["Script"]])}</pre>` : ""}${F["Claude fact check"] && openText[F["Claude fact check"]] ? `<pre>${esc(openText[F["Claude fact check"]])}</pre>` : ""}
+      <textarea id="note" placeholder="What should change? (only needed for Request changes)"></textarea>
+      <div class="row"><button class="go" data-gate="approve_script" data-ok="1">Approve script → make voice</button><button class="no" data-gate="approve_script" data-ok="">Request changes</button></div></div>`;
+  }
+  if (st.plan.status === "waiting") h += `<div class="card"><h3>Claude is planning the scenes</h3><p class="sub">Photo per sentence from the contact sheets, kinds (real place / context), numbers, pin tag, 3 thumbnails → edit.json. Then the draft renders by itself.</p></div>`;
+  // gate: draft
+  if (st.draft.status === "done" && st.approve_draft.status !== "done") {
+    const dm = (t.files || []).find((f) => f.label === "Draft video");
+    h += `<div class="card"><h3>Approve the draft</h3><p class="kv">${esc(st.draft.result?.summary || "")}</p>
+      ${dm ? `<video controls preload="metadata" src="${href(dm)}"></video>` : ""}
+      ${F["Draft frame sheet"] ? `<img class="sheet" src="${fileUrl(F["Draft frame sheet"])}">` : ""}
+      <textarea id="note" placeholder="Which shots are wrong? e.g. 04 @ 0:31 wrong photo, scene 07 too dark"></textarea>
+      <div class="row"><button class="go" data-gate="approve_draft" data-ok="1">Approve draft → final render</button><button class="no" data-gate="approve_draft" data-ok="">Request changes</button></div></div>`;
+  }
+  // finished
+  const finals = (t.files || []).filter((f) => f.label.startsWith("Final"));
+  if (finals.length) {
+    h += `<div class="card"><h3>Upload-ready files</h3><div class="files">${finals.map((f) => `<a href="${href(f)}" target="_blank">${esc(f.label.replace("Final: ", ""))}</a>`).join("")}</div>
+      <div class="row">${finals.filter((f) => /thumb-\d\.jpg$/.test(f.path || "")).map((f) => `<img src="${fileUrl(f.path)}" style="width:300px;border-radius:6px;border:1px solid var(--line)">`).join("")}</div>
+      ${t.status !== "uploaded" && st.finish.status === "done" ? `<input id="yt" placeholder="YouTube link (optional)"><button class="go" id="up">Mark as uploaded</button>` : t.youtube ? `<p class="kv">Uploaded ${esc(t.uploadedAt)} · <a style="color:var(--sulphur)" href="${esc(t.youtube)}" target="_blank">${esc(t.youtube)}</a></p>` : ""}</div>`;
+  }
+  h += `<div class="card"><h3>Files</h3><div class="files">${(t.files || []).filter((f) => !f.label.startsWith("Final")).map((f) => `<a href="${href(f)}" target="_blank">${esc(f.label)}</a>`).join("") || '<span class="sub">none yet</span>'}</div>
+    <div class="row" style="margin-top:8px"><button id="next" ${t.running || Object.values(st).some((v) => v.status === "running") ? "disabled" : ""}>Run next automatic step</button><span class="kv">${t.running ? "running: " + esc(t.running) : ""}</span></div></div>`;
+  h += `<div class="card"><h3>Log</h3><div class="log">${(t.state.log || []).slice(-15).reverse().map((l) => `<div>${esc(l.at.slice(0, 16).replace("T", " "))} · ${esc(l.stage)} · ${esc(l.note)}</div>`).join("") || '<div>nothing yet</div>'}</div></div>`;
+  $("#detail").innerHTML = h;
+  $("#detail").querySelectorAll("[data-text]").forEach((b) => (b.onclick = () => { const p = b.dataset.text; if (openText[p] !== undefined) { delete openText[p]; render(); } else loadText(p); }));
+  $("#detail").querySelectorAll("[data-run]").forEach((b) => (b.onclick = () => act("/api/run", { slug: t.slug, stage: b.dataset.run }, "Started " + b.dataset.run)));
+  $("#detail").querySelectorAll("[data-gate]").forEach((b) => (b.onclick = () => {
+    const note = ($("#note") || {}).value || "";
+    if (!b.dataset.ok && !note.trim()) return toast("Write what should change first");
+    act("/api/approve", { slug: t.slug, gate: b.dataset.gate, ok: !!b.dataset.ok, note }, b.dataset.ok ? "Approved, next steps started" : "Sent back with your notes");
+  }));
+  if ($("#next")) $("#next").onclick = () => act("/api/run", { slug: t.slug, stage: "next" }, "Running the next steps");
+  if ($("#up")) $("#up").onclick = () => act("/api/uploaded", { slug: t.slug, url: $("#yt").value.trim() }, "Marked as uploaded");
+}
+async function act(p, body, msg) { try { const r = await api(p, body); toast(r.queued ? "Sent. The PC picks it up within ~10 min." : msg); } catch (e) { toast("Failed: " + e.message); } load(true); }
+function render() { if (!S) return; renderList(); const typing = document.activeElement && ["TEXTAREA", "INPUT"].includes(document.activeElement.tagName); if (!typing) renderDetail(); }
+let lastJson = "";
+async function load(force) { try { const j = await api("/api/state"); const k = JSON.stringify(j); if (!force && k === lastJson) return; lastJson = k; S = j; render(); } catch (e) { $("#detail").innerHTML = `<div class="err">Could not load: ${esc(e.message)}</div>`; } }
+load(); setInterval(load, 8000);
+</script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+// Strange Earth Auto ↔ GitHub (public repo, see PLAN.md "Online"). Token: SE_GH_TOKEN in projects/strange-earth-auto/.env (never printed).
+//   node projects/strange-earth-auto/cloud.mjs sync            pull dashboard actions (approve / start / uploaded) → apply here → run stages → push state
+//   node projects/strange-earth-auto/cloud.mjs engine          copy the render engine (scripts, kits, profile) into engine/ (part of sync)
+//   node projects/strange-earth-auto/cloud.mjs render <slug> [draft|delivery]   bundle → release se-<slug> → start the cloud render (matrix per scene + mix)
+//   node projects/strange-earth-auto/cloud.mjs wait <slug>     wait for that cloud render, then download the final mp4 + srt into output/strange-earth/
+//   node projects/strange-earth-auto/cloud.mjs preview <slug>  720p draft preview → release (so the draft can be watched on the phone)
+//   node projects/strange-earth-auto/cloud.mjs runs            last cloud runs
+// Network quirks on this PC: Node fetch times out → curl; github.com sometimes times out → retries.
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, copyFileSync, statSync, rmSync, cpSync } from "node:fs";
+import { execFileSync, spawnSync, spawn } from "node:child_process";
+import path from "node:path";
+import { ROOT, AUTO, PROJ, OUT, STAGES, readJson, writeJson, loadState, setStage, saveState, queueFile, dirOf, sleep } from "./lib.mjs";
+
+const env = Object.fromEntries((existsSync(path.join(AUTO, ".env")) ? readFileSync(path.join(AUTO, ".env"), "utf8") : "").split(/\r?\n/).filter((l) => /^\w+=/.test(l)).map((l) => [l.slice(0, l.indexOf("=")), l.slice(l.indexOf("=") + 1).trim()]));
+const cfg = readJson(path.join(AUTO, "cloud/config.json"), {});
+const REPO = cfg.repo || "shaikhsamiuddin848-droid/strange-earth-auto";
+const TOKEN = env.SE_GH_TOKEN;
+const need = () => { if (!TOKEN) { console.error("SE_GH_TOKEN missing in projects/strange-earth-auto/.env"); process.exit(1); } };
+
+// ---------------------------------------------------------------- GitHub (curl)
+function gh(p, { method = "GET", body, file, accept = "application/vnd.github+json", upload = false, raw = false, tries = 5 } = {}) {
+  need();
+  const url = upload ? p : `https://api.github.com/repos/${REPO}${p}`;
+  for (let i = 1; ; i++) {
+    const args = ["-s", "-L", "-m", upload ? "3600" : "90", "-X", method, "-H", `Authorization: Bearer ${TOKEN}`, "-H", `Accept: ${accept}`, "-H", "X-GitHub-Api-Version: 2022-11-28", "-w", "\n%{http_code}"];
+    if (body !== undefined) args.push("-H", "Content-Type: application/json", "--data-binary", "@-");
+    if (file) args.push("-H", "Content-Type: application/octet-stream", "--data-binary", `@${file}`);
+    const r = spawnSync("curl", [...args, url], { input: body !== undefined ? JSON.stringify(body) : undefined, maxBuffer: 1 << 30 });
+    const buf = r.stdout || Buffer.alloc(0), cut = buf.lastIndexOf(10), code = +buf.subarray(cut + 1).toString(), out = buf.subarray(0, cut);
+    if (code >= 200 && code < 300) return raw ? out : out.length ? JSON.parse(out.toString()) : {};
+    if (code === 404 && method === "GET") return null;
+    if (i >= tries || (code >= 400 && code < 500 && code !== 429)) throw new Error(`GitHub ${method} ${p.slice(0, 80)} → ${code}: ${out.toString().slice(0, 300)}`);
+    spawnSync(process.execPath, ["-e", `setTimeout(()=>{},${6000 * i})`]);
+  }
+}
+const repoDir = AUTO; // projects/strange-earth-auto is the git working copy
+function git(...a) {
+  need();
+  for (let i = 1; ; i++) {
+    try {
+      return execFileSync("git", ["-c", "credential.helper=", "-c", `http.extraHeader=Authorization: Basic ${Buffer.from("x-access-token:" + TOKEN).toString("base64")}`, ...a], { cwd: repoDir, stdio: ["ignore", "pipe", "pipe"] }).toString();
+    } catch (e) {
+      const msg = String(e.stderr || e.message);
+      if (i >= 5 || !/Failed to connect|Could not resolve|timed out|Connection reset|early EOF|unexpected disconnect|RPC failed|SSL/i.test(msg)) throw new Error(msg.replace(/Authorization: Basic \S+/g, "Authorization: ***").trim());
+      execFileSync(process.execPath, ["-e", `setTimeout(()=>{},${10000 * i})`]);
+    }
+  }
+}
+
+// ---------------------------------------------------------------- engine/ = what the cloud render needs, laid out like this folder
+export function engine() {
+  const E = path.join(AUTO, "engine");
+  const files = ["scripts/render-scenes.sh", "scripts/mix-explainer.mjs", "channels/strange-earth/profile.json", "graphics/package.json", "graphics/hyperframes.json", "graphics/meta.json", "graphics/index.html",
+    "graphics/assets/explainer/kit.js", "graphics/assets/strange-earth/se.js", "graphics/assets/strange-earth/world.js", "graphics/compositions/strange-earth-brand/thumb.html"];
+  for (const f of files) { const d = path.join(E, f); mkdirSync(path.dirname(d), { recursive: true }); copyFileSync(path.join(ROOT, f), d); }
+  for (const f of readdirSync(path.join(ROOT, "music/strange-earth"))) { mkdirSync(path.join(E, "music/strange-earth"), { recursive: true }); copyFileSync(path.join(ROOT, "music/strange-earth", f), path.join(E, "music/strange-earth", f)); }
+  return E;
+}
+
+// ---------------------------------------------------------------- state/ = small files the online dashboard shows
+const STATE = path.join(AUTO, "state");
+function exportState() {
+  mkdirSync(STATE, { recursive: true });
+  const q = readJson(queueFile);
+  writeJson(path.join(STATE, "queue.json"), q);
+  const hb = readJson(path.join(STATE, "heartbeat.json"), {}); // "PC last seen" on the dashboard, bumped at most hourly (no commit every 10 min)
+  if (!hb.at || Date.now() - Date.parse(hb.at) > 3600e3) writeJson(path.join(STATE, "heartbeat.json"), { at: new Date().toISOString() });
+  for (const t of q.topics) {
+    if (t.manual || !existsSync(path.join(dirOf(t.slug), "auto.json"))) continue;
+    const d = dirOf(t.slug), S = path.join(STATE, t.slug); mkdirSync(S, { recursive: true });
+    const cp = (src, dst = path.basename(src)) => { if (existsSync(src)) copyFileSync(src, path.join(S, dst)); };
+    cp(path.join(d, "auto.json")); cp(path.join(d, "script.md")); cp(path.join(d, "factcheck.md")); cp(path.join(d, "publish.json")); cp(path.join(d, "research/sources.json"), "sources.json");
+    const sheet = path.join(d, "work/check/sheet-draft.jpg");
+    if (existsSync(sheet)) spawnSync("ffmpeg", ["-v", "error", "-y", "-i", sheet, "-vf", "scale=1600:-2", "-q:v", "5", path.join(S, "sheet-draft.jpg")]);
+    for (const f of existsSync(OUT) ? readdirSync(OUT).filter((f) => f.startsWith(t.slug + ".") && /\.(jpg|txt|srt)$/.test(f)) : []) cp(path.join(OUT, f), f.slice(t.slug.length + 1));
+    const rel = readJson(path.join(d, "work/release.json"), null); if (rel) writeJson(path.join(S, "release.json"), rel);
+  }
+}
+
+// ---------------------------------------------------------------- dashboard actions (state/inbox.json, written by the Worker)
+const appliedFile = path.join(AUTO, "cloud/applied.json");
+function applyInbox() {
+  const inbox = readJson(path.join(STATE, "inbox.json"), []), applied = new Set(readJson(appliedFile, []));
+  const started = [];
+  for (const a of inbox) {
+    if (applied.has(a.id)) continue;
+    applied.add(a.id);
+    try {
+      const q = readJson(queueFile), t = q.topics.find((x) => x.slug === a.slug);
+      if (!t) continue;
+      if (a.type === "start") { t.status = "active"; writeJson(queueFile, q); saveState(loadState(a.slug)); started.push(a.slug); }
+      else if (a.type === "approve" || a.type === "reject") {
+        const st = loadState(a.slug);
+        if (a.type === "approve") setStage(a.slug, a.gate, { status: "done", note: `approved online${a.note ? ": " + a.note : ""}` });
+        else {
+          setStage(a.slug, a.gate, { status: "rejected", note: a.note || "rejected online" });
+          setStage(a.slug, a.gate === "approve_script" ? "factcheck" : "plan", { status: "waiting", request: a.note });
+        }
+        if (a.type === "approve" && ["approve_script", "approve_draft"].includes(a.gate)) started.push(a.slug);
+      } else if (a.type === "uploaded") { t.status = "uploaded"; t.uploadedAt = a.at.slice(0, 10); if (a.url) t.youtube = a.url; writeJson(queueFile, q); }
+      else if (a.type === "run") started.push(a.slug);
+      console.log(`✓ applied ${a.type} ${a.slug}${a.gate ? " " + a.gate : ""}`);
+    } catch (e) { console.log(`✗ ${a.type} ${a.slug}: ${e.message}`); }
+  }
+  writeJson(appliedFile, [...applied]);
+  return [...new Set(started)];
+}
+const running = (slug) => Object.values(loadState(slug).stages).some((v) => v.status === "running");
+
+export async function sync() {
+  if (!existsSync(path.join(repoDir, ".git"))) throw new Error("projects/strange-earth-auto is not a git repo yet (cloud.mjs setup)");
+  git("pull", "--rebase", "--autostash", "origin", "main");
+  const go = applyInbox();
+  // continue every active video whose next stage is automatic (approvals done online or here)
+  const q = readJson(queueFile);
+  for (const t of q.topics.filter((t) => t.status === "active" && !t.manual)) {
+    if (!existsSync(path.join(dirOf(t.slug), "auto.json")) && !go.includes(t.slug)) continue;
+    const st = loadState(t.slug), nxt = STAGES.find((x) => st.stages[x.id].status !== "done");
+    if (!nxt || running(t.slug) || nxt.who !== "auto") continue;
+    if (nxt.id === "draft" || go.includes(t.slug) || ["research", "script", "voice", "photos", "delivery", "mix", "finish"].includes(nxt.id)) {
+      console.log(`▶ ${t.slug}: ${nxt.label}`);
+      spawn(process.execPath, [path.join(AUTO, "studio.mjs"), "next", t.slug], { cwd: ROOT, detached: true, stdio: "ignore", windowsHide: true }).unref();
+    }
+  }
+  engine();
+  exportState();
+  git("add", "-A");
+  if (git("status", "--porcelain").trim()) { git("commit", "-q", "-m", `sync ${new Date().toISOString().slice(0, 16)}`); git("push", "-q", "origin", "main"); console.log("pushed"); }
+  else console.log("nothing new");
+}
+
+// ---------------------------------------------------------------- releases (big files: bundles, scene renders, previews, finals)
+function release(slug) {
+  const tag = `se-${slug}`;
+  return gh(`/releases/tags/${tag}`) || gh("/releases", { method: "POST", body: { tag_name: tag, name: `Strange Earth: ${slug}`, body: "Render files (bundle, scenes, draft preview, final). Made by Strange Earth Auto.", prerelease: true } });
+}
+function uploadAsset(rel, file, name = path.basename(file)) {
+  const old = (rel.assets || []).find((a) => a.name === name) || (gh(`/releases/${rel.id}/assets?per_page=100`) || []).find((a) => a.name === name);
+  if (old) gh(`/releases/assets/${old.id}`, { method: "DELETE" });
+  const up = rel.upload_url.replace(/\{.*\}$/, "") + `?name=${encodeURIComponent(name)}`;
+  const a = gh(up, { method: "POST", file, upload: true });
+  console.log(`✓ uploaded ${name} (${(statSync(file).size / 1e6).toFixed(0)} MB)`);
+  return a;
+}
+function noteRelease(slug, patch) { const f = path.join(dirOf(slug), "work/release.json"); writeJson(f, { ...readJson(f, {}), ...patch, repo: REPO, tag: `se-${slug}` }); }
+
+export function preview(slug) {
+  const src = path.join(dirOf(slug), "work/draft/draft-mix.mp4"), dst = path.join(dirOf(slug), "work/draft/draft-preview.mp4");
+  spawnSync("ffmpeg", ["-v", "error", "-y", "-i", src, "-vf", "scale=1280:-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "28", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", dst]);
+  const a = uploadAsset(release(slug), dst);
+  noteRelease(slug, { draftPreview: a.browser_download_url });
+  return a.browser_download_url;
+}
+
+export function render(slug, quality = "delivery") {
+  const tmp = path.join(dirOf(slug), "work/bundle"); rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp, { recursive: true });
+  const put = (rel) => { const s = path.join(ROOT, rel); if (existsSync(s)) cpSync(s, path.join(tmp, rel), { recursive: true }); };
+  put(`graphics/compositions/${slug}`); put(`graphics/assets/${slug}`);
+  for (const f of ["vo", "video.json", "work/music-bed.mp3", "script.md", "publish.json"]) put(`projects/strange-earth/${slug}/${f}`);
+  const tgz = path.join(dirOf(slug), "work/bundle.tgz");
+  execFileSync("tar", ["-czf", tgz.split(path.sep).join("/"), "-C", tmp.split(path.sep).join("/"), "."], { stdio: "inherit" });
+  const rel = release(slug);
+  uploadAsset(rel, tgz, "bundle.tgz");
+  const scenes = readdirSync(path.join(ROOT, "graphics/compositions", slug)).filter((f) => /^scene-\d\d\.html$/.test(f)).map((f) => f.slice(6, 8));
+  gh("/actions/workflows/render.yml/dispatches", { method: "POST", body: { ref: "main", inputs: { slug, quality, scenes: JSON.stringify(scenes) } } });
+  noteRelease(slug, { renderStarted: new Date().toISOString(), quality });
+  console.log(`started cloud ${quality} render of ${slug} (${scenes.length} scenes)`);
+}
+
+export async function waitRender(slug, { maxHours = 5 } = {}) {
+  const since = readJson(path.join(dirOf(slug), "work/release.json"), {}).renderStarted || new Date(Date.now() - 3600e3).toISOString();
+  const t0 = Date.now();
+  for (;;) {
+    const runs = gh(`/actions/workflows/render.yml/runs?per_page=10`)?.workflow_runs || [];
+    const run = runs.find((r) => r.created_at >= since.slice(0, 19) && (r.display_title || "").includes(slug)) || runs.find((r) => r.created_at >= since.slice(0, 19));
+    if (run && run.status === "completed") {
+      if (run.conclusion !== "success") throw new Error(`cloud render ${run.conclusion}: ${run.html_url}`);
+      const rel = release(slug), assets = gh(`/releases/${rel.id}/assets?per_page=100`) || [];
+      mkdirSync(OUT, { recursive: true });
+      for (const a of assets.filter((a) => a.name.startsWith(slug + ".") )) {
+        const out = path.join(OUT, a.name);
+        execFileSync("curl", ["-s", "-L", "-m", "3600", "--retry", "5", "-o", out, a.browser_download_url]);
+        console.log(`✓ downloaded ${a.name}`);
+        if (a.name.endsWith(".mp4")) noteRelease(slug, { final: a.browser_download_url });
+      }
+      return run.html_url;
+    }
+    if (Date.now() - t0 > maxHours * 3600e3) throw new Error("cloud render still not finished after " + maxHours + " h");
+    await sleep(60000);
+  }
+}
+
+const [cmd, a, b] = process.argv.slice(2);
+if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.meta.filename)) {
+  try {
+    if (cmd === "sync") await sync();
+    else if (cmd === "engine") console.log("engine →", engine());
+    else if (cmd === "render") render(a, b || "delivery");
+    else if (cmd === "wait") console.log("✓", await waitRender(a));
+    else if (cmd === "preview") console.log(preview(a));
+    else if (cmd === "runs") for (const r of gh("/actions/runs?per_page=8").workflow_runs) console.log(`${r.created_at} ${r.name.padEnd(22)} ${r.status} ${r.conclusion || ""} ${r.html_url}`);
+    else console.log(readFileSync(new URL(import.meta.url), "utf8").split("\n").slice(0, 9).join("\n"));
+  } catch (e) { console.error("✗", e.message); process.exit(1); }
+}

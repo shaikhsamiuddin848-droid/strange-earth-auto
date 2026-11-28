@@ -1,0 +1,7 @@
+Strange Earth music (Kevin MacLeod, incompetech.com, Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/)
+Used only by the Strange Earth channel (Epidemic Sound MCP returned HTTP 401 on 2026-11-24; user chose Kevin MacLeod CC BY). Credit line per track used, in the video description:
+Music: "<Track Name>" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License
+echoes-of-time.mp3 = "Echoes of Time v2" (low mystery, main bed)
+floating-cities.mp3 = "Floating Cities" (wonder, openings / beauty of the place)
+night-vigil.mp3 = "Night Vigil" (dark tension, danger sections)
+lost-time.mp3 = "Lost Time" (reflective, endings)

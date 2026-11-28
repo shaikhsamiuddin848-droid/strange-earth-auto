@@ -1,0 +1,104 @@
+{
+  "id": "strange-earth",
+  "displayName": "Strange Earth",
+  "handle": "@StrangeEarth99 (existing channel, https://www.youtube.com/@strangeearth99)",
+  "tagline": "Places where the rules of nature seem to break.",
+  "audience": "United States first (English-speaking worldwide second)",
+  "style": "footage",
+  "niche": "The strangest real places and natural phenomena on Earth, always with a danger, a human story or a scale nobody can picture (deadly lakes, fires that never stop, caves with their own weather, towns being swallowed). Pure 'pretty place' topics only when there is a real mystery or risk in them.",
+  "description": "Existing channel (50 videos by 2026-11-24, 4–10 min, ~2 subs). Taken into this system on 2026-11-24 to fix: generic stock that never showed the real place, videos getting shorter, same-formula thumbnails, weak titles. From now on every video shows the REAL place (archive photos, NASA/satellite, maps) and is 12+ min.",
+  "audit": "2026-11-24: best views = 'The Cave So Big It Has Its Own Jungle and Clouds' (231), '6 Million People Are Buried Beneath This City' (127), Oymyakon (38), Door to Hell (37), Centralia (34). Pretty-place topics (pink lake, chocolate hills, salt flat) got 1–3 views.",
+  "language": "English (American spelling; miles/feet/°F first, metric in brackets)",
+  "minMinutes": 12,
+  "targetMinutes": [
+    12,
+    15
+  ],
+  "script": {
+    "wordsTarget": 2000,
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_pNInz6obpgDQGcFmaJgB",
+    "name": "Adam - Dominant, Firm (ElevenLabs via ai33.pro)",
+    "speed": 1,
+    "note": "Chosen by the user 2026-11-27 for Berkeley Pit (video #2). Lake Kivu used the user's own recording. Fallback: edge-tts en-GB-RyanNeural -4%.",
+    "fallback": {
+      "engine": "edge-tts",
+      "id": "en-GB-RyanNeural",
+      "rate": "-4%"
+    }
+  },
+  "music": {
+    "file": "music/strange-earth/main.mp3",
+    "dbUnderVoice": -19,
+    "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License (credit each track used, see music/strange-earth/CREDITS.txt)",
+    "note": "Own set in music/strange-earth/ (Kevin MacLeod CC BY 4.0, chosen 2026-11-24 because the Epidemic Sound MCP returned 401): echoes-of-time (mystery), floating-cities (wonder), night-vigil (danger), lost-time (endings). main.mp3 = Echoes of Time v2. Per-video section bed in projects/strange-earth/<video>/work/music-bed.mp3 (pass --music). Never another channel's track."
+  },
+  "loudnessLUFS": -14,
+  "look": {
+    "feel": "explorer's field journal: wonder first, then the danger",
+    "grade": "natural, rich colour (greens, sulphur yellows, lava orange), never the dark news look of Decoded Planet or the cold teal of Last Light",
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "text": "location pin tag with name + country + coordinates when a place first appears; big numbers on key facts; a 3D-ish globe zoom-in to the place in the first 30 s",
+    "realShare": "at least half of every video is the real place (archive photos, NASA/satellite, maps, licensed footage of that exact place). AI stills only for what no camera can show (inside the earth, the past, cut-aways), and never passed off as a photo."
+  },
+  "thumbnail": "keep the channel's existing identity (STRANGE EARTH gold badge top-right, heavy yellow/orange words) but: 2–4 words max that do NOT repeat the title, one focal object, prefer a real photo of the place pushed in colour + red circle/arrow; one in three may be an AI scene if it shows something that is really there",
+  "titleFormula": "a concrete claim or number + tension, never 'This Is Real'. e.g. 'Scientists Threw Dye Into This Waterfall. Nothing Came Out.' / 'This Lake Killed 1,746 People in One Night'",
+  "footageSources": [
+    "npm run archive (Wikimedia Commons + NASA: real photos of the place)",
+    "NASA Earth Observatory / Landsat / Sentinel satellite images (free)",
+    "npm run footage (Pexels/Pixabay, only clips that really show that place or a matching phenomenon, labelled honestly)",
+    "npm run kaggle (free AI stills for cut-aways, the past, under the ground)",
+    "npm run clip (photo moves, webm→mp4)"
+  ],
+  "projectsDir": "projects/strange-earth",
+  "outputDir": "output/strange-earth",
+  "publish": {
+    "tags": [
+      "strange places on earth",
+      "mysterious places",
+      "unexplained",
+      "geography documentary",
+      "Strange Earth"
+    ],
+    "hashtags": [
+      "#StrangeEarth",
+      "#Mystery",
+      "#Geography"
+    ],
+    "footer": "STRANGE EARTH: the places where the rules of nature seem to break. New mystery every week.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "Every photo, satellite image and map shows the real place. Shots marked AI RECONSTRUCTION on screen are illustrations of what no camera can show (the past, under the water), not photos."
+  },
+  "brand": {
+    "colors": {
+      "soil": "#14110c",
+      "moss": "#2f4a2a",
+      "sulphur": "#ffc928",
+      "lava": "#ff6a1a",
+      "parchment": "#f3e9d2"
+    },
+    "fonts": {
+      "title": "Bebas Neue",
+      "text": "DM Sans",
+      "data": "DM Mono"
+    },
+    "files": [
+      "brand/logo.png",
+      "brand/avatar.png",
+      "brand/badge.png",
+      "brand/watermark.png"
+    ],
+    "note": "Gold STRANGE EARTH badge from the existing thumbnails stays the logo; recreate it as brand/logo.png + brand/watermark.png from the channel avatar when the first video is made.",
+    "logo": "Cracked teal globe with a glowing sulphur crack inside a gold ring + STRANGE EARTH (recreated from the existing channel avatar); badge.png = the gold STRANGE EARTH plaque from the thumbnails. Source: graphics/compositions/strange-earth-brand/logo.html (?kind=logo|badge|watermark), thumbnails: thumb.html, rendered by projects/strange-earth/lake-kivu/thumbs.mjs --brand",
+    "watermarkNote": "brand/watermark.png is for YouTube Studio branding (not burned into videos: the top-right corner holds photo credits / AI tags)",
+    "kit": "graphics/assets/strange-earth/se.js"
+  }
+}

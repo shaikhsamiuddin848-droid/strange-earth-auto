@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- Strange Earth thumbnail (1280x720). Rendered by projects/strange-earth/<video>/thumbs.mjs via headless Chrome:
+     thumb.html?img=<file url>&pos=50% 50%&l1=DEADLY&l2=BELOW&side=left&under=1&arrow=900,420,90&ring=700,300,300,200&tag=REAL PHOTO
+     Keeps the channel's gold STRANGE EARTH badge top-right; 2-4 heavy words that never repeat the title; one focal object;
+     real photo pushed in colour; red ring/arrow. Bottom-right stays free (YouTube duration label). -->
+<html lang="en"><head><meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@700&family=DM+Mono:wght@500&display=block" rel="stylesheet" />
+<script src="../../assets/strange-earth/se.js"></script>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1280px; height:720px; overflow:hidden; background:#14110c; }
+#bg { position:absolute; inset:0; background-size:cover; background-position:50% 50%; filter:saturate(1.35) contrast(1.15) brightness(1.02); }
+#shade { position:absolute; inset:0; }
+#under { position:absolute; left:0; right:0; bottom:0; height:46%; display:none;
+  background:linear-gradient(180deg,rgba(44,75,82,.0) 0%,rgba(28,58,66,.82) 22%,rgba(12,30,36,.96) 100%); border-top:4px dashed rgba(255,201,40,.85); }
+#text { position:absolute; top:34px; font-family:'Bebas Neue',Impact,sans-serif; line-height:.86; }
+#l1 { font-size:190px; color:#fff; text-shadow:0 8px 0 #14110c,0 0 30px rgba(0,0,0,.6); -webkit-text-stroke:3px #14110c; }
+#l2 { font-size:190px; color:#ffc928; text-shadow:0 8px 0 #14110c,0 0 30px rgba(0,0,0,.6); -webkit-text-stroke:3px #14110c; }
+#badge { position:absolute; right:28px; top:26px; }
+#tag { position:absolute; left:34px; bottom:30px; font-family:'DM Mono',monospace; font-size:24px; color:#14110c; background:#f3e9d2; padding:4px 12px; display:none; }
+svg.fx { position:absolute; inset:0; overflow:visible; }
+</style></head>
+<body>
+<div id="bg"></div><div id="shade"></div><div id="under"></div>
+<svg class="fx" id="fx" width="1280" height="720" viewBox="0 0 1280 720"></svg>
+<div id="text"><div id="l1"></div><div id="l2"></div></div>
+<div id="badge"></div><div id="tag"></div>
+<script>
+const q = new URLSearchParams(location.search);
+const $ = (id) => document.getElementById(id);
+$("bg").style.backgroundImage = `url("${q.get("img")}")`;
+if (q.get("zoom")) $("bg").style.backgroundSize = q.get("zoom"); // optional, e.g. 160% (push in on the focal object)
+if (q.get("pos")) $("bg").style.backgroundPosition = q.get("pos");
+if (q.get("size")) ["l1", "l2"].forEach((i) => $(i).style.fontSize = q.get("size") + "px");
+$("l1").textContent = q.get("l1") || ""; $("l2").textContent = q.get("l2") || "";
+const side = q.get("side") || "left";
+$("text").style[side] = "40px"; $("text").style.textAlign = side;
+$("shade").style.background = side === "left" ? "linear-gradient(90deg,rgba(20,17,12,.75),rgba(20,17,12,0) 58%)" : "linear-gradient(270deg,rgba(20,17,12,.75),rgba(20,17,12,0) 58%)";
+if (side === "right") { $("badge").style.right = "auto"; $("badge").style.left = "28px"; }
+if (q.get("under")) {
+  $("under").style.display = "block";
+  let b = ""; for (let i = 0; i < 70; i++) { const x = (i * 137) % 1280, y = 420 + ((i * 53) % 290), r = 3 + (i % 4) * 2; b += `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ffc928" stroke-opacity=".7" stroke-width="2"/>`; }
+  $("fx").insertAdjacentHTML("beforeend", b);
+}
+if (q.get("ring")) { const [x, y, w, h] = q.get("ring").split(",").map(Number);
+  $("fx").insertAdjacentHTML("beforeend", `<ellipse cx="${x + w / 2}" cy="${y + h / 2}" rx="${w / 2}" ry="${h / 2}" fill="none" stroke="#ff2a1a" stroke-width="14" transform="rotate(-6 ${x + w / 2} ${y + h / 2})" style="filter:drop-shadow(0 4px 6px rgba(0,0,0,.6))"/>`); }
+if (q.get("arrow")) { const [x, y, rot] = q.get("arrow").split(",").map(Number);
+  $("fx").insertAdjacentHTML("beforeend", `<g transform="translate(${x} ${y}) rotate(${rot})" style="filter:drop-shadow(0 5px 6px rgba(0,0,0,.6))"><path d="M0 -22 H120 V-52 L190 0 L120 52 V22 H0Z" fill="#ff2a1a" stroke="#fff" stroke-width="6" stroke-linejoin="round"/></g>`); }
+if (q.get("tag")) { $("tag").style.display = "block"; $("tag").textContent = q.get("tag"); }
+$("badge").innerHTML = SE.badge({ size: 1.25 });
+</script>
+</body></html>
