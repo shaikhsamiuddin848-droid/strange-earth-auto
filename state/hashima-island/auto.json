@@ -75,17 +75,39 @@
    "seconds": 1045
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-11-28T16:47:01.361Z"
+   "status": "done",
+   "at": "2026-11-28T17:02:09.110Z",
+   "note": "approved by the user in chat (online click did not reach the repo)"
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-11-28T17:02:11.015Z",
+   "at": "2026-11-28T17:29:20.750Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/46169361325"
+   },
+   "seconds": 1630
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/hashima-island.mp4"
+   },
+   "at": "2026-11-28T17:29:20.745Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-11-28T17:34:50.083Z",
+   "at": "2026-11-28T17:35:24.205Z",
+   "result": {
+    "descriptionChars": 3083,
+    "thumbs": 3
+   },
+   "seconds": 34
   }
  },
  "log": [
@@ -108,7 +130,17 @@
    "at": "2026-11-28T16:29:36.139Z",
    "stage": "draft",
    "note": "retry: scene 12 hung, process died"
+  },
+  {
+   "at": "2026-11-28T17:02:09.110Z",
+   "stage": "approve_draft",
+   "note": "approved by the user in chat (online click did not reach the repo)"
+  },
+  {
+   "at": "2026-11-28T17:29:20.745Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-11-28T16:47:01.362Z"
+ "updated": "2026-11-28T17:35:24.205Z"
 }

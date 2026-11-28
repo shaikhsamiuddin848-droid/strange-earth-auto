@@ -132,7 +132,13 @@ photos only, credits on screen and in the description; only photos actually on s
 | Voice | ai33 Adam, **15,466 credits**, 13.4 min | 6 min |
 | Photos | 170 downloaded, but ~40 were the wrong place (Hashima city in Gifu, Takashima in Matsuura, COVID notices, 3D anaglyphs). Fixed for next time: photos must mention the place (`photoKeywords`, `photoExclude` in queue.json). Contact-sheet ordering bug fixed (xstack) | 14 min |
 | Scene plan (Claude) | 172 shots, 105 photos, **real place 73%**, AI 0%, 13 big numbers, globe + pin, 8 music sections, 3 thumbnails (`work/make-edit.mjs` → `edit.json`) | ~30 min |
-| Draft render | (running) | |
+| Draft render (PC) | 12 scenes + draft mix + frame sheets + 720p preview in the release. Scene 12 hung once (process died); the draft stage now only re-renders missing/changed scenes | ~2 h (slow PC) |
+| Claude check of the draft | Kuni Sato quote card was a tiny caption on an empty page → big centred `quote` item added (final only) | — |
+| Approve draft (you) | approved in chat (the online button was not used yet) | — |
+| Delivery + mix (cloud) | 12 parallel scene jobs + mix on GitHub Actions; 13:24, 1080p, **-14.0 LUFS**, no watermark, 223 captions | ~25 min incl. bundle upload + 1.1 GB download |
+| Description + thumbnails | 3,083 chars, 12 chapters, 6 sources, 20 photo authors; thumbs "NO ONE / LIVES HERE", "5,259 / PEOPLE", "BUILT / ON COAL" (thumb 3 re-done: the red ring pointed at empty sea) | 2 min |
+
+Cloud is much faster than this PC: a draft scene took 2 min in the cloud vs ~8 min here, so drafts can move to the cloud too (follow-up).
 
 **Lesson:** the free LLM is fine for research gathering and a first outline, but the script and the photo choice must go
 through Claude every time. With Claude doing both gates, the result matches the hand-made videos (same kit, same rules).
