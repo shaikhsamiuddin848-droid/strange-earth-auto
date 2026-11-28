@@ -60,14 +60,23 @@
    "note": "Claude plan: 172 shots, real place 73%, AI 0%, 105 photos"
   },
   "draft": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2026-11-28T16:29:36.289Z",
-   "at": "2026-11-28T16:29:36.292Z",
-   "note": "retry: scene 12 hung, process died"
+   "at": "2026-11-28T16:47:01.357Z",
+   "note": "retry: scene 12 hung, process died",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-hashima-island/draft-preview.mp4",
+    "realPct": 73,
+    "aiPct": 0,
+    "warnings": 0,
+    "summary": "real place 73% (photos 577s + maps 7s) · context 40s · own graphics 181s · AI 0% · 105 photos used"
+   },
+   "seconds": 1045
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-11-28T16:47:01.361Z"
   },
   "delivery": {
    "status": "todo"
@@ -101,5 +110,5 @@
    "note": "retry: scene 12 hung, process died"
   }
  ],
- "updated": "2026-11-28T16:29:36.292Z"
+ "updated": "2026-11-28T16:47:01.362Z"
 }

@@ -1,4 +1,6 @@
-.env
-node_modules/
-worker/.wrangler/
 *.log
+.env
+cloud/sync.log
+node_modules/
+worker/.dev.vars
+worker/.wrangler/

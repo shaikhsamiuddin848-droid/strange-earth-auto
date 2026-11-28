@@ -7,7 +7,7 @@
 //   "music": [["night-vigil", "01"], ...],          section beds (music/strange-earth/<name>.mp3) from that scene on
 //   "thumbs": [ { img: "c012", l1, l2, pos, zoom, size, ring, arrow, tag }, x3 ] }
 // shots: "ph:cNNN" photo (footage/cNNN-*.jpg) · "g:globe" (globe zoom to the pin) · "g:soil" / "g:paper" (pages for numbers, timelines)
-// items on a beat: note: "TEXT" · num: { big: '<span class="num">5,000</span>', unit, to } · big: { text, sub, color } · pin: true · chapter: "TITLE"
+// items on a beat: quote: { text, by } (big centred quote, on g:paper) · note: "TEXT" · num: { big: '<span class="num">5,000</span>', unit, to } · big: { text, sub, color } · pin: true · chapter: "TITLE"
 //                  timeline: [[label, text], ...] (on g:paper) · cam: [{scale,x,y},{...}] · pos: "50% 10%" (portrait crop) · tr: "fade"|"cut"
 // Photo kinds come from footage/index.json: "place" (the real place, any year) · "context" (related, not the place) · "ai" (AI reconstruction, tagged on screen).
 import { writeFileSync, mkdirSync, readFileSync, existsSync, copyFileSync, readdirSync } from "node:fs";
@@ -81,6 +81,7 @@ export function buildScenes(slug, only = []) {
       if (b.pin) extra.push(I(`SE.pin(${q(pin.name)}, ${q(pin.sub)}, ${q(pin.coords)}, {})`, 100, 90, null, 0.4, "left", { dx: 160, dur: 0.7 }));
       if (b.num) extra.push(I(`SE.num(${q(b.num.big)}, ${q(b.num.unit || "")}, ${q({ size: b.num.size })})`, 0, 300, 1920, 0.3, "up", b.num.to !== undefined ? { count: { to: b.num.to, dur: 1.4, fmt: "(n)=>Math.round(n).toLocaleString('en-US')" } } : {}));
       if (b.big) extra.push(I(q(`<div style="text-align:center;font-family:Bebas Neue;font-size:200px;line-height:.9;color:${b.big.color || "#ffc928"}">${b.big.text}</div>${b.big.sub ? `<div style="text-align:center;font-family:DM Sans;font-weight:700;font-size:48px;color:#e6d6b2;margin-top:20px">${b.big.sub}</div>` : ""}`), 0, 330, 1920, 0.3, "pop"));
+      if (b.quote) extra.push(I(q(`<div style="text-align:center;font-family:DM Sans;font-weight:700;font-size:62px;line-height:1.25;color:#3a2c1a">${b.quote.text}</div>${b.quote.by ? `<div style="text-align:center;font-family:DM Mono;font-size:34px;letter-spacing:.08em;color:#8a5a1a;margin-top:34px">${b.quote.by}</div>` : ""}`), 260, 300, 1400, 0.3, "up"));
       if (b.timeline) extra.push(I(`SE.timeline(${q(b.timeline)}, ${q({ hi: b.hi })})`, 210, 400, 1500, 0.3, "up"));
       if (b.note) extra.push(I(`SE.note(${q(b.note)}, ${q({ size: b.note.length > 38 ? 32 : undefined })})`, 100, 850, null, b.noteAt ?? 0.6, "up"));
       if (n === last && i === beats.length - 1) extra.push(I(`SE.emblem({size:420, bg:false})`, 750, 120, 420, 0.2, "pop"), I(`SE.badge({size:1.3})`, 780, 640, null, 0.8, "up"));
