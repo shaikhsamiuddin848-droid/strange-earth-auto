@@ -1,0 +1,51 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Hashima Island",
+  "url": "https://en.wikipedia.org/wiki/Hashima_Island",
+  "file": "wiki-Hashima_Island.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Takashima Coal Mine",
+  "url": "https://en.wikipedia.org/wiki/Takashima_Coal_Mine",
+  "file": "wiki-Takashima_Coal_Mine.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Sites of Japan's Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining",
+  "url": "https://en.wikipedia.org/wiki/Sites_of_Japan%27s_Meiji_Industrial_Revolution:_Iron_and_Steel,_Shipbuilding_and_Coal_Mining",
+  "file": "wiki-Sites_of_Japan_s_Meiji_Industrial_Revolution_Iron_and_Steel_Shipbuilding_and_Coal_Mining.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Battleship island – a symbol of Japan's progress or reminder of its dark history?",
+  "url": "https://www.theguardian.com/world/2015/jul/03/battleship-island-a-symbol-of-japans-progress-or-reminder-of-its-dark-history",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "escenic",
+  "url": "https://www.telegraph.co.uk/news/worldnews/asia/japan/11721164/Japan-forced-labour-sites-receive-world-heritage-status.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Japan sites get world heritage status after forced labour acknowledgement",
+  "url": "https://www.theguardian.com/world/2015/jul/06/japan-sites-get-world-heritage-status-after-forced-labour-acknowledgement",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Government downplays forced labor concession in winning UNESCO listing for industrial sites",
+  "url": "http://www.japantimes.co.jp/news/2015/07/06/national/history/unesco-decides-to-add-meiji-industrial-sites-to-world-heritage-list/#.VfVPHRHtmkq",
+  "file": "web-7.md"
+ }
+]

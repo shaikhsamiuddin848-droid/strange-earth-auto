@@ -1,0 +1,105 @@
+{
+ "slug": "hashima-island",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-11-28T12:35:26.835Z",
+   "at": "2026-11-28T12:38:20.015Z",
+   "result": {
+    "sources": 7
+   },
+   "seconds": 173
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-11-28T12:44:16.677Z",
+   "at": "2026-11-28T12:46:42.376Z",
+   "result": {
+    "words": 2308,
+    "warn": []
+   },
+   "seconds": 146
+  },
+  "factcheck": {
+   "status": "done",
+   "at": "2026-11-28T12:49:57.303Z",
+   "note": "rewritten: 12 scenes, all facts sourced (see factcheck.md)"
+  },
+  "approve_script": {
+   "status": "done",
+   "note": "approved by the user (dashboard click did not register; confirmed in chat)",
+   "at": "2026-11-28T12:52:02.331Z"
+  },
+  "voice": {
+   "status": "done",
+   "error": null,
+   "started": "2026-11-28T12:52:02.572Z",
+   "at": "2026-11-28T12:52:49.955Z",
+   "result": {
+    "credits": 15466,
+    "minutes": 13.4
+   },
+   "seconds": 47
+  },
+  "photos": {
+   "status": "done",
+   "error": null,
+   "started": "2026-11-28T12:50:09.777Z",
+   "at": "2026-11-28T13:11:36.724Z",
+   "result": {
+    "photos": 170,
+    "sheets": 10
+   },
+   "seconds": 1287
+  },
+  "plan": {
+   "status": "done",
+   "at": "2026-11-28T13:15:49.277Z",
+   "note": "Claude plan: 172 shots, real place 73%, AI 0%, 105 photos"
+  },
+  "draft": {
+   "status": "running",
+   "error": null,
+   "started": "2026-11-28T16:29:36.289Z",
+   "at": "2026-11-28T16:29:36.292Z",
+   "note": "retry: scene 12 hung, process died"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [
+  {
+   "at": "2026-11-28T12:49:57.303Z",
+   "stage": "factcheck",
+   "note": "rewritten: 12 scenes, all facts sourced (see factcheck.md)"
+  },
+  {
+   "at": "2026-11-28T12:52:02.331Z",
+   "stage": "approve_script",
+   "note": "approved by the user (dashboard click did not register; confirmed in chat)"
+  },
+  {
+   "at": "2026-11-28T13:15:49.277Z",
+   "stage": "plan",
+   "note": "Claude plan: 172 shots, real place 73%, AI 0%, 105 photos"
+  },
+  {
+   "at": "2026-11-28T16:29:36.139Z",
+   "stage": "draft",
+   "note": "retry: scene 12 hung, process died"
+  }
+ ],
+ "updated": "2026-11-28T16:29:36.292Z"
+}

@@ -1,0 +1,75 @@
+# hashima-island
+
+Channel: Strange Earth (strange-earth) · style: footage · min 12 min (~2,000 words)
+Rules: channels/strange-earth/rules.md
+Title: 5,259 People Lived on This Tiny Rock. Then It Was Abandoned.
+Alt titles: "Japan Built a City on a Rock in the Sea. Then Everyone Left." · "The Island Where Men Were Forced to Mine Under the Ocean"
+Format: one place, deep · draft by Strange Earth Auto (free LLM), rewritten + fact-checked by Claude (see factcheck.md)
+
+## Scene 1: The battleship in the sea
+**VISUAL:** real photos of Hashima from the sea (warship silhouette) → globe zoom to Nagasaki → PIN TAG → big number 5,259 / 16 ACRES
+
+**VO:** Nine miles off the coast of Nagasaki, in southern Japan, there is a rock in the sea that looks like a warship. From a distance you see a long grey hull, high walls rising straight out of the water, and towers stacked on top like gun turrets. But those towers are apartment blocks. This island covers just sixteen acres, about the size of twelve football fields. And in nineteen fifty-nine, five thousand two hundred and fifty-nine people lived on it. Men, women, children. Schools, a hospital, a cinema, a swimming pool, all squeezed onto a rock you could walk across in a few minutes. Then, in nineteen seventy-four, everyone left. The lights went out, and the island was left to the sea and the typhoons. Its real name is Hashima. In Japan, most people call it Gunkanjima, Battleship Island. So why would five thousand people crowd onto a rock in the ocean? What happened to the men who were brought here against their will? And why is almost all of it still off-limits today?
+
+## Scene 2: Coal under the ocean
+**VISUAL:** Takashima / Nakanoshima, old mine photos, seawall, archive of Mitsubishi era
+
+**VO:** The answer is under the sea. Around eighteen ten, coal was discovered on this small rocky reef off Nagasaki. At the time, Hashima was only a third of the size it is today. People began living on it in eighteen eighty-seven, as a seabed coal mining facility. Then, in eighteen ninety, the Mitsubishi company bought the island and started digging down, and outward, beneath the ocean floor. Japan was racing to industrialize. Its factories, ships and steel mills needed coal, and lots of it. To make room for the workers, Mitsubishi built seawalls around the rock and filled in the water behind them. That land reclamation tripled the size of the island. Mitsubishi already ran the coal mine on Takashima, the bigger island next door, and that mine had a terrible name. In eighteen eighty-eight, a reporter who had worked there exposed its inhumane conditions, including workers who tried to flee being beaten to death as a warning to others. In nineteen oh six, a coal dust explosion at Takashima killed or injured three hundred and seven people. This was the world Hashima was built in. Every wall you see today was built to hold back the ocean, and every square foot inside them was made to be used. Hashima was no longer a reef. It was a machine for pulling coal out of the sea, with people living on top of it.
+
+## Scene 3: A kilometer down
+**VISUAL:** mine shaft head, pithead ruins, number 3,300 FT · 86°F · 95%, number 15.7 MILLION TONS
+
+**VO:** To reach the coal, the miners went down. Four main mine shafts were sunk into the rock, reaching as deep as about three thousand three hundred feet, roughly a kilometer below the island. One shaft even connected Hashima to its neighbor, Nakano Island, under the sea. Imagine riding a cage down into the dark, knowing the Pacific Ocean is above your head. At the bottom, it was around eighty-six degrees Fahrenheit, thirty degrees Celsius, with ninety-five percent humidity. The air was hot, wet and heavy, and the work never stopped. Between eighteen ninety-one and nineteen seventy-four, around fifteen point seven million tons of coal were dug out of these undersea tunnels. One man who worked here in the early nineteen sixties, Tomoji Kobata, later told a reporter that he was one of the moles. He mined coal and helped break it up so it could be shipped off the island. He was twenty-four. It was backbreaking work, he said, so he spent all of his free time sleeping.
+
+## Scene 4: Brought against their will
+**VISUAL:** archive WWII-era photos (context), memorial, island ruins under grey sky, number 137 / 1,300
+
+**VO:** But the darkest chapter of Hashima happened before Kobata ever arrived. Beginning in the nineteen thirties and until the end of the Second World War, conscripted Korean civilians and Chinese prisoners of war were made to work in the Mitsubishi mine. They were forced laborers, brought here under Japan's wartime mobilization policies. Korea was a Japanese colony from nineteen ten to nineteen forty-five, and according to South Korea, up to sixty thousand Korean laborers were forcibly taken to work at Hashima and six other industrial sites in Japan. On the island, they worked under very harsh conditions and brutal treatment, deep in the same hot, wet tunnels. Many of them died here, from underground accidents, from exhaustion, and from malnutrition. How many is still disputed. By one estimate, one hundred and thirty-seven people died. By another, about one thousand three hundred. Today, from the boat, Hashima looks like a monument to Japan's rise. For the families of those men, it is a reminder of what that rise cost.
+
+## Scene 5: A city of concrete
+**VISUAL:** Building No. 30 (1916), school, hospital ruins, rooftop, ferry
+
+**VO:** Above the tunnels, the island became a city. In nineteen sixteen, Mitsubishi built a seven-story apartment block for its miners. It was Japan's first large reinforced concrete building. Concrete was chosen for one reason: typhoons. Wooden houses would not survive the storms that hit this exposed rock. Over the next fifty-five years, more and more concrete went up. Apartment blocks, a school, a kindergarten, a hospital, a town hall and a community center. For the miners and their families, there was a clubhouse, a cinema, a communal bath, a swimming pool, shops, gardens on the rooftops, and even a pachinko parlor. In nineteen seventy, twelve ferry trips a day ran between Hashima and the port of Nagasaki, about fifty minutes each way. Children grew up here, went to school here, and played on the rooftops, on an island where nowhere was more than a few hundred feet from the water.
+
+## Scene 6: The most crowded rock
+**VISUAL:** dense apartment blocks, aerial, number 216,000 PER SQ MI
+
+**VO:** By nineteen fifty-nine, Hashima reached its peak. Five thousand two hundred and fifty-nine people lived on sixteen acres. That is a population density of about two hundred and sixteen thousand people per square mile for the whole island. In the residential district, it was even higher, one thousand three hundred and ninety-one people per hectare, roughly two and a half acres. Picture a crowded city block in New York, and then picture it with no streets leading out, only water. Families lived in apartments stacked floor upon floor. Everything a town needed was here, but there was no room for anything more. Just concrete, people, and the sound of the sea. And all of it existed for one reason, the coal below. As long as Japan needed that coal, the island would live. But the country was about to change, and the island could not change with it.
+
+## Scene 7: The day everyone left
+**VISUAL:** empty rooms, abandoned interiors, January 1974 / 20 April 1974
+
+**VO:** In the nineteen sixties, petroleum began to replace coal in Japan. Oil was cheaper and easier to move, and across the country, coal mines started to shut down. Hashima was no exception. Its reserves were nearing depletion, and in January nineteen seventy-four, Mitsubishi officially closed the mine. The people who lived here had come for the work, and now the work was gone. Within a few months, they were all leaving. On the twentieth of April, nineteen seventy-four, the island was cleared of its inhabitants. The ferries that had carried families back and forth for decades made their last trips. The direct route to the island was discontinued. The school went quiet. The cinema went dark. The island that had held more than five thousand people at its peak now held no one at all. And for the next three decades, Hashima was effectively abandoned, a concrete city standing empty in the sea.
+
+## Scene 8: Thirty years of silence
+**VISUAL:** collapsed buildings, rusted steel, decaying stairs
+
+**VO:** Nobody repaired it. Nobody cleaned it. For thirty years, the only visitors were the wind, the salt and the storms. Concrete is strong, but it is not forever. Salt water seeps into cracks and rusts the steel inside, and rusting steel swells and splits the concrete open from within. Typhoons kept coming, year after year, throwing waves against the walls. Over time, several buildings collapsed, mostly from typhoon damage, and others are still in danger of falling. Floors sag. Stairways end in midair. Windows are just empty holes. Inside, the rooms are slowly filling with rubble. If you stood here today, you would be standing in what looks like the future of every city, if people simply stopped taking care of it. In two thousand nine, a television series about what would happen if humans disappeared used Hashima as its example. It showed how quickly concrete buildings decay after only thirty-five years without people. The island had become a time capsule of a lost town, and a warning at the same time.
+
+## Scene 9: Opening the ruins
+**VISUAL:** tour boats, visitor walkway, landing pier, 95% OFF-LIMITS
+
+**VO:** Mitsubishi owned the island until two thousand two, when it handed it over to the local town of Takashima. In two thousand five, the city of Nagasaki took over. That same year, journalists were allowed to land for the first time. Interest in the ruins was growing fast, photographers, explorers, people fascinated by the empty city. The city wanted to open it to tourists, but there was a problem. The buildings were getting more dangerous every year. Nagasaki planned a visitor walkway, about seven hundred and twenty feet long, and banned entry to the unsafe areas. The opening was delayed. A few outsiders had already been back. In two thousand two, a Swedish filmmaker visited with a Japanese man who grew up on Hashima, and filmed him walking through the empty rooms of his childhood. Then, on the twenty-second of April, two thousand nine, after thirty-five years of closure, Hashima reopened to visitors. Even now, tourists see only a small southern section. More than ninety-five percent of the island is strictly off-limits during tours. And because of the harsh weather, landing is only possible on fewer than one hundred and sixty days a year. Some days the boats sail out, circle the island, and turn back.
+
+## Scene 10: A World Heritage fight
+**VISUAL:** UNESCO 2015 Bonn, Meiji industrial sites, island from sea
+
+**VO:** Then the island became world famous. In two thousand nine, the Japanese rock duo B'z shot a music video across the whole island. In two thousand twelve, exterior shots of it appeared in the James Bond film Skyfall, and in two thousand fifteen it became a filming location for the live-action Attack on Titan films. In two thousand nine, Japan had asked UNESCO to list Hashima, together with twenty-two other industrial sites, as part of its history of rapid industrialization. But South Korea, North Korea and China condemned the plan. They said honoring the island would ignore the forced laborers who suffered there. On the fifth of July, two thousand fifteen, the two sides reached a deal. Japan's representative, Kuni Sato, told the World Heritage Committee that there were a large number of Koreans and others who were brought against their will and forced to work under harsh conditions in the nineteen forties at some of the sites. Japan promised to remember the victims, including with an information center. South Korea withdrew its objection, and that same day, Hashima's coal mine became part of a UNESCO World Heritage Site. But almost immediately, Japan's foreign minister said the workers had been requisitioned against their will, avoiding the words forced labor.
+
+## Scene 11: The argument goes on
+**VISUAL:** Tokyo information centre exterior if available, island today, reinforced walls
+
+**VO:** The promised information center opened in Tokyo on the fifteenth of June, two thousand twenty. South Korea protested at once. It said the center told a revisionist version of Hashima's story. UNESCO sent a mission to see for itself. In June two thousand twenty-one, its report found that the center's displays conveyed the message that no one had been forced to work on the island, and that the measures to explain the forced labor were insufficient. All twenty-one other members of the World Heritage Committee called on Japan to revise the exhibit. New displays were added in two thousand twenty-three, and UNESCO said that some measures had been taken but asked for more. Then, in February two thousand twenty-five, the committee reported that the center had still not adequately addressed forced labor. So the argument goes on, decades after the last miner left. Meanwhile, out in the bay, the concrete keeps cracking. Former residents like Tomoji Kobata now guide tourists through the parts that have been made safe with new concrete. The rest of the island is falling, one wall at a time.
+
+## Scene 12: Both stories
+**VISUAL:** final wide shots at dusk, emblem + badge
+
+**VO:** So what is Hashima? A proud symbol of how fast Japan built itself into a modern nation, or a place where thousands of men were forced underground and some never came back up? The honest answer is that it is both. It is the place where Japan proved it could build a modern city on a rock in the sea, and the place where that city was built, in part, on the labor of men who never chose to be there. And the sea does not care which story wins. Every typhoon takes a little more of it away.
+
+## Sources
+- Hashima Island: https://en.wikipedia.org/wiki/Hashima_Island
+- Takashima Coal Mine: https://en.wikipedia.org/wiki/Takashima_Coal_Mine
+- Sites of Japan's Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining: https://en.wikipedia.org/wiki/Sites_of_Japan%27s_Meiji_Industrial_Revolution:_Iron_and_Steel,_Shipbuilding_and_Coal_Mining
+- Battleship island – a symbol of Japan's progress or reminder of its dark history?: https://www.theguardian.com/world/2015/jul/03/battleship-island-a-symbol-of-japans-progress-or-reminder-of-its-dark-history
+- Japan sites get world heritage status after forced labour acknowledgement: https://www.theguardian.com/world/2015/jul/06/japan-sites-get-world-heritage-status-after-forced-labour-acknowledgement
+- Government downplays forced labor concession in winning UNESCO listing for industrial sites: http://www.japantimes.co.jp/news/2015/07/06/national/history/unesco-decides-to-add-meiji-industrial-sites-to-world-heritage-list/#.VfVPHRHtmkq

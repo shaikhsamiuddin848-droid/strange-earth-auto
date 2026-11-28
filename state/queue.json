@@ -1,0 +1,131 @@
+{
+ "note": "Strange Earth Auto topic queue. status: idea | active | done | uploaded | manual (made by hand in another session). Target: 1–2 videos a week (rules.md).",
+ "weeklyTarget": 2,
+ "topics": [
+  {
+   "slug": "lake-kivu",
+   "topic": "Lake Kivu",
+   "status": "uploaded",
+   "title": "Lake Kivu (video #1)",
+   "manual": true
+  },
+  {
+   "slug": "berkeley-pit",
+   "topic": "The Berkeley Pit",
+   "status": "done",
+   "title": "Berkeley Pit (video #2)",
+   "manual": true
+  },
+  {
+   "slug": "death-road",
+   "topic": "Bolivia's Yungas Death Road",
+   "status": "done",
+   "title": "This Road Killed 300 People a Year. Now Tourists Ride It for Fun.",
+   "manual": true
+  },
+  {
+   "slug": "kawah-ijen",
+   "topic": "Kawah Ijen sulphur miners",
+   "status": "manual",
+   "manual": true,
+   "note": "being made by hand in another Claude session"
+  },
+  {
+   "slug": "hashima-island",
+   "topic": "Hashima Island (Gunkanjima), Japan",
+   "status": "active",
+   "angle": "5,000 people packed onto a tiny concrete rock to mine coal under the sea, forced labour in the war, then abandoned in 1974 and left to crumble",
+   "wiki": [
+    "Hashima Island",
+    "Takashima Coal Mine",
+    "Sites of Japan's Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining"
+   ],
+   "webQueries": [
+    "Hashima Island Gunkanjima history coal mine 1974",
+    "Hashima Island forced labour Korean workers UNESCO"
+   ],
+   "photoQueries": [
+    "Hashima Island",
+    "Gunkanjima",
+    "Hashima Nagasaki",
+    "Battleship Island Japan",
+    "Hashima apartment",
+    "Hashima coal mine"
+   ],
+   "photoKeywords": [
+    "hashima",
+    "gunkanjima",
+    "gunkan-jima",
+    "battleship island",
+    "軍艦島",
+    "端島",
+    "takashima coal",
+    "nakanoshima"
+   ],
+   "photoExclude": [
+    "gifu",
+    "羽島",
+    "matsuura",
+    "鷹島",
+    "imari",
+    "ichikikushikino",
+    "串木野",
+    "meitetsu",
+    "railroad"
+   ]
+  },
+  {
+   "slug": "dead-sea-sinkholes",
+   "topic": "The sinkholes of the Dead Sea",
+   "status": "idea",
+   "angle": "thousands of holes swallowing beaches, roads and a resort as the sea drops"
+  },
+  {
+   "slug": "yellowstone-hot-springs",
+   "topic": "Yellowstone's hot springs and the people who died in them",
+   "status": "idea"
+  },
+  {
+   "slug": "dallol",
+   "topic": "Dallol, Danakil Depression (deep remake)",
+   "status": "idea"
+  },
+  {
+   "slug": "yamal-craters",
+   "topic": "Siberia's exploding craters (Yamal)",
+   "status": "idea"
+  },
+  {
+   "slug": "rio-tinto",
+   "topic": "Rio Tinto, the red acid river NASA studies to find life on Mars",
+   "status": "idea"
+  },
+  {
+   "slug": "kilauea-2018",
+   "topic": "The Kilauea lava lake that drained in a day (2018 Leilani Estates)",
+   "status": "idea"
+  },
+  {
+   "slug": "mexico-city-sinking",
+   "topic": "Mexico City is sinking 20 inches a year",
+   "status": "idea"
+  },
+  {
+   "slug": "places-that-kill",
+   "topic": "7 places on Earth that can kill you without warning (compilation)",
+   "status": "idea",
+   "format": "compilation"
+  },
+  {
+   "slug": "caves-own-weather",
+   "topic": "Caves so big they have their own weather (compilation: Son Doong, Hang En, Mulu, Xe Bang Fai)",
+   "status": "idea",
+   "format": "compilation"
+  },
+  {
+   "slug": "paris-catacombs",
+   "topic": "6 million skeletons under Paris: what's down there now (remake)",
+   "status": "idea"
+  }
+ ]
+}
