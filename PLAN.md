@@ -94,7 +94,27 @@ photos only, credits on screen and in the description; only photos actually on s
 - Compilation topics ("7 places…") need one pin per place; build-scenes supports one pin per video for now.
 - Free-LLM script quality varies run to run; the Claude fact check is not optional.
 
-## Phase 2 (needs your OK: a new GitHub repo + Cloudflare deploy)
+## Online (live since 2026-11-28)
+
+```
+ Phone / any browser ──► https://strange-earth-studio.shaikhsebt.workers.dev   (Cloudflare Worker, account shaikhsebt@gmail.com, free)
+                         password: DASH_PASSWORD in projects/strange-earth-auto/.env
+                         reads state/ from the repo; Approve / Request changes / Start / Mark uploaded → state/inbox.json
+ GitHub (public) ──────► github.com/shaikhsamiuddin848-droid/strange-earth-auto
+                         state/      small files for the dashboard (auto.json, script, fact check, frame sheet, thumbs, description)
+                         engine/     render engine copy (scripts, kits, profile, Kevin MacLeod set)
+                         .github/workflows/render.yml  cloud render: one job per scene + mix (-14 LUFS, no watermark)
+                         releases se-<slug>: bundle.tgz, draft-preview.mp4 (720p), final <slug>.mp4 + .srt
+ This PC ──────────────► node projects/strange-earth-auto/cloud.mjs sync  (every 10 min via Task Scheduler "StrangeEarthSync" → run-sync.cmd)
+                         pulls the inbox, applies approvals, runs the next stages (research, script, voice, photos, draft),
+                         starts the cloud render after the draft is approved, downloads the final into output/strange-earth/, pushes state
+ Claude ───────────────► the two Claude gates (fact check, scene plan) with CLAUDE-TASK.md
+```
+- Token: fine-grained `strange-earth-auto` (only this repo: Contents, Actions, Workflows read/write; expires 27 Nov 2027) in `.env` as SE_GH_TOKEN and as the Worker secret GH_TOKEN.
+- The PC still has to be on for the free LLM (OmniRoute), Wikimedia downloads, voice and the draft; the long final render runs in the cloud.
+- Worker code: `worker/worker.js` (+ `dashboard/index.html` bundled). Redeploy: `cd projects/strange-earth-auto/worker` then `..\..\qswears-auto\dashboard\node_modules\.bin\wrangler deploy`.
+
+## Phase 2 notes (kept for reference)
 1. Repo `strange-earth-auto` (public recommended for free minutes) with scripts/, graphics kit, render.yml; secrets
    ENV_FILE (AI33 key) like QS Wears; `cloud.mjs push|run|pull <slug>` in the style of `qswears-auto/gh.mjs`.
 2. Delivery render + mix in the cloud (matrix per scene), final mp4 downloaded back to `output/strange-earth/`.

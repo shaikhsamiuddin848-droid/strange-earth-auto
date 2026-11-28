@@ -152,16 +152,16 @@ export function preview(slug) {
   return a.browser_download_url;
 }
 
-export function render(slug, quality = "delivery") {
+export function render(slug, quality = "delivery", only = []) {
   const tmp = path.join(dirOf(slug), "work/bundle"); rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp, { recursive: true });
   const put = (rel) => { const s = path.join(ROOT, rel); if (existsSync(s)) cpSync(s, path.join(tmp, rel), { recursive: true }); };
   put(`graphics/compositions/${slug}`); put(`graphics/assets/${slug}`);
   for (const f of ["vo", "video.json", "work/music-bed.mp3", "script.md", "publish.json"]) put(`projects/strange-earth/${slug}/${f}`);
   const tgz = path.join(dirOf(slug), "work/bundle.tgz");
-  execFileSync("tar", ["-czf", tgz.split(path.sep).join("/"), "-C", tmp.split(path.sep).join("/"), "."], { stdio: "inherit" });
+  execFileSync("tar", ["-czf", "../bundle.tgz", "."], { cwd: tmp, stdio: "inherit" }); // relative paths: tar reads "C:" as a remote host
   const rel = release(slug);
   uploadAsset(rel, tgz, "bundle.tgz");
-  const scenes = readdirSync(path.join(ROOT, "graphics/compositions", slug)).filter((f) => /^scene-\d\d\.html$/.test(f)).map((f) => f.slice(6, 8));
+  const scenes = only.length ? only : readdirSync(path.join(ROOT, "graphics/compositions", slug)).filter((f) => /^scene-\d\d\.html$/.test(f)).map((f) => f.slice(6, 8));
   gh("/actions/workflows/render.yml/dispatches", { method: "POST", body: { ref: "main", inputs: { slug, quality, scenes: JSON.stringify(scenes) } } });
   noteRelease(slug, { renderStarted: new Date().toISOString(), quality });
   console.log(`started cloud ${quality} render of ${slug} (${scenes.length} scenes)`);
@@ -195,7 +195,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.met
   try {
     if (cmd === "sync") await sync();
     else if (cmd === "engine") console.log("engine →", engine());
-    else if (cmd === "render") render(a, b || "delivery");
+    else if (cmd === "render") render(a, b || "delivery", process.argv.slice(5));
     else if (cmd === "wait") console.log("✓", await waitRender(a));
     else if (cmd === "preview") console.log(preview(a));
     else if (cmd === "runs") for (const r of gh("/actions/runs?per_page=8").workflow_runs) console.log(`${r.created_at} ${r.name.padEnd(22)} ${r.status} ${r.conclusion || ""} ${r.html_url}`);
