@@ -30,11 +30,15 @@
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-11-29T08:17:12.988Z"
+   "status": "done",
+   "at": "2026-11-29T08:18:37.906Z",
+   "note": "approved online"
   },
   "voice": {
-   "status": "todo"
+   "status": "running",
+   "error": null,
+   "started": "2026-11-29T08:18:38.013Z",
+   "at": "2026-11-29T08:18:38.015Z"
   },
   "photos": {
    "status": "todo"
@@ -63,7 +67,12 @@
    "at": "2026-11-29T08:17:12.986Z",
    "stage": "factcheck",
    "note": "free Claude: 2046 words"
+  },
+  {
+   "at": "2026-11-29T08:18:37.906Z",
+   "stage": "approve_script",
+   "note": "approved online"
   }
  ],
- "updated": "2026-11-29T08:17:12.988Z"
+ "updated": "2026-11-29T08:18:38.015Z"
 }
