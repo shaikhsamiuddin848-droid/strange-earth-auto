@@ -29,5 +29,14 @@
   "slug": "dead-sea-sinkholes",
   "gate": "factcheck",
   "at": "2026-11-29T08:15:42.103Z"
+ },
+ {
+  "id": "62096cfc-ba4e-4c7e-80be-2e8f050c79f2",
+  "type": "approve",
+  "slug": "dead-sea-sinkholes",
+  "gate": "approve_script",
+  "note": "",
+  "url": "",
+  "at": "2026-11-29T08:17:51.445Z"
  }
 ]
