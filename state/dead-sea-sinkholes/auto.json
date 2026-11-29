@@ -2,16 +2,29 @@
  "slug": "dead-sea-sinkholes",
  "stages": {
   "research": {
-   "status": "running",
+   "status": "done",
    "error": null,
-   "started": "2026-11-29T07:39:54.139Z",
-   "at": "2026-11-29T07:39:54.140Z"
+   "started": "2026-11-29T07:41:27.517Z",
+   "at": "2026-11-29T07:49:51.924Z",
+   "result": {
+    "sources": 8
+   },
+   "seconds": 504
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-11-29T07:49:53.587Z",
+   "at": "2026-11-29T07:57:24.772Z",
+   "result": {
+    "words": 2677,
+    "warn": []
+   },
+   "seconds": 451
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-11-29T07:57:24.775Z"
   },
   "approve_script": {
    "status": "todo"
@@ -42,5 +55,5 @@
   }
  },
  "log": [],
- "updated": "2026-11-29T07:39:54.140Z"
+ "updated": "2026-11-29T07:57:24.775Z"
 }

@@ -7,7 +7,7 @@
 //   node projects/strange-earth-auto/studio.mjs status [slug]
 import { createServer } from "node:http";
 import { readFileSync, existsSync, statSync, createReadStream, readdirSync } from "node:fs";
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import path from "node:path";
 import { ROOT, AUTO, PROJ, OUT, STAGES, loadState, setStage, saveState, readJson, writeJson, queueFile, dirOf, rel } from "./lib.mjs";
 
@@ -21,6 +21,12 @@ async function runStage(stage, slug) {
   if (["voice", "plan", "draft"].includes(stage) && st.stages.approve_script.status !== "done") throw new Error("approve the script first");
   if (stage === "photos" && st.stages.factcheck.status !== "done") throw new Error("photos start after the Claude fact check"); // free, so it may run while the script waits for you
   if (["delivery", "mix", "finish"].includes(stage) && st.stages.approve_draft.status !== "done") throw new Error("approve the draft first");
+  // the free-LLM stages need the local OmniRoute gateway: start it if it is down (the PC may have rebooted)
+  if (["research", "script"].includes(stage)) {
+    const { isUp } = await import(new URL("../../scripts/llm.mjs", import.meta.url));
+    if (!(await isUp())) { console.log("· OmniRoute is down, starting it"); spawnSync(process.execPath, [path.join(ROOT, "scripts/llm.mjs"), "start"], { cwd: ROOT, stdio: "ignore", timeout: 120000 }); }
+    if (!(await isUp())) throw new Error("OmniRoute (free AI gateway) is not running and did not start: run npm run llm -- start on the PC");
+  }
   setStage(slug, stage, { status: "running", error: null, started: new Date().toISOString() });
   const t0 = Date.now();
   try {

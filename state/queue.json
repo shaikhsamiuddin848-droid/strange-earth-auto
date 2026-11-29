@@ -78,7 +78,39 @@
    "slug": "dead-sea-sinkholes",
    "topic": "The sinkholes of the Dead Sea",
    "status": "active",
-   "angle": "thousands of holes swallowing beaches, roads and a resort as the sea drops"
+   "angle": "thousands of holes swallowing beaches, roads and a resort as the sea drops",
+   "wiki": [
+    "Dead Sea",
+    "Sinkhole",
+    "Red Sea–Dead Sea Water Conveyance",
+    "Ein Gedi Nature Reserve"
+   ],
+   "webQueries": [
+    "Dead Sea sinkholes Ein Gedi beach swallowed",
+    "Dead Sea water level dropping sinkholes"
+   ],
+   "photoQueries": [
+    "Dead Sea sinkhole",
+    "Dead Sea sinkholes Ein Gedi",
+    "Dead Sea shoreline receding",
+    "Dead Sea",
+    "Ein Gedi beach",
+    "Dead Sea evaporation ponds"
+   ],
+   "photoKeywords": [
+    "dead sea",
+    "sinkhole",
+    "ein gedi",
+    "ein bokek",
+    "mineral beach",
+    "kalia",
+    "salt sea",
+    "yam hamelah"
+   ],
+   "photoExclude": [
+    "painting",
+    "map of"
+   ]
   },
   {
    "slug": "yellowstone-hot-springs",

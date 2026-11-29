@@ -1,0 +1,58 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Dead Sea",
+  "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+  "file": "wiki-Dead_Sea.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Sinkhole",
+  "url": "https://en.wikipedia.org/wiki/Sinkhole",
+  "file": "wiki-Sinkhole.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Red Sea–Dead Sea Water Conveyance",
+  "url": "https://en.wikipedia.org/wiki/Red_Sea%E2%80%93Dead_Sea_Water_Conveyance",
+  "file": "wiki-Red_Sea_Dead_Sea_Water_Conveyance.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Ein Gedi Nature Reserve",
+  "url": "https://en.wikipedia.org/wiki/Ein_Gedi_Nature_Reserve",
+  "file": "wiki-Ein_Gedi_Nature_Reserve.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Abandoned Tourist Resorts Swallowed by Sinkholes Caused by Shrinking ...",
+  "url": "https://weather.com/travel/news/dead-sea-sinkholes",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Dead Sea sinkholes turn environmental disaster into tourism | The ...",
+  "url": "https://www.jpost.com/jerusalem-report/article-884469",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "The Dead Sea is dying. These beautiful, ominous photos show the ... - NPR",
+  "url": "https://www.npr.org/sections/pictureshow/2022/12/11/1139524126/photos-dead-sea-water-level-dropping-sinkholes-erosion",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Dead Sea level decline, sinkholes and the human uses of its water ...",
+  "url": "https://whogains.org/case/dead-sea-level-decline-sinkholes-and-causes/",
+  "file": "web-8.md"
+ }
+]
