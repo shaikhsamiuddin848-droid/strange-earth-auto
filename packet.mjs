@@ -1,0 +1,201 @@
+// "Free Claude packet": the two Claude gates done by hand in the free claude.ai chat (no subscription, no API).
+// buildPacket(slug, gate) → { text, images } : one prompt with everything Claude needs (copy → paste into claude.ai, upload the images)
+// applyAnswer(slug, gate, answer)           : parse Claude's reply, check it against the channel rules, write the files, open the next step
+//   node projects/strange-earth-auto/packet.mjs build <slug> <factcheck|plan>      → work/packet-<gate>.txt
+//   node projects/strange-earth-auto/packet.mjs apply <slug> <factcheck|plan> <answer.txt>
+import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
+import path from "node:path";
+import { ROOT, dirOf, readJson, writeJson, setStage, loadState, rel } from "./lib.mjs";
+
+const RULES = readFileSync(path.join(ROOT, "channels/strange-earth/rules.md"), "utf8").replace(/\r/g, "");
+const words = (s) => (s.match(/\b[\w'’-]+\b/g) || []).length;
+
+// ---------------------------------------------------------------- packets
+function factcheckPacket(slug) {
+  const d = dirOf(slug);
+  const vo = readFileSync(path.join(d, "voiceover-ai.txt"), "utf8").replace(/\r/g, "").trim().split(/\n\s*\n/);
+  const script = readFileSync(path.join(d, "script.md"), "utf8");
+  const titles = [...script.matchAll(/^##\s+Scene\s+(\d+)\s*:\s*(.+)$/gm)].map((m) => m[2].trim());
+  const pub = readJson(path.join(d, "publish.json"), {});
+  const sources = readJson(path.join(d, "research/sources.json"), []);
+  const request = loadState(slug).stages.factcheck.request;
+  const src = sources.map((s) => {
+    const f = path.join(d, "research", s.file);
+    const body = existsSync(f) ? readFileSync(f, "utf8").replace(/\r/g, "") : "";
+    return `### SOURCE ${s.id}: ${s.title}\n${s.url}\n\n${body.slice(0, s.kind === "wikipedia" ? 22000 : 8000)}`;
+  }).join("\n\n");
+  return `You are the fact checker and editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Below are: the channel rules, a DRAFT narration written by a free AI model (it often invents dates and numbers), and the RAW SOURCES.
+
+YOUR JOB
+1. Check every number, date, name and claim in the narration against the RAW SOURCES only. Fix anything the sources do not support, soften what is unsettled ("by some estimates", "scientists think"), cut invented details. Attribute disputed claims ("South Korea says…").
+2. Fix rule breaks: hook in the first 15 seconds (strangest concrete fact + a question), no "This Is Real" / "Welcome to Strange Earth" / "in this video", no hype words, American spelling, miles/feet/°F first with metric after, no repeated content between scenes, a strong ending.
+3. Keep it about 2,000 words in total (12+ minutes): ${vo.length} scenes, each one paragraph of spoken narration (about 170 words; the last scene about 80). Write numbers so they read well aloud.
+4. Title: a concrete claim or number + tension, under 60 characters. Hook: 2 sentences for the YouTube description.${request ? `\n5. THE CHANNEL OWNER ASKED FOR THESE CHANGES: ${request}` : ""}
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, no other text before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (all ${vo.length} scenes)
+<<<FACTCHECK>>>
+- short list of what you changed and why
+
+========== CHANNEL RULES ==========
+${RULES}
+
+========== DRAFT (title: ${pub.title || ""}) ==========
+${vo.map((p, i) => `<<<SCENE ${i + 1}: ${titles[i] || ""}>>>\n${p}`).join("\n")}
+
+========== RAW SOURCES ==========
+${src}
+`;
+}
+
+function planPacket(slug) {
+  const d = dirOf(slug);
+  const plan = readJson(path.join(d, "vo/plan.json"));
+  const index = readJson(path.join(d, "footage/index.json"), []);
+  const outline = readJson(path.join(d, "research/outline.json"), {});
+  const pub = readJson(path.join(d, "publish.json"), {});
+  const request = loadState(slug).stages.plan.request;
+  const sheets = readdirSync(path.join(d, "work/photos")).filter((f) => /^contact-\d+\.jpg$/.test(f)).sort((a, b) => parseInt(a.slice(8)) - parseInt(b.slice(8)));
+  const cues = Object.keys(plan).sort().map((n) => `SCENE ${n} (length ${plan[n].sceneSeconds}s)\n${plan[n].cues.map((c) => `  ${c[0].toFixed(2)}  ${c[1]}`).join("\n")}`).join("\n");
+  const photos = index.map((x) => `${x.id} | ${x.title.slice(0, 80)} | ${(x.desc || "").slice(0, 120)} | ${(x.date || "").slice(0, 10)}`).join("\n");
+  const p = outline.pin || {};
+  return `You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Video: "${pub.title || slug}" about ${p.name || slug} (${p.country || ""}; lat ${p.lat ?? "?"}, lon ${p.lon ?? "?"}).
+I am attaching ${sheets.length} CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return an edit plan.
+Rules (the channel's view count depends on them):
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
+- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+- 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\\"num\\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
+- "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
+- "pos": "50% 10%" on portrait photos so heads/tops are not cut.
+- music: 5–8 sections, each [track, first scene] with tracks: night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
+- thumbs: 3 options {"img": "cNNN", "l1": "2-4 HEAVY", "l2": "WORDS", "pos": "50% 50%", "zoom": "130%", "size": "170", "tag": "REAL PHOTO · PLACE"}; the words must NOT repeat the title; one big focal object; sharp photo.${request ? `\n- THE CHANNEL OWNER ASKED FOR THESE CHANGES: ${request}` : ""}
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
+\`\`\`json
+{
+ "kinds": { "c001": "place", "c002": "context", "c003": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
+  "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
+ },
+ "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
+ "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
+}
+\`\`\`
+kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (${Object.keys(plan).sort().join(", ")}).
+
+========== PHOTOS (id | title | description | date) ==========
+${photos}
+
+========== NARRATION (start time in seconds | sentence) ==========
+${cues}
+`;
+}
+
+export function buildPacket(slug, gate) {
+  const text = gate === "factcheck" ? factcheckPacket(slug) : gate === "plan" ? planPacket(slug) : null;
+  if (!text) throw new Error("gate must be factcheck or plan");
+  const d = dirOf(slug);
+  writeFileSync(path.join(d, `work/packet-${gate}.txt`), text);
+  const images = gate === "plan" ? readdirSync(path.join(d, "work/photos")).filter((f) => /^contact-\d+\.jpg$/.test(f)).sort((a, b) => parseInt(a.slice(8)) - parseInt(b.slice(8))).map((f) => rel(path.join(d, "work/photos", f))) : [];
+  return { text, images, chars: text.length };
+}
+
+// ---------------------------------------------------------------- answers
+function applyFactcheck(slug, ans) {
+  const d = dirOf(slug);
+  const t = ans.replace(/\r/g, "");
+  const sec = (name) => (t.match(new RegExp(`<<<${name}>>>\\s*([\\s\\S]*?)(?=\\n<<<|$)`)) || [, ""])[1].trim();
+  const title = sec("TITLE").split("\n")[0].replace(/^["“]|["”]$/g, "").trim(), hook = sec("HOOK").replace(/\s*\n\s*/g, " ");
+  const scenes = [...t.matchAll(/<<<SCENE\s+(\d+)\s*:\s*([^>]*)>>>\s*([\s\S]*?)(?=\n<<<|$)/g)].map((m) => ({ n: +m[1], title: m[2].trim(), vo: m[3].replace(/\s*\n+\s*/g, " ").trim() }));
+  const old = readFileSync(path.join(d, "voiceover-ai.txt"), "utf8").replace(/\r/g, "").trim().split(/\n\s*\n/);
+  const errs = [];
+  if (!title) errs.push("no <<<TITLE>>> section");
+  if (scenes.length !== old.length) errs.push(`${scenes.length} scenes in the answer, the video has ${old.length}`);
+  scenes.forEach((s, i) => { if (s.n !== i + 1) errs.push(`scene numbers out of order at ${s.n}`); if (words(s.vo) < 40) errs.push(`scene ${s.n} is almost empty`); });
+  const total = scenes.reduce((a, s) => a + words(s.vo), 0);
+  if (total < 1700) errs.push(`only ${total} words (needs ~2,000 for 12+ min)`);
+  const all = scenes.map((s) => s.vo).join(" ");
+  if (/this is real|welcome to strange earth|in this video|\[S\d+\]|narrator:/i.test(all)) errs.push("narration still has a banned phrase / source tag / 'Narrator:'");
+  if (errs.length) throw new Error("Claude's answer was not used: " + errs.join("; ") + ". Ask Claude to answer again in the exact format.");
+  const warn = [];
+  if (title.length > 65) warn.push(`title is ${title.length} characters`);
+  // files
+  const script = readFileSync(path.join(d, "script.md"), "utf8").replace(/\r/g, "");
+  const visual = Object.fromEntries([...script.matchAll(/^##\s+Scene\s+(\d+)[^\n]*\n\*\*VISUAL:\*\*\s*([^\n]*)/gm)].map((m) => [+m[1], m[2]]));
+  const head = script.split(/\n## Scene 1:/)[0].replace(/^Title: .*$/m, `Title: ${title}`).replace(/^Format: .*$/m, "Format: one place, deep · draft by the free LLM, fact-checked + rewritten by Claude (free claude.ai, see factcheck.md)");
+  const sources = (script.match(/\n## Sources\n[\s\S]*$/) || ["\n## Sources\n"])[0];
+  writeFileSync(path.join(d, "script.md"), `${head}\n` + scenes.map((s) => `## Scene ${s.n}: ${s.title}\n**VISUAL:** ${visual[s.n] || ""}\n\n**VO:** ${s.vo}\n`).join("\n") + sources);
+  writeFileSync(path.join(d, "voiceover-ai.txt"), scenes.map((s) => s.vo).join("\n\n") + "\n");
+  const pub = readJson(path.join(d, "publish.json"), {});
+  writeJson(path.join(d, "publish.json"), { ...pub, title, hook: hook || pub.hook });
+  writeFileSync(path.join(d, "factcheck.md"), `# Fact check: ${slug} (Claude, free claude.ai, ${new Date().toISOString().slice(0, 10)})\n\n${sec("FACTCHECK") || "(no notes given)"}\n\nResult: ${total} words, ${scenes.length} scenes. Title: "${title}"\n`);
+  setStage(slug, "factcheck", { status: "done", note: `free Claude: ${total} words${warn.length ? " · ⚠ " + warn.join(", ") : ""}`, request: null, error: null });
+  setStage(slug, "approve_script", { status: "waiting" });
+  return { words: total, title, warn };
+}
+
+async function applyPlan(slug, ans) {
+  const d = dirOf(slug);
+  const m = ans.match(/```(?:json)?\s*([\s\S]*?)```/) || [null, ans.slice(ans.indexOf("{"), ans.lastIndexOf("}") + 1)];
+  let j;
+  try { j = JSON.parse(m[1]); } catch (e) { throw new Error("Claude's answer is not valid JSON (" + e.message.slice(0, 80) + "). Ask Claude: 'answer again with only the JSON code block'."); }
+  const plan = readJson(path.join(d, "vo/plan.json")), index = readJson(path.join(d, "footage/index.json"), []);
+  const ids = new Set(index.map((x) => x.id)), errs = [];
+  for (const n of Object.keys(plan)) if (!j.scenes?.[n]?.length) errs.push(`scene ${n} missing`);
+  for (const [n, beats] of Object.entries(j.scenes || {})) {
+    if (!plan[n]) { errs.push(`unknown scene ${n}`); continue; }
+    beats.forEach((b, i) => {
+      if (typeof b.t !== "number" || !b.s) errs.push(`scene ${n} shot ${i + 1}: needs "t" and "s"`);
+      if (i === 0 && b.t !== 0) b.t = 0;
+      if (i > 0 && b.t <= beats[i - 1].t) errs.push(`scene ${n}: times not increasing at ${b.t}`);
+      if (b.t >= plan[n].sceneSeconds) errs.push(`scene ${n}: shot at ${b.t}s is after the scene ends`);
+      if (/^ph:/.test(b.s) && !ids.has(b.s.slice(3))) errs.push(`scene ${n}: no photo ${b.s.slice(3)}`);
+      if (/^ph:/.test(b.s) && j.kinds?.[b.s.slice(3)] === "junk") errs.push(`scene ${n}: uses ${b.s.slice(3)} which it marked junk`);
+      if (/^g:/.test(b.s) && !["g:globe", "g:soil", "g:paper"].includes(b.s)) errs.push(`scene ${n}: unknown graphic ${b.s}`);
+    });
+  }
+  if (errs.length) throw new Error("Claude's plan was not used: " + errs.slice(0, 8).join("; ") + (errs.length > 8 ? ` (+${errs.length - 8} more)` : "") + ". Paste these errors back to Claude and ask for a corrected JSON.");
+  // write kinds + edit.json, then let the real-place gate decide
+  for (const x of index) if (j.kinds?.[x.id]) x.kind = j.kinds[x.id];
+  writeJson(path.join(d, "footage/index.json"), index);
+  const outline = readJson(path.join(d, "research/outline.json"), {}), old = readJson(path.join(d, "edit.json"), {}), p = outline.pin || {};
+  const fmt = (v, pos, neg) => `${Math.abs(v).toFixed(2)}° ${v >= 0 ? pos : neg}`;
+  const pin = old.pin && !old.auto ? old.pin : { name: (p.name || slug).toUpperCase(), sub: (p.country || "").toUpperCase(), coords: p.lat != null ? `${fmt(p.lat, "N", "S")} · ${fmt(p.lon, "E", "W")}` : "", lat: p.lat || 0, lon: p.lon || 0 };
+  writeJson(path.join(d, "edit.json"), { pin, scenes: j.scenes, music: j.music || [], thumbs: (j.thumbs || []).filter((t) => ids.has(t.img)).slice(0, 3), by: "free claude.ai" });
+  const { buildScenes } = await import("./build-scenes.mjs");
+  const b = buildScenes(slug);
+  if (b.realPct < 50) throw new Error(`plan saved, but the real place is only ${b.realPct}% (rule: 50%+). Ask Claude to use more photos of the place instead of context/graphics.`);
+  setStage(slug, "plan", { status: "done", note: `free Claude: ${b.summary}${b.warn.length ? " · " + b.warn.length + " warnings" : ""}`, request: null, error: null });
+  return { summary: b.summary, warn: b.warn };
+}
+
+export async function applyAnswer(slug, gate, answer) {
+  if (!answer || answer.trim().length < 50) throw new Error("paste Claude's whole answer");
+  writeFileSync(path.join(dirOf(slug), `work/answer-${gate}.txt`), answer);
+  if (gate === "factcheck") return applyFactcheck(slug, answer);
+  if (gate === "plan") return applyPlan(slug, answer);
+  throw new Error("gate must be factcheck or plan");
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.meta.filename)) {
+  const [cmd, slug, gate, file] = process.argv.slice(2);
+  try {
+    if (cmd === "build") { const p = buildPacket(slug, gate); console.log(`✓ work/packet-${gate}.txt (${p.chars} chars)${p.images.length ? ` + upload ${p.images.length} images:\n  ` + p.images.join("\n  ") : ""}`); }
+    else if (cmd === "apply") console.log("✓", JSON.stringify(await applyAnswer(slug, gate, readFileSync(file, "utf8"))));
+    else console.log(readFileSync(new URL(import.meta.url), "utf8").split("\n").slice(0, 6).join("\n"));
+  } catch (e) { console.error("✗", e.message); process.exit(1); }
+}

@@ -22,8 +22,24 @@ export default {
       if (url.pathname === "/") return html(APP);
       if (url.pathname === "/api/state") return json(await state(gh, env));
       if (url.pathname === "/file") return file(gh, env, url.searchParams.get("path") || "");
+      if (url.pathname === "/api/packet") { // free claude.ai packet, written by the PC into state/<slug>/
+        const slug = url.searchParams.get("slug") || "", gate = url.searchParams.get("gate") || "";
+        if (!/^[a-z0-9-]{2,60}$/.test(slug) || !["factcheck", "plan"].includes(gate)) return json({ error: "bad request" }, 400);
+        const r = await gh(`/contents/state/${slug}/packet-${gate}.txt?ref=${env.BRANCH || "main"}`, { accept: "application/vnd.github.raw", raw: true });
+        if (!r.ok) return json({ error: "the PC has not made this packet yet (it does on its next sync)" }, 404);
+        const tree = await gh(`/git/trees/${env.BRANCH || "main"}?recursive=1`);
+        const images = (tree?.tree || []).map((x) => x.path).filter((p) => gate === "plan" && new RegExp(`^state/${slug}/contact-\\d+\\.jpg$`).test(p)).sort((a, b) => parseInt(a.split("contact-")[1]) - parseInt(b.split("contact-")[1])).map((p) => "/file?path=" + encodeURIComponent(p));
+        return json({ text: await r.text(), images });
+      }
       if (req.method !== "POST" || req.headers.get("x-se") !== "1") return json({ error: "not found" }, 404);
       const body = await req.json().catch(() => ({}));
+      if (url.pathname === "/api/answer") { // free claude.ai answer → state/<slug>/answer-<gate>.txt, the PC checks + applies it
+        if (!/^[a-z0-9-]{2,60}$/.test(body.slug || "") || !["factcheck", "plan"].includes(body.gate) || String(body.text || "").trim().length < 50) return json({ error: "bad request" }, 400);
+        const p = `state/${body.slug}/answer-${body.gate}.txt`, cur = await gh(`/contents/${p}?ref=${env.BRANCH || "main"}`);
+        await gh(`/contents/${p}`, { method: "PUT", body: { message: `dashboard: free Claude answer ${body.gate} ${body.slug}`, content: b64(String(body.text).slice(0, 400000)), branch: env.BRANCH || "main", ...(cur ? { sha: cur.sha } : {}) } });
+        await addAction(gh, env, { id: crypto.randomUUID(), type: "answer", slug: body.slug, gate: body.gate, at: new Date().toISOString() });
+        return json({ ok: true, queued: true });
+      }
       const type = { "/api/start": "start", "/api/approve": body.ok ? "approve" : "reject", "/api/uploaded": "uploaded", "/api/run": "run" }[url.pathname];
       if (!type || !/^[a-z0-9-]{2,60}$/.test(body.slug || "")) return json({ error: "bad request" }, 400);
       if ((type === "approve" || type === "reject") && !["approve_script", "approve_draft"].includes(body.gate)) return json({ error: "only the script and draft gates are yours" }, 400);

@@ -9,6 +9,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, copyFileSync, statSync, rmSync, cpSync } from "node:fs";
 import { execFileSync, spawnSync, spawn } from "node:child_process";
 import path from "node:path";
+import { buildPacket, applyAnswer } from "./packet.mjs";
 import { ROOT, AUTO, PROJ, OUT, STAGES, readJson, writeJson, loadState, setStage, saveState, queueFile, dirOf, sleep } from "./lib.mjs";
 
 const env = Object.fromEntries((existsSync(path.join(AUTO, ".env")) ? readFileSync(path.join(AUTO, ".env"), "utf8") : "").split(/\r?\n/).filter((l) => /^\w+=/.test(l)).map((l) => [l.slice(0, l.indexOf("=")), l.slice(l.indexOf("=") + 1).trim()]));
@@ -74,12 +75,21 @@ function exportState() {
     if (existsSync(sheet)) spawnSync("ffmpeg", ["-v", "error", "-y", "-i", sheet, "-vf", "scale=1600:-2", "-q:v", "5", path.join(S, "sheet-draft.jpg")]);
     for (const f of existsSync(OUT) ? readdirSync(OUT).filter((f) => f.startsWith(t.slug + ".") && /\.(jpg|txt|srt)$/.test(f)) : []) cp(path.join(OUT, f), f.slice(t.slug.length + 1));
     const rel = readJson(path.join(d, "work/release.json"), null); if (rel) writeJson(path.join(S, "release.json"), rel);
+    // free claude.ai packets for the Claude gates that wait (the online dashboard copies them)
+    const st = readJson(path.join(d, "auto.json"), { stages: {} });
+    for (const gate of ["factcheck", "plan"]) {
+      const pf = path.join(S, `packet-${gate}.txt`);
+      if (st.stages[gate]?.status !== "waiting") { rmSync(pf, { force: true }); continue; }
+      try { writeFileSync(pf, buildPacket(t.slug, gate).text); } catch (e) { console.log(`· no ${gate} packet for ${t.slug}: ${e.message.slice(0, 100)}`); }
+      if (gate === "plan") for (const f of readdirSync(path.join(d, "work/photos")).filter((f) => /^contact-\d+\.jpg$/.test(f))) spawnSync("ffmpeg", ["-v", "error", "-y", "-i", path.join(d, "work/photos", f), "-q:v", "4", path.join(S, f)]);
+    }
+    if (st.stages.plan?.status === "done") for (const f of readdirSync(S).filter((f) => /^contact-\d+\.jpg$/.test(f))) rmSync(path.join(S, f));
   }
 }
 
 // ---------------------------------------------------------------- dashboard actions (state/inbox.json, written by the Worker)
 const appliedFile = path.join(AUTO, "cloud/applied.json");
-function applyInbox() {
+async function applyInbox() {
   const inbox = readJson(path.join(STATE, "inbox.json"), []), applied = new Set(readJson(appliedFile, []));
   const started = [];
   for (const a of inbox) {
@@ -99,6 +109,11 @@ function applyInbox() {
         if (a.type === "approve" && ["approve_script", "approve_draft"].includes(a.gate)) started.push(a.slug);
       } else if (a.type === "uploaded") { t.status = "uploaded"; t.uploadedAt = a.at.slice(0, 10); if (a.url) t.youtube = a.url; writeJson(queueFile, q); }
       else if (a.type === "run") started.push(a.slug);
+      else if (a.type === "answer") { // free claude.ai answer from the online dashboard
+        const f = path.join(STATE, a.slug, `answer-${a.gate}.txt`);
+        try { await applyAnswer(a.slug, a.gate, readFileSync(f, "utf8")); if (a.gate === "plan") started.push(a.slug); }
+        catch (e) { setStage(a.slug, a.gate, { status: "waiting", error: e.message.slice(0, 1500) }); }
+      }
       console.log(`✓ applied ${a.type} ${a.slug}${a.gate ? " " + a.gate : ""}`);
     } catch (e) { console.log(`✗ ${a.type} ${a.slug}: ${e.message}`); }
   }
@@ -110,7 +125,7 @@ const running = (slug) => Object.values(loadState(slug).stages).some((v) => v.st
 export async function sync() {
   if (!existsSync(path.join(repoDir, ".git"))) throw new Error("projects/strange-earth-auto is not a git repo yet (cloud.mjs setup)");
   git("pull", "--rebase", "--autostash", "origin", "main");
-  const go = applyInbox();
+  const go = await applyInbox();
   // continue every active video whose next stage is automatic (approvals done online or here)
   const q = readJson(queueFile);
   for (const t of q.topics.filter((t) => t.status === "active" && !t.manual)) {

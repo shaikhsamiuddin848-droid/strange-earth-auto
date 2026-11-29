@@ -114,6 +114,16 @@ photos only, credits on screen and in the description; only photos actually on s
 - The PC still has to be on for the free LLM (OmniRoute), Wikimedia downloads, voice and the draft; the long final render runs in the cloud.
 - Worker code: `worker/worker.js` (+ `dashboard/index.html` bundled). Redeploy: `cd projects/strange-earth-auto/worker` then `..\..\qswears-auto\dashboard\node_modules\.bin\wrangler deploy`.
 
+## Without a Claude subscription: free claude.ai packets
+The two Claude gates can be done in the free claude.ai chat (no API, no subscription): the dashboard's
+"Or do it with free Claude" card copies one packet (rules + draft + raw sources ≈ 75k characters for the fact check;
+photo list + every sentence with its time ≈ 38k characters + 9 contact-sheet images for the plan). You paste Claude's
+answer back; `packet.mjs` checks it (fact check: all scenes, ~2,000 words, no banned phrases or source tags; plan: valid
+JSON, every scene, times on cues, photos exist, no "junk" photo used, real place ≥ 50%) and only then writes the files
+and starts the next step. Online, the PC puts the packet and contact sheets into `state/<slug>/` and applies the answer
+on its next sync. Your time: ~10–15 minutes per video for both gates. Limits: the free plan's message limit (one packet
+per gate usually fits), and Claude must be asked again if the answer fails the check (the error says what to fix).
+
 ## Phase 2 notes (kept for reference)
 1. Repo `strange-earth-auto` (public recommended for free minutes) with scripts/, graphics kit, render.yml; secrets
    ENV_FILE (AI33 key) like QS Wears; `cloud.mjs push|run|pull <slug>` in the style of `qswears-auto/gh.mjs`.

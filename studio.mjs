@@ -102,6 +102,11 @@ function serve(port) {
     try {
       if (url.pathname === "/") return send(res, 200, readFileSync(path.join(AUTO, "dashboard/index.html")), "text/html; charset=utf-8");
       if (url.pathname === "/api/state") return send(res, 200, state());
+      if (url.pathname === "/api/packet") { // free claude.ai: prompt + data for a Claude gate
+        const { buildPacket } = await import("./packet.mjs");
+        const p = buildPacket(url.searchParams.get("slug"), url.searchParams.get("gate"));
+        return send(res, 200, { text: p.text, images: p.images.map((x) => "/file?path=" + encodeURIComponent(x)) });
+      }
       if (url.pathname === "/file") { // read-only, only this channel's project + output folders
         const p = path.resolve(ROOT, url.searchParams.get("path") || "");
         if (!(p.startsWith(PROJ + path.sep) || p.startsWith(OUT + path.sep)) || !existsSync(p)) return send(res, 404, { error: "not found" });
@@ -119,6 +124,11 @@ function serve(port) {
         approve(t.slug, body.gate, !!body.ok, body.note);
         if (body.ok && ["approve_script", "approve_draft"].includes(body.gate)) startJob(t.slug, "next");
         return send(res, 200, { ok: true });
+      }
+      if (url.pathname === "/api/answer") { // free claude.ai answer for a Claude gate → checked + applied; a finished plan starts the draft
+        const { applyAnswer } = await import("./packet.mjs");
+        try { const r = await applyAnswer(t.slug, body.gate, body.text); if (body.gate === "plan") startJob(t.slug, "next"); return send(res, 200, { ok: true, result: r }); }
+        catch (e) { return send(res, 400, { error: e.message }); }
       }
       if (url.pathname === "/api/uploaded") { t.status = "uploaded"; t.uploadedAt = new Date().toISOString().slice(0, 10); if (body.url) t.youtube = body.url; writeJson(queueFile, q); return send(res, 200, { ok: true }); }
       if (url.pathname === "/api/topic") { Object.assign(t, body.patch || {}); writeJson(queueFile, q); return send(res, 200, { ok: true }); }

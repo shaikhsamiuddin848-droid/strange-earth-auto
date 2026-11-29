@@ -1,5 +1,11 @@
 # Strange Earth Auto: the Claude task
 
+> **Without a subscription:** both gates also work in the FREE claude.ai chat. On the dashboard, the waiting gate shows
+> "Or do it with free Claude": Copy packet → paste into claude.ai (for the plan also attach the contact sheets) → paste
+> Claude's answer back → Submit. `packet.mjs` builds the packet (same rules as below) and checks the answer
+> (scene count, ~2,000 words, banned phrases / photos exist, times on cues, real place ≥ 50%) before anything is used.
+> CLI: `node projects/strange-earth-auto/packet.mjs build|apply <slug> <factcheck|plan> [answer.txt]`.
+
 Prompt for the Claude scheduled task (every 2–3 hours while the PC is on) or for any Claude session.
 Free LLMs write the drafts, but they break the channel rules (wrong facts, wrong-place photos). These two
 gates are Claude's job. Read `channels/strange-earth/rules.md` first.
