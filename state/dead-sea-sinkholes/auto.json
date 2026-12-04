@@ -35,31 +35,56 @@
    "note": "approved online"
   },
   "voice": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2026-11-29T08:18:38.013Z",
-   "at": "2026-11-29T08:18:38.015Z"
+   "at": "2026-11-29T08:19:25.411Z",
+   "result": {
+    "credits": 15444,
+    "minutes": 13.5
+   },
+   "seconds": 47
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-11-29T08:19:25.414Z",
+   "at": "2026-11-29T08:33:36.299Z",
+   "result": {
+    "photos": 163,
+    "sheets": 9
+   },
+   "seconds": 851
   },
   "plan": {
-   "status": "todo"
+   "status": "done",
+   "at": "2026-12-04T06:15:08.196Z",
+   "note": "finished by hand in the se-dead-sea session (1 Dec): own scene script, render, mix"
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "note": "finished by hand in the se-dead-sea session (1 Dec): own scene script, render, mix",
+   "at": "2026-12-04T06:15:08.199Z"
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "done",
+   "note": "finished by hand in the se-dead-sea session (1 Dec): own scene script, render, mix",
+   "at": "2026-12-04T06:15:08.201Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "note": "finished by hand in the se-dead-sea session (1 Dec): own scene script, render, mix",
+   "at": "2026-12-04T06:15:08.203Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "finished by hand in the se-dead-sea session (1 Dec): own scene script, render, mix",
+   "at": "2026-12-04T06:15:08.204Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "note": "finished by hand in the se-dead-sea session (1 Dec): own scene script, render, mix",
+   "at": "2026-12-04T06:15:08.206Z"
   }
  },
  "log": [
@@ -72,7 +97,37 @@
    "at": "2026-11-29T08:18:37.906Z",
    "stage": "approve_script",
    "note": "approved online"
+  },
+  {
+   "at": "2026-12-04T06:15:08.196Z",
+   "stage": "plan",
+   "note": "finished by hand in the se-dead-sea session (1 Dec): own scene script, render, mix"
+  },
+  {
+   "at": "2026-12-04T06:15:08.199Z",
+   "stage": "draft",
+   "note": "finished by hand in the se-dead-sea session (1 Dec): own scene script, render, mix"
+  },
+  {
+   "at": "2026-12-04T06:15:08.201Z",
+   "stage": "approve_draft",
+   "note": "finished by hand in the se-dead-sea session (1 Dec): own scene script, render, mix"
+  },
+  {
+   "at": "2026-12-04T06:15:08.203Z",
+   "stage": "delivery",
+   "note": "finished by hand in the se-dead-sea session (1 Dec): own scene script, render, mix"
+  },
+  {
+   "at": "2026-12-04T06:15:08.204Z",
+   "stage": "mix",
+   "note": "finished by hand in the se-dead-sea session (1 Dec): own scene script, render, mix"
+  },
+  {
+   "at": "2026-12-04T06:15:08.206Z",
+   "stage": "finish",
+   "note": "finished by hand in the se-dead-sea session (1 Dec): own scene script, render, mix"
   }
  ],
- "updated": "2026-11-29T08:18:38.015Z"
+ "updated": "2026-12-04T06:15:08.206Z"
 }
