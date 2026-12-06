@@ -2,7 +2,7 @@
 // Free LLM only condenses; the Claude fact check later compares the script against these raw files, not against facts.md.
 import { writeFileSync, mkdirSync, existsSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { dirOf, topicOf, wikiApi, ask, logTo } from "../lib.mjs";
+import { dirOf, topicOf, wikiApi, ask, logTo, webSearch, fetchMd } from "../lib.mjs";
 
 // reference links worth reading (news, science, UNESCO, governments, universities)
 const GOOD = /unesco\.org|bbc\.|nytimes\.com|theguardian\.com|japantimes\.co\.jp|nationalgeographic\.com|smithsonianmag\.com|cnn\.com|reuters\.com|apnews\.com|\.gov|\.edu|nature\.com|science\.org|usgs\.gov|nasa\.gov|atlasobscura\.com|washingtonpost\.com|npr\.org|newscientist\.com|scientificamerican\.com|britannica\.com|history\.com|independent\.co\.uk|telegraph\.co\.uk|time\.com|abc\.net\.au|nippon\.com|aljazeera\.com|dw\.com|france24\.com|cbsnews\.com|nbcnews\.com|latimes\.com|wired\.com|livescience\.com|phys\.org/i;
@@ -26,7 +26,7 @@ export default async function research(slug) {
   }
   // 2. web pages (news, science) through OmniRoute; skipped if the gateway is down
   try {
-    const { search, fetchPage } = await import(new URL("../../../scripts/llm.mjs", import.meta.url));
+    const search = (q, o) => webSearch(q, o?.n), fetchPage = fetchMd; // OmniRoute on the PC, Jina reader in the cloud
     const seen = new Set(sources.map((s) => s.url));
     for (const q of t.webQueries || [`${t.topic} history facts`, `${t.topic} news`]) {
       const all = await search(q, { n: 6 }).catch(() => []);

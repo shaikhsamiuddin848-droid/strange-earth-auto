@@ -70,13 +70,19 @@ function github(env) {
 const b64 = (s) => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
 const unb64 = (s) => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, "")), (c) => c.charCodeAt(0)));
 async function readJson(gh, env, p, d) { const f = await gh(`/contents/${p}?ref=${env.BRANCH || "main"}`); return f && f.content ? JSON.parse(unb64(f.content)) : d; }
+// start the cloud pipeline for this video (GitHub Actions, PC can be off); with cloud mode off the PC picks the action up on its sync
+async function kick(gh, env, slug) {
+  if (env.RUN_IN === "pc") return;
+  const r = await gh(`/actions/workflows/pipeline.yml/dispatches`, { method: "POST", raw: true, body: { ref: env.BRANCH || "main", inputs: { slug } } });
+  if (!r.ok && r.status !== 204) throw new Error(`saved, but the cloud run did not start (GitHub ${r.status}): try again`);
+}
 async function addAction(gh, env, a) {
   for (let i = 0; i < 4; i++) {
     const cur = await gh(`/contents/state/inbox.json?ref=${env.BRANCH || "main"}`);
     const list = cur && cur.content ? JSON.parse(unb64(cur.content)) : [];
     list.push(a);
     const r = await gh(`/contents/state/inbox.json`, { method: "PUT", raw: true, body: { message: `dashboard: ${a.type} ${a.slug}${a.gate ? " " + a.gate : ""}`, content: b64(JSON.stringify(list.slice(-300), null, 1)), branch: env.BRANCH || "main", ...(cur ? { sha: cur.sha } : {}) } });
-    if (r.ok) return;
+    if (r.ok) { await kick(gh, env, a.slug); return; }
     if (r.status !== 409 && r.status !== 422) throw new Error(`GitHub ${r.status}: ${(await r.text()).slice(0, 200)}`);
   }
   throw new Error("could not save (busy), try again");
@@ -84,6 +90,10 @@ async function addAction(gh, env, a) {
 
 async function state(gh, env) {
   const ref = env.BRANCH || "main";
+  const runs = await gh(`/actions/runs?per_page=30`).catch(() => null);
+  const active = (runs?.workflow_runs || []).filter((r) => r.status !== "completed");
+  const runningOf = (slug) => { const r = active.find((x) => (x.display_title || "").endsWith(" " + slug) || (x.display_title || "").includes(" " + slug + " ")); return r ? (r.name === "render" ? "final render (cloud)" : "cloud run") : null; };
+  const failedRun = (slug) => { const r = (runs?.workflow_runs || []).find((x) => (x.display_title || "").includes(" " + slug)); return r && r.status === "completed" && r.conclusion === "failure" ? r.html_url : null; };
   const [tree, queue, inbox, applied, beat] = await Promise.all([gh(`/git/trees/${ref}?recursive=1`), readJson(gh, env, "state/queue.json", { topics: [] }), readJson(gh, env, "state/inbox.json", []), readJson(gh, env, "cloud/applied.json", []), readJson(gh, env, "state/heartbeat.json", {})]);
   const paths = new Set((tree?.tree || []).map((x) => x.path));
   const done = new Set(applied);
@@ -97,9 +107,9 @@ async function state(gh, env) {
     if (rel.draftPreview) files.push({ label: "Draft video", url: rel.draftPreview });
     for (const f of [...paths].filter((p) => p.startsWith(S("")) && /^(thumb-\d\.jpg|description\.txt|srt)$/.test(p.slice(S("").length)))) files.push({ label: "Final: " + f.slice(S("").length), path: f });
     if (rel.final) files.push({ label: "Final: video (mp4)", url: rel.final });
-    return { ...t, state: st, files, pending: pending.filter((a) => a.slug === t.slug), running: null };
+    return { ...t, state: st, files, pending: pending.filter((a) => a.slug === t.slug), running: runningOf(t.slug), failedRun: failedRun(t.slug) };
   }));
-  return { ...queue, topics, stages: STAGE_LIST, online: true, pcSync: beat.at || null };
+  return { ...queue, topics, stages: STAGE_LIST, online: true, pcSync: beat.at || null, cloudRuns: active.map((r) => r.display_title) };
 }
 async function file(gh, env, p) {
   if (!/^state\/[a-z0-9-]+\/[\w.-]+$/.test(p)) return json({ error: "not found" }, 404);

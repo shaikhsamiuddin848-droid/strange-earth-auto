@@ -22,7 +22,7 @@ async function runStage(stage, slug) {
   if (stage === "photos" && st.stages.factcheck.status !== "done") throw new Error("photos start after the Claude fact check"); // free, so it may run while the script waits for you
   if (["delivery", "mix", "finish"].includes(stage) && st.stages.approve_draft.status !== "done") throw new Error("approve the draft first");
   // the free-LLM stages need the local OmniRoute gateway: start it if it is down (the PC may have rebooted)
-  if (["research", "script"].includes(stage)) {
+  if (["research", "script"].includes(stage) && process.env.SE_CLOUD !== "1") {
     const { isUp } = await import(new URL("../../scripts/llm.mjs", import.meta.url));
     if (!(await isUp())) { console.log("· OmniRoute is down, starting it"); spawnSync(process.execPath, [path.join(ROOT, "scripts/llm.mjs"), "start"], { cwd: ROOT, stdio: "ignore", timeout: 120000 }); }
     if (!(await isUp())) throw new Error("OmniRoute (free AI gateway) is not running and did not start: run npm run llm -- start on the PC");
@@ -49,7 +49,11 @@ async function next(slug) {
   for (;;) {
     const st = loadState(slug);
     const s = STAGES.find((x) => st.stages[x.id].status !== "done");
-    if (!s) { console.log("✓ all stages done"); return; }
+    if (!s) { // the queue follows the stages: a finished video is "done" (ready to upload) until you mark it uploaded
+      const q = readJson(queueFile), t = q.topics.find((x) => x.slug === slug);
+      if (t && t.status === "active") { t.status = "done"; t.doneAt = new Date().toISOString().slice(0, 10); writeJson(queueFile, q); }
+      console.log("✓ all stages done"); return;
+    }
     if (st.stages[s.id].status === "running") { console.log(`… ${s.label} is already running (another process)`); return; }
     if (s.who !== "auto") { console.log(`⏸ waiting for ${s.who === "user" ? "your approval" : "Claude"}: ${s.label}`); setStage(slug, s.id, { status: "waiting" }); return; }
     console.log(`▶ ${s.label}`);

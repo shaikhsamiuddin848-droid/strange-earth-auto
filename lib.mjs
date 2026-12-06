@@ -4,7 +4,8 @@ import { spawnSync, spawn } from "node:child_process";
 import path from "node:path";
 
 export const AUTO = import.meta.dirname;
-export const ROOT = path.resolve(AUTO, "../..");
+// ROOT = the "AI Video" folder on the PC; in the cloud (GitHub Actions) SE_ROOT points at engine/, which has the same layout
+export const ROOT = process.env.SE_ROOT ? path.resolve(process.env.SE_ROOT) : path.resolve(AUTO, "../..");
 export const CH = "strange-earth";
 export const PROJ = path.join(ROOT, "projects", CH);
 export const OUT = path.join(ROOT, "output", CH);
@@ -68,8 +69,46 @@ export function curl(url, { tries = 4, binary = false, ua = "StrangeEarthDocTool
 }
 export const wikiApi = (params) => JSON.parse(curl("https://en.wikipedia.org/w/api.php?format=json&" + new URLSearchParams(params)));
 
+// ---------------------------------------------------------------- free LLM
+// PC: the local OmniRoute gateway (keys live inside OmniRoute). Cloud (SE_CLOUD=1, no OmniRoute): OpenAI-compatible free tiers called
+// directly with keys from the environment (repo secrets): GROQ_API_KEY, GEMINI_API_KEY, OPENROUTER_API_KEY. Models: cloud/config.json "llm".
+const PROVIDERS = { groq: ["https://api.groq.com/openai/v1", "GROQ_API_KEY"], gemini: ["https://generativelanguage.googleapis.com/v1beta/openai", "GEMINI_API_KEY"], openrouter: ["https://openrouter.ai/api/v1", "OPENROUTER_API_KEY"] };
+const DEFAULT_MODELS = { groq: ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"], gemini: ["gemini-3.1-flash-lite", "gemini-2.5-flash"], openrouter: ["nvidia/nemotron-3-ultra-550b-a55b:free"] };
+export const cloud = () => process.env.SE_CLOUD === "1";
+async function askDirect(prompt, { system, json, maxTokens }) {
+  const cfg = readJson(path.join(AUTO, "cloud/config.json"), {}).llm || DEFAULT_MODELS;
+  const ladder = Object.entries(cfg).filter(([p]) => PROVIDERS[p] && process.env[PROVIDERS[p][1]]).flatMap(([p, ms]) => ms.map((m) => [p, m]));
+  if (!ladder.length) throw new Error("no free-LLM key in the cloud: add GROQ_API_KEY or GEMINI_API_KEY (or OPENROUTER_API_KEY) as a repo secret");
+  let last;
+  for (let round = 0; round < 3; round++) for (const [p, model] of ladder) {
+    try {
+      const r = await fetch(`${PROVIDERS[p][0]}/chat/completions`, { method: "POST", signal: AbortSignal.timeout(180000), headers: { "content-type": "application/json", authorization: `Bearer ${process.env[PROVIDERS[p][1]]}` },
+        body: JSON.stringify({ model, messages: [...(system ? [{ role: "system", content: system }] : []), { role: "user", content: prompt }], max_tokens: maxTokens, ...(json ? { response_format: { type: "json_object" } } : {}) }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) { last = new Error(`${p}/${model} HTTP ${r.status}: ${JSON.stringify(j).slice(0, 200)}`); if (r.status === 429) await sleep(15000); continue; }
+      const t = j.choices?.[0]?.message?.content;
+      if (t && t.trim().length > 20) return t;
+      last = new Error(`${p}/${model}: empty answer`);
+    } catch (e) { last = e; }
+  }
+  throw last;
+}
+// web page → markdown: OmniRoute's fetcher on the PC, the keyless Jina reader in the cloud
+export async function fetchMd(url) {
+  if (!cloud()) { const { fetchPage } = await import(new URL("../../scripts/llm.mjs", import.meta.url)); return fetchPage(url); }
+  const r = await fetch(`https://r.jina.ai/${url}`, { headers: { "X-Return-Format": "markdown" }, signal: AbortSignal.timeout(120000) });
+  if (!r.ok) throw new Error(`Jina Reader HTTP ${r.status}`);
+  return r.text();
+}
+export async function webSearch(q, n = 6) {
+  if (cloud()) return []; // no free search API in the cloud: research falls back to the Wikipedia articles' reference links
+  const { search } = await import(new URL("../../scripts/llm.mjs", import.meta.url));
+  return search(q, { n }).catch(() => []);
+}
+
 // OmniRoute chat (free providers with fallback); retries + a model ladder for long outputs
 export async function ask(prompt, { system, model, tries = 4, json = false, maxTokens = 6000 } = {}) {
+  if (cloud()) return askDirect(prompt, { system, json, maxTokens });
   const { chat } = await import(new URL("../../scripts/llm.mjs", import.meta.url));
   const models = [model, "auto/best-chat", "auto/pro-chat", "auto/chat"].filter(Boolean);
   let last;

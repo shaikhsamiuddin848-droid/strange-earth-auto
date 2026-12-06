@@ -1,5 +1,19 @@
 {
  "repo": "shaikhsamiuddin848-droid/strange-earth-auto",
  "renderIn": "cloud",
- "note": "renderIn: cloud = delivery render + mix on GitHub Actions (matrix per scene); pc = render here. Dashboard: Cloudflare Worker strange-earth-studio (account shaikhsebt@gmail.com)."
+ "note": "runIn cloud: every stage runs in GitHub Actions (pipeline.yml), started by the dashboard; the PC is not needed. runIn pc: the PC sync (run-sync.cmd) runs the stages. renderIn: where the final render runs. llm: free models tried in order in the cloud (keys = repo secrets GEMINI_API_KEY / GROQ_API_KEY / OPENROUTER_API_KEY).",
+ "runIn": "cloud",
+ "llm": {
+  "gemini": [
+   "gemini-3.1-flash-lite",
+   "gemini-2.5-flash"
+  ],
+  "groq": [
+   "openai/gpt-oss-120b",
+   "llama-3.3-70b-versatile"
+  ],
+  "openrouter": [
+   "nvidia/nemotron-3-ultra-550b-a55b:free"
+  ]
+ }
 }

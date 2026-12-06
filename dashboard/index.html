@@ -99,7 +99,7 @@ function renderList() {
   $("#list").querySelectorAll(".t").forEach((e) => (e.onclick = () => { SEL = e.dataset.s; try { localStorage.setItem("se-sel", SEL); } catch {} render(); }));
   const wk = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
   const up = S.topics.filter((t) => t.uploadedAt && t.uploadedAt >= wk).length;
-  const pc = S.online ? (S.pcSync ? ` · PC last seen ${new Date(S.pcSync).toLocaleString()}` : " · PC not seen yet") : "";
+  const pc = S.online ? ` · cloud runs now: ${(S.cloudRuns || []).length}` : "";
   $("#week").innerHTML = `this week <b>${up}</b> / ${S.weeklyTarget || 2} uploaded · 1–2 better videos beat 1 a day${pc}`;
 }
 function stageCard(t) {
@@ -135,7 +135,9 @@ function renderDetail() {
   }
   const st = t.state.stages, F = Object.fromEntries((t.files || []).map((f) => [f.label, f.path]));
   h += stageCard(t);
-  if ((t.pending || []).length) h += `<div class="card"><h3>Sent to the PC</h3><p class="sub">${t.pending.map((a) => esc(a.type + (a.gate ? " " + a.gate.replace("_", " ") : "") + " · " + a.at.slice(0, 16).replace("T", " "))).join("<br>")}<br>The PC picks this up on its next sync (every 10 minutes while it is on), then the next steps run by themselves.</p></div>`;
+  if (t.running) h += `<div class="card"><h3>Working in the cloud</h3><p class="sub">${esc(t.running)} is running on GitHub (your PC can be off). This page updates by itself.</p></div>`;
+  if (t.failedRun && !t.running) h += `<div class="card"><h3>The last cloud run failed</h3><p class="sub">See the stage marked ✗ above; the full log is <a style="color:var(--sulphur)" href="${esc(t.failedRun)}" target="_blank" rel="noopener">here</a>. Fix the cause, then press "Run next automatic step".</p></div>`;
+  if ((t.pending || []).length) h += `<div class="card"><h3>Sent to the cloud</h3><p class="sub">${t.pending.map((a) => esc(a.type + (a.gate ? " " + a.gate.replace("_", " ") : "") + " · " + a.at.slice(0, 16).replace("T", " "))).join("<br>")}<br>The cloud (GitHub Actions) runs it now, even with the PC off; this card goes away when the run has applied it.</p></div>`;
   const failed = S.stages.filter((x) => st[x.id].status === "failed");
   for (const x of failed) h += `<div class="card"><h3>✗ ${esc(x.label)} failed</h3><div class="err">${esc(st[x.id].error)}</div><div class="row" style="margin-top:10px"><button data-run="${x.id}">Run again</button></div></div>`;
   // gate: script
@@ -187,7 +189,7 @@ function renderDetail() {
     const g = b.dataset.answer, text = ($("#ans-" + g) || {}).value || "";
     if (text.trim().length < 50) return toast("Paste Claude's whole answer first");
     b.disabled = true;
-    try { const r = await api("/api/answer", { slug: t.slug, gate: g, text }); toast(r.queued ? "Sent. The PC checks and applies it within ~10 min." : "Checked and saved: " + (g === "plan" ? "the draft render starts now" : "the script is ready for your approval")); }
+    try { const r = await api("/api/answer", { slug: t.slug, gate: g, text }); toast(r.queued ? "Sent. The cloud checks it and runs the next steps now (see the status in a few minutes)." : "Checked and saved: " + (g === "plan" ? "the draft render starts now" : "the script is ready for your approval")); }
     catch (e) { toast("Not used: " + e.message.slice(0, 160)); }
     b.disabled = false; load(true);
   }));
@@ -199,7 +201,7 @@ function renderDetail() {
   if ($("#next")) $("#next").onclick = () => act("/api/run", { slug: t.slug, stage: "next" }, "Running the next steps");
   if ($("#up")) $("#up").onclick = () => act("/api/uploaded", { slug: t.slug, url: $("#yt").value.trim() }, "Marked as uploaded");
 }
-async function act(p, body, msg) { try { const r = await api(p, body); toast(r.queued ? "Sent. The PC picks it up within ~10 min." : msg); } catch (e) { toast("Failed: " + e.message); } load(true); }
+async function act(p, body, msg) { try { const r = await api(p, body); toast(r.queued ? "Sent. The cloud is starting it now (status updates in a few minutes)." : msg); } catch (e) { toast("Failed: " + e.message); } load(true); }
 function render() { if (!S) return; renderList(); const typing = document.activeElement && ["TEXTAREA", "INPUT"].includes(document.activeElement.tagName); if (!typing) renderDetail(); }
 let lastJson = "";
 async function load(force) { try { const j = await api("/api/state"); const k = JSON.stringify(j); if (!force && k === lastJson) return; lastJson = k; S = j; render(); } catch (e) { $("#detail").innerHTML = `<div class="err">Could not load: ${esc(e.message)}</div>`; } }

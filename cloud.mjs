@@ -15,7 +15,7 @@ import { ROOT, AUTO, PROJ, OUT, STAGES, readJson, writeJson, loadState, setStage
 const env = Object.fromEntries((existsSync(path.join(AUTO, ".env")) ? readFileSync(path.join(AUTO, ".env"), "utf8") : "").split(/\r?\n/).filter((l) => /^\w+=/.test(l)).map((l) => [l.slice(0, l.indexOf("=")), l.slice(l.indexOf("=") + 1).trim()]));
 const cfg = readJson(path.join(AUTO, "cloud/config.json"), {});
 const REPO = cfg.repo || "shaikhsamiuddin848-droid/strange-earth-auto";
-const TOKEN = env.SE_GH_TOKEN;
+const TOKEN = env.SE_GH_TOKEN || process.env.SE_GH_TOKEN; // .env on the PC, the job's token in GitHub Actions
 const need = () => { if (!TOKEN) { console.error("SE_GH_TOKEN missing in projects/strange-earth-auto/.env"); process.exit(1); } };
 
 // ---------------------------------------------------------------- GitHub (curl)
@@ -39,6 +39,7 @@ function git(...a) {
   need();
   for (let i = 1; ; i++) {
     try {
+      if (process.env.GITHUB_ACTIONS) return execFileSync("git", a, { cwd: repoDir, stdio: ["ignore", "pipe", "pipe"] }).toString(); // actions/checkout already set the credentials
       return execFileSync("git", ["-c", "credential.helper=", "-c", `http.extraHeader=Authorization: Basic ${Buffer.from("x-access-token:" + TOKEN).toString("base64")}`, ...a], { cwd: repoDir, stdio: ["ignore", "pipe", "pipe"] }).toString();
     } catch (e) {
       const msg = String(e.stderr || e.message);
@@ -51,7 +52,7 @@ function git(...a) {
 // ---------------------------------------------------------------- engine/ = what the cloud render needs, laid out like this folder
 export function engine() {
   const E = path.join(AUTO, "engine");
-  const files = ["scripts/render-scenes.sh", "scripts/mix-explainer.mjs", "channels/strange-earth/profile.json", "graphics/package.json", "graphics/hyperframes.json", "graphics/meta.json", "graphics/index.html",
+  const files = ["scripts/render-scenes.sh", "scripts/mix-explainer.mjs", "scripts/explainer.mjs", "scripts/ai33-tts.mjs", "scripts/publish-kit.mjs", "scripts/lib.mjs", "scripts/llm.mjs", "channels/strange-earth/profile.json", "channels/strange-earth/rules.md", "graphics/package.json", "graphics/hyperframes.json", "graphics/meta.json", "graphics/index.html",
     "graphics/assets/explainer/kit.js", "graphics/assets/strange-earth/se.js", "graphics/assets/strange-earth/world.js", "graphics/compositions/strange-earth-brand/thumb.html"];
   for (const f of files) { const d = path.join(E, f); mkdirSync(path.dirname(d), { recursive: true }); copyFileSync(path.join(ROOT, f), d); }
   for (const f of readdirSync(path.join(ROOT, "music/strange-earth"))) { mkdirSync(path.join(E, "music/strange-earth"), { recursive: true }); copyFileSync(path.join(ROOT, "music/strange-earth", f), path.join(E, "music/strange-earth", f)); }
@@ -89,11 +90,11 @@ function exportState() {
 
 // ---------------------------------------------------------------- dashboard actions (state/inbox.json, written by the Worker)
 const appliedFile = path.join(AUTO, "cloud/applied.json");
-async function applyInbox() {
+async function applyInbox(onlySlug) {
   const inbox = readJson(path.join(STATE, "inbox.json"), []), applied = new Set(readJson(appliedFile, []));
   const started = [];
   for (const a of inbox) {
-    if (applied.has(a.id)) continue;
+    if (applied.has(a.id) || (onlySlug && a.slug !== onlySlug)) continue;
     applied.add(a.id);
     try {
       const q = readJson(queueFile), t = q.topics.find((x) => x.slug === a.slug);
@@ -125,6 +126,11 @@ const running = (slug) => Object.values(loadState(slug).stages).some((v) => v.st
 export async function sync() {
   if (!existsSync(path.join(repoDir, ".git"))) throw new Error("projects/strange-earth-auto is not a git repo yet (cloud.mjs setup)");
   git("pull", "--rebase", "--autostash", "origin", "main");
+  if (cfg.runIn === "cloud") { // the videos run in GitHub Actions (pipeline.yml); the PC only keeps the render engine copy up to date
+    engine(); git("add", "-A", "engine");
+    if (git("status", "--porcelain", "engine").trim()) { git("commit", "-q", "-m", "engine update from the PC"); pushRetry(); console.log("pushed engine"); } else console.log("cloud mode: nothing to do on the PC");
+    return;
+  }
   const go = await applyInbox();
   // continue every active video whose next stage is automatic (approvals done online or here)
   const q = readJson(queueFile);
@@ -205,10 +211,52 @@ export async function waitRender(slug, { maxHours = 5 } = {}) {
   }
 }
 
+// ---------------------------------------------------------------- GitHub Actions job (pipeline.yml): one video, PC off
+// The workflow checks out the repo, extracts release se-<slug>/project.tgz into engine/ (SE_ROOT), writes engine/.env from secrets, then runs this.
+function pushRetry() {
+  for (let i = 1; ; i++) {
+    try { git("push", "-q", "origin", "main"); return; }
+    catch (e) { if (i >= 4) throw e; git("pull", "--rebase", "--autostash", "origin", "main"); }
+  }
+}
+function packProject(slug) {
+  const parts = [`projects/strange-earth/${slug}`, `graphics/compositions/${slug}`, `graphics/assets/${slug}`].filter((p) => existsSync(path.join(ROOT, p)));
+  if (!parts.length) return;
+  const tgz = path.join(ROOT, `project-${slug}.tgz`);
+  execFileSync("tar", ["-czf", tgz, "--exclude=work/draft/*.mp4", "--exclude=work/delivery", "--exclude=work/bundle", "--exclude=*.tgz", ...parts], { cwd: ROOT, stdio: "inherit" });
+  uploadAsset(release(slug), tgz, "project.tgz");
+}
+function uploadOutputs(slug) {
+  if (!existsSync(OUT)) return;
+  const rel = release(slug);
+  for (const f of readdirSync(OUT).filter((f) => f.startsWith(slug + ".") && !f.endsWith(".mp4"))) uploadAsset(rel, path.join(OUT, f));
+}
+export async function job(slug) {
+  const t = readJson(queueFile).topics.find((x) => x.slug === slug);
+  if (!t) throw new Error(`${slug} is not in queue.json`);
+  if (t.manual) { console.log(`${slug} is made by hand: nothing to do`); return; }
+  let failure = null;
+  try {
+    await applyInbox(slug);
+    const t2 = readJson(queueFile).topics.find((x) => x.slug === slug);
+    if (t2.status === "active" && existsSync(path.join(dirOf(slug), "auto.json"))) {
+      const r = spawnSync(process.execPath, [path.join(AUTO, "studio.mjs"), "next", slug], { cwd: ROOT, stdio: "inherit", env: process.env });
+      if (r.status) failure = new Error("a stage failed (see the log above and the dashboard)");
+    } else console.log(`${slug}: status ${t2.status}, nothing to run`);
+  } catch (e) { failure = e; }
+  // always keep the work: project files to the release, small state to the repo
+  try { packProject(slug); uploadOutputs(slug); } catch (e) { console.log("✗ could not upload the project: " + e.message); failure ||= e; }
+  exportState();
+  git("add", "-A", "state", "queue.json", "cloud/applied.json");
+  if (git("status", "--porcelain").trim()) { git("commit", "-q", "-m", `cloud: ${slug} ${new Date().toISOString().slice(0, 16)}`); pushRetry(); console.log("state pushed"); }
+  if (failure) throw failure;
+}
+
 const [cmd, a, b] = process.argv.slice(2);
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.meta.filename)) {
   try {
     if (cmd === "sync") await sync();
+    else if (cmd === "job") await job(a);
     else if (cmd === "engine") console.log("engine →", engine());
     else if (cmd === "render") render(a, b || "delivery", process.argv.slice(5));
     else if (cmd === "wait") console.log("✓", await waitRender(a));

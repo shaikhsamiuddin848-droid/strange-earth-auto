@@ -31,9 +31,17 @@
    "note": "being made by hand in another Claude session"
   },
   {
+   "slug": "earth-splits",
+   "topic": "15 times the Earth split open (compilation)",
+   "status": "done",
+   "manual": true,
+   "title": "15 Times the Earth Split Open. One Was Caught on Camera.",
+   "note": "video #6, made by hand in its own session"
+  },
+  {
    "slug": "hashima-island",
    "topic": "Hashima Island (Gunkanjima), Japan",
-   "status": "active",
+   "status": "done",
    "angle": "5,000 people packed onto a tiny concrete rock to mine coal under the sea, forced labour in the war, then abandoned in 1974 and left to crumble",
    "wiki": [
     "Hashima Island",
@@ -72,7 +80,8 @@
     "串木野",
     "meitetsu",
     "railroad"
-   ]
+   ],
+   "doneAt": "2026-11-28"
   },
   {
    "slug": "dead-sea-sinkholes",

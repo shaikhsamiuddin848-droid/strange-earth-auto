@@ -29,6 +29,6 @@ export default async function draft(slug) {
   spawnSync("ffmpeg", ["-v", "error", "-y", "-i", path.join(wd, "joined.mp4"), "-vf", `fps=1/10,scale=320:-2,drawtext=${font}text='%{pts\\:hms}':x=6:y=6:fontsize=16:fontcolor=yellow:box=1:boxcolor=black,tile=8x10`, "-frames:v", "1", path.join(ck, "sheet-draft.jpg")]);
   // online: a 720p preview in the GitHub release so the draft can be watched on the dashboard from the phone
   let preview = null;
-  try { if (existsSync(path.join(import.meta.dirname, "../.env"))) preview = (await import("../cloud.mjs")).preview(slug); } catch (e) { log("· preview upload failed: " + e.message.slice(0, 200)); }
+  try { if (existsSync(path.join(import.meta.dirname, "../.env")) || process.env.SE_GH_TOKEN) preview = (await import("../cloud.mjs")).preview(slug); } catch (e) { log("· preview upload failed: " + e.message.slice(0, 200)); }
   return { preview, realPct: b.realPct, aiPct: b.aiPct, warnings: b.warn.length, summary: b.summary };
 }
