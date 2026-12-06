@@ -114,6 +114,23 @@ photos only, credits on screen and in the description; only photos actually on s
 - The PC still has to be on for the free LLM (OmniRoute), Wikimedia downloads, voice and the draft; the long final render runs in the cloud.
 - Worker code: `worker/worker.js` (+ `dashboard/index.html` bundled). Redeploy: `cd projects/strange-earth-auto/worker` then `..\..\qswears-auto\dashboard\node_modules\.bin\wrangler deploy`.
 
+## PC off: the whole pipeline in the cloud (since 2026-12-06)
+`cloud/config.json` `runIn: "cloud"`. Every dashboard action (Start, Approve, Request changes, free-Claude answer, Run next)
+makes the Worker save it to `state/inbox.json` AND start `.github/workflows/pipeline.yml` for that video. One run:
+restore `release se-<slug>/project.tgz` into `engine/` → write `engine/.env` from secrets → apply that video's actions →
+`studio.mjs next` until the next gate → upload the project back to the release + push `state/`. The final render is
+`render.yml` (one job per scene), started and awaited by the pipeline run. Free LLM in the cloud = provider APIs called
+directly (lib.mjs `askDirect`), web pages via the keyless Jina reader, no web search (research uses the Wikipedia articles'
+reference links instead).
+
+Repo secrets the cloud needs (Settings → Secrets and variables → Actions): `AI33_API_KEY` (voice) and at least one free
+LLM key: `GEMINI_API_KEY` (aistudio.google.com) or `GROQ_API_KEY` (console.groq.com), optionally `OPENROUTER_API_KEY`.
+
+What still needs the PC: **nothing for a video** if the two Claude gates are done with the free-Claude packets on the
+dashboard. The PC is only needed to (a) change the code / redeploy the Worker, (b) do the Claude gates with Claude Code
+instead of free claude.ai, (c) make a video by hand. `run-sync.cmd` in cloud mode only refreshes `engine/`.
+Hashima and Dead Sea were made on the PC; their projects are not in the cloud (they are finished).
+
 ## Without a Claude subscription: free claude.ai packets
 The two Claude gates can be done in the free claude.ai chat (no API, no subscription): the dashboard's
 "Or do it with free Claude" card copies one packet (rules + draft + raw sources ≈ 75k characters for the fact check;
