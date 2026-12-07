@@ -1,0 +1,46 @@
+{
+ "slug": "yellowstone-hot-springs",
+ "stages": {
+  "research": {
+   "status": "failed",
+   "error": "no free-LLM key in the cloud: add GROQ_API_KEY or GEMINI_API_KEY (or OPENROUTER_API_KEY) as a repo secret",
+   "started": "2026-12-07T13:40:13.582Z",
+   "at": "2026-12-07T13:40:45.610Z"
+  },
+  "script": {
+   "status": "todo"
+  },
+  "factcheck": {
+   "status": "todo"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-07T13:40:45.610Z"
+}

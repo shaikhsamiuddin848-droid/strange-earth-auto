@@ -1,0 +1,51 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Yellowstone National Park",
+  "url": "https://en.wikipedia.org/wiki/Yellowstone_National_Park",
+  "file": "wiki-Yellowstone_National_Park.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Yellowstone fires of 1988",
+  "url": "https://en.wikipedia.org/wiki/Yellowstone_fires_of_1988",
+  "file": "wiki-Yellowstone_fires_of_1988.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "List of animals of Yellowstone",
+  "url": "https://en.wikipedia.org/wiki/List_of_animals_of_Yellowstone",
+  "file": "wiki-List_of_animals_of_Yellowstone.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Cool Yellowstone becoming hotter vacation spot - CNN.com",
+  "url": "http://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Provisional Maps of Thermal Areas in Yellowstone National Park, based on Satellite Thermal Infrared Imaging and Field Ob",
+  "url": "https://pubs.usgs.gov/sir/2014/5137/pdf/sir2014-5137.pdf",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Yellowstone - National Geographic Search | National Geographic",
+  "url": "https://www.nationalgeographic.com/search?q=Yellowstone",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "National Geographic",
+  "url": "https://www.nationalgeographic.com/",
+  "file": "web-7.md"
+ }
+]
