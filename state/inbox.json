@@ -61,5 +61,14 @@
   "slug": "yellowstone-hot-springs",
   "gate": "factcheck",
   "at": "2026-12-08T08:39:05.895Z"
+ },
+ {
+  "id": "2cdaabe3-6f01-45ba-ab2e-5a07ee9ecda0",
+  "type": "approve",
+  "slug": "yellowstone-hot-springs",
+  "gate": "approve_script",
+  "note": "",
+  "url": "",
+  "at": "2026-12-08T08:39:52.789Z"
  }
 ]
