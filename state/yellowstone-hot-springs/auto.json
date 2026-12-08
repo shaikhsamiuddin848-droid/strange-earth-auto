@@ -35,20 +35,21 @@
    "note": "free Claude wrote + checked it: 2121 words, 12 scenes"
   },
   "approve_script": {
-   "status": "waiting",
+   "status": "done",
    "result": null,
    "error": null,
    "request": null,
-   "note": null,
-   "at": "2026-12-08T08:39:29.836Z"
+   "note": "approved online",
+   "at": "2026-12-08T08:40:17.474Z"
   },
   "voice": {
-   "status": "todo",
+   "status": "failed",
    "result": null,
-   "error": null,
+   "error": "AI33_API_KEY is missing: add it on GitHub → strange-earth-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY, value from the .env file on the PC), then press Run next automatic step",
    "request": null,
    "note": null,
-   "at": "2026-12-08T06:12:46.743Z"
+   "at": "2026-12-08T08:40:17.543Z",
+   "started": "2026-12-08T08:40:17.542Z"
   },
   "photos": {
    "status": "todo",
@@ -122,7 +123,12 @@
    "at": "2026-12-08T08:39:29.773Z",
    "stage": "factcheck",
    "note": "free Claude wrote + checked it: 2121 words, 12 scenes"
+  },
+  {
+   "at": "2026-12-08T08:40:17.474Z",
+   "stage": "approve_script",
+   "note": "approved online"
   }
  ],
- "updated": "2026-12-08T08:39:29.836Z"
+ "updated": "2026-12-08T08:40:17.543Z"
 }
