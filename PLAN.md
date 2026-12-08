@@ -123,6 +123,12 @@ restore `release se-<slug>/project.tgz` into `engine/` → write `engine/.env` f
 directly (lib.mjs `askDirect`), web pages via the keyless Jina reader, no web search (research uses the Wikipedia articles'
 reference links instead).
 
+**Without a free-LLM key (the default now):** research keeps the raw Wikipedia + reference pages (no fact list), the
+"Script draft" stage is skipped, and the dashboard's "Write the script with free Claude" packet has Claude write AND
+fact-check the 12–13 scenes from the raw sources in one step (format adds PIN, TAGS and photo searches per scene, which
+the photo stage uses). `packet.mjs` checks it (12–13 scenes, 1,900+ words, pin coordinates, banned phrases). Bad
+sources? Add `wiki: [...]` titles to the topic in queue.json and send a `redo` action (stage research).
+
 Repo secrets the cloud needs (Settings → Secrets and variables → Actions): `AI33_API_KEY` (voice) and at least one free
 LLM key: `GEMINI_API_KEY` (aistudio.google.com) or `GROQ_API_KEY` (console.groq.com), optionally `OPENROUTER_API_KEY`.
 
