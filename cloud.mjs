@@ -110,6 +110,11 @@ async function applyInbox(onlySlug) {
         if (a.type === "approve" && ["approve_script", "approve_draft"].includes(a.gate)) started.push(a.slug);
       } else if (a.type === "uploaded") { t.status = "uploaded"; t.uploadedAt = a.at.slice(0, 10); if (a.url) t.youtube = a.url; writeJson(queueFile, q); }
       else if (a.type === "run") started.push(a.slug);
+      else if (a.type === "redo") { // run a stage again (and everything after it), e.g. research with better sources
+        const i = STAGES.findIndex((x) => x.id === a.stage); if (i < 0) throw new Error("unknown stage " + a.stage);
+        for (const x of STAGES.slice(i)) setStage(a.slug, x.id, { status: "todo", result: null, error: null, request: null, note: x.id === a.stage ? "redo: " + (a.note || "") : null });
+        started.push(a.slug);
+      }
       else if (a.type === "answer") { // free claude.ai answer from the online dashboard
         const f = path.join(STATE, a.slug, `answer-${a.gate}.txt`);
         try { await applyAnswer(a.slug, a.gate, readFileSync(f, "utf8")); if (a.gate === "plan") started.push(a.slug); }
