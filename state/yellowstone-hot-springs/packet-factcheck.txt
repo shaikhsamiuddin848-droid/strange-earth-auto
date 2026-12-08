@@ -1,0 +1,1074 @@
+You are the writer and fact checker for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+TOPIC: Yellowstone's hot springs and the people who died in them
+Below are the channel rules and the RAW SOURCES (Wikipedia articles and the news/science pages they cite).
+
+YOUR JOB: write the full narration of a 12–15 minute documentary, using ONLY facts from the RAW SOURCES.
+- 12 or 13 scenes. Each scene is ONE paragraph of spoken narration, about 160–190 words; the last scene about 80 words. Total 2,000–2,300 words.
+- Format "one place, deep": the strangest concrete fact as the hook (first 15 seconds) + a question → how it formed / works → the people it affected (deaths, accidents, rescues, human stories) → the science → what it is like today → what happens next.
+- Every number, date and name must be in the sources. Say "scientists think" / "by some estimates" where it is not settled. Attribute disputed claims. No invented quotes, people or details.
+- No "This Is Real", "Welcome to Strange Earth", "in this video", no hype words; American spelling; miles/feet/°F first, metric after; numbers written so they read well aloud; no lists, headings or stage directions inside the narration.
+- Title: a concrete claim or number + tension, under 60 characters. Hook: 2 sentences for the YouTube description.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<PIN>>>
+PLACE NAME | REGION · COUNTRY | latitude (decimal, e.g. 44.4280) | longitude (decimal, e.g. -110.5885)
+<<<TAGS>>>
+10–14 YouTube search tags, comma separated
+<<<PHOTOS>>>
+1: 3 short Wikimedia Commons search phrases for REAL photos of what scene 1 shows, separated by ;
+2: …
+(one line per scene)
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports the key numbers (e.g. "S1: 1,000 hot springs"), and anything you left out because the sources disagree
+
+========== CHANNEL RULES ==========
+# Strange Earth: channel rules
+
+The user's own existing channel (@StrangeEarth99, 50 videos before it joined this system on 2026-11-24). Keep its name, badge and topic family; fix what kept views at 1–30 per video.
+
+## What went wrong before (don't repeat)
+- **Footage didn't show the real place.** The Devil's Kettle video ran a random dark stock waterfall and a forest stream. The thumbnail promises a spectacular place, the video shows something generic → viewers leave.
+- **Videos got shorter** (8–10 min → 4–6 min) while the two best ones were 8+ min.
+- **"Pretty place" topics** (pink lake, chocolate hills, salt mirror) got 1–3 views. Danger / human story / insane scale got the views (jungle cave 231, catacombs 127).
+- **Titles**: "This Is Real" on half of them, some read like keyword lists ("The Chocolate Hills Hundreds of Matching Hills").
+- **Thumbnails**: all one formula, text repeats the title, fantasy AI picture.
+- **No chapters, no sources** in descriptions; 50 videos in 2 months (quantity over quality).
+
+## Look (what makes it a Strange Earth video)
+- 1920×1080, natural rich colour. Feel: an explorer's field journal — wonder first, then the danger.
+- **At least half of every video is the real place**: archive photos (`npm run archive`), NASA/Landsat/Sentinel satellite views, maps, licensed footage of that exact place. Every still gets a slow push/pan.
+- AI stills (`npm run kaggle`) only for what no camera can show: under the ground, cut-aways, the past, the "what would happen" moments. Never present an AI image as a photo of the place.
+- Never stock footage of a *different* place pretending to be this one. If a generic clip is used (e.g. lava, fog), the narration must be general at that moment.
+- First 30 s: globe/map zoom down to the place + a **location pin tag** (name, country, coordinates, Bebas Neue + DM Mono, sulphur yellow on dark soil).
+- **Big numbers** on 5–8 key facts (sulphur yellow Bebas count-up + parchment unit).
+- **Cut-away diagrams** when the mystery is about how it works (where the water goes, why the lake explodes): simple field-journal style drawings on parchment.
+- Cut every 4–6 s; vary shot types (map, photo, satellite, diagram, number, AI cut-away) — no two alike in a row.
+- Look must stay distinct from Decoded Planet (dark news cards), Last Light (cold teal film), Mega Machines (warm gold), Impact Desk (paper case file). See `channels/STYLES.md`.
+
+## Script
+- 12–15 min, ~2,000 words. Format options:
+  1. **One place, deep**: the mystery → the people it affected → the theories → the answer (or why there still isn't one) → what happens next.
+  2. **Compilation** "N places where …" (5–7 places, each 2 min with its own pin tag) — good for pretty-place topics that would be thin alone.
+- Hook in the first 15 s with the strangest concrete fact + a question. No "Welcome to Strange Earth" before the hook.
+- Every claim true and sourced; list sources in the description. Say "scientists think" where it's not settled.
+- Narration: calm British documentary voice (`en-GB-RyanNeural`, -4%), second person sometimes ("If you stood here…").
+
+## Titles
+- A concrete claim, number or contradiction + tension. Under ~60 characters.
+- Never "This Is Real", "Mystery No One Agrees", or the place name dumped at the end.
+- Good: "Scientists Threw Dye Into This Waterfall. Nothing Came Out." · "This Lake Killed 1,746 People in One Night" · "A Cave So Big It Makes Its Own Clouds".
+
+## Thumbnails
+- Keep the gold STRANGE EARTH badge top-right.
+- 2–4 heavy words in yellow/white that add to the title, never repeat it ("WHERE DOES IT GO?" is OK, "THE CHOCOLATE HILLS" is not).
+- One focal object, big. Prefer a real photo pushed in colour + red circle/arrow; AI scene allowed only if it shows something that really exists there.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Publishing
+- Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
+- 1–2 videos a week, better ones, instead of one a day.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Yellowstone National Park
+https://en.wikipedia.org/wiki/Yellowstone_National_Park
+
+Yellowstone National Park
+https://en.wikipedia.org/wiki/Yellowstone_National_Park
+
+Yellowstone National Park is a national park of the United States located mainly in the northwest corner of the state of Wyoming, with small portions extending into Montana and Idaho. The park is known for its wildlife and its many geothermal features, especially the Old Faithful geyser, one of its most popular. While it represents many types of biomes, subalpine forest is the most abundant. It is part of the South Central Rockies forests ecoregion.
+Native Americans have lived in the Yellowstone region for at least 11,000 years. While non-native mountain men visited during the early-to-mid-19th century, organized exploration by non-natives did not begin until the late 1860s. The park was established by the 42nd U.S. Congress through the Yellowstone National Park Protection Act and signed into law by President Ulysses S. Grant on March 1, 1872. Yellowstone was the first national park in the US, and is also widely understood to be the first national park in the world.
+Management and control of the park originally fell under the jurisdiction of the U.S. Department of the Interior, the first Secretary of the Interior to supervise the park being Columbus Delano. However, the U.S. Army was eventually commissioned to oversee the management of Yellowstone for 30 years between 1886 and 1916. In 1917, the administration of the park was transferred to the National Park Service, which had been created the previous year. Hundreds of structures have been built and are protected for their architectural and historical significance, and researchers have examined more than one thousand indigenous archaeological sites.
+Yellowstone National Park spans an area of 3,468.4 sq mi (8,983 km2), with a large variety of lakes and ponds, canyons, rivers, and mountain ranges. Yellowstone Lake is one of the largest high-elevation lakes in North America and covers part of the Yellowstone Caldera, the largest super volcano on the continent. The caldera is considered a dormant volcano. It has erupted with tremendous force twice in the last two million years. Well over half of the world's geysers and hydrothermal features are in Yellowstone, fueled by this ongoing volcanism. Lava flows and rocks from volcanic eruptions cover most of the land area of Yellowstone. The park is the centerpiece of the Greater Yellowstone Ecosystem, the largest remaining nearly intact ecosystem in the Earth's northern temperate zone. In 1978, Yellowstone was named a UNESCO World Heritage Site.
+Hundreds of species of mammals, birds, fish, reptiles, and amphibians have been documented, including several that are either endangered or threatened. The vast forests and grasslands also include unique species of plants. Yellowstone Park is the largest and most famous megafauna location in the contiguous United States. The park is inhabited by grizzly bears, cougars, wolves, and free-ranging herds of bison and elk. The Yellowstone Park bison herd is the oldest and largest public bison herd in the United States. Forest fires occur in the park each year; in the large forest fires of 1988, over one-third of the park was burnt. Yellowstone has numerous recreational opportunities, including hiking, camping, boating, fishing, and sightseeing. Paved roads provide close access to the major geothermal areas as well as some of the lakes and waterfalls. During the winter, visitors often access the park by way of guided tours that use either snow coaches or snowmobiles in the snowy weather.
+
+
+== Name ==
+The Yellowstone area is known by many names in surviving Native American languages, for instance pashaka ("white mountain country") in Assiniboine, aw' pawishe ("land of steam") in Crow, and memut neespah ("boiling earth") in Nez Perce. The English name "Yellowstone" derives from the Hidatsa term for the Yellowstone River, miʔcíiriaashish, which was translated as "Yellow Stone" in 1797 during the expedition of Canadian explorer David Thompson.
+
+
+== History ==
+
+
+=== Pre-Columbian era ===
+The archaeological record shows continuous use of the Yellowstone region by Native Americans from the earliest era of human presence in the Americas (the Lithic stage, prior to 8500 BC) through to the national park's founding. During the construction of the post office in Gardiner, Montana, in the 1950s, an obsidian point of Clovis origin was found that dated from approximately 11,000 years ago. The earliest consistent visits to Yellowstone are linked to the Cody complex circa 7300 BC. The Mummy Cave site indicates that the Cody complex followed migrating bison herds to Yellowstone and regularly mined obsidian from Obsidian Cliff. Excavations within the park show that Cody people camped on the eastern side of Yellowstone Lake during the summers, fishing and boating on the lake and hunting bear, deer, and bison.
+Use of Obsidian Cliff peaked in the Late Prehistoric period (1000 BC–1000 AD). Thousands of pounds of obsidian was transported thousands of miles to Ohio using the Missouri, Mississippi, and Ohio rivers between roughly 200 BC–400 AD for use as ceremonial goods by the Hopewell Culture. Hopewell grave goods include not only obsidian, but also copper shaped to resemble the horns of bighorn sheep native to the Rockies, which suggests the Hopewell may have visited Yellowstone themselves.
+More recently, around 500–1000 AD, the Shoshone summered on the southern end of Yellowstone Lake. It is likely that regular visits to Yellowstone by the Crow, Nez Perce, Blackfoot, and Salish peoples also began in the pre-Columbian era, although archaeological findings are lacking. In oral traditions, the Shoshone, Blackfoot, and Salish recall women gathering cinnabar and other resources at Obsidian Cliff and making prayers there. Pre-Columbian peoples managed Yellowstone's forest ecosystem using low-intensity fires. They were aware that fire produced green grass which would attract bison.
+
+
+=== Late Native use and Western exploration ===
+The arrival of European horses, followed eventually by mountain men and fur traders in the Rocky Mountains, slowly began to impact the Yellowstone region in the mid-nineteenth century. The Shoshone were the first Rocky Mountain tribe to obtain horses in the early 1700s, but the Shoshone tribe which lived within Yellowstone, the Tukudeka (Sheepeaters), did not make use of horses, instead tracking bighorn sheep on foot. From the 1840s, the Bannock people (Kutsutɨkaˀa) regularly rode from their home territory near Henrys Lake through Mammoth Hot Springs and along what is now the northern stretch of the Grand Loop Road on the way to buffalo hunts in the Bighorn Mountains, in the lands of the Crow people (Apsáalooke). This route, called the Great Bannock Trail by park rangers, allowed the Bannock to regularly fraternize with the Crow, their allies against the Blackfoot Confederacy (Niitsítapi).
+
+The first written report of unusual features at Yellowstone came in the form of second-hand accounts mentioned in a letter written to James Wilkinson in September 1805. In winter of 1807–1808, John Colter, who had earlier been a member of the Lewis and Clark Expedition, passed through what later became the northeast corner of the park, near Tower Fall. He described a particularly active geothermal site outside of the present-day park as "hell" due to its sulphuric smell, and Washington Irving later dubbed it "Colter's Hell," a name that has stuck. Colter is the first American citizen known to have entered the park, although his exact route is hotly contested. Over the next 40 years, numerous reports from mountain men and trappers such as Jim Bridger told of boiling mud, steaming rivers, and petrified trees, but these were considered little more than dubious rumors. By 1863, there was some understanding of the region's basic geography and natural features but still no detailed, written account.
+In spring 1864, a group of Piegan Blackfeet led the Belgian Jesuit Xavier Kuppens on a tour of the geysers and other major attractions, which they were familiar with. In 1865, Kuppens shared details of what he saw with regional political leaders including Montana Territory Governor Thomas Francis Meagher, who may have suggested preserving the region as a national park, although this conversation was only recalled decades later. From 1866–68, local curiosity about the Yellowstone region was interrupted by Red Cloud's War.
+
+
+=== The first national park ===
+
+The concept of a national park in the American West had been first proposed in 1833 by painter George Catlin, who suggested that America could benefit from maintaining a home where Native Americans could continue their traditional patterns of land use. Catlin was joined in 1837 by Washington Irving, who suggested that national parks could provide "a last refuge to the Indian," and in 1858 by Henry David Thoreau, who suggested a "national preserve" for animals, landscapes, and "some even of the hunter race." By the 1860s, in the wake of many American Indian Wars and genocides, public opinion had shifted towards confining Native Americans to Indian reservations; the "national park" was, in turn, reimagined as a pristine wilderness free of human activity. Apparently acting on a spoken suggestion from Governor Meagher, figures such as lawyer Cornelius Hedges and Congressman William D. Kelley began writing in support of preserving Yellowstone this way around 1870.
+The first detailed expedition to the Yellowstone area was the Cook–Folsom–Peterson Expedition of 1869, which consisted of three privately funded explorers. The Folsom party followed the Yellowstone River to Yellowstone Lake. The members of the Folsom party recorded their findings in a journal. Based on the information it reported, a party of Montana residents organized the Washburn–Langford–Doane Expedition in 1870, headed by the surveyor-general of Montana Henry Washburn, and including Nathaniel P. Langford (who later became known as "National Park" Langford) and a U.S. Army detachment commanded by Lt. Gustavus Doane. The expedition spent about a month exploring the region, collecting specimens, and naming sites of interest. Among other findings, the Washburn Expedition discovered that one of the large geysers erupted regularly every 90 minutes and therefore named it Old Faithful. The successful expedition was a media sensation, and many writers predicted that Yellowstone's wonders would attract sightseers.
+
+In 1871, Ferdinand V. Hayden was able to explore the region, eleven years after a failed first attempt. Hayden's government-sponsored expedition resulted in a comprehensive report, the Hayden Geological Survey of 1871, including large-format photographs by William Henry Jackson and paintings by Thomas Moran. The report helped to convince the U.S. Congress to withdraw this region from public auction. Hayden informed the Committee on Public Lands that if Yellowstone were not preserved immediately, "vandals who are now waiting to enter into this wonder-land, will in a single season despoil, beyond recovery, these remarkable curiosities, which have required all the cunning skill of nature thousands of years to prepare". On March 1, 1872, President Ulysses S. Grant signed an Act of Dedication, which demarcated Yellowstone as "dedicated and set apart as a public park or pleasuring ground for the benefit and enjoyment of the people."
+
+
+=== Early civil and military administration ===
+
+Nathaniel P. Langford was appointed as Yellowstone's first superintendent in 1872, but Congress denied him salary, funding, or staff; Yellowstone Park was opposed by local mining and logging interests. Langford was unable to make any improvements to the park, but he understood the importance of defending Yellowstone from pollution and poaching and saw its value as a natural attraction, correctly predicting in his first annual report that it would eventually become internationally famous.
+In the early years after its designation, Yellowstone served as a military outpost from which the United States Army planned raids into the Sioux territory of the Black Hills to the east. In 1875, Colonel William Ludlow, a veteran of the Indian Wars who had previously explored areas of Montana under the command of George Armstrong Custer, was ordered to survey the new park to determine appropriate sites for building forts. In April 1877, Langford was replaced by Philetus Norris, who soon faced a number of crises from neighboring tribes. During the 1877 Nez Perce War, nine park visitors were taken captive by Nez Perce fleeing the U.S. Army, and two were killed in skirmishes. In the 1878 Bannock War, the Bannock asserted rights over the Great Bannock Trail and raided a United States Geological Survey party there and captured their livestock (without any injuries or deaths), causing Norris to cut a trail for military use from Mammoth through Obsidian Cliffs down to the Upper Geyser Basin. In the aftermath of the Sheepeater Indian War of 1879, Norris built a fort to prevent Native Americans from entering the national park. Norris expressed gratitude for the comparatively friendly relations the Crow people had established with park officials and urged Congress to grant them land north of the park boundary.
+
+In 1880, Harry Yount was appointed as a gamekeeper to control poaching and vandalism in the park. Yount had previously spent decades exploring the mountain country of present-day Wyoming, including the Grand Tetons, after joining F V. Hayden's Geological Survey in 1873. Yount is the first national park ranger, and Yount's Peak, at the head of the Yellowstone River, was named in his honor. These measures proved insufficient, as neither Norris nor the three superintendents who followed were given sufficient manpower or resources.
+During the 1870s and 1880s, Native American tribes were effectively excluded from the national park. Under a half-dozen tribes had made seasonal use of the Yellowstone area — the only year-round residents were the Tukudeka, the band of Eastern Shoshone called the "Sheepeaters". They left the area under the assurances of a treaty negotiated in 1868, under which the Sheepeaters ceded their lands but retained the right to hunt in Yellowstone. The United States never ratified the treaty and refused to recognize the claims of the Sheepeaters or any other tribe that had used Yellowstone.
+
+The Northern Pacific Railroad built a train station in Livingston, Montana, as a gateway terminus to connect to the northern entrance area in 1883, which helped to increase visitation from 300 in 1872 to 5,000 in 1883. The spur line was completed in fall of that year from Livingston to Cinnabar for stage connection to Mammoth, then in 1902 extended to Gardiner station, where passengers also switched to stagecoach. Visitors in these early years faced poor and dusty roads as well as limited services; automobiles were first admitted in phases in 1915. By 1901 a Chicago, Burlington & Quincy connection opened via Cody and in 1908 a Union Pacific Railroad connection to West Yellowstone, followed by a 1927 Milwaukee Road connection to Gallatin Gateway near Bozeman, also motorcoaching visitors via West Yellowstone. Rail visitation fell off considerably by World War II and ceased regular service in favor of the automobile around the 1960s, though special excursions occasionally continued into the early 1980s.
+
+Ongoing poaching and destruction of natural resources continued unabated until the U.S. Army arrived at Mammoth Hot Springs in 1886 and built Camp Sheridan. Over the next 22 years, as the army constructed permanent structures, Camp Sheridan was renamed Fort Yellowstone. On May 7, 1894, the Boone and Crockett Club, acting through the personality of George G. Vest, Arnold Hague, William Hallett Phillips, W. A. Wadsworth, Archibald Rogers, Theodore Roosevelt, and George Bird Grinnell were successful in carrying through the Park Protection Act, which saved the park. The Lacey Act of 1900 provided legal support for the officials prosecuting poachers. With the funding and manpower necessary to keep a diligent watch, the army developed its own policies and regulations that permitted public access while protecting park wildlife and natural resources. When the National Park Service was created in 1916, many of the management principles developed by the army were adopted by the new agency. The army turned control over to the National Park Service on October 31, 1918.
+
+In 1898, the naturalist John Muir described the park as follows: However orderly your excursions or aimless, again and again amid the calmest, stillest scenery you will be brought to a standstill hushed and awe-stricken before phenomena wholly new to you. Boiling springs and huge deep pools of purest green and azure water, thousands of them, are plashing and heaving in these high, cool mountains as if a fierce furnace fire were burning beneath each one of them; and a hundred geysers, white torrents of boiling water and steam, like inverted waterfalls, are ever and anon rushing up out of the hot, black underworld.
+
+
+=== Automobiles and further development ===
+
+In August 1915, NPS director Stephen Mather decided to open Yellowstone to automobile traffic on a trial basis. The trial showed that cars would increase visitation, and Mather quickly moved to end horse-and-buggy access in 1917, giving tour operators the bare minimum of time to purchase a fleet of cars. Yellowstone had originally been serviced primarily from the north entrance, but the advent of automobiles arriving from all directions caused park officials to build new facilities in the west, south, and northeast entrances from 1924 through 1935.
+In 1921 the Mammoth School opened. Mather and the wife of the park superintendent set up the school, and Mather, and park superintendent himself appointed members of the school board. Its permanent facility opened in 1963. In 2008 the Mammoth School closed, and it after that began housing a preschool and community center.
+The Civilian Conservation Corps (CCC), a New Deal relief agency for young men, played a major role between 1933 and 1942 in developing Yellowstone facilities. CCC projects included reforestation, campground development of many of the park's trails and campgrounds, trail construction, fire hazard reduction, and fire-fighting work. The CCC built the majority of the early visitor centers, campgrounds, and the current system of park roads.
+During World War II, tourist travel fell sharply, staffing was cut, and many facilities fell into disrepair. By the 1950s, visitation increased tremendously in Yellowstone and other national parks. To accommodate the increased visitation, park officials implemented Mission 66, an effort to modernize and expand park service facilities. Planned to be completed by 1966, in honor of the 50th anniversary of the founding of the National Park Service, Mission 66 construction diverged from the traditional log cabin style with design features of a modern style. During the late 1980s, most construction styles in Yellowstone reverted to the more traditional designs. After the enormous forest fires of 1988 damaged much of Grant Village, structures there were rebuilt in the traditional style. The visitor center at Canyon Village, which opened in 2006, incorporates a more traditional design as well.
+
+The 1959 Hebgen Lake earthquake just west of Yellowstone at Hebgen Lake damaged roads and some structures in the park. In the northwest section of the park, new geysers were found, and many existing hot springs became turbid. It was the most powerful earthquake to hit the region in recorded history.
+
+In 1963, after several years of public controversy regarding the forced reduction of the elk population in Yellowstone, the United States Secretary of the Interior Stewart Udall appointed an advisory board to collect scientific data to inform future wildlife management of the national parks. In a paper known as the Leopold Report, the committee observed that culling programs at other national parks had been ineffective, and recommended the management of Yellowstone's elk population.
+In 2024 $40,000,000 was given to the park via the National Park Foundation to establish additional employee housing as housing prices rise in nearby communities and as units in those communities are turned into short-term rentals. The donor did not reveal their identity. 70 housing units are scheduled to be built. In 2020, around 400 employees of the park, about half, lived in the park's housing for staff.
+
+
+== Geography ==
+
+ Yellowstone National Park occupies a roughly square parcel of volcanic complex that jogs slightly beyond the northwestern corner of Wyoming. Approximately 96 percent of the total land area of Yellowstone National Park is located within the state of Wyoming. Another three percent is within Montana, with the remaining one percent in Idaho. Montana's portion of Yellowstone contains multiple trails, facilities and swimming holes, while the Idaho portion of the park is completely undeveloped. The irregular eastern boundary of the national park follows the height of land along the Absaroka Range.
+The park is 63 miles (101 km) north to south, and 54 miles (87 km) west to east by air. Yellowstone is 2,219,789 acres (8,983 km2; 3,468 sq mi) in area, larger than either of the states of Rhode Island or Delaware. Rivers and lakes cover five percent of the land area, with the largest water body being Yellowstone Lake at 87,040 acres (352 km2; 136 sq mi). Yellowstone Lake is up to 400 feet (120 m) deep and has 110 miles (180 km) of shoreline. At an elevation of 7,733 feet (2,357 m) above sea level, Yellowstone Lake is the largest high-elevation lake in North America. Forests comprise 80 percent of the land area of the park; most of the rest is grassland.
+Yellowstone is at the northeastern end of the Snake River Plain, a great bow-shaped arc through the mountains that extends roughly 400 miles (640 km) from the park to the Idaho-Oregon border. The Continental Divide of North America runs diagonally through the southwestern part of the park. The divide is a topographic feature that separates the Pacific Ocean and Atlantic Ocean water drainages. About one-third of the park lies on the west side of the divide. The origins of the Yellowstone River and Snake River are near each other but on opposite sides of the divide. As a result, the waters of the Snake River flow to the Pacific Ocean, while those of the Yellowstone find their way to the Gulf of Mexico.
+The park sits on the Yellowstone Plateau, at an average elevation of 8,000 feet (2,400 m) above sea level. The plateau is bounded on nearly all sides by mountain ranges of the Middle Rocky Mountains, which range from 9,000 to 11,000 feet (2,700 to 3,400 m) in elevation. The highest point in the park is atop Eagle Peak (11,358 feet or 3,462 metres) and the lowest is along Reese Creek (5,282 feet or 1,610 metres). Nearby mountain ranges include the Gallatin Range to the northwest, the Beartooth Mountains in the north, the Absaroka Range to the east, the Teton Range to the south, and the Madison Range to the west. The most prominent summit on the Yellowstone Plateau is Mount Washburn at 10,243 feet (3,122 m).
+Yellowstone National Park has one of the world's largest petrified forests, trees which were long ago buried by ash and soil, and were gradually replaced by mineral materials. This ash and other volcanic debris are believed to have come from the park area itself as the central part of Yellowstone is the massive caldera of a supervolcano. The park contains 290 waterfalls of at least 15 feet (4.6 m), the highest being the Lower Falls of the Yellowstone River at 308 feet (94 m).
+Three deep canyons are located in the park, cut through the volcanic tuff of the Yellowstone Plateau by rivers over the last 640,000 years. The Lewis River flows through Lewis Canyon in the south, and the Yellowstone River has carved two colorful canyons, the Grand Canyon of the Yellowstone and the Black Canyon of the Yellowstone in its journey north.
+
+
+== Geology ==
+
+
+=== Volcanism ===
+
+The unique natural features of Yellowstone are produced by the Yellowstone hotspot, a section of the North American tectonic plate which has been gradually drifting northeast over a massive mantle plume. Over the millennia, volcanic activity has produced rhyolite eruptions and calderas in the region, the most visible of which is the Yellowstone Caldera. Streams draining out of the volcanic plateau wore the landscape into large valleys and canyons such as the Grand Canyon of the Yellowstone.
+The Yellowstone hotspot is the largest volcanic system in North America, and worldwide it is only rivaled by the Lake Toba Caldera on Sumatra. It has been termed a supervolcano because the caldera was formed by exceptionally large explosive eruptions. The magma chamber that lies under Yellowstone is estimated to be
+
+### SOURCE S2: Yellowstone fires of 1988
+https://en.wikipedia.org/wiki/Yellowstone_fires_of_1988
+
+Yellowstone fires of 1988
+https://en.wikipedia.org/wiki/Yellowstone_fires_of_1988
+
+The largest wildfire in the recorded history of Yellowstone National Park in the United States took place in 1988. Starting as many smaller individual fires, the flames quickly spread out of control due to drought conditions and increasing winds, combining into several large conflagrations which burned for several months. The fires almost destroyed two major visitor destinations and, on September 8, 1988, the entire park was closed to all non-emergency personnel for the first time in its history. Only the arrival of cool and moist weather in the late autumn brought the fires to an end. A total of 793,880 acres (321,272 ha), or 36 percent of the national park, burned at varying levels of severity.
+At the peak of the firefighting effort, more than 9,000 firefighters were assigned to the fires in the park, assisted by dozens of helicopters and fixed-wing aircraft which were used for water and fire retardant drops. With fires raging throughout the Greater Yellowstone Ecosystem and other areas in the western United States, the staffing levels of the National Park Service and other land management agencies were inadequate for the situation; more than 4,000 U.S. military personnel were soon brought in to assist in wildfire suppression efforts. The firefighting effort cost $120 million ($330 million in 2025). Structure losses were minimized by concentrating firefighting efforts near major visitor areas, and eventually totaled $3.28 million ($9 million as of 2025). No firefighters died while fighting the Yellowstone fires, although there were two fire-related deaths outside the park.
+Before the late 1960s, fires were generally believed to be detrimental to parks and forests, and management policies were aimed at suppressing fires as quickly as possible. However, as the beneficial ecological role of fire became better understood in the decades prior to 1988, a policy was adopted of allowing natural fires to burn under controlled conditions, which proved highly successful in reducing the area lost annually to wildfires.
+In contrast, in 1988, Yellowstone was overdue for a large fire, and, in the exceptionally dry summer, many smaller "controlled" fires combined. The fires burned discontinuously, leaping from one patch to another, leaving intervening areas untouched. Intense fires swept through some regions, burning everything in their paths. Tens of millions of trees and countless plants were killed by the wildfires, and some regions were left looking blackened and dead. However, more than half of the affected areas were burned by ground fires, which did less damage to hardier tree species. Not long after the fires ended, plant and tree species quickly reestablished themselves, and native plant regeneration has been highly successful.
+The Yellowstone fires of 1988 were unprecedented in the history of the National Park Service and led to many questions about existing fire management policies. Media accounts of mismanagement were often sensational and inaccurate, sometimes wrongly reporting or implying that most of the park was being destroyed. While there were temporary declines in air quality during the fires, no adverse long-term health effects have been recorded in the ecosystem and, contrary to initial reports, few large mammals were killed by the fires, though there was a subsequent reduction in the number of moose.
+
+
+== Fire management policy development in the United States ==
+
+In the eastern United States, with its significant rainfall, wildfires are relatively small and have rarely posed a great risk to life and property. As settlements moved further west into drier areas, the first large-scale fires were encountered. Range fires on the Great Plains and forest fires in the Rocky Mountains are larger and more destructive than in the east. A number of catastrophic fire events over the years greatly influenced fire management policies.
+The worst loss of life in United States history due to a wildfire occurred in 1871 when the Peshtigo Fire swept through Wisconsin, killing more than 1,200 people. The Santiago Canyon Fire of 1889 in California and especially the Great Fire of 1910 in Montana and Idaho contributed to the philosophy that fire was a danger that needed to be suppressed. The Great Fire of 1910 burned 3,000,000 acres (1,200,000 ha), destroyed a number of communities, and killed 86 people; this event prompted various land management agencies to emphasize wildfire suppression. Prior to the 1960s, U.S. Government land agencies, including the National Park Service, generally followed the fire management policies established by the U.S. Forest Service, which oversees the majority of the nation's Forestland. That policy was to suppress all wildland fires.
+Before the middle of the 20th century, most forest managers believed that fires should be suppressed at all times. By 1935, the U.S. Forest Service's fire management policy stipulated that all wildfires were to be suppressed by 10 a.m. the morning after they were first spotted. Firefighting crews were established throughout public lands and generally staffed by young men during fire seasons. By 1940, firefighters known as smokejumpers would parachute out of airplanes to extinguish flames in remote locations. By the beginning of World War II, more than 8,000 fire lookout towers had been constructed in the United States. Though many have been torn down due to increased use of airplanes for fire spotting, two are still used each year in Yellowstone. Firefighting efforts were highly successful, with the area burned by wildfires reduced from an annual average of 30,000,000 acres (12,000,000 ha) during the 1930s, to between 2,000,000 acres (810,000 ha) and 5,000,000 acres (2,000,000 ha) by the 1960s. The need for lumber during World War II was high and fires that destroyed timberland were deemed unacceptable. In 1944, the U.S. Forest Service developed an ad campaign to help educate the public that all fires were detrimental, using a cartoon black bear named Smokey Bear. This iconic firefighting bear can still be seen on posters with the catchphrase "Only you can prevent forest fires". Early posters of Smokey Bear misled the public into believing that western wildfires were predominantly human-caused. However, in Yellowstone, 78 percent of fires are caused by lightning, while only 22 percent are human-caused.
+However, some researchers in the 20th century argued that this policy should be changed, on the grounds that wildfires clean out the understory and dead plant matter, allowing economically important tree species to grow with less competition for nutrients. Native Americans would often burn woodlands to reduce overgrowth and increase grasslands for large prey animals such as bison and elk. As early as 1924, environmentalist Aldo Leopold argued that wildfires were beneficial to ecosystems, and were necessary for the natural propagation of numerous tree and plant species. Over the next 40 years, increasing numbers of foresters and ecologists concurred regarding the benefits of wildfire to ecosystems. In 1963, a group of ecologists consulted by the National Park Service released the Leopold Report, officially known as Wildlife Management in the National Parks, recommending that wildfires should be allowed to periodically burn to restore the environmental balance in parks. The Wilderness Act of 1964 helped to address the role of fire as a natural part of ecosystems. By 1968, the National Park Service had adjusted its fire management policies that reflected new research. The service determined that fires that started naturally (by lightning) would be permitted to burn if they posed little risk to human life and property. The service also decreed that under prescribed conditions, controlled burns would be deliberately set to restore balance to ecosystems.
+From 1972, the National Park Service began allowing natural fires in Yellowstone to burn under controlled conditions. Fires of this type were referred to as prescribed natural fires. Between 1972 and 1987, a total of 235 prescribed natural fires burned a relatively small 33,759 acres (13,662 ha) under the directives of the new policy. Of these, only 15 spread to more than 100 acres (40.5 ha). The five years prior to 1988 were much wetter than normal and this may have reduced the area of the fires during that period.
+
+
+== Contributing factors to the fires ==
+
+Formal fire record-keeping in Yellowstone began in 1931, when the Heart Lake Fire burned 18,000 acres (7,300 ha). Despite its small extent, it was the largest fire in the period from when the park was created until 1988. Research indicates that only two or three large fires occur on the Yellowstone Plateau every 1,000 years. The previous major Yellowstone fire was in the early to mid-18th century, well before the arrival of the explorers.
+Yellowstone forests are dominated by the lodgepole pine and are eventually replaced by other tree species after 80 to 100 years as a forest matures. In Yellowstone, a very short growing season due to high altitude and relatively poor soils allows the lodgepole pine to reach ages approaching three hundred years before other trees such as Engelmann spruce and subalpine fir become established. The lodgepole pines found throughout the Yellowstone Plateau high country grow in uninterrupted dense stands averaging similar ages in various groupings. Though trees normally found in more mature forests do occur, they are not found in large stands as in other forests in the Rocky Mountains. By the 1980s, much of the lodgepole pine forests in Yellowstone were between 200 and 250 years old and approaching the end of their life cycle.
+The mountain pine beetle killed a number of trees in the Greater Yellowstone Ecosystem from the late 1960s through the mid-1980s. This created a heterogeneous forest in which old surviving trees were mixed with younger trees of various ages. This mixed stand structure may have provided ladder fuels that contributed to the fires. In addition, the winter season of 1987–1988 was drier than usual, with the Greater Yellowstone Ecosystem receiving only 31 percent of the normal snowpack. However, April and May 1988 were very wet and the abundant moisture greatly aided grass and understory development. By June, the rainfall stopped and little was recorded in the entire Greater Yellowstone Ecosystem for the next four months. By July, the worst drought in the history of Yellowstone National Park began. Grasses and plants which grew well in the early summer soon turned to dry tinder. Relative humidity levels fell further, desiccating the forest. Fuel moisture content in dead and fallen timber was recorded as low as 5%. By mid-August, humidity levels were averaging below 20% and were recorded as low as 6% on one occasion. To compound the lack of rainfall, the majority of Yellowstone's soils are rhyolitic volcanic rocks and soils which have poor moisture retention. A series of strong but dry storm fronts also led to the rapid spread of a number of the largest fires.
+Accumulated fuel, old forests, and unabated and exceptionally dry conditions spelled trouble for Yellowstone. However, foresters and fire ecologists predicted a normal fire season for the Greater Yellowstone Ecosystem and anticipated normal rainfall for July. History provided little evidence to suggest that 1988 would be any different from the previous 100 plus years the park had existed. But, as major fires started to break out throughout the Rocky Mountain region, the media began to take notice. Twenty small fires started in Yellowstone by July and of those, eleven went out on their own. The remainder were closely monitored in accordance with the prescribed natural fire policies. By July 15, fires throughout the entire Greater Yellowstone Ecosystem had burned 8,500 acres (3,400 ha) and though this was not out of the ordinary, media focus on fires raging throughout the American west influenced the decision by the park officials to initiate fire suppression efforts on July 15. Within a week of the suppression efforts commencing, the fires had spread to include almost 100,000 acres (40,000 ha) on the parkland alone.
+
+
+== Major fires in Yellowstone in 1988 ==
+
+Almost 250 different fires started in Yellowstone and the surrounding National Forests between June and August. Seven of them were responsible for 95% of the total burned area. At the end of July, the National Park Service and other agencies had fully mobilized available personnel, and yet the fires continued to expand. Smaller fires burned into each other, propelled by dry storms which brought howling winds and dry lightning strikes but no rain. On August 20, the single worst day of the fires and later dubbed "Black Saturday", more than 150,000 acres (61,000 ha) were consumed during one of many intense fires. Ash from the fires throughout the park drifted as far away as Billings, Montana, 60 miles (97 km) to the northeast. The wind-driven flames jumped roads and firelines, and burning embers caused long-range spotting, starting new fires a mile (1.6 km) or more ahead of the main fire fronts. Ground fires raced the fuel ladder to the forest canopy and became crown fires with flames over 200 feet (61 m) high. Throughout the summer, fires made huge advances of 5 to 10 miles (8.0 to 16.1 km) a day, and there were even occasions when more than 2 miles (3.2 km) in one hour were recorded.
+
+
+=== Snake River Complex fires ===
+One large group of fires was known as the Snake River Complex. These fires were in the southern section of the park, in the headwaters region of the Yellowstone and Snake Rivers. The largest fire in the group was the Shoshone Fire which was started by lightning on June 23. The prescribed natural burn policy was still in effect, and at first, no efforts were made to suppress this fire. It smoldered with little movement for several weeks, then rapidly started expanding towards the northeast on July 20.The Red Fire started near Lewis Lake on July 1, and like the Shoshone Fire, advanced little for several weeks. The fire then moved northeast on July 19 and combined with the Shoshone Fire in August. As these two fires advanced towards the Grant Village area, evacuations were ordered so fire fighting crews could concentrate on structure protection. In the midst of a large lodgepole pine forest, the Grant Village complex was the first major tourist area impacted that season. A number of small structures and some of the campground complex were destroyed. The Snake River Complex of fires eventually included the Red, Shoshone, and numerous other fires. The Mink Fire started in Bridger-Teton National Forest from lightning on July 11, and burned north following the Yellowstone River valley, after firefighters forced the fire away from private lands. The Mink Fire eventually burned sections inside the park after July 23 but was deemed to be low risk since it was in a very remote section of the park. The third largest fire of the Snake River Complex was the Huck Fire, which started after a tree fell on a power line on August 20 near Flagg Ranch. This fire burned primarily in the John D. Rockefeller Jr. Memorial Parkway, crossing Yellowstone's southern border on August 30. The Snake River Complex of fires burned more than 172,000 acres (69,606 ha) before ending in mid-September. One of the most striking events of this fire complex occurred on August 23 when intense fires swept across the Lewis River Canyon, propelled by winds of 60 miles per hour (97 km/h) and gusting to 80 miles per hour (130 km/h).
+
+
+=== Clover Mist Fire ===
+The Mist Fire started on July 9, in the eastern section of the park in the Absaroka Range. Two days later, the Clover Fire started in the same region and both fires combined and were renamed the Clover Mist Fire on July 20. Burning in rugged terrain, this fire was very difficult to fight and on August 20, the fire advanced from the south towards the small town of Cooke City, Montana and continued to threaten the town for several more weeks. The Clover Mist Fire eventually consumed more than 140,000 acres (56,656 ha).
+
+
+=== Storm Creek, Hellroaring, and Fan fires ===
+The Storm Creek Fire started on June 14, well north of the park in the Absaroka-Beartooth Wilderness, and for almost two months seemed to pose little threat to Yellowstone. Then, on August 20, the fire moved rapidly to the south also threatening the town of Cooke City, this time from the north. An effort to bulldoze a wide fire break and set backfires to try to starve the fires of combustibles almost led to disaster when an unexpected change in wind direction brought the fires to within a hundred yards of parts of the town, forcing evacuations on September 6. The Storm Creek Fire ultimately burned more than 143,000 acres.
+The other major fire located in the northern section of the park was the Hellroaring Fire. Started in Gallatin National Forest on August 15 from embers from an unattended campfire, the fire initially moved north, but then turned around a few days later and moved south, threatening the area near Tower Junction. It ultimately burned 101,996 acres.
+
+In the northwest, the Fan Fire started on June 25, and was originally considered a threat to the town of Gardiner, Montana, just outside the park's north entrance. It was the most successfully fought of all the 1988 fires. Though the fire was not contained for a couple of months, by mid-August, it was no longer considered a threat to lives and property. The Fan Fire burned 27,346 acres in total.
+
+
+=== North Fork Fire ===
+The largest fire in the park was the North Fork Fire, both in terms of damage to structures and of area burned. The fire started on July 22, when a man cutting timber dropped his cigarette in Caribou-Targhee National Forest just outside the park's western border. The North Fork Fire was the only major fire that was fought from the beginning since it started after the prescribed fire policy was halted on July 15. The fire spread towards the northeast and by the end of the first week of August, was threatening Madison Junction and nearby campground facilities. The fire then raced towards Norris Junction on August 20. Firefighters there used water and foam to keep the structures from being consumed by the blaze. The fire continued its eastward advance along the Yellowstone Plateau, and on August 25, reached visitor facilities at Canyon, where land management agencies and the U.S. military put forth enormous efforts to protect structures. The eastern flank of the fire calmed down for several days, then down-sloping winds off the Yellowstone Plateau forced flames along the west side of the fire towards the town of West Yellowstone, Montana. There, private citizens assisted assigned personnel in soaking hundreds of acres of forestland to protect both the town and an electrical power substation. The fire burned a substantial section of forest along the Madison River valley.
+Between September 5 and 7, a dry front pushed flames along the southern section of the North Fork Fire towards the large Old Faithful visitor complex adjacent to the Upper Geyser Basin. All non-emergency personnel were ordered to be evacuated; however, political issues influenced National Park Service management directives and the complex was not completely closed to incoming tourists, with some visitors still arriving at Old Faithful not long before the intense fire hit by mid-afternoon. An all-out aerial bombardment with air tankers dropping fire retardant failed. Firefighters concentrated on structure protection, especially those of historical significance such as the Old Faithful Inn, using fire engines and portable water pumping systems to keep the roofs and other surfaces of the structures wet. 1,200 firefighters including 120 military personnel dug fire lines and cleared away brush near structures. Winds crested up to 80 miles per hour (130 km/h) as the fire approached from the west.
+
+The fires spread to forested sections near to, but generally away from major structures, but 19 small structures were destroyed and there was also extensive damage to an old dormitory. The fire was so intense that vehicles left near the fire had their wheels melted, windshields shattered, and paint scorched. Though most of the Old Faithful complex had been spared, the park service decided that for the first time, the entire park would be closed to non-emergency personnel on September 8. The night of the 9th and the morning of September 10, the North Fork Fire jumped a fireline along its northeastern flank and approached Mammoth Hot Springs where a large concentration of historic structures as well as the Park Headquarters is located. Rain and snow arrived in time to slow the fires before they threatened the complex. By the time the North Fork fire finally died down, it was responsible for 60% of the burned area within the park; more than 400,000 acres (160,000 ha).
+
+
+== Fighting the fires ==
+
+1988 was a big year for wildfires in the western United States, with more than 72,000 fires reported during the year, including 300 rated as major. Firefighting employees and equipment were stretched to the limit, and consequently, more than 11,700 U.S. military personnel assisted in the firefighting efforts in Yellowstone. At the height of the fires, 9,600 firefighters and support personnel were assigned to Yellowstone at one time, and by the time the fires finally went out, more than 25,000 had been involved in the fire suppression efforts. Crews would normally work for two to three weeks, be sent home, and then return for one or two more tours of duty. The normal workday was as long as 14 hours. Assignments included digging firelines, watering down buildings, clearing undergrowth near structures, and installing water pumps. Hundreds of firefighters were assigned to engine crews, as much of the firefighting effort was aimed at protecting structures. No firefighters died in the park as a result of the fires, but one firefighter and an aircraft pilot died in separate incidents outside the park. A number of firefighters were treated for various injuries with the more common complaints being fatigue, headaches, and smoke inhalation. A few firefighters were exposed to noxious fumes from sulfur emissions from a geothermal area.
+Firefighters created 665 miles (1,070 km) of fireline by hand and 137 miles (220 km) with mechanized equipment such as bulldozers. Most of the bulldozer work was done on the North Fork fire. Some other fires were too remote or in too steep terrain for the safe operation of heavy equipment, and bulldozers were prohibited from many areas because of the impact they have on surface features. Additionally, the thin, unstable ground near the park's geothermal features could not be trusted to support the weight of heavy equipment. The use of bulldozers was a point of contention with park management and only after the fires became out of control did they permit their use to combat both the North Fork Fire as well as to protect the town West Yellowstone, Montana.
+Some 120 helicopters and fixed-wing aircraft were used to combat the inferno. Aircraft logged more than 18,000 hours of flight time and dropped 1.4 million U.S. gallons (5.3 ML) of fire retardant and 10 million U.S. gallons (38 ML) of water on the fires.
+More than 100 fire engines were assigned to the fire. Structural fire engines were used in building complexes, where a number are stationed permanently as in urban settings. Smaller wildland fire engines suitable for movement over rough terrain were deployed throughout the park.
+$120 million was spent fighting the fires, while structural losses were estimated at $3 million. Later analysis has shown that, aside from concentrated fire suppression efforts near major tourist facilities, the firefighting work failed to stop what was likely an unstoppable force. Though firefighters saved many historical structures and other infrastructure, it was the cooler and wetter conditions of autumn that finally brought the fires to an end.
+Colder weather, bringing with it rain and snow on September 11, calmed the fires down substantially throughout the Greater Yellowstone Ecosystem. Though the fires continued to burn well into the middle of November, they no longer posed an immediate risk to life or property. Many fire crews were sent home, but additional manpower continued to arrive at Yellowstone to rehabilitate areas that had been affected by the firefighting efforts. Hundreds of miles of firelines, helicopter landing zones, and fire camps needed to be restored to a more natural state, and thousands of hazardous dead trees needed to be cut down to protect roads and buildings. Finally, on November 18, all fires in Yellowstone were officially declared out. By then, a total of 793,880 acres (321,272 ha), or 36 percent of the park, had 
+
+### SOURCE S3: List of animals of Yellowstone
+https://en.wikipedia.org/wiki/List_of_animals_of_Yellowstone
+
+List of animals of Yellowstone
+https://en.wikipedia.org/wiki/List_of_animals_of_Yellowstone
+
+Yellowstone National Park in the northwest United States is home to a large variety of mammals, birds, fish, reptiles and amphibians, many of which migrate within the Greater Yellowstone Ecosystem. These animals are a major park attraction.
+
+
+== Large mammals ==
+
+
+=== American bison ===
+
+Bison are the largest grazing mammals in Yellowstone National Park. They are obligate herbivores, a grazer of grasslands and sedges in the meadows, the foothills, and even the high-elevation, forested plateaus of Yellowstone. Bison males, called bulls, can weigh upwards of 1,800 pounds. Females (cows) average about 1,300 pounds. Both stand approximately six feet tall at the shoulder, and can move with surprising speed to defend their young or when approached too closely by people. Bison breed from mid-July to mid-August, and bear one calf in April and May. Some wolf predation of bison is documented in Canada and has recently been observed in Yellowstone. Bison live an average lifespan of 20–25 years in the wild.
+Yellowstone is the only place in the lower 48 states where a population of wild American bison has persisted since prehistoric times, although fewer than 50 native bison remained there in 1902. Fearing extinction, the park imported 21 bison from two privately owned herds, as foundation stock for a bison ranching project that spanned 50 years at the Lamar Buffalo Ranch in Yellowstone's Lamar Valley. Activities there included irrigation, hay-feeding, roundups, culling, and predator control, to artificially ensure herd survival. By the 1920s, some intermingling of the introduced and wild bison had begun. With protection from poaching, the native and transplanted populations increased. In 1936, bison were transplanted to historic habitats in the Firehole River and Hayden Valley. In 2003, the entire population numbered 1,477. Bison were trapped and herds periodically reduced until 1967, when only 397 bison were counted parkwide. All bison herd reduction activities were phased out after 1966, again allowing natural ecological processes to determine bison numbers and distribution. Presently, the park's bison population is estimated at 4,000.
+Bison are nomadic grazers, wandering high on Yellowstone's grassy plateaus in summer. Despite their slow gait, bison are surprisingly fast for animals that weigh more than half a ton. In winter, they use their large heads like a plow to push aside snow and find winter food. In the park interior where snows are deep, they winter in thermally influenced areas and around the geyser basins. Bison also move to winter range in the northern part of Yellowstone.
+
+
+=== Bears ===
+
+As of 2017, the grizzly bear (Ursus arctos horribilis) population within the Greater Yellowstone Ecosystem (Yellowstone and surrounding areas) was estimated at 718, with a minimum of 640 and a maximum of 796. The black bear (Ursus americanus) population within the same ecosystem was estimated at 575, with a minimum of 500 and a maximum of 650.
+While in spawning streams, Yellowstone cutthroat trout are preyed upon by numerous predators including black bears and grizzly bears. Due to their high digestibility, and protein and lipid content, spawning cutthroat trout are one of the highest sources of net digestible energy for grizzly bears in the Yellowstone ecosystem. Cutthroat trout are an important late-spring and early-summer food source for bears, providing them the opportunity to regain body mass after den emergence, and assisting females with cubs meet the energetic demands of lactation. The average lifespan of a grizzly bear is about 22 years, and the average lifespan of a black bear is about 17 years.
+
+With the reintroduction of gray wolves (Canis lupus) to Yellowstone National Park, much interest has been shown regarding the effects of a restored wolf population on both grizzly bears and black bears. Grizzly bears, black bears, and gray wolves have historically coexisted in much of the same range throughout a large portion of North America.
+Bears were once commonly observed along roadsides and within developed areas of Yellowstone National Park. Bears were attracted to these areas by the availability of human foods in the form of handouts and unsecured camp groceries and garbage. Although having bears readily visible along roadsides and within developed areas was very popular with park visitors, an average of 48 bear-caused human injuries occurred each year from 1930 through 1969. Rocky Mountain grizzly bears have killed several people in the park since the 1970s.
+
+Park authorities initiated an intensive bear management program in 1970. The objectives were restoring the grizzly bear and black bear populations to subsistence on natural forage, and reducing bear-caused injuries to humans. As part of the bear management program, regulations prohibiting the feeding of bears were strictly enforced. As the bears became more desperate for food and more aggressive, more of them were encountered in camping areas. Over a hundred grizzly bears had to be euthanized in the next several years, putting the park's bear population on the brink of extinction. On July 28, 1975, under the authority of the Endangered Species Act, the United States Fish and Wildlife Service listed the grizzly bear as a threatened species in the lower 48 states.
+Over the next several decades, the bears learned to hunt and forage for themselves from non-human food sources, and their population slowly grew. On March 22, 2007, the grizzly bear was taken off the endangered species list. In the years since it was listed as a threatened species, the Yellowstone grizzly bear population has increased to at least 640 by 2017.
+From 1980 to 2002, over 62 million people visited Yellowstone National Park. During the same period, 32 people were injured by bears. Grizzly bear-inflicted injuries to humans in developed areas averaged approximately one per year during the 1930s through the 1950s, and four per year during the 1960s. Human injuries from black bears have decreased from averages of 46 per year from 1931 to 1969, to four per year during the 1970s, and less than one per year from 1980 to 2002. The chance of being injured by a bear while in the park is approximately one in 1.9 million. Eight known bear-caused human fatalities have occurred within the park since 1872, including two in 2011 and one in 2015. Seven of the eight bears were grizzlies, while the other was undetermined.
+
+
+=== Bobcats ===
+In the early years of the 20th century, bobcats (Lynx rufus) were reported as "somewhat common" in the park. There have been 9 to 14 reported sightings each decade since 1960. These sightings have occurred throughout the park; about 80 percent have occurred in the northern half. Bobcats have been reported in about equal numbers during all seasons. In 1960, a bobcat was killed by a car near Squaw Lake (now Indian Pond) on the north shore of Yellowstone Lake; its skull was deposited in the Yellowstone Museum collection. Other roadkilled bobcats were reported in 1993 and 1996. In 1960, a young bobcat was reported on the porch of the administration building at Mammoth; other young bobcats have been reported at Pebble Creek bridge (February 1977) and at Canyon campground (July 1986), where one accompanied an adult bobcat.
+No research has been conducted in Yellowstone to determine the numbers or distribution of this elusive animal that usually is solitary, nocturnal, and widely scattered over its range.
+Unlike Canadian lynx, which they resemble, bobcats elsewhere have been highly adaptable to human-caused changes in environmental conditions; some biologists believe that there are more bobcats in the United States today than in colonial times. Yellowstone has many rock outcrops, canyons bordered by rock ledges, conifer forests, and semi-open areas that seem to offer conditions favorable for bobcats—adequate shelter, a variety of rodents, rabbits, hares, birds, and other small animals as well as seasonal carrion, for food. Carrion is seldom used if live prey is available. Studies elsewhere have shown that bobcats also may kill both young and adult antelope and deer; they stalk bedded adults and may be carried long distances while biting their prey in the neck. Bobcats live an average lifespan of about 7 years.
+Visitors are advised to report any sightings of bobcats or bobcat tracks to a ranger or visitor center. For animals so seldom recorded, every observation is considered useful and important.
+
+
+=== Canada lynx ===
+The Canada lynx is listed as a threatened species under the Endangered Species Act. Biologists studying the lynx in Yellowstone believe it has persisted in the park in some number since the park's creation in 1872. A four-year study completed in 2005 concluded there is a small resident population of lynx in the park, but it is rarely seen directly or indirectly (tracks) by either biologists or visitors.
+
+
+=== Coyotes ===
+
+Yellowstone's coyotes (Canis latrans) are among the largest coyotes in the United States; adults average about 30 pounds (13–14 kg). and some weigh around 40 pounds (18 kg).
+Coyotes live an average of about six years, although one Yellowstone coyote lived to be more than 24 before she was killed and eaten by a cougar. The coyote is a common predator in the park, often seen alone or in packs, traveling through the park's wide open valleys hunting small mammals. But they are widely distributed and their sign can also be found in the forests and thermal areas throughout Yellowstone. They are capable of killing large prey, especially when they cooperatively hunt.
+The reintroduction of wolves in 1995 has significantly decreased the coyote population, although those who remain often scavenge from wolf kills. Throughout the restoration project, coyote research has continued, with an eye toward identifying the interactions between coyotes and wolves and on assessing the effects of wolves on coyote populations. During planning and environmental assessment of the effects of wolf restoration, biologists anticipated that coyotes would compete with the larger canid, perhaps resulting in disruption of packs and numerical declines.
+Coyotes occasionally lose their wariness of humans and frequent roadsides or developed areas, becoming conditioned to human food by receiving handouts or picking up food scraps. They can quickly learn bad habits like roadside begging behavior. This leads to potential danger for humans and coyotes. Several instances of coyote aggression toward humans have occurred in the park, including one that involved an actual attack. Habituation most likely played a role in this unusual coyote behavior.
+
+
+=== Elk ===
+
+Elk or wapiti (Cervus canadensis) are the most abundant large mammal found in Yellowstone; paleontological evidence confirms their continuous presence for at least 1,000 years. Yellowstone National Park was established in 1872, when market hunting of all large grazing animals was rampant. Not until after 1886, when the United States Army was called in to protect the park and wildlife slaughter was brought under control, did the large animals increase in number. In recent years, however, Yellowstone's elk population has plummeted. The Northern Herd, the only herd that winters in the park, has declined from nearly 20,000 animals in 1994 to less than 4,000 in 2013. Ecologists have linked this decline to a declining population of cutthroat trout in Yellowstone Lake, caused by invasive lake trout. With less fish to eat, grizzly bears began to eat more elk calves, causing a steep decline in elk numbers.
+More than 30,000 elk from 7-8 different herds summer in Yellowstone and approximately 15,000 to 22,000 winter in the park. The subspecies of elk that lives here are found from Arizona to northern Canada along the Rocky Mountain chain; other species of elk were historically distributed from coast to coast, but disappeared from the eastern United States in the early 19th century. Some other subspecies of elk still occupy coastal regions of California, Washington, and Oregon. Elk are the second largest member of the deer family (moose are the largest). Adult males, or bulls, range upwards of 700 pounds (~320 kg) while females, or cows, average 500-525 pounds (~225–240 kg). Their coats are reddish brown with heavy, darker-colored manes and a distinct yellowish rump patch. Elk usually live about 15 years in the wild.
+
+Bulls grow antlers annually from the time they are nearly one year old. When mature, a bull's "rack" may have 6 to 8 points or tines on each side and weigh more than 30 pounds. The antlers are usually shed in March or April, and begin regrowing in May, when the bony growth is nourished by blood vessels and covered by furry-looking "velvet." Antler growth ceases each year by August, when the velvet dries up and bulls begin to scrape it off by rubbing against trees, in preparation for the autumn mating season or rut. A bull may gather 20-30 cows into his harem during the mating season, often clashing or locking antlers with another mature male for the privilege of dominating the herd group. By November, mating season ends and elk generally move to their winter ranges. Calves weighing 25-40 pounds are born in late May or early June.
+
+
+=== Moose ===
+
+Moose (Alces alces shirasi Nelson), the largest member of the deer family, were reportedly very rare in northwest Wyoming when Yellowstone National Park was established in 1872. Subsequent protection from hunting and wolf control programs may have contributed to increased numbers but suppression of forest fires probably was the most important factor, since moose here depend on mature fir forests for winter survival.
+Surveys in the late 1980s suggested a total park population of fewer than 1000 moose. The moose calf crop has been declining since the fires of 1988. During that summer there was also high predation of moose by grizzly bears in small patches of surviving timber. The winter following the fires many old moose died, probably as a combined result of the loss of good moose forage and a harsh winter. The fires forced some moose into poorer habitats, with the result that some almost doubled their home range, using deeper snow areas than previously, and sometimes browsing burned lodgepole pines.
+Moose are commonly observed in the park's southwestern corner along the Bechler and Fall rivers, in the riparian zones around Yellowstone Lake, in the Soda Butte Creek, Pelican Creek, Lewis River, and Gallatin River drainages, and in the Willow Park area between Mammoth and Norris. Summer moose migrations from south and west of the park into Yellowstone have been confirmed by radio telemetry. Moose usually live to 20 years in the wild.
+
+
+=== Mountain goats ===
+Mountain goats (Oreamnos americanus) are not native in the park but were introduced into the Absaroka Range in Montana in the 1940s. They migrated into the park and breeding populations established themselves in the northwestern and northeastern regions of the park in the 1990s. As of 2008, the number of goats in and adjacent to the park is estimated to be 175–225. This colonization of a non-native species has raised concerns about adverse effects on alpine habitats. Surveys in 2002 and 2003 suggest that ridgetop vegetation cover is lower, and barren areas along alpine ridges are more prevalent in areas with relatively high goat use. Competition with high densities of mountain goats could also negatively affect bighorn sheep, whose range overlaps with mountain goats. Mountain goats generally live 15 years in the wild.
+
+
+=== Bighorn sheep ===
+
+Bighorn sheep (Ovis canadensis) were once very numerous in western United States and were an important food source for humans. The "Sheep eaters", a band of Shoshone people, lived year-round in Yellowstone until 1880. Their principal food was bighorn sheep and they made their bows from sheep horns. By 1900, during an "epoch of relentless destruction by the skin hunters", bighorn numbers were reduced to a few hundred in the United States. In 1897 about 100-150 were estimated to be present in the park. By 1912, despite a disease (scab) contracted from domestic sheep, bighorns in the park had increased to more than 200 and travelers could find them with fair certainty by devoting a few days to searching around Mount Everts, Mount Washburn or other well-known ranges. In winter, small bands of sheep could then be seen every day between Mammoth and Gardiner. Bighorn sheep usually live 10–15 years in the wild.
+
+
+=== Mountain lions ===
+
+The mountain lion (Puma concolor), also called the cougar, is the largest member of the Felidae family living in Yellowstone. Mountain lions can weigh up to 200 pounds (~90 kg), although lions in Yellowstone are thought to range between 140 and 160 pounds (~65 and ~70 kg) for males and around 100 pounds (45 kg) for females. Two to three kittens may be born at any time of year, although most arrive in summer and fall. For reasons that are not clear, only about 50 percent of kittens survive their first year. The current population of lions in Yellowstone is estimated to be 18-24 animals and is thought to be increasing. Mountain lions live an average lifespan of about 12 years in the wild.
+Mountain lions were significantly reduced by predator control measures during the early 20th century. It is reported that 121 lions were removed from the park between the years 1904 and 1925. At that time, the remaining population was estimated to be 12 individuals. Mountain lions apparently existed at very low numbers between 1925 and 1940. Reports of lions in Yellowstone increased steadily from 1 each year between 1930 and 1939 to about 16 each year between 1980 and 1988. However, increases in visitor travel in Yellowstone and improvements in record keeping during this period probably contributed to this trend.
+In 1987, the first study of mountain lion ecology was initiated in Yellowstone National Park. The research documented population dynamics of mountain lions in the northern Yellowstone ecosystem inside and outside the park boundary, determined home ranges and habitat requirements, and assessed the role of lions as a predator in the ecosystem. In recent years in other areas of the West, mountain lions have occasionally attacked humans. No documented lion/human confrontations have occurred in Yellowstone.
+
+
+=== Mule deer and white-tailed deer ===
+
+The mule deer (Odocoileus hemionus) is a deer whose habitat is in the western half of North America. It gets its name from its large mule-like ears. In Yellowstone mule deer are commonly found in forests, grasslands, and shrublands.
+The white-tailed deer (Odocoileus virginianus) occurs in aspen parklands and deciduous river bottomlands within the central and northern Great Plains, and in mixed deciduous riparian corridors, river valley bottomlands, and lower foothills of the northern Rocky Mountain regions from Wyoming to southeastern British Columbia. It is an occasional visitor to these habitats in the Yellowstone region. Both mule and white-tailed deer live an average lifespan of 10 to 15 years in the wild.
+
+
+=== Gray wolf ===
+
+Northern Rocky Mountain wolves, a subspecies of the gray wolf (Canis lupus), were native to Yellowstone when the park was established in 1872. Predator control was practiced in the late 19th and early 20th centuries. Between 1914 and 1926, at least 136 wolves were killed in the park; by the 1940s, wolf packs were rarely reported. By the 1970s, scientists found no evidence of a wolf population in Yellowstone; wolves persisted in the lower 48 states only in northern Minnesota and on Isle Royale in Michigan. Canadian grey wolves were introduced into Yellowstone in 1995. This move has returned wolves to land that was once ruled by the canine. They currently exist in several packs, the largest of which are the Slough Creek, Yellowstone Delta, and Leopold packs. The wolves had to "re-learn" an instinct that their ancestors once had: hunting bison. Being used to the elk in Canada, the wolves were dumbfounded by the large, burly bison found all over Yellowstone. However, their main prey remains elk. They have made many appearances on National Geographic Channel documentaries. Wolves in Yellowstone can live as long as 10 years in the wild, though 6 to 8 is normal.
+The United States Fish and Wildlife Service provides weekly updates on the wolves of the Rocky Mountain region including wolves of Yellowstone.
+This site has stated that at the end of 2011 there was at least 98 wolves in ten packs and two loner wolves in the park.
+
+
+=== Red fox ===
+
+A montane subspecies of red fox (Vulpes vulpes macroura) occurs in the park and Greater Yellowstone Ecosystem. These foxes are not overly common due to predation and displacement by the more common coyote. They are most commonly found in forested areas of the park.
+
+
+== Small mammals ==
+
+There are at least 50 small mammal species known to occur in Yellowstone National Park, including four common species of bats: big brown bat, little brown bat, long-legged bat, and silver-haired bat. Squirrels, rabbits, skunks, raccoons, badgers, otters, beavers, porcupines, vole, mice, and shrew species are common, but many are nocturnal and rarely seen by visitors. The Uinta ground squirrel, least chipmunk, golden-mantled ground squirrel and American red squirrel are commonly encountered.
+Weasel species, including the North American river otter, are prevalent in the park. North American beaver (Castor canadensis) were almost trapped out of the park region prior to its creation. In 1998, beaver populations were making a comeback and an estimated 500 beavers were living in the park with the densest colonial in the Bechler River and Fall River region, the Yellowstone River delta above Yellowstone Lake and the lower Madison River and its tributaries.
+
+
+== Birds ==
+
+Since the creation of the park in 1872, 318 species of birds have been documented within its boundaries. Although Yellowstone is not a birding mecca because of its high altitude and cold winters, it is home to a variety of interesting bird species that attract visitor attention every year. The park has a good resident population of bald eagles, trumpeter swans, common loons, ospreys, American white pelicans, and sandhill cranes. The extensive rivers, lakes and wetlands are summer homes to large numbers of waterfowl, while the forests and meadows host many different species of warblers, sparrows and other passerine birds.
+
+
+== Amphibians and reptiles ==
+
+Yellowstone is home for four species of amphibians. Glacial activity and current cool and dry conditions are likely responsible for their relatively low numbers in Yellowstone.
+Although no Yellowstone reptile or amphibian species are currently listed as threatened or endangered, several — including the boreal toad — are thought to be declining in the West. Surveys and monitoring are underway to try to determine if amphibian populations are declining in Yellowstone National Park. In 2014, a population of plains spadefoot toad was found in the park. More common species include the boreal chorus frog, columbian spotted frog, and the blotched tiger salamander.
+Cool, dry conditions limit Yellowstone's reptiles to six species and population numbers for these species are not known. Known reptile species in the park: prairie rattlesnake (Crotalus viridis viridis), bullsnake (Pituophis catenifer sayi), valley garter snake (Thamnophis sirtalis fitchi), wandering garter snake (Thamnophis elegans vagrans), rubber boa (Charina bottae), sagebrush lizard (Sceloporus graciosus graciosus).
+
+In 1991 park staff began cooperating with researchers from Idaho State University to sample additional park habitats for reptiles and amphibians. This led to establishment of long-term monitoring sites in the park. The relatively undisturbed nature of the park and the baseline data may prove useful in testing hypotheses concerning the apparent declines of several species of toads and frogs in the western United States. Reptile and amphibian population declines may be caused by such factors as drought, pollution, disease, predation, habitat loss and fragmentation, introduced fish and other non-native species.
+
+
+== Fish ==
+
+Yellowstone Lake supports the largest inland population of cutthroat trout in the world, and is the core of the remaining undisturbed habitat for native Yellowstone cutthroat trout (Oncorhynchus clarki bouvieri) in the Yellowstone ecosystem. Each spring, cutthroat trout migrate from the lake to its tributaries to spawn.
+
+Yellowstone cutthroat trout generally declined in the second half of the 20th century due to angler overharvest, competition with exotic fishes, and overzealous egg collection. Populations rebounded in the park after the advent of catch-and-release-only fishing rules in the 1970s, but new and aggressive inva
+
+### SOURCE S4: Cool Yellowstone becoming hotter vacation spot - CNN.com
+http://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html
+
+Cool Yellowstone becoming hotter vacation spot - CNN.com
+http://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html
+
+Title: Cool Yellowstone becoming hotter vacation spot - CNN.com
+
+URL Source: http://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html
+
+Final URL: https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html
+
+Published Time: Fri, 13 Nov 2026 19:46:56 GMT
+
+Markdown Content:
+[](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[![Image 1: Skip to main content](http://i.cdn.turner.com/cnn/images/1.gif)](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html#ContentArea)
+
+[![Image 2](http://i.cdn.turner.com/cnn/.element/img/3.0/1px.gif)](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[![Image 3](http://i.cdn.turner.com/cnn/.element/img/3.0/1px.gif)](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[![Image 4](http://i.cdn.turner.com/cnn/.element/img/3.0/1px.gif)](javascript:cnnShowOverlay('cnnShareThisStory123');)[![Image 5](http://i.cdn.turner.com/cnn/.element/img/3.0/1px.gif)](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html#)[![Image 6](http://i.cdn.turner.com/cnn/.element/img/3.0/1px.gif)](javascript:cnn_stryInitSaveS();)[![Image 7](http://i.cdn.turner.com/cnn/.element/img/3.0/1px.gif)](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html#)
+
+[![Image 8](http://i.cdn.turner.com/cnn/.element/img/3.0/global/icons/btn_close.gif)](javascript:cnnHideOverlay('cnnShareThisStory123'))
+###### Share this on:
+
+[Mixx](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[Facebook](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[Twitter](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[Digg](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[delicious](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[reddit](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[MySpace](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[StumbleUpon](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[LinkedIn](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)
+
+# Cool Yellowstone becoming hotter vacation spot
+
+By **the CNN Wire Staff**
+
+![Image 9: In July, Yellowstone National Park reached an all-time visitor high, with 975,000 people touring the park.](http://i.cdn.turner.com/cnn/2010/TRAVEL/08/04/yellowstone.visitor.record/t1larg.yellowstone.irpt.jpg)
+
+In July, Yellowstone National Park reached an all-time visitor high, with 975,000 people touring the park.
+
+**STORY HIGHLIGHTS**
+
+*   Yellowstone National Park breaks visitation record
+*   957,000 people visited the park in July
+*   The park's lodging and campgrounds were typically full by mid-morning
+
+**RELATED TOPICS**
+
+*   [Travel and Tourism](http://topics.cnn.com/topics/Travel_and_Tourism)
+
+**(CNN)** -- A record number of vacationers found a way to escape the sizzling heat in July: head to the cooler climates and natural beauty of Yellowstone National Park.
+
+More people visited the Wyoming park last month than in any previous month ever, the park's public affairs office said Wednesday.
+
+The month's total of more than 957,000 people topped last July's numbers by almost 60,000, the office said. In fact, the July total almost equaled the number of people who came in the first six months of the year combined. July is typically the park's busiest month.
+
+This year also marked the first time in Yellowstone's history when visits during the first seven months of the year topped 2 million.
+
+Although all four of the park's entrances saw more visitors passing through their gates this year, the West Entrance, near the town of West Yellowstone, Montana, proved the busiest, with almost 400,000 visitors in July. The East Entrance, about 60 miles from Cody, Wyoming, saw the greatest increase from last year at 9 percent.
+
+Throughout July, the public affairs office said, visitors usually found that "all park lodging and campgrounds were reporting 'full' by mid-morning."
+
+The current record for most visitors in a year is 3.3 million, set last year. That broke a record set in 2007.
+
+Most of the park's 2.2 million acres are in Wyoming, but narrow sections are in Montana and Idaho.
+
+[![Image 10](http://i.cdn.turner.com/cnn/.element/img/3.0/1px.gif)](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[![Image 11](http://i.cdn.turner.com/cnn/.element/img/3.0/1px.gif)](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[![Image 12](http://i.cdn.turner.com/cnn/.element/img/3.0/1px.gif)](javascript:cnnShowOverlay('cnnShareThisStory456');)[![Image 13](http://i.cdn.turner.com/cnn/.element/img/3.0/1px.gif)](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html#)[![Image 14](http://i.cdn.turner.com/cnn/.element/img/3.0/1px.gif)](javascript:cnn_stryInitSaveS();)[![Image 15](http://i.cdn.turner.com/cnn/.element/img/3.0/1px.gif)](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html#)
+
+[![Image 16](http://i.cdn.turner.com/cnn/.element/img/3.0/global/icons/btn_close.gif)](javascript:cnnHideOverlay('cnnShareThisStory456'))
+###### Share this on:
+
+[Mixx](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[Facebook](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[Twitter](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[Digg](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[delicious](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[reddit](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[MySpace](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[StumbleUpon](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)[LinkedIn](https://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html)
+
+[FOLLOW THIS TOPIC![Image 17](http://i.cdn.turner.com/cnn/.element/img/3.0/mosaic/15x15_PLUS_bt.jpg)](javascript:cnn_stryInitftopic();)
+
+#### We recommend
+
+#### From around the web
+
+![Image 18](http://i.cdn.turner.com/cnn/.element/img/3.0/global/misc/advertisement.gif)
+
+#### [NewsPulse](http://newspulse.cnn.com/)
+
+Most popular stories right now
+
+## [Univision fires anchor for racist Michelle Obama insult](http://money.cnn.com/2015/03/12/media/univision-fires-rodner-figueroa-michelle-obama/)
+
+## ['Star Wars Episode 8' to be released May 2017](http://money.cnn.com/2015/03/12/media/disney-star-wars-episode-eight/)
+
+## [Buffett's $1 billion NCAA bet goes bust](http://money.cnn.com/2015/03/12/news/buffett-ncaa-bracket-bet/)
+
+## [Talking Barbie is too 'creepy' for some parents](http://money.cnn.com/2015/03/11/news/companies/creepy-hello-barbie/)
+
+## [Scammer tries to swindle top tax-crime fighter](http://money.cnn.com/2015/03/12/pf/taxes/phone-tax-scam/)
+
+[Explore the news with NewsPulse »](http://newspulse.cnn.com/)
+
+![Image 19](http://i.cdn.turner.com/cnn/.element/img/3.0/global/misc/advertisement.gif)
+
+![Image 20](https://cdn.cnn.com/cnn/images/1.gif)![Image 21](https://cdn.cnn.com/cnn/images/1.gif)
+
+
+### SOURCE S5: Provisional Maps of Thermal Areas in Yellowstone National Park, based on Satellite Thermal Infrared Imaging and Field Ob
+https://pubs.usgs.gov/sir/2014/5137/pdf/sir2014-5137.pdf
+
+Provisional Maps of Thermal Areas in Yellowstone National Park, based on Satellite Thermal Infrared Imaging and Field Ob
+https://pubs.usgs.gov/sir/2014/5137/pdf/sir2014-5137.pdf
+
+Title: Provisional Maps of Thermal Areas in Yellowstone National Park, based on Satellite Thermal Infrared Imaging and Field Observations
+
+URL Source: https://pubs.usgs.gov/sir/2014/5137/pdf/sir2014-5137.pdf
+
+Published Time: Mon, 06 Oct 2014 18:02:30 GMT
+
+Number of Pages: 32
+
+Markdown Content:
+U.S. Department of the Interior 
+
+> U.S. Geological Survey
+
+# Scientific Investigations Report 2014–5137 
+
+# Prepared In Cooperation with the National Park Service 
+
+# Provisional Maps of Thermal Areas in Yellowstone National 
+
+# Park , based on Satellite Thermal Infrared Imaging and Field 
+
+# Observations Cover Photograph: 
+
+Shoshone Geyser Basin, Yellowstone National Park, Wyoming. Photograph by R. Greg Vaughan. Provisional Maps of Thermal Areas in 
+
+# Yellowstone National Park , based on 
+
+# Satellite Thermal Infrared Imaging and 
+
+# Field Observations 
+
+By R. Greg Vaughan, Henry Heasler, Cheryl Jaworowski, Jacob B. Lowenstern, 
+
+and Laszlo P. Keszthelyi 
+
+# Prepared In Cooperation with the National Park Service 
+
+# Scientific Investigations Report 2014–5137 
+
+U.S. Department of the Interior 
+
+U.S. Geological Survey U.S. Department of the Interior 
+
+# SALLY JEWELL, Secretary 
+
+# U.S. Geological Survey 
+
+# Suzette M. Kimball, Acting Director U.S. Geological Survey, Reston, Virginia: 2014 
+
+For more information on the USGS—the Federal source for science about the Earth, its natural and living resources, natural hazards, and the environment—visit http://www.usgs.gov or call 1–888–ASK–USGS For an overview of USGS information products, including maps, imagery, and publications, visit http://www.usgs.gov/pubprod 
+
+To order this and other USGS information products, visit http://store.usgs.gov 
+
+Suggested citation: Vaughan, R.G., Heasler, H., Jaworowski, C., Lowenstern, J.B., and Keszthelyi, L.P., 2013, Provisional maps of thermal areas in Yellowstone National Par k, based on satellite thermal infrared imaging and field observations: U.S. 
+
+Geologi cal Survey Scientific Investigations Report 2014–5137, 22 p., http://dx.doi.org/10.3133/sir20145137 .Any use of trade, firm, or product names is for descriptive purposes only and does not imply endorsement by the U.S. Government. Although this information product, for the most part, is in the public domain, it also may contain copyrighted materials as noted in the text. Permission to reproduce copyrighted items must be secured from the copyright owner. ISSN: 2328–0328 (online) iii 
+
+# Acknowledgments 
+
+The research described here was carried out at the U.S. Geological Survey (USGS) 
+
+Astrogeology Science Center in Flagstaff, Arizona, with support from the USGS Mendenhall 
+
+Postdoctoral Research Program, the USGS Volcano Hazards Program, and the NASA ROSES 
+
+New Investigator Program. Many thanks to Trent Hare, Shaul Hurwitz, Fred Kruse, Candi 
+
+Kruse, Betsy Littlefield, Dan Mahony, Leon Maldonado, Lisa Morgan, Pat Shanks, Angie van 
+
+Patten, Richard Vaughan, and Rick Wessels. 
+
+# Contents 
+
+Abstract  ........................................................................................................................................................... 1
+
+Introduction ..................................................................................................................................................... 1
+
+Terminology ..................................................................................................................................................... 3
+
+Data  ............................................................................................................................................................. 4
+
+Data Processing and Interpretation  ........................................................................................................... 4
+
+ASTER Thermal Pixel Mapping  ........................................................................................................... 4
+
+ASTER TIR Background Subtraction  ............................................................................................... 10 
+
+Geothermal Radiant Flux  ................................................................................................................... 10 
+
+Updating Thermal Area Maps  .......................................................................................................... 12 
+
+Discussion  ..................................................................................................................................................... 12 
+
+Summary and Conclusions  ......................................................................................................................... 13 
+
+Discussion  ..................................................................................................................................................... 13 
+
+Database Contents  ..................................................................................................................................... 14 
+
+Raster Data  .......................................................................................................................................... 14 
+
+Vector Data  .......................................................................................................................................... 14 
+
+Datasets Not Included in this Release  ............................................................................................ 15 
+
+References Cited .......................................................................................................................................... 16 
+
+Appendix ........................................................................................................................................................ 18 
+
+# Figures 
+
+1.  Map of Yellowstone National Park showing location of thermal areas  ........................................ 2
+
+2.  Map of Yellowstone National Park overlaying aerial orthophotography  ...................................... 5
+
+3.  Map of Yellowstone National Park showing Research Coordination Network thermal 
+
+inventory ......................................................................................................................................... 6
+
+4.  Imagery showing geometric adjustment of thermal infrared data  ................................................ 7
+
+5.  Imagery comparing various types of thermal areas  ........................................................................ 8
+
+6.  Maps and photographs of Shoshone Geyser Basin and Shoshone Creek thermal drainage ... 9
+
+7.  Imagery and histogram of nighttime temperatures at Heart Lake Geyser Basin  ...................... 11 
+
+8.  Maps comparing thermal area polygons and thermal pixel polygons  ........................................ 13 
+
+9.  Maps showing thermal anomalies in the region around Sulfur Hills and Turbid Lake  ............. 15 iv 
+
+# Tables 
+
+1.  Analysis of Heart Lake Geyser Basin thermal infrared data  ....................................................... 11 
+
+A1. Names and characteristics of Yellowstone’s thermal areas.  ..................................................... 18 v
+
+# Conversion Factors 
+
+SI to Inch/Pound 
+
+Multiply  By  To obtain 
+
+Length 
+
+centimeter (cm)  0.3937  inch (in.) 
+
+millimeter (mm)  0.03937  inch (in.) 
+
+meter (m)  3.281  foot (ft) 
+
+kilometer (km)  0.6214  mile (mi) 
+
+meter (m)  1.094  yard (yd) 
+
+Area 
+
+square meter (m 2) 0.0002471  acre 
+
+square kilometer (km 2) 247.1  acre 
+
+square meter (m 2) 10.76  square foot (ft 2)
+
+square kilometer (km 2) 0.3861  square mile (mi 2)
+
+Temperature in degrees Celsius (°C) may be converted to degrees Fahrenheit (°F) as follows: 
+
+°F=(1.8×°C)+32 
+
+Horizontal coordinate information is referenced to the North American Datum of 1983 (NAD 83). 
+
+Altitude, as used in this report, refers to distance above the vertical datum. Provisional Maps of Thermal Areas in Yellowstone 
+
+# National Park , based on Satellite Thermal Infrared 
+
+# Imaging and Field Observations 
+
+By R. Greg Vaughan 1, Henry Heasler 2, Cheryl Jaworowski 2, Jacob B. Lowenstern 1, and Laszlo P. Keszthelyi 1
+
+# Abstract 
+
+Maps that define the current distribution of geothermally 
+
+heated ground are useful toward setting a baseline for thermal 
+
+activity to better detect and understand future anomalous 
+
+hydrothermal and (or) volcanic activity. Monitoring changes 
+
+in the dynamic thermal areas also supports decisions regarding 
+
+the development of Yellowstone National Park infrastructure, 
+
+preservation and protection of park resources, and ensuring 
+
+visitor safety. Because of the challenges associated with 
+
+field-based monitoring of a large, complex geothermal system 
+
+that is spread out over a large and remote area, satellite-based 
+
+thermal infrared images from the
+
+### SOURCE S6: Yellowstone - National Geographic Search | National Geographic
+https://www.nationalgeographic.com/search?q=Yellowstone
+
+Yellowstone - National Geographic Search | National Geographic
+https://www.nationalgeographic.com/search?q=Yellowstone
+
+Title: Yellowstone - National Geographic Search | National Geographic
+
+URL Source: https://www.nationalgeographic.com/search?q=Yellowstone
+
+Markdown Content:
+SKIP TO MAIN CONTENT
+
+[![Image 1: National Geographic Logo - Home](https://assets-cdn.nationalgeographic.com/natgeo/static/icons/redesign-logo.svg)](https://www.nationalgeographic.com/ "National Geographic")
+
+[Animals](https://www.nationalgeographic.com/animals)
+
+Topics—
+
+[Animal Profiles](https://www.nationalgeographic.com/animals/topic/facts-pictures)
+
+[Pets](https://www.nationalgeographic.com/animals/topic/pets)
+
+[Endangered Species](https://www.nationalgeographic.com/animals/topic/endangered-species)
+
+[Animal Behaviors](https://www.nationalgeographic.com/animals/topic/animal-behaviors)
+
+[Animal Discoveries](https://www.nationalgeographic.com/animals/topic/animal-discoveries)
+
+[All Animals](https://www.nationalgeographic.com/animals)
+
+Latest—
+
+[A Crocodile Comeback with Teeth](https://www.nationalgeographic.com/animals/article/australia-saltwater-crocodiles-comeback)
+
+![Image 2](https://i.natgeofe.com/n/79038c3c-b10e-4f42-94b0-a76766530c5f/NGS-95274S-22_20240302_Crocodiles_NatGeo_Australia_Nicolon_0556_square.jpg?wp=1&w=96&h=96)
+
+A Crocodile Comeback with Teeth
+
+[To Save Mountain Lions, They Built the World’s Largest Wildlife Crossing](https://www.nationalgeographic.com/environment/article/wallis-annenberg-wildlife-crossing-bridge-mountain-lions-los-angeles)
+
+![Image 3](https://i.natgeofe.com/n/940ae2fa-627c-4708-8e8a-3e6d23ca2fad/SPI-1741453_square.jpg?wp=1&w=96&h=96)
+
+To Save Mountain Lions, They Built the World’s Largest Wildlife Crossing
+
+[Exclusive: Elusive Megamouth Sharks Seen in Rare Video](https://www.nationalgeographic.com/animals/article/megamouth-shark-rare-video)
+
+![Image 4](https://i.natgeofe.com/n/a378e3ff-7505-4267-b246-98d50f3564ab/IMG_15422_square.jpeg?wp=1&w=96&h=96)
+
+Exclusive: Elusive Megamouth Sharks Seen in Rare Video
+
+[How a Nat Geo Photographer Found California’s Elusive Wolves](https://www.nationalgeographic.com/animals/article/california-gray-wolves-photography-aaron-huey)
+
+![Image 5](https://i.natgeofe.com/n/18af0d28-9d8c-4e7f-aeb3-cca0544696c6/MM10497_260716_011580_square.jpg?wp=1&w=96&h=96)
+
+How a Nat Geo Photographer Found California’s Elusive Wolves
+
+Nat Geo Recommends—
+
+[![Image 6: Newly Discovered Monkey Pops Up in Camera Trap Footage](https://i.natgeofe.com/n/98116e30-da5a-4104-901b-9fdd65c3cf8d/REconecta_AltaFloresta_Amatogrossensis_4x3.JPG?wp=1&w=240&h=180) Newly Discovered Monkey Pops Up in Camera Trap Footage](https://www.nationalgeographic.com/animals/article/new-monkey-species-discovered)
+
+[History & Culture](https://www.nationalgeographic.com/history)
+
+Topics—
+
+[Historic Sites](https://www.nationalgeographic.com/history/topic/historic-sites)
+
+[Archaeology](https://www.nationalgeographic.com/history/topic/archaeology)
+
+[Ancient History](https://www.nationalgeographic.com/history/topic/ancient-history)
+
+[Historical Mysteries](https://www.nationalgeographic.com/history/topic/historical-mysteries)
+
+[Religion](https://www.nationalgeographic.com/culture/topic/religion)
+
+[Holidays & Traditions](https://www.nationalgeographic.com/culture/topic/holidays-and-traditions)
+
+[All History & Culture](https://www.nationalgeographic.com/history)
+
+Latest—
+
+[Here’s How Victorian London Built Its Iconic Crystal Palace](https://www.nationalgeographic.com/history/article/the-crystal-palace)
+
+![Image 7](https://i.natgeofe.com/n/92c657d7-d1f7-4ec9-ba14-aa992a98aeea/2D1TG20_square.png?wp=1&w=96&h=96)
+
+premium
+
+Here’s How Victorian London Built Its Iconic Crystal Palace
+
+[Has AI Really Cracked the Indus Script?](https://www.nationalgeographic.com/history/article/indus-script-ai-debate)
+
+![Image 8](https://i.natgeofe.com/n/c25d757e-512f-44ae-88a5-08caf669d841/Indus_Script_Illo_V2_square.jpg?wp=1&w=96&h=96)
+
+premium
+
+Has AI Really Cracked the Indus Script?
+
+[What Pearl Harbor’s Survivors Can Still Teach Us After They’re Gone](https://www.nationalgeographic.com/photography/article/pearl-harbor-archival-photos-survivors)
+
+![Image 9](https://i.natgeofe.com/n/04ea08b6-f0d9-419d-afe8-af15c343d49f/SPI-468960_square.jpg?wp=1&w=96&h=96)
+
+What Pearl Harbor’s Survivors Can Still Teach Us After They’re Gone
+
+[The Dinosaurs Lost at the Bottom of the Atlantic](https://www.nationalgeographic.com/newsletters/article/stones-bones-dinosaur-shipwreck-mount-temple)
+
+![Image 10](https://i.natgeofe.com/n/371f7e4b-428c-485a-8bfe-0168afc6a9e6/Main_1_F0033392-Artwork_of_parasaurolophus_square.jpg?wp=1&w=96&h=96)
+
+The Dinosaurs Lost at the Bottom of the Atlantic
+
+Nat Geo Recommends—
+
+[![Image 11: The Maya Secrets Buried With the Dead](https://i.natgeofe.com/n/9f28d445-9bc1-4f4e-9593-da89006b59a1/MM10506_20251110_01836_4x3.jpg?wp=1&w=240&h=180) The Maya Secrets Buried With the Dead](https://www.nationalgeographic.com/history/article/maya-royal-tomb-discovery-cremation-pit)
+
+[Travel](https://www.nationalgeographic.com/travel)
+
+Topics—
+
+[National Parks](https://www.nationalgeographic.com/travel/national-parks)
+
+[Destination Guides](https://www.nationalgeographic.com/travel/destination/destinations)
+
+[Travel Tips](https://www.nationalgeographic.com/travel/topic/travel-tips)
+
+[Best of the World](https://www.nationalgeographic.com/travel/topic/best-of-the-world-collection)
+
+[World Heritage](https://www.nationalgeographic.com/travel/world-heritage)
+
+[Green Travel](https://www.nationalgeographic.com/travel/topic/green-travel)
+
+[Travel with Nat Geo](https://www.nationalgeographic.com/expeditions)
+
+[All Travel](https://www.nationalgeographic.com/travel)
+
+Latest—
+
+[UK Hotel Awards 2026—Where to Stay in the Year Ahead](https://www.nationalgeographic.com/travel/article/uk-hotel-awards-2026-the-best-new-hotels-in-the-uk)
+
+![Image 12](https://i.natgeofe.com/n/5bf17fb4-c700-4e61-b0e8-ddd186a0b114/HotelAwards_DumbletonHall_0093_R_ukHR_square.jpg?wp=1&w=96&h=96)
+
+UK Hotel Awards 2026—Where to Stay in the Year Ahead
+
+[Learn to Ski With a Guarantee on a Beginner's Course in Austria](https://www.nationalgeographic.com/travel/article/learn-to-ski-with-a-guarantee-on-a-beginners-course-in-austria-katschberg)
+
+![Image 13](https://i.natgeofe.com/n/31980ced-0c5a-4683-b2e4-a513392be651/learntoski_square.jpg?wp=1&w=96&h=96)
+
+Learn to Ski With a Guarantee on a Beginner's Course in Austria
+
+[How Italy's Abruzzo Region Became the Wolf Capital of Europe](https://www.nationalgeographic.com/travel/article/how-italys-abruzzo-region-became-the-wolf-capital-of-europe)
+
+![Image 14](https://i.natgeofe.com/n/ffe44713-f3cb-43a7-8d3e-941b46add3ca/italywolves_square.jpg?wp=1&w=96&h=96)
+
+How Italy's Abruzzo Region Became the Wolf Capital of Europe
+
+[Why Running a Marathon Has Become a Reason to Travel](https://www.nationalgeographic.com/travel/article/why-running-a-marathon-has-become-a-reason-to-travel)
+
+![Image 15](https://i.natgeofe.com/n/14d1d304-e014-40b6-8b8a-6fb318fa3bf7/runcation_square.jpg?wp=1&w=96&h=96)
+
+Why Running a Marathon Has Become a Reason to Travel
+
+Nat Geo Recommends—
+
+[![Image 16: The Best Places in the World to Travel to in 2027](https://i.natgeofe.com/n/f6c6fd86-9121-4b8a-9aad-9985e111ad9d/_STOCK_MD1226_OW_MG_9554_4x3.jpg?wp=1&w=240&h=180) The Best Places in the World to Travel to in 2027](https://www.nationalgeographic.com/travel/article/best-of-the-world-2027)
+
+[Health](https://www.nationalgeographic.com/health)
+
+Topics—
+
+[Wellness](https://www.nationalgeographic.com/health/topic/wellness)
+
+[Nutrition & Exercise](https://www.nationalgeographic.com/health/topic/nutrition-and-exercise)
+
+[Longevity](https://www.nationalgeographic.com/health/topic/longevity)
+
+[Diseases & Conditions](https://www.nationalgeographic.com/health/topic/diseases-and-conditions)
+
+[Medical Breakthroughs](https://www.nationalgeographic.com/health/topic/medical-breakthroughs)
+
+[All Health](https://www.nationalgeographic.com/health)
+
+Latest—
+
+[Could GLP-1s Stop Breast Cancer From Coming Back?](https://www.nationalgeographic.com/health/article/glp-1-medications-breast-cancer-recurrence)
+
+![Image 17](https://i.natgeofe.com/n/6701cba0-8c8e-4cc6-aff2-67632a38a93e/GettyImages-172594302copy_square.jpg?wp=1&w=96&h=96)
+
+premium
+
+Could GLP-1s Stop Breast Cancer From Coming Back?
+
+[Bridge to Breakthrough: HIV prevention in Atlanta](https://www.nationalgeographic.com/health/article/paid-content-bridge-to-breakthrough-hiv-prevention-in-atlanta-through-community-engagement)
+
+![Image 18](https://i.natgeofe.com/n/94a8d866-c06f-436a-8af0-06dc79b74bdf/DSCF0033_square.jpg?wp=1&w=96&h=96)
+
+Paid Content
+
+Bridge to Breakthrough: HIV prevention in Atlanta
+
+[A Surprisingly Simple Way to Relieve Burnout](https://www.nationalgeographic.com/health/article/stress-burnout-research-creativity-health)
+
+![Image 19](https://i.natgeofe.com/n/ee6c60de-4c17-4e45-9067-f5b96d2a7352/MM10692_20261116_1136_square.jpg?wp=1&w=96&h=96)
+
+premium
+
+A Surprising
+
+### SOURCE S7: National Geographic
+https://www.nationalgeographic.com/
+
+National Geographic
+https://www.nationalgeographic.com/
+
+Title: National Geographic
+
+URL Source: https://www.nationalgeographic.com/
+
+Markdown Content:
+SKIP TO MAIN CONTENT
+
+[![Image 1: National Geographic Logo - Home](https://assets-cdn.nationalgeographic.com/natgeo/static/icons/redesign-logo.svg)](https://www.nationalgeographic.com/ "National Geographic")
+
+[Animals](https://www.nationalgeographic.com/animals)
+
+Topics—
+
+[Animal Profiles](https://www.nationalgeographic.com/animals/topic/facts-pictures)
+
+[Pets](https://www.nationalgeographic.com/animals/topic/pets)
+
+[Endangered Species](https://www.nationalgeographic.com/animals/topic/endangered-species)
+
+[Animal Behaviors](https://www.nationalgeographic.com/animals/topic/animal-behaviors)
+
+[Animal Discoveries](https://www.nationalgeographic.com/animals/topic/animal-discoveries)
+
+[All Animals](https://www.nationalgeographic.com/animals)
+
+Latest—
+
+[A Crocodile Comeback with Teeth](https://www.nationalgeographic.com/animals/article/australia-saltwater-crocodiles-comeback)
+
+![Image 2](https://i.natgeofe.com/n/79038c3c-b10e-4f42-94b0-a76766530c5f/NGS-95274S-22_20240302_Crocodiles_NatGeo_Australia_Nicolon_0556_square.jpg?wp=1&w=96&h=96)
+
+A Crocodile Comeback with Teeth
+
+[To Save Mountain Lions, They Built the World’s Largest Wildlife Crossing](https://www.nationalgeographic.com/environment/article/wallis-annenberg-wildlife-crossing-bridge-mountain-lions-los-angeles)
+
+![Image 3](https://i.natgeofe.com/n/940ae2fa-627c-4708-8e8a-3e6d23ca2fad/SPI-1741453_square.jpg?wp=1&w=96&h=96)
+
+To Save Mountain Lions, They Built the World’s Largest Wildlife Crossing
+
+[Exclusive: Elusive Megamouth Sharks Seen in Rare Video](https://www.nationalgeographic.com/animals/article/megamouth-shark-rare-video)
+
+![Image 4](https://i.natgeofe.com/n/a378e3ff-7505-4267-b246-98d50f3564ab/IMG_15422_square.jpeg?wp=1&w=96&h=96)
+
+Exclusive: Elusive Megamouth Sharks Seen in Rare Video
+
+[How a Nat Geo Photographer Found California’s Elusive Wolves](https://www.nationalgeographic.com/animals/article/california-gray-wolves-photography-aaron-huey)
+
+![Image 5](https://i.natgeofe.com/n/18af0d28-9d8c-4e7f-aeb3-cca0544696c6/MM10497_260716_011580_square.jpg?wp=1&w=96&h=96)
+
+How a Nat Geo Photographer Found California’s Elusive Wolves
+
+Nat Geo Recommends—
+
+[![Image 6: Newly Discovered Monkey Pops Up in Camera Trap Footage](https://i.natgeofe.com/n/98116e30-da5a-4104-901b-9fdd65c3cf8d/REconecta_AltaFloresta_Amatogrossensis_4x3.JPG?wp=1&w=240&h=180) Newly Discovered Monkey Pops Up in Camera Trap Footage](https://www.nationalgeographic.com/animals/article/new-monkey-species-discovered)
+
+[History & Culture](https://www.nationalgeographic.com/history)
+
+Topics—
+
+[Historic Sites](https://www.nationalgeographic.com/history/topic/historic-sites)
+
+[Archaeology](https://www.nationalgeographic.com/history/topic/archaeology)
+
+[Ancient History](https://www.nationalgeographic.com/history/topic/ancient-history)
+
+[Historical Mysteries](https://www.nationalgeographic.com/history/topic/historical-mysteries)
+
+[Religion](https://www.nationalgeographic.com/culture/topic/religion)
+
+[Holidays & Traditions](https://www.nationalgeographic.com/culture/topic/holidays-and-traditions)
+
+[All History & Culture](https://www.nationalgeographic.com/history)
+
+Latest—
+
+[Here’s How Victorian London Built Its Iconic Crystal Palace](https://www.nationalgeographic.com/history/article/the-crystal-palace)
+
+![Image 7](https://i.natgeofe.com/n/92c657d7-d1f7-4ec9-ba14-aa992a98aeea/2D1TG20_square.png?wp=1&w=96&h=96)
+
+premium
+
+Here’s How Victorian London Built Its Iconic Crystal Palace
+
+[Has AI Really Cracked the Indus Script?](https://www.nationalgeographic.com/history/article/indus-script-ai-debate)
+
+![Image 8](https://i.natgeofe.com/n/c25d757e-512f-44ae-88a5-08caf669d841/Indus_Script_Illo_V2_square.jpg?wp=1&w=96&h=96)
+
+premium
+
+Has AI Really Cracked the Indus Script?
+
+[What Pearl Harbor’s Survivors Can Still Teach Us After They’re Gone](https://www.nationalgeographic.com/photography/article/pearl-harbor-archival-photos-survivors)
+
+![Image 9](https://i.natgeofe.com/n/04ea08b6-f0d9-419d-afe8-af15c343d49f/SPI-468960_square.jpg?wp=1&w=96&h=96)
+
+What Pearl Harbor’s Survivors Can Still Teach Us After They’re Gone
+
+[The Dinosaurs Lost at the Bottom of the Atlantic](https://www.nationalgeographic.com/newsletters/article/stones-bones-dinosaur-shipwreck-mount-temple)
+
+![Image 10](https://i.natgeofe.com/n/371f7e4b-428c-485a-8bfe-0168afc6a9e6/Main_1_F0033392-Artwork_of_parasaurolophus_square.jpg?wp=1&w=96&h=96)
+
+The Dinosaurs Lost at the Bottom of the Atlantic
+
+Nat Geo Recommends—
+
+[![Image 11: The Maya Secrets Buried With the Dead](https://i.natgeofe.com/n/9f28d445-9bc1-4f4e-9593-da89006b59a1/MM10506_20251110_01836_4x3.jpg?wp=1&w=240&h=180) The Maya Secrets Buried With the Dead](https://www.nationalgeographic.com/history/article/maya-royal-tomb-discovery-cremation-pit)
+
+[Travel](https://www.nationalgeographic.com/travel)
+
+Topics—
+
+[National Parks](https://www.nationalgeographic.com/travel/national-parks)
+
+[Destination Guides](https://www.nationalgeographic.com/travel/destination/destinations)
+
+[Travel Tips](https://www.nationalgeographic.com/travel/topic/travel-tips)
+
+[Best of the World](https://www.nationalgeographic.com/travel/topic/best-of-the-world-collection)
+
+[World Heritage](https://www.nationalgeographic.com/travel/world-heritage)
+
+[Green Travel](https://www.nationalgeographic.com/travel/topic/green-travel)
+
+[Travel with Nat Geo](https://www.nationalgeographic.com/expeditions)
+
+[All Travel](https://www.nationalgeographic.com/travel)
+
+Latest—
+
+[UK Hotel Awards 2026—Where to Stay in the Year Ahead](https://www.nationalgeographic.com/travel/article/uk-hotel-awards-2026-the-best-new-hotels-in-the-uk)
+
+![Image 12](https://i.natgeofe.com/n/5bf17fb4-c700-4e61-b0e8-ddd186a0b114/HotelAwards_DumbletonHall_0093_R_ukHR_square.jpg?wp=1&w=96&h=96)
+
+UK Hotel Awards 2026—Where to Stay in the Year Ahead
+
+[Learn to Ski With a Guarantee on a Beginner's Course in Austria](https://www.nationalgeographic.com/travel/article/learn-to-ski-with-a-guarantee-on-a-beginners-course-in-austria-katschberg)
+
+![Image 13](https://i.natgeofe.com/n/31980ced-0c5a-4683-b2e4-a513392be651/learntoski_square.jpg?wp=1&w=96&h=96)
+
+Learn to Ski With a Guarantee on a Beginner's Course in Austria
+
+[How Italy's Abruzzo Region Became the Wolf Capital of Europe](https://www.nationalgeographic.com/travel/article/how-italys-abruzzo-region-became-the-wolf-capital-of-europe)
+
+![Image 14](https://i.natgeofe.com/n/ffe44713-f3cb-43a7-8d3e-941b46add3ca/italywolves_square.jpg?wp=1&w=96&h=96)
+
+How Italy's Abruzzo Region Became the Wolf Capital of Europe
+
+[Why Running a Marathon Has Become a Reason to Travel](https://www.nationalgeographic.com/travel/article/why-running-a-marathon-has-become-a-reason-to-travel)
+
+![Image 15](https://i.natgeofe.com/n/14d1d304-e014-40b6-8b8a-6fb318fa3bf7/runcation_square.jpg?wp=1&w=96&h=96)
+
+Why Running a Marathon Has Become a Reason to Travel
+
+Nat Geo Recommends—
+
+[![Image 16: The Best Places in the World to Travel to in 2027](https://i.natgeofe.com/n/f6c6fd86-9121-4b8a-9aad-9985e111ad9d/_STOCK_MD1226_OW_MG_9554_4x3.jpg?wp=1&w=240&h=180) The Best Places in the World to Travel to in 2027](https://www.nationalgeographic.com/travel/article/best-of-the-world-2027)
+
+[Health](https://www.nationalgeographic.com/health)
+
+Topics—
+
+[Wellness](https://www.nationalgeographic.com/health/topic/wellness)
+
+[Nutrition & Exercise](https://www.nationalgeographic.com/health/topic/nutrition-and-exercise)
+
+[Longevity](https://www.nationalgeographic.com/health/topic/longevity)
+
+[Diseases & Conditions](https://www.nationalgeographic.com/health/topic/diseases-and-conditions)
+
+[Medical Breakthroughs](https://www.nationalgeographic.com/health/topic/medical-breakthroughs)
+
+[All Health](https://www.nationalgeographic.com/health)
+
+Latest—
+
+[Could GLP-1s Stop Breast Cancer From Coming Back?](https://www.nationalgeographic.com/health/article/glp-1-medications-breast-cancer-recurrence)
+
+![Image 17](https://i.natgeofe.com/n/6701cba0-8c8e-4cc6-aff2-67632a38a93e/GettyImages-172594302copy_square.jpg?wp=1&w=96&h=96)
+
+premium
+
+Could GLP-1s Stop Breast Cancer From Coming Back?
+
+[Bridge to Breakthrough: HIV prevention in Atlanta](https://www.nationalgeographic.com/health/article/paid-content-bridge-to-breakthrough-hiv-prevention-in-atlanta-through-community-engagement)
+
+![Image 18](https://i.natgeofe.com/n/94a8d866-c06f-436a-8af0-06dc79b74bdf/DSCF0033_square.jpg?wp=1&w=96&h=96)
+
+Paid Content
+
+Bridge to Breakthrough: HIV prevention in Atlanta
+
+[A Surprisingly Simple Way to Relieve Burnout](https://www.nationalgeographic.com/health/article/stress-burnout-research-creativity-health)
+
+![Image 19](https://i.natgeofe.com/n/ee6c60de-4c17-4e45-9067-f5b96d2a7352/MM10692_20261116_1136_square.jpg?wp=1&w=96&h=96)
+
+premium
+
+A Surprisingly Simple Way to Relieve Burnout
+
+[Taking Ozempic? Your Next Mammogram May Look Different.](https://www.nationalgeographic.com
