@@ -18,29 +18,29 @@
    "status": "done",
    "error": null,
    "started": "2026-12-08T06:13:09.310Z",
-   "at": "2026-12-08T06:13:09.312Z",
+   "at": "2026-12-08T08:39:29.772Z",
    "result": {
     "byClaude": true
    },
    "seconds": 0,
    "request": null,
-   "note": null
+   "note": "written by Claude (free claude.ai)"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-08T06:13:09.312Z",
+   "status": "done",
+   "at": "2026-12-08T08:39:29.773Z",
    "result": null,
    "error": null,
    "request": null,
-   "note": null
+   "note": "free Claude wrote + checked it: 2121 words, 12 scenes"
   },
   "approve_script": {
-   "status": "todo",
+   "status": "waiting",
    "result": null,
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-08T06:12:46.743Z"
+   "at": "2026-12-08T08:39:29.836Z"
   },
   "voice": {
    "status": "todo",
@@ -112,7 +112,17 @@
    "at": "2026-12-08T06:12:46.741Z",
    "stage": "research",
    "note": "redo: better Wikipedia sources (deaths list, geothermal areas)"
+  },
+  {
+   "at": "2026-12-08T08:39:29.772Z",
+   "stage": "script",
+   "note": "written by Claude (free claude.ai)"
+  },
+  {
+   "at": "2026-12-08T08:39:29.773Z",
+   "stage": "factcheck",
+   "note": "free Claude wrote + checked it: 2121 words, 12 scenes"
   }
  ],
- "updated": "2026-12-08T06:13:09.312Z"
+ "updated": "2026-12-08T08:39:29.836Z"
 }
