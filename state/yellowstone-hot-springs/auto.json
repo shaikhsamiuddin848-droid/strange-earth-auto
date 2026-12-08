@@ -40,7 +40,7 @@
    "error": null,
    "request": null,
    "note": "approved online",
-   "at": "2026-12-08T08:41:20.279Z"
+   "at": "2026-12-08T08:41:50.329Z"
   },
   "voice": {
    "status": "failed",
@@ -48,8 +48,8 @@
    "error": "AI33_API_KEY is missing: add it on GitHub → strange-earth-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY, value from the .env file on the PC), then press Run next automatic step",
    "request": null,
    "note": null,
-   "at": "2026-12-08T08:41:20.340Z",
-   "started": "2026-12-08T08:41:20.338Z"
+   "at": "2026-12-08T08:46:08.721Z",
+   "started": "2026-12-08T08:46:08.720Z"
   },
   "photos": {
    "status": "todo",
@@ -143,7 +143,12 @@
    "at": "2026-12-08T08:41:20.279Z",
    "stage": "approve_script",
    "note": "approved online"
+  },
+  {
+   "at": "2026-12-08T08:41:50.329Z",
+   "stage": "approve_script",
+   "note": "approved online"
   }
  ],
- "updated": "2026-12-08T08:41:20.340Z"
+ "updated": "2026-12-08T08:46:08.721Z"
 }
