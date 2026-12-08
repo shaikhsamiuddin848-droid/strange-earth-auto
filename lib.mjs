@@ -75,6 +75,8 @@ export const wikiApi = (params) => JSON.parse(curl("https://en.wikipedia.org/w/a
 const PROVIDERS = { groq: ["https://api.groq.com/openai/v1", "GROQ_API_KEY"], gemini: ["https://generativelanguage.googleapis.com/v1beta/openai", "GEMINI_API_KEY"], openrouter: ["https://openrouter.ai/api/v1", "OPENROUTER_API_KEY"] };
 const DEFAULT_MODELS = { groq: ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"], gemini: ["gemini-3.1-flash-lite", "gemini-2.5-flash"], openrouter: ["nvidia/nemotron-3-ultra-550b-a55b:free"] };
 export const cloud = () => process.env.SE_CLOUD === "1";
+// PC: OmniRoute always counts as available (it is started on demand). Cloud: only with a provider key in the repo secrets.
+export const llmAvailable = () => !cloud() || Object.values(PROVIDERS).some(([, k]) => !!process.env[k]);
 async function askDirect(prompt, { system, json, maxTokens }) {
   const cfg = readJson(path.join(AUTO, "cloud/config.json"), {}).llm || DEFAULT_MODELS;
   const ladder = Object.entries(cfg).filter(([p]) => PROVIDERS[p] && process.env[PROVIDERS[p][1]]).flatMap(([p, ms]) => ms.map((m) => [p, m]));

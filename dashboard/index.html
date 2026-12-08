@@ -108,9 +108,9 @@ function stageCard(t) {
 }
 async function loadText(p) { if (openText[p] !== undefined) return; openText[p] = "loading…"; try { openText[p] = await (await fetch(fileUrl(p))).text(); } catch { openText[p] = "(could not load)"; } render(); }
 // free claude.ai: copy the packet, paste it into claude.ai (+ attach the contact sheets for the plan), paste the answer back
-function freeCard(t, gate, what) {
+function freeCard(t, gate, what, write) {
   const err = t.state.stages[gate].error;
-  return `<div class="card"><h3>Or do the ${what} with free Claude</h3>
+  return `<div class="card"><h3>${write ? "Write the script with free Claude" : "Or do the " + what + " with free Claude"}</h3>${write ? `<p class="sub">Research is done (${(t.state.stages.research.result || {}).sources || ""} sources). Claude writes the 12–13 scene narration from them and checks every fact in the same step; then you approve it below before any paid voice is made.</p>` : ""}
     <p class="sub">No subscription needed: 1) <b>Copy packet</b> 2) open <a style="color:var(--sulphur)" href="https://claude.ai/new" target="_blank" rel="noopener">claude.ai</a> (free account) and paste it${gate === "plan" ? ", then attach the contact sheets below (download them first)" : ""} 3) copy Claude's whole answer back here and press <b>Submit</b>. The answer is checked against the channel rules before it is used.</p>
     <div class="row" style="margin:10px 0"><button class="go" data-packet="${gate}">Copy packet</button><span class="kv" id="pk-${gate}"></span></div>
     ${gate === "plan" ? `<div class="files" id="pkimg-${gate}"></div>` : ""}
@@ -141,8 +141,9 @@ function renderDetail() {
   const failed = S.stages.filter((x) => st[x.id].status === "failed");
   for (const x of failed) h += `<div class="card"><h3>✗ ${esc(x.label)} failed</h3><div class="err">${esc(st[x.id].error)}</div><div class="row" style="margin-top:10px"><button data-run="${x.id}">Run again</button></div></div>`;
   // gate: script
-  if (st.factcheck.status === "waiting") h += `<div class="card"><h3>Claude is fact-checking the script</h3><p class="sub">The Claude task compares every claim with the research sources and fixes the script (factcheck.md). Then it lands here for your approval.${st.factcheck.request ? "<br>Your change request: " + esc(st.factcheck.request) : ""}</p></div>`;
-  if (st.factcheck.status === "waiting") h += freeCard(t, "factcheck", "fact check");
+  const writes = st.script.result && st.script.result.byClaude; // no free-LLM draft: Claude writes the script from the sources
+  if (st.factcheck.status === "waiting" && !writes) h += `<div class="card"><h3>Claude is fact-checking the script</h3><p class="sub">The Claude task compares every claim with the research sources and fixes the script (factcheck.md). Then it lands here for your approval.${st.factcheck.request ? "<br>Your change request: " + esc(st.factcheck.request) : ""}</p></div>`;
+  if (st.factcheck.status === "waiting") h += writes ? freeCard(t, "factcheck", "script", true) : freeCard(t, "factcheck", "fact check");
   if (st.approve_script.status !== "done" && st.factcheck.status === "done") {
     h += `<div class="card"><h3>Approve the script</h3><p class="sub">Approving starts the paid ai33 Adam voice (~15,000 credits) and the photo search.</p>
       <div class="row" style="margin:10px 0">${F["Script"] ? `<button data-text="${F["Script"]}">Read script</button>` : ""}${F["Claude fact check"] ? `<button data-text="${F["Claude fact check"]}">Fact check notes</button>` : ""}</div>

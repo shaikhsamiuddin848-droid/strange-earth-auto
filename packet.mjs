@@ -5,13 +5,65 @@
 //   node projects/strange-earth-auto/packet.mjs apply <slug> <factcheck|plan> <answer.txt>
 import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
 import path from "node:path";
-import { ROOT, dirOf, readJson, writeJson, setStage, loadState, rel } from "./lib.mjs";
+import { ROOT, dirOf, readJson, writeJson, setStage, loadState, rel, topicOf } from "./lib.mjs";
 
 const RULES = readFileSync(path.join(ROOT, "channels/strange-earth/rules.md"), "utf8").replace(/\r/g, "");
 const words = (s) => (s.match(/\b[\w'’-]+\b/g) || []).length;
 
 // ---------------------------------------------------------------- packets
+// no free-LLM draft yet (cloud without an LLM key): Claude writes the script from the raw sources and checks it in one go
+export const writeMode = (slug) => { const f = path.join(dirOf(slug), "voiceover-ai.txt"); return !existsSync(f) || !readFileSync(f, "utf8").trim(); };
+function writePacket(slug) {
+  const d = dirOf(slug), t = topicOf(slug) || { topic: slug };
+  const sources = readJson(path.join(d, "research/sources.json"), []);
+  const request = loadState(slug).stages.factcheck.request;
+  const src = sources.map((s) => {
+    const f = path.join(d, "research", s.file);
+    const body = existsSync(f) ? readFileSync(f, "utf8").replace(/\r/g, "") : "";
+    return `### SOURCE ${s.id}: ${s.title}\n${s.url}\n\n${body.slice(0, s.kind === "wikipedia" ? 25000 : 9000)}`;
+  }).join("\n\n");
+  return `You are the writer and fact checker for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+TOPIC: ${t.topic}${t.angle ? "\nANGLE: " + t.angle : ""}
+Below are the channel rules and the RAW SOURCES (Wikipedia articles and the news/science pages they cite).
+
+YOUR JOB: write the full narration of a 12–15 minute documentary, using ONLY facts from the RAW SOURCES.
+- 12 or 13 scenes. Each scene is ONE paragraph of spoken narration, about 160–190 words; the last scene about 80 words. Total 2,000–2,300 words.
+- Format "one place, deep": the strangest concrete fact as the hook (first 15 seconds) + a question → how it formed / works → the people it affected (deaths, accidents, rescues, human stories) → the science → what it is like today → what happens next.
+- Every number, date and name must be in the sources. Say "scientists think" / "by some estimates" where it is not settled. Attribute disputed claims. No invented quotes, people or details.
+- No "This Is Real", "Welcome to Strange Earth", "in this video", no hype words; American spelling; miles/feet/°F first, metric after; numbers written so they read well aloud; no lists, headings or stage directions inside the narration.
+- Title: a concrete claim or number + tension, under 60 characters. Hook: 2 sentences for the YouTube description.${request ? `\n- THE CHANNEL OWNER ASKED FOR THESE CHANGES: ${request}` : ""}
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<PIN>>>
+PLACE NAME | REGION · COUNTRY | latitude (decimal, e.g. 44.4280) | longitude (decimal, e.g. -110.5885)
+<<<TAGS>>>
+10–14 YouTube search tags, comma separated
+<<<PHOTOS>>>
+1: 3 short Wikimedia Commons search phrases for REAL photos of what scene 1 shows, separated by ;
+2: …
+(one line per scene)
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports the key numbers (e.g. "S1: 1,000 hot springs"), and anything you left out because the sources disagree
+
+========== CHANNEL RULES ==========
+${RULES}
+
+========== RAW SOURCES ==========
+${src}
+`;
+}
+
 function factcheckPacket(slug) {
+  if (writeMode(slug)) return writePacket(slug);
   const d = dirOf(slug);
   const vo = readFileSync(path.join(d, "voiceover-ai.txt"), "utf8").replace(/\r/g, "").trim().split(/\n\s*\n/);
   const script = readFileSync(path.join(d, "script.md"), "utf8");
@@ -121,19 +173,27 @@ function applyFactcheck(slug, ans) {
   const sec = (name) => (t.match(new RegExp(`<<<${name}>>>\\s*([\\s\\S]*?)(?=\\n<<<|$)`)) || [, ""])[1].trim();
   const title = sec("TITLE").split("\n")[0].replace(/^["“]|["”]$/g, "").trim(), hook = sec("HOOK").replace(/\s*\n\s*/g, " ");
   const scenes = [...t.matchAll(/<<<SCENE\s+(\d+)\s*:\s*([^>]*)>>>\s*([\s\S]*?)(?=\n<<<|$)/g)].map((m) => ({ n: +m[1], title: m[2].trim(), vo: m[3].replace(/\s*\n+\s*/g, " ").trim() }));
-  const old = readFileSync(path.join(d, "voiceover-ai.txt"), "utf8").replace(/\r/g, "").trim().split(/\n\s*\n/);
+  const write = writeMode(slug);
+  const old = write ? [] : readFileSync(path.join(d, "voiceover-ai.txt"), "utf8").replace(/\r/g, "").trim().split(/\n\s*\n/);
   const errs = [];
   if (!title) errs.push("no <<<TITLE>>> section");
-  if (scenes.length !== old.length) errs.push(`${scenes.length} scenes in the answer, the video has ${old.length}`);
+  if (write ? scenes.length < 11 || scenes.length > 14 : scenes.length !== old.length) errs.push(`${scenes.length} scenes in the answer, the video needs ${write ? "12–13" : old.length}`);
+  let pin = null;
+  if (write) {
+    const p = sec("PIN").split("\n")[0].split("|").map((x) => x.trim());
+    if (p.length >= 4 && isFinite(parseFloat(p[2])) && isFinite(parseFloat(p[3]))) pin = { name: p[0], country: p[1], lat: parseFloat(p[2]), lon: parseFloat(p[3]) };
+    else errs.push("<<<PIN>>> must be: NAME | REGION · COUNTRY | latitude | longitude");
+  }
   scenes.forEach((s, i) => { if (s.n !== i + 1) errs.push(`scene numbers out of order at ${s.n}`); if (words(s.vo) < 40) errs.push(`scene ${s.n} is almost empty`); });
   const total = scenes.reduce((a, s) => a + words(s.vo), 0);
-  if (total < 1700) errs.push(`only ${total} words (needs ~2,000 for 12+ min)`);
+  if (total < (write ? 1900 : 1700)) errs.push(`only ${total} words (needs ~2,000 for 12+ min)`);
   const all = scenes.map((s) => s.vo).join(" ");
   if (/this is real|welcome to strange earth|in this video|\[S\d+\]|narrator:/i.test(all)) errs.push("narration still has a banned phrase / source tag / 'Narrator:'");
   if (errs.length) throw new Error("Claude's answer was not used: " + errs.join("; ") + ". Ask Claude to answer again in the exact format.");
   const warn = [];
   if (title.length > 65) warn.push(`title is ${title.length} characters`);
   // files
+  if (write) return applyWritten(slug, { title, hook, pin, scenes, total, warn, notes: sec("FACTCHECK"), tags: sec("TAGS"), photos: sec("PHOTOS") });
   const script = readFileSync(path.join(d, "script.md"), "utf8").replace(/\r/g, "");
   const visual = Object.fromEntries([...script.matchAll(/^##\s+Scene\s+(\d+)[^\n]*\n\*\*VISUAL:\*\*\s*([^\n]*)/gm)].map((m) => [+m[1], m[2]]));
   const head = script.split(/\n## Scene 1:/)[0].replace(/^Title: .*$/m, `Title: ${title}`).replace(/^Format: .*$/m, "Format: one place, deep · draft by the free LLM, fact-checked + rewritten by Claude (free claude.ai, see factcheck.md)");
@@ -146,6 +206,26 @@ function applyFactcheck(slug, ans) {
   setStage(slug, "factcheck", { status: "done", note: `free Claude: ${total} words${warn.length ? " · ⚠ " + warn.join(", ") : ""}`, request: null, error: null });
   setStage(slug, "approve_script", { status: "waiting" });
   return { words: total, title, warn };
+}
+
+// a script Claude wrote from the sources: script.md, voiceover-ai.txt, publish.json, research/outline.json (pin + photo searches for the photo stage)
+function applyWritten(slug, { title, hook, pin, scenes, total, warn, notes, tags, photos }) {
+  const d = dirOf(slug), t = topicOf(slug) || { topic: slug };
+  const sources = readJson(path.join(d, "research/sources.json"), []);
+  const q = Object.fromEntries(photos.split("\n").map((l) => l.match(/^\s*(\d+)\s*[:.)-]\s*(.+)$/)).filter(Boolean).map((m) => [+m[1], m[2].split(/[;|]/).map((x) => x.trim()).filter(Boolean).slice(0, 4)]));
+  if (Object.keys(q).length < scenes.length / 2) warn.push("few photo searches given; the photo stage also searches the place name");
+  writeFileSync(path.join(d, "script.md"), `# ${slug}\n\nChannel: Strange Earth (strange-earth) · style: footage · min 12 min (~2,000 words)\nRules: channels/strange-earth/rules.md\nTitle: ${title}\nFormat: one place, deep · written + fact-checked by Claude (free claude.ai) from the raw sources, see factcheck.md\n\n`
+    + scenes.map((s) => `## Scene ${s.n}: ${s.title}\n**VISUAL:** ${(q[s.n] || []).join(" · ")}\n\n**VO:** ${s.vo}\n`).join("\n")
+    + `\n## Sources\n${sources.map((s) => `- ${s.title}: ${s.url}`).join("\n")}\n`);
+  writeFileSync(path.join(d, "voiceover-ai.txt"), scenes.map((s) => s.vo).join("\n\n") + "\n");
+  const tagList = tags.split(/[,\n]/).map((x) => x.replace(/^#/, "").trim()).filter(Boolean).slice(0, 16);
+  writeJson(path.join(d, "publish.json"), { title, hook, tags: [...new Set([...tagList, "strange places on earth", "Strange Earth"])], titleIdeas: [] });
+  writeJson(path.join(d, "research/outline.json"), { title, pin, scenes: scenes.map((s) => ({ n: s.n, title: s.title, photoQueries: q[s.n] || [] })) });
+  writeFileSync(path.join(d, "factcheck.md"), `# Script: ${slug} (written + fact-checked by Claude, free claude.ai, ${new Date().toISOString().slice(0, 10)})\n\n${notes || "(no notes given)"}\n\nResult: ${total} words, ${scenes.length} scenes. Title: "${title}" · Pin: ${pin.name}, ${pin.country} (${pin.lat}, ${pin.lon})\n`);
+  setStage(slug, "script", { status: "done", note: "written by Claude (free claude.ai)" });
+  setStage(slug, "factcheck", { status: "done", note: `free Claude wrote + checked it: ${total} words, ${scenes.length} scenes${warn.length ? " · ⚠ " + warn.join(", ") : ""}`, request: null, error: null });
+  setStage(slug, "approve_script", { status: "waiting" });
+  return { words: total, title, warn, written: true };
 }
 
 async function applyPlan(slug, ans) {

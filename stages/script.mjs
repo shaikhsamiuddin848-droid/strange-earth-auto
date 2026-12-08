@@ -2,7 +2,7 @@
 // Free LLM writes the draft from research/facts.md + the raw sources. A Claude fact check (stage "factcheck") follows before the user sees it.
 import { writeFileSync, readFileSync, existsSync } from "node:fs";
 import path from "node:path";
-import { ROOT, dirOf, topicOf, ask, logTo, readJson, writeJson } from "../lib.mjs";
+import { ROOT, dirOf, topicOf, ask, logTo, readJson, writeJson, llmAvailable } from "../lib.mjs";
 
 const RULES = `Channel: STRANGE EARTH (@StrangeEarth99), faceless documentary about the strangest REAL places on Earth. US audience, American spelling, miles/feet/°F first with metric after.
 Voice: calm, firm documentary narrator; sometimes second person ("If you stood here..."). Short spoken sentences. No lists, no headings, no emojis, no stage directions inside the narration.
@@ -15,6 +15,7 @@ const words = (s) => (s.match(/\b[\w'’-]+\b/g) || []).length;
 
 export default async function script(slug) {
   const t = topicOf(slug), dir = dirOf(slug), log = logTo(slug, "script");
+  if (!llmAvailable()) { log("no free LLM here: Claude writes the script from the sources (dashboard → free-Claude packet)"); return { byClaude: true }; }
   const facts = readFileSync(path.join(dir, "research/facts.md"), "utf8");
   const sources = readJson(path.join(dir, "research/sources.json"), []);
   const n = t.scenes || 12, perScene = Math.round((t.words || 2050) / (n - 0.5));

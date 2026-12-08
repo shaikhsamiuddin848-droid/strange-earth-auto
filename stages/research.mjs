@@ -2,7 +2,7 @@
 // Free LLM only condenses; the Claude fact check later compares the script against these raw files, not against facts.md.
 import { writeFileSync, mkdirSync, existsSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { dirOf, topicOf, wikiApi, ask, logTo, webSearch, fetchMd } from "../lib.mjs";
+import { dirOf, topicOf, wikiApi, ask, logTo, webSearch, fetchMd, llmAvailable } from "../lib.mjs";
 
 // reference links worth reading (news, science, UNESCO, governments, universities)
 const GOOD = /unesco\.org|bbc\.|nytimes\.com|theguardian\.com|japantimes\.co\.jp|nationalgeographic\.com|smithsonianmag\.com|cnn\.com|reuters\.com|apnews\.com|\.gov|\.edu|nature\.com|science\.org|usgs\.gov|nasa\.gov|atlasobscura\.com|washingtonpost\.com|npr\.org|newscientist\.com|scientificamerican\.com|britannica\.com|history\.com|independent\.co\.uk|telegraph\.co\.uk|time\.com|abc\.net\.au|nippon\.com|aljazeera\.com|dw\.com|france24\.com|cbsnews\.com|nbcnews\.com|latimes\.com|wired\.com|livescience\.com|phys\.org/i;
@@ -67,8 +67,13 @@ ${md.slice(0, 20000)}`);
     }
   } catch (e) { log("· web sources skipped:", e.message.slice(0, 120)); }
   writeFileSync(path.join(dir, "sources.json"), JSON.stringify(sources, null, 1));
-  // 3. fact list (free LLM), every line tagged with its source id
+  // 3. fact list (free LLM), every line tagged with its source id; without a free LLM Claude reads the raw sources in the script packet
   const facts = [];
+  if (!llmAvailable()) {
+    writeFileSync(path.join(dir, "facts.md"), `# Research: ${t.topic}\n\nNo free LLM here: Claude writes the script straight from the raw sources (research/*.txt|*.md).\n\n${sources.map((s) => `- ${s.id} ${s.title}: ${s.url}`).join("\n")}\n`);
+    log(`research done: ${sources.length} sources (no fact list: no free-LLM key)`);
+    return { sources: sources.length, facts: false };
+  }
   for (const s of sources) {
     const text = readFileSync(path.join(dir, s.file), "utf8").slice(0, 24000);
     const out = await ask(`Source ${s.id}: "${s.title}" (${s.url})\n\n${text}\n\n---\nList the 25–40 most important CONCRETE facts in this source about: ${t.topic}. Dates, numbers (with units), names, events, causes, current state, dangers, human stories. One fact per line, starting with "- [${s.id}] ". Copy numbers exactly as the source gives them. No facts that are not in the source.`, { system: "You extract facts from a source text. Never add outside knowledge." });
