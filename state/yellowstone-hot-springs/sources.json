@@ -2,50 +2,71 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Yellowstone National Park",
-  "url": "https://en.wikipedia.org/wiki/Yellowstone_National_Park",
-  "file": "wiki-Yellowstone_National_Park.txt"
+  "title": "List of deaths in Yellowstone National Park",
+  "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_Yellowstone_National_Park",
+  "file": "wiki-List_of_deaths_in_Yellowstone_National_Park.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Yellowstone fires of 1988",
-  "url": "https://en.wikipedia.org/wiki/Yellowstone_fires_of_1988",
-  "file": "wiki-Yellowstone_fires_of_1988.txt"
+  "title": "Geothermal areas of Yellowstone",
+  "url": "https://en.wikipedia.org/wiki/Geothermal_areas_of_Yellowstone",
+  "file": "wiki-Geothermal_areas_of_Yellowstone.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "title": "List of animals of Yellowstone",
-  "url": "https://en.wikipedia.org/wiki/List_of_animals_of_Yellowstone",
-  "file": "wiki-List_of_animals_of_Yellowstone.txt"
+  "title": "Grand Prismatic Spring",
+  "url": "https://en.wikipedia.org/wiki/Grand_Prismatic_Spring",
+  "file": "wiki-Grand_Prismatic_Spring.txt"
  },
  {
   "id": "S4",
-  "kind": "web",
-  "title": "Cool Yellowstone becoming hotter vacation spot - CNN.com",
-  "url": "http://www.cnn.com/2010/TRAVEL/08/04/yellowstone.visitor.record/index.html",
-  "file": "web-4.md"
+  "kind": "wikipedia",
+  "title": "Hydrothermal explosion",
+  "url": "https://en.wikipedia.org/wiki/Hydrothermal_explosion",
+  "file": "wiki-Hydrothermal_explosion.txt"
  },
  {
   "id": "S5",
-  "kind": "web",
-  "title": "Provisional Maps of Thermal Areas in Yellowstone National Park, based on Satellite Thermal Infrared Imaging and Field Ob",
-  "url": "https://pubs.usgs.gov/sir/2014/5137/pdf/sir2014-5137.pdf",
-  "file": "web-5.md"
+  "kind": "wikipedia",
+  "title": "Excelsior Geyser",
+  "url": "https://en.wikipedia.org/wiki/Excelsior_Geyser",
+  "file": "wiki-Excelsior_Geyser.txt"
  },
  {
   "id": "S6",
-  "kind": "web",
-  "title": "Yellowstone - National Geographic Search | National Geographic",
-  "url": "https://www.nationalgeographic.com/search?q=Yellowstone",
-  "file": "web-6.md"
+  "kind": "wikipedia",
+  "title": "Yellowstone Caldera",
+  "url": "https://en.wikipedia.org/wiki/Yellowstone_Caldera",
+  "file": "wiki-Yellowstone_Caldera.txt"
  },
  {
   "id": "S7",
   "kind": "web",
-  "title": "National Geographic",
-  "url": "https://www.nationalgeographic.com/",
+  "title": "Yellowstone grizzly put down after hiker killed",
+  "url": "https://www.cnn.com/2015/08/13/us/yellowstone-grizzly-bear-put-down-hiker-attack-feat/index.html",
   "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "National Geographic",
+  "url": "http://news.nationalgeographic.com/2015/08/150820-grizzly-yellowstone-maul-wenk-blaze/",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Grizzly bear kills man in Yellowstone national park",
+  "url": "https://www.theguardian.com/world/2011/aug/30/grizzly-bear-kills-man-yellowstone",
+  "file": "web-9.md"
+ },
+ {
+  "id": "S10",
+  "kind": "web",
+  "title": "Yellowstone National Park worker falls to death",
+  "url": "https://www.cnn.com/2016/08/27/us/yellowstone-park-worker-falls-off-cliff",
+  "file": "web-10.md"
  }
 ]

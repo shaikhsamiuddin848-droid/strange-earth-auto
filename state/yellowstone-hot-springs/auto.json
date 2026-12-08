@@ -4,56 +4,115 @@
   "research": {
    "status": "done",
    "error": null,
-   "started": "2026-12-08T06:10:36.661Z",
-   "at": "2026-12-08T06:10:56.526Z",
+   "started": "2026-12-08T06:12:46.794Z",
+   "at": "2026-12-08T06:13:09.310Z",
    "result": {
-    "sources": 7,
+    "sources": 10,
     "facts": false
    },
-   "seconds": 20
+   "seconds": 23,
+   "request": null,
+   "note": "redo: better Wikipedia sources (deaths list, geothermal areas)"
   },
   "script": {
    "status": "done",
    "error": null,
-   "started": "2026-12-08T06:10:56.526Z",
-   "at": "2026-12-08T06:10:56.528Z",
+   "started": "2026-12-08T06:13:09.310Z",
+   "at": "2026-12-08T06:13:09.312Z",
    "result": {
     "byClaude": true
    },
-   "seconds": 0
+   "seconds": 0,
+   "request": null,
+   "note": null
   },
   "factcheck": {
    "status": "waiting",
-   "at": "2026-12-08T06:10:56.529Z"
+   "at": "2026-12-08T06:13:09.312Z",
+   "result": null,
+   "error": null,
+   "request": null,
+   "note": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-08T06:12:46.743Z"
   },
   "voice": {
-   "status": "todo"
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-08T06:12:46.743Z"
   },
   "photos": {
-   "status": "todo"
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-08T06:12:46.743Z"
   },
   "plan": {
-   "status": "todo"
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-08T06:12:46.744Z"
   },
   "draft": {
-   "status": "todo"
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-08T06:12:46.744Z"
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-08T06:12:46.744Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-08T06:12:46.745Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-08T06:12:46.745Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-08T06:12:46.745Z"
   }
  },
- "log": [],
- "updated": "2026-12-08T06:10:56.529Z"
+ "log": [
+  {
+   "at": "2026-12-08T06:12:46.741Z",
+   "stage": "research",
+   "note": "redo: better Wikipedia sources (deaths list, geothermal areas)"
+  }
+ ],
+ "updated": "2026-12-08T06:13:09.312Z"
 }
