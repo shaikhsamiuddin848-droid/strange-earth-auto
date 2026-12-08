@@ -70,5 +70,14 @@
   "note": "",
   "url": "",
   "at": "2026-12-08T08:39:52.789Z"
+ },
+ {
+  "id": "7c0d84b2-3abc-4171-baa2-ad7db8188281",
+  "type": "approve",
+  "slug": "yellowstone-hot-springs",
+  "gate": "approve_script",
+  "note": "",
+  "url": "",
+  "at": "2026-12-08T08:40:10.053Z"
  }
 ]
