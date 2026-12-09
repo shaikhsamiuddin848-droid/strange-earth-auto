@@ -11,13 +11,14 @@
   "language": "English (American spelling; miles/feet/°F first, metric in brackets)",
   "minMinutes": 12,
   "targetMinutes": [
-    12,
-    15
+    20,
+    30
   ],
   "script": {
-    "wordsTarget": 2000,
+    "wordsTarget": 3500,
     "rules": "rules.md",
-    "topics": "topics.md"
+    "topics": "topics.md",
+    "note": "2026-12-09: discovery formula (cold open + impossible fact → expedition story or layer-by-layer descent → today's risk/race), 20–30 min target, 12 min floor. See rules.md."
   },
   "voice": {
     "engine": "ai33",
@@ -49,7 +50,7 @@
     "realShare": "at least half of every video is the real place (archive photos, NASA/satellite, maps, licensed footage of that exact place). AI stills only for what no camera can show (inside the earth, the past, cut-aways), and never passed off as a photo."
   },
   "thumbnail": "keep the channel's existing identity (STRANGE EARTH gold badge top-right, heavy yellow/orange words) but: 2–4 words max that do NOT repeat the title, one focal object, prefer a real photo of the place pushed in colour + red circle/arrow; one in three may be an AI scene if it shows something that is really there",
-  "titleFormula": "a concrete claim or number + tension, never 'This Is Real'. e.g. 'Scientists Threw Dye Into This Waterfall. Nothing Came Out.' / 'This Lake Killed 1,746 People in One Night'",
+  "titleFormula": "a concrete claim or number + tension, never 'This Is Real'. e.g. 'Scientists Threw Dye Into This Waterfall. Nothing Came Out.' / 'This Lake Killed 1,746 People in One Night' · discovery formats: 'What They Found Under ___', 'The ___ That Shouldn't Exist', 'We Were Wrong About ___', 'Why Scientists Are Drilling Into ___'. Honest: never NASA CONFIRMED/SHOCKING/BREAKING, no fake news bars or logos.",
   "footageSources": [
     "npm run archive (Wikimedia Commons + NASA: real photos of the place)",
     "NASA Earth Observatory / Landsat / Sentinel satellite images (free)",
