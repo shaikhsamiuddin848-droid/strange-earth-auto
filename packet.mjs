@@ -31,7 +31,7 @@ YOUR JOB: write the full narration of a 12–15 minute documentary, using ONLY f
 - Format "one place, deep": the strangest concrete fact as the hook (first 15 seconds) + a question → how it formed / works → the people it affected (deaths, accidents, rescues, human stories) → the science → what it is like today → what happens next.
 - Every number, date and name must be in the sources. Say "scientists think" / "by some estimates" where it is not settled. Attribute disputed claims. No invented quotes, people or details.
 - No "This Is Real", "Welcome to Strange Earth", "in this video", no hype words; American spelling; miles/feet/°F first, metric after; numbers written so they read well aloud; no lists, headings or stage directions inside the narration.
-- Title: a concrete claim or number + tension, under 60 characters. Hook: 2 sentences for the YouTube description.${request ? `\n- THE CHANNEL OWNER ASKED FOR THESE CHANGES: ${request}` : ""}
+- Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.${request ? `\n- THE CHANNEL OWNER ASKED FOR THESE CHANGES: ${request}` : ""}
 
 ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
 <<<TITLE>>>
@@ -83,7 +83,7 @@ YOUR JOB
 1. Check every number, date, name and claim in the narration against the RAW SOURCES only. Fix anything the sources do not support, soften what is unsettled ("by some estimates", "scientists think"), cut invented details. Attribute disputed claims ("South Korea says…").
 2. Fix rule breaks: hook in the first 15 seconds (strangest concrete fact + a question), no "This Is Real" / "Welcome to Strange Earth" / "in this video", no hype words, American spelling, miles/feet/°F first with metric after, no repeated content between scenes, a strong ending.
 3. Keep it about 2,000 words in total (12+ minutes): ${vo.length} scenes, each one paragraph of spoken narration (about 170 words; the last scene about 80). Write numbers so they read well aloud.
-4. Title: a concrete claim or number + tension, under 60 characters. Hook: 2 sentences for the YouTube description.${request ? `\n5. THE CHANNEL OWNER ASKED FOR THESE CHANGES: ${request}` : ""}
+4. Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.${request ? `\n5. THE CHANNEL OWNER ASKED FOR THESE CHANGES: ${request}` : ""}
 
 ANSWER IN EXACTLY THIS FORMAT (plain text, no other text before or after, keep the <<< >>> markers):
 <<<TITLE>>>

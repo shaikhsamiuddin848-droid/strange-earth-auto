@@ -18,7 +18,7 @@ node projects/strange-earth-auto/studio.mjs status      # which videos wait for 
 Files: `projects/strange-earth/<slug>/script.md`, `voiceover-ai.txt`, `publish.json`, `research/*.txt|*.md` (raw sources), `research/sources.json`.
 1. Check every number, date, name and claim in the narration against the RAW source files (not facts.md). Anything not in a source: fix it to what the source says, soften it ("by some estimates"), or cut it.
 2. Fix rule breaks: hook in the first 15 s, no "This Is Real" / "Welcome to Strange Earth", American spelling, miles/feet first, no hype words, scenes that repeat each other, a weak ending. Keep ~2,000 words (12+ min), 12 scenes, one paragraph per scene in voiceover-ai.txt (same text as the **VO:** lines in script.md).
-3. Title (publish.json + script.md): concrete claim/number + tension, under ~60 characters. Hook (2 lines) for the description.
+3. Title (publish.json + script.md): under ~60 characters, a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension. Honest: never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Structure check: cold open + one impossible fact in 30 s → how we found out / layer-by-layer descent → today's risk/race. (Auto drafts stay ~2,000 words / 12–15 min; 20–30 min videos are made by hand.) Hook (2 lines) for the description.
 4. Sensitive history (wars, forced labour, deaths): state what sources say, attribute disputed claims ("South Korea says…", "Japan's government said…").
 5. Write `factcheck.md`: what you changed and why (short list), then
    `node projects/strange-earth-auto/studio.mjs approve <slug> factcheck "checked: N fixes"`.
