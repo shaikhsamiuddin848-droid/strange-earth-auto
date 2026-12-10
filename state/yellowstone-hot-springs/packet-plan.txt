@@ -1,0 +1,441 @@
+You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Video: "The Yellowstone Springs That Dissolve Your Pants" about NORRIS GEYSER BASIN (YELLOWSTONE NATIONAL PARK · UNITED STATES; lat 44.7286, lon -110.7044).
+I am attaching 9 CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return an edit plan.
+Rules (the channel's view count depends on them):
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
+- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+- 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\"num\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
+- "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
+- "pos": "50% 10%" on portrait photos so heads/tops are not cut.
+- music: 5–8 sections, each [track, first scene] with tracks: night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
+- thumbs: 3 options {"img": "cNNN", "l1": "2-4 HEAVY", "l2": "WORDS", "pos": "50% 50%", "zoom": "130%", "size": "170", "tag": "REAL PHOTO · PLACE"}; the words must NOT repeat the title; one big focal object; sharp photo.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
+```json
+{
+ "kinds": { "c001": "place", "c002": "context", "c003": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
+  "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
+ },
+ "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
+ "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
+}
+```
+kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12).
+
+========== PHOTOS (id | title | description | date) ==========
+c001 | Steam Phase eruption of Castle geyser with double rainbow.jpg | Steam phase eruption of Castle Geyser demonstrates primary and secondary rainbows and Alexander's band in Yellowstone Na | 30 July 20
+c002 | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2681.jpg | Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was fo | Taken on 2
+c003 | Aerial image of Excelsior Geyser (view from the east).jpg | Aerial image of Excelsior Geyser in Yellowstone National Park (view from the east) | 2022-08-10
+c004 | Tantalus Creek and Gallatin Range from Norris Geyser Basin (55659377498).jpg | NPS / Jacob W. Frank | Taken on 4
+c005 | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2682.jpg | Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was fo | Taken on 2
+c006 | Yellowstone National Park (WY, USA), Excelsior Geyser Crater -- 2022 -- 2479.jpg | Excelsior Geyser Crater at Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872 | Taken on 2
+c007 | NPS yellowstone-norris-geyser-basin-geologic-map.jpg | This Norris Geyser Basin geologic map shows the thermal deposits and locations of geysers and hot springs when the map w | 2017-01-21
+c008 | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2680.jpg | Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was fo | Taken on 2
+c009 | Yellowstone National Park (WY, USA), Excelsior Geyser Crater -- 2022 -- 2483.jpg | Excelsior Geyser Crater at Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872 | Taken on 2
+c010 | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2683.jpg | Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was fo | Taken on 2
+c011 | Firehole river at Upper Geyser Basin-2008-june.jpg | Cliff geyser and Iron Spring Creek at Black Sand Basin in Upper Geyser Basin in Yellowstone National Park | 2008-06-24
+c012 | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2688.jpg | Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was fo | Taken on 2
+c013 | Porcelain Basin Norris YNP2.jpg | Norris Geyser Basin, looking west from Porcelain Basin toward the Norris Museum at the center of the picture, and the Bl | 2018-09-28
+c014 | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2684.jpg | Runoff channel in Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone Na | Taken on 2
+c015 | Yellowstone National Park (WY, USA), Upper Geyser Basin, Blue Star Spring -- 202 | Blue Star Spring in Upper Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was founded o | Taken on 2
+c016 | Aerial view of Upper Geyser Basin (14114801852).jpg | Aerial view of Upper Geyser Basin; Jim Peaco; June 2006; Catalog #19326d; Original #IT8M4050 | 2006-06-22
+c017 | Porcelain Basin, Norris Geyser Basin (3952554279).jpg | Porcelain Basin, Norris Geyser Basin | 2009-08-31
+c018 | Early morning steam, Upper Geyser Basin (36088622184).jpg | NPS / Neal Herbert | Taken on 2
+c019 | Fishing Cone in West Thumb Geyser Basin in early winter (53519407063).jpg | Yellowstone National Park | 2020-12-08
+c020 | West Thumb Geyser Basin overview YNP1.jpg | Overview of the West Thumb Geyser Basin, Yellowstone National Park, Wyoming, USA | 2010-09-19
+c021 | Midway Geyser Basin YNP1.jpg | Run-off from the Midway Geyser Basin, looking north toward the Twin Buttes, Yellowstone National Park, Wyoming, USA | 2010-09-17
+c022 | Excelsior Geyser Crater outlet - Flickr - brewbooks.jpg | Excelsior Geyser Crater outlet to the Firehole River Midway Geyser Basin Yellowstone National Park sw16 081 | 2016-06-20
+c023 | Black Diamond Pool, Biscuit Basin in Yellowstone DyeClan.com - panoramio.jpg | Black Diamond Pool, Biscuit Basin in Yellowstone | Taken on 1
+c024 | Visitors on a boardwalk at Midway Geyser Basin (52992539935).jpg | NPS / Ashton Hooker | Taken on 6
+c025 | SteamboatGeyserSteamVenting20241007.jpg | Steamboat Geyser venting steam after eruption on October 7, 2024. | 2024-10-07
+c026 | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2686.jpg | Runoff channel in Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone Na | Taken on 2
+c027 | Firehole River, boardwalk, and Oblong Geyser (33007732133).jpg | NPS / Jacob W. Frank | 2017-02-17
+c028 | Potts Hot Spring Basin YNP1.jpg | Potts Hot Spring Basin near West Thumb Geyser Basin, Yellowstone National Park, Wyoming, USA | 2010-09-18
+c029 | Native sulfur-encrusted vent at Steamboat Geyser (10 August 2011) 1 (12728578625 | Steamboat Geyser is located in the Back Basin of Yellowstone’s Norris Geyser Basin. Major eruptions of Steamboat Geyser  | 2011-08-09
+c030 | Porcelain Basin Norris YNP1.jpg | The Porcelain Basin, Yellowstone National Park, Wyoming, USA. Black Growler fumarole in the foreground. | 2007-09-18
+c031 | Midway Geyser Basin developed area (8).jpg | Midway Geyser Basin | 2026-08-07
+c032 | Yellowstone National Park (WY, USA), Upper Geyser Basin, Cascade Geyser -- 2022  | Runoff channel of the Cascade Geyser in Upper Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone Nationa | Taken on 2
+c033 | Bison in Porcelain Basin at Norris Geyser Basin (39207805945).jpg | NPS/Diane Renkin | 2018-02-01
+c034 | Fishing Cone at West Thumb Geyser Basin on Yellowstone Lake (e04eb640-206d-43bc- | A geyser cone is submerged under clear water of a lake. Fishing Cone at West Thumb Geyser Basin on Yellowstone Lake; Nea | Taken on 2
+c035 | West Thumb Geyser basin-1100007.jpg | West Thumb Geyser Basin, Yellowstone Nationalpark | 2017-05-13
+c036 | Visitors at Midway Geyser Basin YNP1.jpg | Visitors on the boardwalks at the Midway Geyser Basin, Yellowstone National Park, Wyoming, USA | 2018-09-27
+c037 | Excelsior Geyser Crater - Flickr - brewbooks (2).jpg | The walls of the crater are formed of sinter, the remains of microbial colonies that live in the hot water (70 C) of Exc | 2016-06-20
+c038 | Porkchop Geyser 6.jpg | Porkchop Geyser, western Back Basin, southern Norris Geyser Basin, Yellowstone Hotspot, northwestern Wyoming, USA. Post- | 2012-12-15
+c039 | Hydrothermal explosion at Biscuit Basin.jpg | This is a 2009 Hydrothermal explosion at Biscuit Basin, Yellowstone National Park. | 2009
+c040 | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2685.jpg | Runoff channel in Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone Na | Taken on 2
+c041 | Yellowstone National Park (WY, USA), Gibbon Geyser Basin, Artist Paintpots -- 20 | Artist Paintpots in the Gibbon Geyser Basin in the Yellowstone National Park, Wyoming, USAYellowstone National Park was  | Taken on 2
+c042 | Native sulfur-encrusted vent at Steamboat Geyser (10 August 2011) 2 (12728576405 | Steamboat Geyser is located in the Back Basin of Yellowstone’s Norris Geyser Basin. Major eruptions of Steamboat Geyser  | 2011-08-09
+c043 | Midway Geyser Basin developed area (3).jpg | Midway Geyser Basin | 2026-08-07
+c044 | Yellowstone National Park (WY, USA), Upper Geyser Basin, Cascade Geyser -- 2022  | Runoff channel of the Cascade Geyser in Upper Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone Nationa | Taken on 2
+c045 | Bison in Porcelain Basin at Norris Geyser Basin (40074559952).jpg | NPS/Diane Renkin | 2018-02-01
+c046 | Fishing Cone Geyser YNP2.jpg | Fishing Cone Geyser and Yellowstone Lake, Yellowstone National Park, Wyoming, USA | 2010-09-19
+c047 | Edge of the Abyss - West Thumb Geyser Basin.jpg | West Thumb Geyser Basin | Taken on 1
+c048 | Midway Geyser Basin - Yellowstone National Park - Wyoming.jpg | Midway Geyser Basin | Taken on 2
+c049 | Excelsior Geyser Crater and Midway Bluff (3953326086).jpg | Excelsior Geyser Crater and Midway Bluff | 2009-08-27
+c050 | Porkchop Geyser 1.jpg | Porkchop Geyser, western Back Basin, southern Norris Geyser Basin, Yellowstone Hotspot, northwestern Wyoming, USA. Pre-1 | 2012-12-15
+c051 | Steamboat Geyser post-eruption (by 1 week) steam plume (6 August 2013) 63 (12729 | Steamboat Geyser is located in the Back Basin of Yellowstone’s Norris Geyser Basin. Major eruptions of Steamboat Geyser  | 2012-08-05
+c052 | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2691.jpg | Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was fo | Taken on 2
+c053 | Yellowstone National Park (WY, USA), Gibbon Geyser Basin, Artist Paintpots -- 20 | Artist Paintpots in the Gibbon Geyser Basin in the Yellowstone National Park, Wyoming, USAYellowstone National Park was  | Taken on 2
+c054 | Midway Geyser Basin developed area (7).jpg | Midway Geyser Basin | 2026-08-07
+c055 | Yellowstone National Park (WY, USA), Upper Geyser Basin -- 2022 -- 2637.jpg | Upper Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, and | Taken on 2
+c056 | Thermal features in Porcelain Basin at Norris Geyser Basin (26233150998).jpg | NPS/Diane Renkin | 2018-02-01
+c057 | EchinusGeyser2010.jpg | Echinus Geyser, Norris Geyser Basin, Ywllowstone National Park, Wyoming, USA. | 2010-07-17
+c058 | Fishing Cone Geyser kz01.jpg | Fishing Cone Geyser on west bank of Yellowstone Lake | 2016-09-24
+c059 | Middle Geyser Basin (1993).jpg | Firehole River through Midway Geyser Basin | 1993-08-28
+c060 | Excelsior Geyser Crater outlet - Flickr - brewbooks (1).jpg | Excelsior Geyser Crater outlet to the Firehole River Midway Geyser Basin Yellowstone National Park sw16 077 | Taken on 2
+c061 | Porkchop Geyser 4.jpg | Porkchop Geyser, western Back Basin, southern Norris Geyser Basin, Yellowstone Hotspot, northwestern Wyoming, USA. Pre-1 | 2012-12-15
+c062 | Biscuit Basin 32.JPG | Biscuit Basin. Yellowstone NP. | 2014-07-24
+c063 | Visitors at Sapphire Pool in Biscuit Basin (27589427002).jpg | Vistors on boardwalk at Sapphire Pool in Biscuit Basin; Matt Poyner; October 2015; Catalog #20653d; Original #_MG_1935 | 2015-10-09
+c064 | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2689.jpg | Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was fo | Taken on 2
+c065 | Excelsior Geyser panorama, Midway Geyser Basin, Yellowstone.jpg | Excelsior Geyser | Taken on 1
+c066 | Yellowstone National Park (WY, USA), Gibbon Geyser Basin -- 2022 -- 2676.jpg | Stream from the springs in the Artist Paintpots in the Gibbon Geyser Basin in the Yellowstone National Park, Wyoming, US | Taken on 2
+c067 | Midway Geyser Basin developed area (2).jpg | Midway Geyser Basin | 2026-08-07
+c068 | Yellowstone National Park (WY, USA), Upper Geyser Basin -- 2022 -- 2638.jpg | Upper Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, and | Taken on 2
+c069 | Bison in Porcelain Basin at Norris Geyser Basin (28326292619).jpg | NPS/Diane Renkin | 2018-02-01
+c070 | EchinusGeyser-Good1965.jpg | Echinus Geyser Pool, Norris Geyser Basin, Yellowstone National Park, Wyoming | 1965
+c071 | Abyss Pool at West Thumb Geyser Basin, Yellowstone National Park.jpg | West Thumb Geyser Basin, Yellowstone National Park, Wyoming | 2026-08-02
+c072 | Steam from Excelsior Geyser Crater on a spring morning (42107866862).jpg | NPS / Jacob W. Frank | 2018-05-09
+c073 | PorkchopGeyserYNP.jpg | Yellowstone National Park, Wyoming. Porkchop Geyser in Norris Geyser Basin hours after its eruption of September 3, 1972 | 1972-09-03
+c074 | Boardwalk leading to the West Thumb Geyser Basin shorline (54655170526).jpg | NPS / Jacob W. Frank | Taken on 9
+c075 | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2690.jpg | Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was fo | Taken on 2
+c076 | Aerial image of the Midway Geyser Basin (view from the east).jpg | Aerial image of the Midway Geyser Basin in Yellowstone National Park (view from the east) | 2022-08-10
+c077 | Yellowstone National Park (WY, USA), Gibbon Geyser Basin -- 2022 -- 2674.jpg | Stream from the springs in the Artist Paintpots in the Gibbon Geyser Basin in the Yellowstone National Park, Wyoming, US | Taken on 2
+c078 | Native sulfur-encrusted mud volcano at Steamboat Geyser (9 August 2011) (1272844 | Steamboat Geyser is located in the Back Basin of Yellowstone’s Norris Geyser Basin. Major eruptions of Steamboat Geyser  | 2011-08-09
+c079 | Midway Geyser Basin developed area.jpg | Midway Geyser Basin | 2026-08-07
+c080 | Backlit tourists and steam, Upper Geyser Basin, Yellowstone National Park, 2009. | Backlit tourists and steam, Upper Geyser Basin, Yellowstone National Park, 2009 | 2009-07-13
+c081 | Fountain Paint Pots (lwr Basin).jpg | Fountain Paint Pots, Lower Geyser Basin, Yellowstone Nat'l Park. | 2001-07-19
+c082 | Thermal features in Porcelain Basin at Norris Geyser Basin (28326318759).jpg | NPS/Diane Renkin | 2018-02-01
+c083 | Echinus Geyser (9 August 2011) 2.jpg | Echinus Geyser, eastern Back Basin, southeastern Norris Geyser Basin, Yellowstone Hotspot, northwestern Wyoming, USA on  | 2012-12-14
+c084 | Yellowstone lake and West Thumb Geyser Basin.jpg | Yellowstone lake and West Thumb Geyser Basin in Yellowstone National Park | 7 October 
+c085 | Midway Geyser Basin 2017 01.jpg | Yellowstone NP, Midway Geyser Basin | 2017-09-07
+c086 | Excelsior Geyser Crater on a spring afternoon (52873158183).jpg | NPS / Jacob W. Frank | Taken on 2
+c087 | Porkchop Geyser 2.jpg | Porkchop Geyser, western Back Basin, southern Norris Geyser Basin, Yellowstone Hotspot, northwestern Wyoming, USA. Pre-1 | 2012-12-15
+c088 | Yellowstone National Park (WY, USA), Norris Geyser Basin -- 2022 -- 2687.jpg | Runoff channel in Norris Porcelain Basin in Norris Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone Na | Taken on 2
+c089 | Yellowstone National Park (WY, USA), Gibbon Geyser Basin -- 2022 -- 2677.jpg | Stream from the springs in the Artist Paintpots in the Gibbon Geyser Basin in the Yellowstone National Park, Wyoming, US | Taken on 2
+c090 | Midway Geyser Basin developed area (6).jpg | Midway Geyser Basin | 2026-08-07
+c091 | Upper Geyser Basin (Yellowstone).jpg | Upper Geyser Basin, Yellowstone NP | 1980-10-25
+c092 | Imperial Geyser looking south, Yellowstone.jpg | Imperial Geyser hot spring pool in Yellowstone National Park is about 30 m (about 100 ft) across and contains alkaline-C | 2019-08-16
+c093 | Bison in Porcelain Basin at Norris Geyser Basin (28326286249).jpg | NPS/Diane Renkin | 2018-02-01
+c094 | Echinus geyser.jpg | Echnius Geyser, Norris Geyser Basin, Yellowstone National Park, Wyoming | 1964
+c095 | Thumb Geyser.jpg | West Thumb Geyser Basin at Yellowstone National Park | 2019-06-14
+c096 | Grand Prismatic Spring and Excelsior Geyser Crater steaming on a spring morning  | NPS / Jacob W. Frank | 2018-05-09
+c097 | Photographing a Steamboat Geyser eruption (44555575354).jpg | NPS / Jacob W. Frank | 2018-09-17
+c098 | Grand Prismatic Pool and Excelsior Geyser Crater (3952550207).jpg | Grand Prismatic Pool and Excelsior Geyser Crater, Yellowstone N.P. | 27 August 
+c099 | Busy boardwalk, Norris Geyser Basin (43965916391).jpg | NPS / Neal Herbert | 2018-06-25
+c100 | Yellowstone National Park (WY, USA), Gibbon Geyser Basin -- 2022 -- 2675.jpg | Stream from the springs in the Artist Paintpots in the Gibbon Geyser Basin in the Yellowstone National Park, Wyoming, US | Taken on 2
+c101 | Midway Geyser Basin developed area (5).jpg | Midway Geyser Basin | 2026-08-07
+c102 | Penta Geyser UGB YNP1.jpg | Penta Geyser, Upper Geyser Basin, Yellowstone National Park, Wyoming, USA | 2010-09-17
+c103 | Bison in Porcelain Basin at Norris Geyser Basin (28326295129).jpg | NPS/Diane Renkin | 2018-02-01
+c104 | Echinus Geyser (9 August 2011) 1.jpg | Echinus Geyser, eastern Back Basin, southeastern Norris Geyser Basin, Yellowstone Hotspot, northwestern Wyoming, USA on  | 2012-12-14
+c105 | WestThumbGeyserBasin-FishingCone.jpg | Map of West Thumb Geyser Basin, Yellowstone National Park, Wyoming with Fishing Cone annotated | 2009-02-18
+c106 | Excelsior Geyser's explosion crater wall (10 August 2011) 24 (14484894274).jpg | Excelsior Geyser's explosion crater wall (10 August 2011) 24 | 2011-08-09
+c107 | Porkchop Geyser.jpg | Porkchop Geyser in the Norris Geyser Basin (back basin) | 2014-05-03
+c108 | Steamboat Geyser eruption, steam phase (9446420384).jpg | Steamboat Geyser eruption, steam phase; Kalsang Phuntsok; July 31, 2013; Catalog #20025d | 2013-07-31
+c109 | Grand Prismatic Pool and Excelsior Geyser Crater (3952550025).jpg | Grand Prismatic Pool and Excelsior Geyser Crater, Yellowstone NP | 27 August 
+c110 | Yellowstone National Park (WY, USA), Gibbon Geyser Basin, Artist Paintpots -- 20 | Artist Paintpots in the Gibbon Geyser Basin in the Yellowstone National Park, Wyoming, USAYellowstone National Park was  | Taken on 2
+c111 | Midway Geyser Basin developed area (4).jpg | Midway Geyser Basin | 2026-08-07
+c112 | Sawmill Geyser cone UGB YNP1.jpg | Sawmill Geyser cone in the Upper Geyser Basin, Yellowstone National Park, Wyoming, USA. Old Faithful Inn (center), Old F | 2010-09-17
+c113 | Yellowstone National Park (WY, USA), Clepsydra Geyser -- 2022 -- 2424.jpg | Clepsydra Geyser (Lower Geyser Basin) in the Yellowstone National Park, Wyoming, USAYellowstone National Park was founde | Taken on 2
+c114 | Thermal features in Porcelain Basin at Norris Geyser Basin (28326319329).jpg | NPS/Diane Renkin | 2018-02-01
+c115 | Echinus Geyser (10 August 2011) 11.jpg | Echinus Geyser (Back Basin, Norris Geyser Basin, Yellowstone Hotspot Volcano, nw Wyoming, USA) | 2011-08-09
+c116 | Geyser cone under water at West Thumb Geyser Basin.JPG |  | 4 June 200
+c117 | Excelsior Geyser's explosion crater wall (10 August 2011) 01 (14506263473).jpg | Excelsior Geyser's explosion crater wall (10 August 2011) 01 | 2011-08-09
+c118 | Porkchop Geyser 3.jpg | Porkchop Geyser, western Back Basin, southern Norris Geyser Basin, Yellowstone Hotspot, northwestern Wyoming, USA. Pre-1 | 2012-12-15
+c119 | Grand Geyser (7437631308).jpg | Grand Geyser and visitors on boardwalk in Upper Geyser Basin; Jim Peaco; June 2012; Catalog #18839d; Original #IMG_4538 | 2012-06-19
+c120 | Steamboat Geyser eruption, steam phase (9443651237).jpg | Steamboat Geyser eruption, steam phase; Kalsang Phuntsok; July 31, 2013; Catalog #20024d | 2013-07-31
+c121 | Excelsior Geyser (30230464424).jpg | Excelsior Geyser; Jim Peaco; 20161007_3501.jpg | 2016-10-07
+c122 | Yellowstone National Park (WY, USA), Upper Geyser Basin -- 2022 -- 2583.jpg | Upper Geyser Basin with Old Faithful Geyser in Yellowstone National Park, Wyoming, USAYellowstone National Park was foun | Taken on 2
+c123 | Aerial view of Excelsior Geyser and Grand Prismatic Spring (23320428202).jpg | Aerial view of Excelsior Geyser and Grand Prismatic Spring in Midway Geyser Basin; Jim Peaco; June 22, 2006; Catalog #20 | 2006-06-22
+c124 | Yellowstone National Park (WY, USA), Old Faithful Geyser -- 2022 -- 2589.jpg | Eruption of the Old Faithful Geyser in Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on M | Taken on 2
+c125 | Yellowstone National Park (WY, USA), Lower Geyser Basin -- 2022 -- 2442.jpg | Lower Geyser Basin in the Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, | Taken on 2
+c126 | Geyserite eggs (Sawmill Geyser, Upper Geyser Basin, Yellowstone, Wyoming, USA) 4 | Geyserite from the Holocene of Yellowstone, Wyoming, USA. Geyserite (a.k.a. siliceous sinter) is a rare, friable to soli | 2015-08-16
+c127 | Thermal features in Porcelain Basin at Norris Geyser Basin (26233035208).jpg | NPS/Diane Renkin | 2018-02-01
+c128 | Echinus Geyser (10 August 2011) 08.jpg | Echinus Geyser (Back Basin, Norris Geyser Basin, Yellowstone Hotspot Volcano, nw Wyoming, USA) | 2011-08-09
+c129 | Grand Prismatic Spring with steam rising from Excelsior Geyser (3646968129).jpg | Grand Prismatic Spring is the largest hot spring in Yellowstone. The colors around shore are bacteria and algae that tol | 2009-06-21
+c130 | Midway Geyser Basin 2017 11.jpg | Yellowstone NP, Midway Geyser Basin, Turquoise Pool | 2017-09-07
+c131 | Excelsior Geyser's explosion crater wall (11 August 2011) 1 (14506297763).jpg | Excelsior Geyser's explosion crater wall (11 August 2011) 1 | 2011-08-10
+c132 | Enjoying the thermal basin (15106348363).jpg | Visitors on boardwalk in a thermal basin; Neal Herbert; October 2014; Catalog #19725d; Original #8808 | 2014-10-11
+c133 | Steamboat Geyser eruption and outflow channel (44738878252).jpg | NPS / Jacob W. Frank | 2018-09-17
+c134 | Backcountry near Norris Geyser Basin.jpg | Yellowstone National Park, Backcountry near Norris Geyser Basin | 9 January 
+c135 | Excelsior Geyser (3678667203).jpg | Excelsior Geyser | 2003-08-25
+c136 | Visitor on boardwalk at Norris Geyser Basin (31954673213).jpg | NPS/Diane Renkin; 20170128_dmr_152958 | 2017-01-28
+c137 | Yellowstone National Park (WY, USA), Upper Geyser Basin -- 2022 -- 2641.jpg | Upper Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, and | Taken on 2
+c138 | Spasmodic Geyser UGB YNP1.jpg | Spasmodic Geyser, Upper Geyser Basin, Yellowstone National Park, USA | 2010-09-17
+c139 | Yellowstone National Park (WY, USA), Fountain Geyser -- 2022 -- 2443.jpg | Fountain Geyser (Lower Geyser Basin) in the Yellowstone National Park, Wyoming, USAYellowstone National Park was founded | Taken on 2
+c140 | Yellowstone National Park (WY, USA), Clepsydra Geyser -- 2022 -- 2421.jpg | Clepsydra Geyser (Lower Geyser Basin) in the Yellowstone National Park, Wyoming, USAYellowstone National Park was founde | Taken on 2
+c141 | Geyserite eggs (Sawmill Geyser, Upper Geyser Basin, Yellowstone, Wyoming, USA) 7 | Geyserite from the Holocene of Yellowstone, Wyoming, USA. Geyserite (a.k.a. siliceous sinter) is a rare, friable to soli | 2015-08-16
+c142 | Thermal features in Porcelain Basin at Norris Geyser Basin (39395130004).jpg | NPS/Diane Renkin | 2018-02-01
+c143 | Echinus Geyser (10 August 2011) 09.jpg | Echinus Geyser (Back Basin, Norris Geyser Basin, Yellowstone Hotspot Volcano, nw Wyoming, USA) | 2011-08-09
+c144 | Excelsior Geyser's explosion crater wall (10 August 2011) 09 (14482755411).jpg | Excelsior Geyser's explosion crater wall (10 August 2011) 09 | 2011-08-09
+c145 | Grand Geyser (7509078990).jpg | Grand Geyser and visitors on boardwalk in Upper Geyser Basin; Jim Peaco; June 2012; Catalog #18843d; Original #IMG_4530 | 2012-06-19
+c146 | Steamboat Geyser eruption, steam phase (9446347288).jpg | Steamboat Geyser eruption, steam phase; Kalsang Phuntsok; July 31, 2013; Catalog #20026d | 2013-07-31
+c147 | Ground fire at Norris Geyser basin.jpg |  | 
+c148 | Excelsior Geyser (30627745311).jpg | Excelsior Geyser; Jim Peaco; October 7, 2016; 20161007_3512.jpg | 2016-10-07
+c149 | Grand Prismatic Spring and Midway Geyser Basin from above.jpg | Grand Prismatic Spring and Midway Geyser Basin | 2008-07-30
+c150 | Yellowstone National Park (WY, USA), Lower Geyser Basin -- 2022 -- 2450.jpg | Lower Geyser Basin in the Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, | Taken on 2
+c151 | Bulger Geyser cone UGB YNP1.jpg | Bulger Geyser cone, Upper Geyser Basin, Yellowstone National Park, Wyoming, USA | 2010-09-17
+c152 | Yellowstone National Park (WY, USA), Clepsydra Geyser -- 2022 -- 2404.jpg | Clepsydra Geyser (Lower Geyser Basin) in the Yellowstone National Park, Wyoming, USAYellowstone National Park was founde | Taken on 2
+c153 | Midway Geyser Basin 03.JPG | Desagüe del Excelsior Geyser en el Firehole River. Yellowstone NP. | 2014-07-23
+c154 | Thermal features in Porcelain Basin at Norris Geyser Basin (39395126394).jpg | NPS/Diane Renkin | 2018-02-01
+c155 | Echinus Geyser (10 August 2011) 01.jpg | Echinus Geyser (Back Basin, Norris Geyser Basin, Yellowstone Hotspot Volcano, nw Wyoming, USA) | 2011-08-09
+c156 | Midway Geyser Basin 15.JPG | Midway Geyser Basin. Yellowstone NP. | 2014-07-23
+c157 | Excelsior Geyser's explosion crater wall (10 August 2011) 23 (14506253753).jpg | Excelsior Geyser's explosion crater wall (10 August 2011) 23 | 2011-08-09
+c158 | Porkchop Geyser before it below itself apart. (7d18a136-1dd8-b71b-0bf0-ec7852454 | Historic photograph of the small opening of Porkchop Geyser. Porkchop Geyser before it below itself apart. | Taken on 1
+c159 | Visitors on boardwalk at Midway Geyser Basin; (d134eb8c-9a02-49f1-ab76-802605c26 | Dozens of people standing on boardwalk in front of a wide column of steam. Visitors on boardwalk at Midway Geyser Basin; | Taken on 2
+c160 | Steamboat Geyser Major Eruption in 2005.jpg | The world’s tallest active geyser, Steamboat, erupted at approximately 2:40 p.m. on May 23, 2005 after an almost two-yea | 2005-05-23
+c161 | Norris Geyser Basin.jpg | Hot pools at Norris Geyser Basin, Yellowstone Nat'l Park. | 1967-07-14
+c162 | Excelsior Geyser (5165222972).jpg | Title: Excelsior Geyser Creator: Haynes, F. Jay (Frank Jay), 1853-1921 Date: ca. 1880-1890 Part Of: //digitalcollections | 1880-01-01
+c163 | Yellowstone National Park (WY, USA), Upper Geyser Basin, Firehole River -- 2022  | Firehole River in Upper Geyser Basin in Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on  | Taken on 2
+c164 | Castle Geyser (121395).jpg | A view of Castle Geyser erupting as a rainbow rises out and over the eruption. Castle Geyser is located in the Upper Gey | Taken on 8
+c165 | Runoff channel in Porcelain Basin at Norris Geyser Basin (28326289559).jpg | NPS/Diane Renkin | 2018-02-01
+c166 | Echinus Geyser (10 August 2011) 17.jpg | Echinus Geyser (Back Basin, Norris Geyser Basin, Yellowstone Hotspot Volcano, nw Wyoming, USA) | 2011-08-09
+c167 | Midway Geyser Basin 17.JPG | Midway Geyser Basin y Firehole River. Yellowstone NP. | 2014-07-23
+c168 | Excelsior Geyser's explosion crater wall (10 August 2011) 19 (14506255603).jpg | Excelsior Geyser's explosion crater wall (10 August 2011) 19 | 2011-08-09
+c169 | Back Basin in Norris Geyser Basin 05.jpg | Back Basin in Norris Geyser Basin | 2017-09-05
+c170 | Crowded boardwalk in the Lower Geyser Basin (3a57fb5c-42a3-4be0-866b-29d2cb3dd52 | A crowd stands on a boardwalk looking and photographing a geyser Crowded boardwalk in the Lower Geyser Basin Keywords: 2 | Taken on 1
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 64s)
+  0.49  In one corner of Yellowstone,
+  2.42  the water has dissolved holes in the pants of people who sat down on wet ground.
+  7.44  That is what happens at Hot Spring Basin, about fifteen miles,
+  11.46  or twenty four kilometers, north northeast of Fishing Bridge.
+  15.53  The springs and steam vents there release large amounts of sulfur.
+  19.91  That makes the spring water so acidic that it eats through cloth,
+  24.12  and it builds mounds of sulfur three feet high,
+  27.35  about one meter, around the vents.
+  30.22  Underneath, the very hot acidic water and steam have carved out voids in the
+  34.83  ground that are covered only by a thin crust. Think about that for a moment.
+  39.86  The ground looks solid, and the water can dissolve fabric.
+  43.79  Several people have died in Yellowstone after falling into hot springs.
+  47.78  So how does a national park end up holding water like this? What is happening
+  52.03  under the soil, and why do some of these pools turn from beautiful to deadly?
+  56.51  To answer that,
+  57.63  we have to go down,
+  59.14  below the boardwalks and the geyser cones, to where the heat begins.
+SCENE 02 (length 78.9s)
+  0.49  Yellowstone is estimated to hold ten thousand thermal features.
+  4.81  That includes hot springs, mud pots, steam vents, and geysers.
+  9.54  A study completed in two thousand eleven found
+  12.26  that one thousand two hundred eighty three geysers have erupted here,
+  16.25  and four hundred sixty five of them are active in an average year.
+  20.17  They are spread across nine geyser basins.
+  23.29  The Upper Geyser Basin has four hundred ten of them,
+  26.42  the Norris Geyser Basin one ninety three,
+  29.21  and the Gibbon Geyser Basin just twenty four.
+  32.27  Most of these geysers are small, erupting only a foot or two.
+  36.31  The famous giants, like Old Faithful, are only a small part of the total.
+  41.12  And then there is the temperature.
+  43.28  Because the Yellowstone Plateau sits so high, the average boiling point at
+  47.66  the geyser basins is one hundred ninety nine degrees Fahrenheit,
+  51.43  or ninety three degrees Celsius.
+  53.84  That is lower than at sea level,
+  55.76  yet it is still far beyond anything a person can touch.
+  59.52  Water leaving a geyser vent averages two hundred and four degrees,
+  63.71  about ninety five and a half Celsius,
+  66.31  superheated past that boiling point.
+  68.71  Because it cools in the air, it is no longer scalding by the time it lands.
+  73.35  That is why spectators are told to stay on the boardwalks and designated trails.
+SCENE 03 (length 76.9s)
+  0.49  The heat starts deep.
+  2.10  Scientists describe a layer of salty water, called brine, sitting one and a
+  6.42  half to three miles down, between about two thousand four hundred and four
+  10.50  thousand eight hundred meters.
+  12.26  It lies inside the hot but mostly
+  14.42  solid part of the rock around Yellowstone's magma chamber.
+  17.96  There, the brine is hotter than four hundred degrees Fahrenheit, or
+  21.86  two hundred four Celsius, yet it stays liquid.
+  25.26  The reason is pressure.
+  27.25  The weight of the rock above acts like a huge pressure cooker.
+  31.13  Heat from that brine moves upward into a layer of fresh groundwater,
+  35.23  and the two liquids circulate through rock that is cracked and full of pores.
+  39.65  Where does the fresh water come from?
+  41.88  Rain and snowmelt, which seep into the ground in places like flat-bottomed
+  46.74  valleys and the basins between old lava flows and glacial moraines.
+  51.61  There, the water is heated indirectly by the Yellowstone hotspot,
+  55.63  and it climbs back to the surface as geysers, hot springs, and steam vents.
+  60.67  Studies of the magma below suggest its temperature exceeds eight
+  64.67  hundred degrees Celsius, or about one thousand four hundred seventy Fahrenheit.
+  69.86  If that is right,
+  71.15  the heat flow here is thirty times greater than anywhere else in the Rocky Mountains.
+SCENE 04 (length 76.8s)
+  0.68  As the hot water travels, it dissolves silica from the cracked volcanic rock.
+  5.77  Part of that hard mineral is later deposited on
+  8.37  the walls of cracks and fissures,
+  10.43  and over time it forms a nearly pressure tight system.
+  14.02  In other words, the plumbing seals itself.
+  17.14  At the surface, silica comes out as geyserite or sinter.
+  21.51  That is what builds the great geyser cones, the scalloped edges of hot springs,
+  26.66  and the pale, seemingly barren ground of a geyser basin.
+  30.74  Not every feature works the same way.
+  33.38  A geyser has constrictions in its plumbing,
+  35.89  so steam bubbles build up until they lift the water above and set off an eruption.
+  40.98  A hot spring has no constrictions.
+  43.80  Superheated water cools as it reaches the surface,
+  46.99  sinks, and is replaced by hotter water from below.
+  50.69  That steady circulation, called convection, keeps the water from reaching
+  55.23  the temperature needed for an eruption.
+  57.60  Hot springs are the most common feature in the park, so a pool can sit calm,
+  62.19  clear, and quiet while holding water that is far too hot for any person.
+  67.18  Travertine terraces,
+  68.75  such as those at Mammoth Hot Springs, are built differently,
+  72.35  from calcium carbonate, which is dissolved in rising water.
+SCENE 05 (length 73.5s)
+  0.58  Most of Yellowstone's geyser basins are alkaline, but some are not.
+  4.90  Mud pots are acidic hot springs with only a limited supply of water.
+  9.06  Some microorganisms use hydrogen sulfide, the gas that smells like rotten eggs,
+  14.02  as an energy source.
+  15.77  They convert it into sulfuric acid,
+  18.25  and the acid breaks down rock into clay.
+  21.29  At Fountain Paint Pots in the Lower Geyser Basin,
+  24.58  that process produces boiling mud instead of water.
+  28.33  At Mud Volcano and Sulphur Caldron,
+  31.08  the area sits on a perched water system with little water available.
+  35.53  So when groundwater boils away faster than it can be replaced,
+  39.45  the vapors rich in sulfuric acid leach the rock,
+  43.12  and with no water to wash it away, the clay stays behind and forms a mud pot.
+  48.62  Steam, carbon dioxide, and other gases explode through the mud.
+  53.60  In nineteen seventy eight, a series of shallow earthquakes struck this area.
+  58.36  Soil temperatures climbed to nearly two hundred degrees Fahrenheit,
+  62.16  about ninety three Celsius.
+  64.24  A slope once covered with green grass and trees became a barren hillside of
+  68.79  fallen trees.
+  70.15  It is now known as the Cooking Hillside.
+SCENE 06 (length 77.5s)
+  0.49  If one place in Yellowstone sums up the danger, it is the Norris Geyser Basin.
+  6.02  It is the hottest geyser basin in the park.
+  8.89  It sits near the northwest edge of the Yellowstone Caldera,
+  12.58  at the point where three major faults meet.
+  15.37  Two of those faults cross the ring fracture zone left
+  18.41  by the caldera's creation, which is why Norris is so hot and so restless.
+  23.61  Unlike most basins in the park, its waters are acidic.
+  27.62  Echinus geyser, for instance, has a pH of about three point five.
+  32.24  In Norris, a temperature of two hundred thirty eight degrees Celsius,
+  36.41  about four hundred sixty Fahrenheit, has been recorded
+  39.68  at a depth of three hundred thirty two meters, about one thousand ninety feet.
+  44.56  Every so often, the whole basin goes through a disturbance lasting a few weeks.
+  49.49  Water levels fluctuate,
+  51.04  and temperatures, acidity, colors, and eruption patterns all shift.
+  55.67  During one disturbance in nineteen eighty five,
+  58.45  Porkchop geyser continually jetted steam and water. By nineteen eighty nine,
+  63.12  the same geyser had apparently clogged with silica and blew up,
+  66.94  throwing rocks more than two hundred feet, or sixty one meters, into the air.
+  71.83  It is also home to Steamboat geyser,
+  74.32  the tallest active geyser in the world.
+SCENE 07 (length 76s)
+  0.48  People have lived with this water for a long time.
+  3.57  Prehistoric Native American artifacts
+  5.86  have been found at Mammoth Hot Springs and other thermal areas.
+  9.76  Some accounts say the early people used the hot water for bathing and cooking,
+  14.25  and gathered minerals to make paint.
+  16.46  In the nineteenth century,
+  18.33  Father Pierre-Jean, De Smet, reported that people he interviewed thought
+  22.88  geyser eruptions were the result of combat between infernal spirits.
+  27.81  Other accounts of fear are considered unreliable by historians,
+  31.76  because they contradict testimony about practical use.
+  35.36  The first white man known to enter the caldera and see the thermal features was
+  40.23  John Colter, who had left the Lewis and Clark expedition.
+  44.15  He described what he saw as hot spring brimstone.
+  48.15  In eighteen thirty, the beaver trapper Joseph Meek said the rising steam reminded
+  53.36  him of smoke from industrial smokestacks on a cold winter morning in Pittsburgh.
+  58.62  In eighteen seventy, the Washburn Langford Doane expedition passed through the area.
+  64.22  In the following decades,
+  65.81  the park began to attract visitors, who came by stagecoach and later by
+  70.37  steamship across Yellowstone Lake to see the thermal features up close.
+SCENE 08 (length 67.4s)
+  0.50  At West Thumb on the shore of Yellowstone Lake sits a geyser called Fishing Cone.
+  5.91  In eighteen seventy, Walter Trumbull of
+  8.64  the Washburn-Langford-Doane expedition described a man fishing beside it.
+  13.53  A trout slipped off the hook and fell into the spring.
+  16.85  For a moment, Trumbull wrote, it darted about with wonderful speed,
+  21.05  as if looking for a way out.
+  22.89  Then it floated to the top, dead and literally boiled.
+  26.94  Fishing Cone was erupting frequently to a height of forty feet, about twelve meters,
+  32.17  in nineteen nineteen.
+  33.84  Two years later, in nineteen twenty one, one fisherman was badly burned in it.
+  39.27  Fishing there is now prohibited.
+  41.36  The park's record of deaths includes a section on thermal pool accidents.
+  45.97  One name that appears is Colin Scott,
+  48.54  who died at the Norris Geyser Basin after falling into a hot spring.
+  52.79  The sources we have do not give the date or the circumstances,
+  56.63  so we will not guess at them.
+  58.55  What they do state plainly is that falling into geothermal features
+  62.47  can be fatal, and that several deaths in the park have happened this way.
+SCENE 09 (length 70.2s)
+  0.58  Not every dangerous pool looks dangerous.
+  3.54  In the Midway Geyser Basin lies the Grand Prismatic Spring,
+  7.46  the largest hot spring in Yellowstone and the third largest in the world,
+  11.88  after Frying, Pan, Lake in New Zealand and Boiling Lake in Dominica.
+  16.18  It is about three hundred seventy feet, or one hundred ten meters across.
+  20.70  Its depth is listed as one
+  22.34  hundred and twenty one feet in one source and one hundred and sixty feet in another,
+  27.21  so it is safest to say that it is more than a hundred feet deep.
+  31.05  The spring discharges an estimated
+  33.13  five hundred and sixty gallons of one hundred sixty degree water every minute.
+  37.93  Geologists working on the Hayden Survey of eighteen seventy one
+  41.77  named it for its colors, which match most of the rainbow.
+  45.69  Those colors come from mats of heat loving bacteria and archaea around the edges.
+  50.89  In summer they tend to be orange and red, in winter, dark green.
+  55.53  The deep blue at the center is the natural color of water. It is
+  59.29  strongest there because the center is deep and sterile, with no life to color it.
+  64.17  It is one of the most photographed places in the park,
+  67.21  and it is a pool of very hot water.
+SCENE 10 (length 75.6s)
+  0.58  Sometimes the danger does not wait for someone to fall in.
+  3.94  A hydrothermal explosion
+  5.46  happens when superheated water trapped below the surface turns rapidly into steam
+  10.50  and violently breaks the rock above it.
+  12.98  Water usually boils at one hundred degrees Celsius,
+  16.02  but under pressure the boiling point rises.
+  18.90  When the pressure suddenly drops, the water flashes to steam,
+  23.05  and boiling water, mud, and rock are thrown out.
+  26.78  More than twenty large hydrothermal explosions have occurred at Yellowstone,
+  31.51  roughly one every seven hundred years.
+  34.33  The largest ever documented formed what is now called Mary Bay on the
+  38.89  northern edge of Yellowstone Lake.
+  41.13  It left a crater a mile and a half across about
+  44.09  thirteen thousand eight hundred years ago.
+  46.73  Scientists have not settled what triggered it.
+  49.30  Some volcanologists think a large earthquake could have played a part.
+  53.29  In eighteen eighty one,
+  55.05  Superintendent PW Norris described eruptions of Excelsior geyser that
+  60.04  hurled rocks weighing from one to one hundred pounds over the surrounding acres.
+  65.35  By the end of eighteen eighty eight, it had been reported extinct.
+  69.36  It is believed that the powerful eruptions broke off pieces of stone
+  73.20  that damaged its plumbing.
+SCENE 11 (length 75.6s)
+  0.58  Small explosions have continued ever since. Some have been linked
+  4.50  to earthquakes, like the nineteen fifty nine Hebgen Lake earthquake,
+  8.66  and others to changes in plumbing beneath a geyser or hot spring,
+  12.82  such as the nineteen eighty nine blast at Porkchop Geyser.
+  16.35  Small hydrothermal eruptions occur nearly every year,
+  20.26  though many happen in the backcountry.
+  22.71  On July twenty third, twenty twenty four,
+  25.53  several tourists witnessed one at the Black Diamond Pool in Biscuit Basin.
+  30.09  It probably came from a change in the plumbing under the spring.
+  34.01  It launched water and rock fragments between four hundred and six hundred feet,
+  38.89  about one twenty to one hundred eighty meters, into the air.
+  42.95  Nobody was injured,
+  44.33  but the explosion damaged the boardwalk and forced Biscuit Basin to close.
+  49.13  As of December twenty twenty five,
+  51.29  it was still closed, and small explosions continued at the pool from time to time.
+  56.56  After the two thousand three activity at Porkchop,
+  59.45  the Norris boardwalk was rerouted in two thousand four to lead behind the geyser.
+  64.40  In the backcountry basins, there are no boardwalks or safety features at all.
+  69.23  Visitors there are advised to go with an experienced guide
+  72.56  or at least to stay on marked trails.
+SCENE 12 (length 31.5s)
+  0.58  Yellowstone will keep doing what it has done for thousands of years.
+  4.50  Small explosions will go on and new features will appear beside trails.
+  9.36  The Yellowstone Volcano Observatory monitors the region and does not
+  13.35  consider a volcanic eruption imminent.
+  15.88  The hot water, though, needs no eruption to be dangerous.
+  19.42  It is acidic in places, hotter than boiling in others,
+  23.10  and sometimes hidden under a thin crust.
+  25.89  The boardwalks exist for a reason.
+  28.21  If you ever stand here, stay on them.
