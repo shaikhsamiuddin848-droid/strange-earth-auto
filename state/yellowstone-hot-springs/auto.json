@@ -48,8 +48,8 @@
    "error": "AI33_API_KEY is missing: add it on GitHub → strange-earth-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY, value from the .env file on the PC), then press Run next automatic step",
    "request": null,
    "note": null,
-   "at": "2026-12-08T08:46:08.721Z",
-   "started": "2026-12-08T08:46:08.720Z"
+   "at": "2026-12-10T06:57:21.307Z",
+   "started": "2026-12-10T06:57:21.305Z"
   },
   "photos": {
    "status": "todo",
@@ -150,5 +150,5 @@
    "note": "approved online"
   }
  ],
- "updated": "2026-12-08T08:46:08.721Z"
+ "updated": "2026-12-10T06:57:21.307Z"
 }
