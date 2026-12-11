@@ -125,7 +125,7 @@
   {
    "slug": "yellowstone-hot-springs",
    "topic": "Yellowstone's hot springs and the people who died in them",
-   "status": "active",
+   "status": "done",
    "angle": "boiling, acidic hot springs that have killed more than 20 people, from the boy who fell in 1970 to the man who dissolved in Norris Geyser Basin in 2016",
    "wiki": [
     "List of deaths in Yellowstone National Park",
@@ -154,7 +154,8 @@
     "Excelsior Geyser",
     "Yellowstone boardwalk",
     "Yellowstone thermal area"
-   ]
+   ],
+   "doneAt": "2026-12-11"
   },
   {
    "slug": "dallol",

@@ -93,36 +93,48 @@
    "seconds": 2861
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "result": null,
    "error": null,
    "request": null,
-   "note": null,
-   "at": "2026-12-11T07:27:33.763Z"
+   "note": "approved online",
+   "at": "2026-12-11T08:00:49.539Z"
   },
   "delivery": {
-   "status": "todo",
-   "result": null,
+   "status": "done",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/48741141305"
+   },
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-08T06:12:46.745Z"
+   "at": "2026-12-11T08:14:08.990Z",
+   "started": "2026-12-11T08:00:49.623Z",
+   "seconds": 799
   },
   "mix": {
-   "status": "todo",
-   "result": null,
+   "status": "done",
+   "result": {
+    "file": "output/strange-earth/yellowstone-hot-springs.mp4"
+   },
    "error": null,
    "request": null,
-   "note": null,
-   "at": "2026-12-08T06:12:46.745Z"
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "at": "2026-12-11T08:14:08.990Z"
   },
   "finish": {
-   "status": "todo",
-   "result": null,
+   "status": "done",
+   "result": {
+    "descriptionChars": 3478,
+    "thumbs": 3
+   },
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-08T06:12:46.745Z"
+   "at": "2026-12-11T08:14:26.142Z",
+   "started": "2026-12-11T08:14:08.991Z",
+   "seconds": 17
   }
  },
  "log": [
@@ -170,7 +182,17 @@
    "at": "2026-12-10T09:32:18.271Z",
    "stage": "plan",
    "note": "free Claude: real place 84% (photos 704s + maps 8s) · context 0s · own graphics 132s · AI 0% · 123 photos used"
+  },
+  {
+   "at": "2026-12-11T08:00:49.539Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-11T08:14:08.990Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-11T07:27:33.763Z"
+ "updated": "2026-12-11T08:14:26.142Z"
 }
