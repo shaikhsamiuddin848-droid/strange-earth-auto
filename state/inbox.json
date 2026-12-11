@@ -142,5 +142,14 @@
   "url": "",
   "stage": "voice",
   "at": "2026-12-10T08:46:47.817Z"
+ },
+ {
+  "id": "46decc91-188b-41e3-be63-9f5187356cc4",
+  "type": "run",
+  "slug": "yellowstone-hot-springs",
+  "note": "scene plan done by Claude",
+  "url": "",
+  "stage": "next",
+  "at": "2026-12-11T06:38:46.263Z"
  }
 ]
