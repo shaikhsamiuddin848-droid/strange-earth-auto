@@ -1,0 +1,1021 @@
+```json
+{
+ "kinds": {
+  "c001": "place",
+  "c002": "place",
+  "c003": "place",
+  "c004": "place",
+  "c005": "place",
+  "c006": "place",
+  "c007": "place",
+  "c008": "place",
+  "c009": "place",
+  "c010": "place",
+  "c011": "place",
+  "c012": "place",
+  "c013": "place",
+  "c014": "place",
+  "c015": "place",
+  "c016": "place",
+  "c017": "place",
+  "c018": "place",
+  "c019": "place",
+  "c020": "place",
+  "c021": "place",
+  "c022": "place",
+  "c023": "place",
+  "c024": "place",
+  "c025": "place",
+  "c026": "place",
+  "c027": "place",
+  "c028": "place",
+  "c029": "place",
+  "c030": "place",
+  "c031": "place",
+  "c032": "place",
+  "c033": "place",
+  "c034": "place",
+  "c035": "place",
+  "c036": "place",
+  "c037": "place",
+  "c038": "place",
+  "c039": "place",
+  "c040": "place",
+  "c041": "place",
+  "c042": "place",
+  "c043": "place",
+  "c044": "place",
+  "c045": "place",
+  "c046": "place",
+  "c047": "place",
+  "c048": "place",
+  "c049": "place",
+  "c050": "place",
+  "c051": "place",
+  "c052": "place",
+  "c053": "place",
+  "c054": "place",
+  "c055": "place",
+  "c056": "place",
+  "c057": "place",
+  "c058": "place",
+  "c059": "place",
+  "c060": "place",
+  "c061": "place",
+  "c062": "place",
+  "c063": "place",
+  "c064": "place",
+  "c065": "place",
+  "c066": "place",
+  "c067": "place",
+  "c068": "place",
+  "c069": "place",
+  "c070": "place",
+  "c071": "place",
+  "c072": "place",
+  "c073": "place",
+  "c074": "place",
+  "c075": "place",
+  "c076": "place",
+  "c077": "place",
+  "c078": "place",
+  "c079": "place",
+  "c080": "place",
+  "c081": "place",
+  "c082": "place",
+  "c083": "place",
+  "c084": "place",
+  "c085": "place",
+  "c086": "place",
+  "c087": "place",
+  "c088": "place",
+  "c089": "place",
+  "c090": "place",
+  "c091": "place",
+  "c092": "place",
+  "c093": "place",
+  "c094": "place",
+  "c095": "place",
+  "c096": "place",
+  "c097": "place",
+  "c098": "place",
+  "c099": "place",
+  "c100": "place",
+  "c101": "place",
+  "c102": "place",
+  "c103": "place",
+  "c104": "place",
+  "c105": "place",
+  "c106": "place",
+  "c107": "place",
+  "c108": "place",
+  "c109": "place",
+  "c110": "place",
+  "c111": "place",
+  "c112": "place",
+  "c113": "place",
+  "c114": "place",
+  "c115": "place",
+  "c116": "junk",
+  "c117": "place",
+  "c118": "place",
+  "c119": "place",
+  "c120": "place",
+  "c121": "place",
+  "c122": "place",
+  "c123": "place",
+  "c124": "place",
+  "c125": "place",
+  "c126": "place",
+  "c127": "place",
+  "c128": "junk",
+  "c129": "place",
+  "c130": "place",
+  "c131": "place",
+  "c132": "place",
+  "c133": "place",
+  "c134": "place",
+  "c135": "place",
+  "c136": "place",
+  "c137": "place",
+  "c138": "place",
+  "c139": "place",
+  "c140": "place",
+  "c141": "place",
+  "c142": "place",
+  "c143": "place",
+  "c144": "place",
+  "c145": "place",
+  "c146": "place",
+  "c147": "context",
+  "c148": "place",
+  "c149": "place",
+  "c150": "place",
+  "c151": "place",
+  "c152": "place",
+  "c153": "place",
+  "c154": "place",
+  "c155": "place",
+  "c156": "place",
+  "c157": "place",
+  "c158": "place",
+  "c159": "place",
+  "c160": "place",
+  "c161": "place",
+  "c162": "place",
+  "c163": "place",
+  "c164": "place",
+  "c165": "place",
+  "c166": "place",
+  "c167": "place",
+  "c168": "place",
+  "c169": "place",
+  "c170": "place"
+ },
+ "scenes": {
+  "10": [
+   {
+    "t": 0,
+    "s": "ph:c039",
+    "note": "HYDROTHERMAL EXPLOSION · BISCUIT BASIN, 2009"
+   },
+   {
+    "t": 5.46,
+    "s": "ph:c118"
+   },
+   {
+    "t": 10.5,
+    "s": "ph:c148"
+   },
+   {
+    "t": 16.02,
+    "s": "ph:c097"
+   },
+   {
+    "t": 23.05,
+    "s": "ph:c087"
+   },
+   {
+    "t": 26.78,
+    "s": "g:soil",
+    "num": {
+     "big": "<span class=\"num\">20</span>",
+     "unit": "+ large hydrothermal explosions · ~1 every 700 years",
+     "to": 20
+    }
+   },
+   {
+    "t": 34.33,
+    "s": "ph:c084",
+    "note": "YELLOWSTONE LAKE"
+   },
+   {
+    "t": 41.13,
+    "s": "g:soil",
+    "big": {
+     "text": "1.5 MILES",
+     "sub": "Mary Bay crater · about 13,800 years ago"
+    }
+   },
+   {
+    "t": 46.73,
+    "s": "ph:c035"
+   },
+   {
+    "t": 53.29,
+    "s": "ph:c162",
+    "note": "EXCELSIOR GEYSER ERUPTING · c. 1880s"
+   },
+   {
+    "t": 60.04,
+    "s": "ph:c157"
+   },
+   {
+    "t": 65.35,
+    "s": "g:soil",
+    "big": {
+     "text": "1888",
+     "sub": "Excelsior reported extinct"
+    }
+   },
+   {
+    "t": 69.36,
+    "s": "ph:c086"
+   }
+  ],
+  "11": [
+   {
+    "t": 0,
+    "s": "ph:c107"
+   },
+   {
+    "t": 4.5,
+    "s": "g:soil",
+    "big": {
+     "text": "1959",
+     "sub": "Hebgen Lake earthquake"
+    }
+   },
+   {
+    "t": 8.66,
+    "s": "ph:c073",
+    "note": "PORKCHOP GEYSER · 1972"
+   },
+   {
+    "t": 16.35,
+    "s": "ph:c138"
+   },
+   {
+    "t": 22.71,
+    "s": "ph:c023",
+    "note": "BLACK DIAMOND POOL · BISCUIT BASIN"
+   },
+   {
+    "t": 30.09,
+    "s": "ph:c062"
+   },
+   {
+    "t": 34.01,
+    "s": "g:soil",
+    "big": {
+     "text": "400–600 FT",
+     "sub": "rock and water thrown up · July 23, 2024"
+    }
+   },
+   {
+    "t": 38.89,
+    "s": "ph:c063"
+   },
+   {
+    "t": 44.33,
+    "s": "ph:c027"
+   },
+   {
+    "t": 49.13,
+    "s": "g:soil",
+    "big": {
+     "text": "CLOSED",
+     "sub": "Biscuit Basin, as of December 2025"
+    }
+   },
+   {
+    "t": 56.56,
+    "s": "ph:c050"
+   },
+   {
+    "t": 64.4,
+    "s": "ph:c134"
+   },
+   {
+    "t": 69.23,
+    "s": "ph:c137"
+   }
+  ],
+  "12": [
+   {
+    "t": 0,
+    "s": "ph:c055"
+   },
+   {
+    "t": 4.5,
+    "s": "ph:c145"
+   },
+   {
+    "t": 9.36,
+    "s": "ph:c065"
+   },
+   {
+    "t": 15.88,
+    "s": "ph:c159"
+   },
+   {
+    "t": 19.42,
+    "s": "ph:c135"
+   },
+   {
+    "t": 25.89,
+    "s": "ph:c074"
+   }
+  ],
+  "01": [
+   {
+    "t": 0,
+    "s": "ph:c136",
+    "pos": "50% 30%"
+   },
+   {
+    "t": 7.44,
+    "s": "g:globe"
+   },
+   {
+    "t": 15.53,
+    "s": "ph:c029",
+    "pin": true
+   },
+   {
+    "t": 19.91,
+    "s": "ph:c078"
+   },
+   {
+    "t": 24.12,
+    "s": "ph:c042",
+    "note": "SULFUR AROUND A STEAM VENT · NORRIS"
+   },
+   {
+    "t": 30.22,
+    "s": "ph:c154"
+   },
+   {
+    "t": 34.83,
+    "s": "ph:c052"
+   },
+   {
+    "t": 39.86,
+    "s": "ph:c099",
+    "note": "NORRIS GEYSER BASIN BOARDWALK"
+   },
+   {
+    "t": 43.79,
+    "s": "ph:c132"
+   },
+   {
+    "t": 47.78,
+    "s": "ph:c149"
+   },
+   {
+    "t": 52.03,
+    "s": "ph:c071",
+    "note": "ABYSS POOL · WEST THUMB"
+   },
+   {
+    "t": 57.63,
+    "s": "ph:c117"
+   }
+  ],
+  "02": [
+   {
+    "t": 0,
+    "s": "ph:c016",
+    "note": "UPPER GEYSER BASIN FROM THE AIR"
+   },
+   {
+    "t": 4.81,
+    "s": "ph:c053"
+   },
+   {
+    "t": 9.54,
+    "s": "g:soil",
+    "num": {
+     "big": "<span class=\"num\">1,283</span>",
+     "unit": "geysers have erupted here · 2011 study",
+     "to": 1283
+    }
+   },
+   {
+    "t": 16.25,
+    "s": "ph:c122"
+   },
+   {
+    "t": 20.17,
+    "s": "ph:c068",
+    "note": "UPPER GEYSER BASIN · 410 GEYSERS"
+   },
+   {
+    "t": 26.42,
+    "s": "ph:c002",
+    "note": "NORRIS GEYSER BASIN · 193"
+   },
+   {
+    "t": 29.21,
+    "s": "ph:c110",
+    "note": "GIBBON GEYSER BASIN · 24"
+   },
+   {
+    "t": 32.27,
+    "s": "ph:c151"
+   },
+   {
+    "t": 36.31,
+    "s": "ph:c124",
+    "note": "OLD FAITHFUL"
+   },
+   {
+    "t": 41.12,
+    "s": "ph:c121"
+   },
+   {
+    "t": 47.66,
+    "s": "g:soil",
+    "num": {
+     "big": "<span class=\"num\">199</span>",
+     "unit": "°F · boiling point at the geyser basins",
+     "to": 199
+    }
+   },
+   {
+    "t": 53.84,
+    "s": "ph:c135"
+   },
+   {
+    "t": 59.52,
+    "s": "g:soil",
+    "num": {
+     "big": "<span class=\"num\">204</span>",
+     "unit": "°F · average water leaving a geyser vent",
+     "to": 204
+    }
+   },
+   {
+    "t": 66.31,
+    "s": "ph:c139",
+    "note": "FOUNTAIN GEYSER · LOWER GEYSER BASIN"
+   },
+   {
+    "t": 73.35,
+    "s": "ph:c170"
+   }
+  ],
+  "03": [
+   {
+    "t": 0,
+    "s": "ph:c146"
+   },
+   {
+    "t": 6.42,
+    "s": "g:soil",
+    "big": {
+     "text": "1.5–3 MILES",
+     "sub": "down to the hot brine layer"
+    }
+   },
+   {
+    "t": 12.26,
+    "s": "ph:c082"
+   },
+   {
+    "t": 17.96,
+    "s": "ph:c120"
+   },
+   {
+    "t": 25.26,
+    "s": "ph:c108",
+    "note": "STEAMBOAT GEYSER · STEAM PHASE"
+   },
+   {
+    "t": 31.13,
+    "s": "ph:c165"
+   },
+   {
+    "t": 35.23,
+    "s": "ph:c014"
+   },
+   {
+    "t": 39.65,
+    "s": "ph:c093",
+    "note": "PORCELAIN BASIN IN WINTER"
+   },
+   {
+    "t": 46.74,
+    "s": "ph:c004"
+   },
+   {
+    "t": 51.61,
+    "s": "ph:c018"
+   },
+   {
+    "t": 55.63,
+    "s": "ph:c164"
+   },
+   {
+    "t": 60.67,
+    "s": "g:soil",
+    "num": {
+     "big": "<span class=\"num\">1,470</span>",
+     "unit": "°F · estimated magma temperature (800 °C)",
+     "to": 1470
+    }
+   },
+   {
+    "t": 64.67,
+    "s": "ph:c030"
+   },
+   {
+    "t": 69.86,
+    "s": "g:soil",
+    "num": {
+     "big": "<span class=\"num\">30</span>",
+     "unit": "× the heat flow elsewhere in the Rockies",
+     "to": 30
+    }
+   }
+  ],
+  "04": [
+   {
+    "t": 0,
+    "s": "ph:c168"
+   },
+   {
+    "t": 5.77,
+    "s": "ph:c044"
+   },
+   {
+    "t": 10.43,
+    "s": "ph:c106",
+    "note": "EXCELSIOR GEYSER CRATER WALL"
+   },
+   {
+    "t": 17.14,
+    "s": "ph:c141",
+    "note": "GEYSERITE · SAWMILL GEYSER"
+   },
+   {
+    "t": 21.51,
+    "s": "ph:c001",
+    "note": "CASTLE GEYSER'S SINTER CONE"
+   },
+   {
+    "t": 26.66,
+    "s": "ph:c010"
+   },
+   {
+    "t": 30.74,
+    "s": "ph:c113"
+   },
+   {
+    "t": 35.89,
+    "s": "ph:c025"
+   },
+   {
+    "t": 40.98,
+    "s": "ph:c015",
+    "note": "BLUE STAR SPRING"
+   },
+   {
+    "t": 46.99,
+    "s": "ph:c130"
+   },
+   {
+    "t": 50.69,
+    "s": "ph:c092"
+   },
+   {
+    "t": 57.6,
+    "s": "ph:c047"
+   },
+   {
+    "t": 62.19,
+    "s": "ph:c009"
+   },
+   {
+    "t": 67.18,
+    "s": "g:soil",
+    "big": {
+     "text": "TRAVERTINE",
+     "sub": "Mammoth Hot Springs · calcium carbonate"
+    }
+   },
+   {
+    "t": 72.35,
+    "s": "ph:c022"
+   }
+  ],
+  "05": [
+   {
+    "t": 0,
+    "s": "ph:c012"
+   },
+   {
+    "t": 4.9,
+    "s": "ph:c041",
+    "note": "ARTIST PAINTPOTS · GIBBON GEYSER BASIN"
+   },
+   {
+    "t": 9.06,
+    "s": "ph:c066"
+   },
+   {
+    "t": 15.77,
+    "s": "ph:c088"
+   },
+   {
+    "t": 21.29,
+    "s": "ph:c081",
+    "note": "FOUNTAIN PAINT POTS · LOWER GEYSER BASIN"
+   },
+   {
+    "t": 28.33,
+    "s": "ph:c150"
+   },
+   {
+    "t": 35.53,
+    "s": "ph:c053"
+   },
+   {
+    "t": 39.45,
+    "s": "ph:c110"
+   },
+   {
+    "t": 43.12,
+    "s": "ph:c100"
+   },
+   {
+    "t": 48.62,
+    "s": "ph:c127"
+   },
+   {
+    "t": 53.6,
+    "s": "g:soil",
+    "big": {
+     "text": "1978",
+     "sub": "shallow earthquakes heat the ground"
+    }
+   },
+   {
+    "t": 58.36,
+    "s": "ph:c077"
+   },
+   {
+    "t": 64.24,
+    "s": "ph:c089"
+   },
+   {
+    "t": 70.15,
+    "s": "ph:c134"
+   }
+  ],
+  "06": [
+   {
+    "t": 0,
+    "s": "ph:c008",
+    "note": "NORRIS GEYSER BASIN"
+   },
+   {
+    "t": 6.02,
+    "s": "ph:c017"
+   },
+   {
+    "t": 12.58,
+    "s": "ph:c007",
+    "note": "NORRIS GEYSER BASIN · NPS GEOLOGIC MAP"
+   },
+   {
+    "t": 18.41,
+    "s": "ph:c064"
+   },
+   {
+    "t": 23.61,
+    "s": "ph:c057",
+    "note": "ECHINUS GEYSER"
+   },
+   {
+    "t": 27.62,
+    "s": "g:soil",
+    "big": {
+     "text": "pH 3.5",
+     "sub": "Echinus Geyser's water"
+    }
+   },
+   {
+    "t": 32.24,
+    "s": "g:soil",
+    "num": {
+     "big": "<span class=\"num\">238</span>",
+     "unit": "°C · recorded 1,090 ft down at Norris",
+     "to": 238
+    }
+   },
+   {
+    "t": 39.68,
+    "s": "ph:c094",
+    "note": "ECHINUS GEYSER · 1964"
+   },
+   {
+    "t": 44.56,
+    "s": "ph:c142"
+   },
+   {
+    "t": 49.49,
+    "s": "ph:c114"
+   },
+   {
+    "t": 55.67,
+    "s": "ph:c158",
+    "note": "PORKCHOP GEYSER BEFORE THE BLAST"
+   },
+   {
+    "t": 63.12,
+    "s": "g:soil",
+    "big": {
+     "text": "1989",
+     "sub": "Porkchop Geyser blows apart"
+    }
+   },
+   {
+    "t": 66.94,
+    "s": "ph:c038",
+    "note": "PORKCHOP GEYSER AFTER THE BLAST"
+   },
+   {
+    "t": 71.83,
+    "s": "ph:c160",
+    "note": "STEAMBOAT GEYSER · MAY 2005"
+   }
+  ],
+  "07": [
+   {
+    "t": 0,
+    "s": "ph:c091",
+    "note": "UPPER GEYSER BASIN · 1980"
+   },
+   {
+    "t": 5.86,
+    "s": "ph:c028"
+   },
+   {
+    "t": 9.76,
+    "s": "ph:c062"
+   },
+   {
+    "t": 16.46,
+    "s": "ph:c070",
+    "note": "ECHINUS GEYSER · 1965"
+   },
+   {
+    "t": 22.88,
+    "s": "ph:c133"
+   },
+   {
+    "t": 27.81,
+    "s": "ph:c037"
+   },
+   {
+    "t": 35.36,
+    "s": "ph:c123"
+   },
+   {
+    "t": 40.23,
+    "s": "g:paper",
+    "quote": {
+     "text": "Hot spring brimstone",
+     "by": "JOHN COLTER · AS REPORTED"
+    }
+   },
+   {
+    "t": 48.15,
+    "s": "ph:c085"
+   },
+   {
+    "t": 53.36,
+    "s": "ph:c072"
+   },
+   {
+    "t": 58.62,
+    "s": "g:soil",
+    "big": {
+     "text": "1870",
+     "sub": "Washburn–Langford–Doane expedition"
+    }
+   },
+   {
+    "t": 64.22,
+    "s": "ph:c161",
+    "note": "NORRIS GEYSER BASIN · 1967"
+   },
+   {
+    "t": 70.37,
+    "s": "ph:c020"
+   }
+  ],
+  "08": [
+   {
+    "t": 0,
+    "s": "ph:c046",
+    "note": "FISHING CONE · WEST THUMB"
+   },
+   {
+    "t": 5.91,
+    "s": "ph:c105"
+   },
+   {
+    "t": 13.53,
+    "s": "ph:c058"
+   },
+   {
+    "t": 16.85,
+    "s": "ph:c034"
+   },
+   {
+    "t": 22.89,
+    "s": "g:paper",
+    "quote": {
+     "text": "Dead and literally boiled.",
+     "by": "WALTER TRUMBULL · 1870"
+    }
+   },
+   {
+    "t": 26.94,
+    "s": "ph:c019",
+    "note": "FISHING CONE IN WINTER"
+   },
+   {
+    "t": 33.84,
+    "s": "g:soil",
+    "big": {
+     "text": "1921",
+     "sub": "a fisherman badly burned in Fishing Cone"
+    }
+   },
+   {
+    "t": 39.27,
+    "s": "ph:c095"
+   },
+   {
+    "t": 45.97,
+    "s": "ph:c013",
+    "note": "NORRIS GEYSER BASIN"
+   },
+   {
+    "t": 52.79,
+    "s": "ph:c169"
+   },
+   {
+    "t": 58.55,
+    "s": "ph:c063"
+   },
+   {
+    "t": 62.47,
+    "s": "ph:c080"
+   }
+  ],
+  "09": [
+   {
+    "t": 0,
+    "s": "ph:c048"
+   },
+   {
+    "t": 3.54,
+    "s": "ph:c149",
+    "note": "GRAND PRISMATIC SPRING · MIDWAY GEYSER BASIN"
+   },
+   {
+    "t": 7.46,
+    "s": "ph:c076"
+   },
+   {
+    "t": 11.88,
+    "s": "ph:c098"
+   },
+   {
+    "t": 16.18,
+    "s": "g:soil",
+    "num": {
+     "big": "<span class=\"num\">370</span>",
+     "unit": "feet across · about 110 m",
+     "to": 370
+    }
+   },
+   {
+    "t": 22.34,
+    "s": "ph:c129"
+   },
+   {
+    "t": 27.21,
+    "s": "ph:c109"
+   },
+   {
+    "t": 31.05,
+    "s": "g:soil",
+    "num": {
+     "big": "<span class=\"num\">560</span>",
+     "unit": "gallons of 160 °F water a minute (estimate)",
+     "to": 560
+    }
+   },
+   {
+    "t": 37.93,
+    "s": "ph:c003"
+   },
+   {
+    "t": 45.69,
+    "s": "ph:c022",
+    "note": "HEAT-LOVING MICROBE MATS"
+   },
+   {
+    "t": 50.89,
+    "s": "ph:c060"
+   },
+   {
+    "t": 55.53,
+    "s": "ph:c031"
+   },
+   {
+    "t": 59.29,
+    "s": "ph:c096"
+   },
+   {
+    "t": 64.17,
+    "s": "ph:c024"
+   }
+  ]
+ },
+ "music": [
+  [
+   "night-vigil",
+   "01"
+  ],
+  [
+   "floating-cities",
+   "02"
+  ],
+  [
+   "night-vigil",
+   "06"
+  ],
+  [
+   "echoes-of-time",
+   "07"
+  ],
+  [
+   "floating-cities",
+   "09"
+  ],
+  [
+   "night-vigil",
+   "10"
+  ],
+  [
+   "lost-time",
+   "12"
+  ]
+ ],
+ "thumbs": [
+  {
+   "img": "c071",
+   "l1": "LOOKS CALM.",
+   "l2": "IT ISN'T.",
+   "pos": "50% 50%",
+   "zoom": "130%",
+   "size": "160",
+   "tag": "REAL PHOTO · ABYSS POOL, YELLOWSTONE"
+  },
+  {
+   "img": "c039",
+   "l1": "THE GROUND",
+   "l2": "EXPLODED",
+   "pos": "60% 45%",
+   "zoom": "140%",
+   "size": "170",
+   "tag": "REAL PHOTO · BISCUIT BASIN, 2009"
+  },
+  {
+   "img": "c149",
+   "l1": "ONE STEP",
+   "l2": "TOO FAR",
+   "pos": "50% 55%",
+   "zoom": "130%",
+   "size": "170",
+   "tag": "REAL PHOTO · GRAND PRISMATIC SPRING"
+  }
+ ]
+}
+```

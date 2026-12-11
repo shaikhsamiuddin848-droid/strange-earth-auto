@@ -69,12 +69,12 @@
    "seconds": 571
   },
   "plan": {
-   "status": "waiting",
+   "status": "done",
    "result": null,
    "error": null,
    "request": null,
-   "note": null,
-   "at": "2026-12-10T08:53:10.570Z"
+   "note": "Claude scene plan: real place 84% (photos 704s + maps 8s), 0 AI, 123 photos, 0 warnings; pin = Yellowstone NP",
+   "at": "2026-12-10T09:32:18.271Z"
   },
   "draft": {
    "status": "todo",
@@ -157,7 +157,12 @@
    "at": "2026-12-08T08:41:50.329Z",
    "stage": "approve_script",
    "note": "approved online"
+  },
+  {
+   "at": "2026-12-10T09:32:18.271Z",
+   "stage": "plan",
+   "note": "free Claude: real place 84% (photos 704s + maps 8s) · context 0s · own graphics 132s · AI 0% · 123 photos used"
   }
  ],
- "updated": "2026-12-10T08:53:10.570Z"
+ "updated": "2026-12-10T09:32:18.272Z"
 }
