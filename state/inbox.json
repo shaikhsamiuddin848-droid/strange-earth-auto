@@ -151,5 +151,14 @@
   "url": "",
   "stage": "next",
   "at": "2026-12-11T06:38:46.263Z"
+ },
+ {
+  "id": "1f79346b-d917-4e85-a18a-8000fe6e706a",
+  "type": "approve",
+  "slug": "yellowstone-hot-springs",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-11T07:59:48.878Z"
  }
 ]
