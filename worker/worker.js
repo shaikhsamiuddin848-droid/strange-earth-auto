@@ -111,7 +111,7 @@ async function state(gh, env) {
     const add = (label, f) => { if (paths.has(S(f))) files.push({ label, path: S(f) }); };
     add("Script", "script.md"); add("Claude fact check", "factcheck.md"); add("Draft frame sheet", "sheet-draft.jpg");
     if (rel.draftPreview) files.push({ label: "Draft video", url: rel.draftPreview });
-    for (const f of [...paths].filter((p) => p.startsWith(S("")) && /^(thumb-\d\.jpg|description\.txt|srt)$/.test(p.slice(S("").length)))) files.push({ label: "Final: " + f.slice(S("").length), path: f });
+    for (const f of [...paths].filter((p) => p.startsWith(S("")) && /^(thumb-(news-)?\d\.jpg|description\.txt|srt)$/.test(p.slice(S("").length)))) files.push({ label: "Final: " + f.slice(S("").length), path: f });
     if (rel.final) files.push({ label: "Final: video (mp4)", url: rel.final });
     return { ...t, state: st, files, pending: pending.filter((a) => a.slug === t.slug), running: runningOf(t.slug), failedRun: failedRun(t.slug) };
   }));

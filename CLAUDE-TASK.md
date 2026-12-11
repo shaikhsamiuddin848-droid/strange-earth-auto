@@ -34,7 +34,7 @@ Files: `vo/plan.json` (sentence cue times per scene), `footage/index.json` (cNNN
    - 5–8 big numbers on key facts (`g:soil` + `num`), `big` for key years, `note` captions that ADD information (place, year, what we see).
    - real place ≥ 50% (place photos + maps); the build prints the share and refuses a draft under 50%.
    - `music`: 5–7 sections from night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
-   - `thumbs`: 3 options `{ img, l1, l2, pos, zoom, size, ring:"x,y,w,h" | arrow:"x,y,rot", tag:"REAL PHOTO · …" }`: 2–4 heavy words that do NOT repeat the title, one focal object.
+   - `thumbs`: 3 options `{ img, l1, l2, pos, zoom, size, ring:"x,y,w,h" | arrow:"x,y,rot", tag:"REAL PHOTO · …" }`: 2–4 heavy words that do NOT repeat the title, one focal object. Each thumb may also carry `news: { tag, head, glow:"x,y,r", arrow:"x,y,rot", ring:"x,y,r", b:"cNNN" }` for the second, news-style set (`thumb-news-N.jpg`, template `graphics/compositions/strange-earth-brand/thumb-news.html`, 1280x720 coordinates): red label + white headline bar on the same photo, red glow on the focal object. Headline still honest: no BREAKING / LIVE / NASA or CNN logos. Without `news` the set uses l1+l2 as headline and `tag` as label.
 3. `node projects/strange-earth-auto/build-scenes.mjs <slug>` → read the summary + warnings, fix, then
    `node projects/strange-earth-auto/studio.mjs approve <slug> plan "N shots, real X%"` and
    `node projects/strange-earth-auto/studio.mjs next <slug>` (renders the draft, ~30–60 min; the user approves it on the dashboard).

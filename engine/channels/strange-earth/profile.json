@@ -94,11 +94,11 @@
     "files": [
       "brand/logo.png",
       "brand/avatar.png",
-      "brand/badge.png",
+      "brand/banner.png",
       "brand/watermark.png"
     ],
-    "note": "Gold STRANGE EARTH badge from the existing thumbnails stays the logo; recreate it as brand/logo.png + brand/watermark.png from the channel avatar when the first video is made.",
-    "logo": "Cracked teal globe with a glowing sulphur crack inside a gold ring + STRANGE EARTH (recreated from the existing channel avatar); badge.png = the gold STRANGE EARTH plaque from the thumbnails. Source: graphics/compositions/strange-earth-brand/logo.html (?kind=logo|badge|watermark), thumbnails: thumb.html, rendered by projects/strange-earth/lake-kivu/thumbs.mjs --brand",
+    "note": "Brand colours from the 2026-12 rebrand: red #e0261c, white, ink #0b0b0c, rift orange #ffb31a; video kit colours below unchanged.",
+    "logo": "2026-12-10 rebrand (direction B, chosen by the user): cracked Earth with a red-hot rift above a white STRANGE bar + red EARTH bar (Archivo Black), black disc; banner 2560x1440 with globe + wordmark + tagline inside the 1546x423 safe area. Source: graphics/compositions/strange-earth-brand/brand2.html (?kind=logo|watermark|banner&d=B), rendered by node projects/strange-earth/brand-2026/render.mjs final B. Old gold badge + teal emblem files in brand/old/ (SE.badge / SE.emblem in se.js unchanged).",
     "watermarkNote": "brand/watermark.png is for YouTube Studio branding (not burned into videos: the top-right corner holds photo credits / AI tags)",
     "kit": "graphics/assets/strange-earth/se.js"
   }

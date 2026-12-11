@@ -54,7 +54,7 @@ function git(...a) {
 export function engine() {
   const E = path.join(AUTO, "engine");
   const files = ["scripts/render-scenes.sh", "scripts/mix-explainer.mjs", "scripts/explainer.mjs", "scripts/ai33-tts.mjs", "scripts/publish-kit.mjs", "scripts/lib.mjs", "scripts/llm.mjs", "channels/strange-earth/profile.json", "channels/strange-earth/rules.md", "graphics/package.json", "graphics/hyperframes.json", "graphics/meta.json", "graphics/index.html",
-    "graphics/assets/explainer/kit.js", "graphics/assets/strange-earth/se.js", "graphics/assets/strange-earth/world.js", "graphics/compositions/strange-earth-brand/thumb.html"];
+    "graphics/assets/explainer/kit.js", "graphics/assets/strange-earth/se.js", "graphics/assets/strange-earth/world.js", "graphics/compositions/strange-earth-brand/thumb.html", "graphics/compositions/strange-earth-brand/thumb-news.html"];
   for (const f of files) { const d = path.join(E, f); mkdirSync(path.dirname(d), { recursive: true }); copyFileSync(path.join(ROOT, f), d); }
   for (const f of readdirSync(path.join(ROOT, "music/strange-earth"))) { mkdirSync(path.join(E, "music/strange-earth"), { recursive: true }); copyFileSync(path.join(ROOT, "music/strange-earth", f), path.join(E, "music/strange-earth", f)); }
   return E;

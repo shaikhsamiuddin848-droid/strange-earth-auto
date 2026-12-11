@@ -56,5 +56,17 @@ export default async function finish(slug) {
     execFileSync("ffmpeg", ["-v", "error", "-y", "-i", png, "-q:v", "2", out]);
     log(`✓ thumbnail ${i + 1}: "${v.l1} ${v.l2}" (title: ${pub.title})`);
   });
-  return { descriptionChars: body.length, thumbs: Math.min(3, thumbs.length) };
+  // news-style set (thumb-news-N.jpg): same photos, red label + white headline bar; optional per-thumb "news": { tag, head, pa, b, pb, glow, ring, arrow }
+  // (glow/ring/arrow are in the 1280x720 frame of thumb-news.html). Honest-title rule still applies: the headline must be true to the video.
+  thumbs.slice(0, 3).forEach((v, i) => {
+    const n = v.news || {}, png = tmp + ".png", out = path.join(OUT, `${slug}.thumb-news-${i + 1}.jpg`);
+    const head = (n.head || [v.l1, v.l2].filter(Boolean).join(" ")).toUpperCase(), tag = (n.tag || v.tag || "").toUpperCase();
+    const params = { a: u(fileOf(n.img || v.img)), pa: n.pa || v.pos || "50% 50%", tag, head };
+    if (n.b) { params.b = u(fileOf(n.b)); params.pb = n.pb || "50% 50%"; }
+    for (const k of ["glow", "ring", "arrow"]) if (n[k]) params[k] = n[k];
+    execFileSync(chrome, ["--headless=new", "--disable-gpu", "--hide-scrollbars", `--user-data-dir=${tmp}-profile`, "--virtual-time-budget=6000", "--window-size=1280,720", `--screenshot=${png}`, u(path.join(ROOT, "graphics/compositions/strange-earth-brand/thumb-news.html")) + "?" + new URLSearchParams(params)], { stdio: "ignore" });
+    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", png, "-q:v", "2", out]);
+    log(`✓ news thumbnail ${i + 1}: [${tag}] ${head}`);
+  });
+  return { descriptionChars: body.length, thumbs: Math.min(3, thumbs.length), newsThumbs: Math.min(3, thumbs.length) };
 }

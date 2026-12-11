@@ -211,7 +211,7 @@ function renderDetail() {
   const finals = (t.files || []).filter((f) => f.label.startsWith("Final"));
   if (finals.length) {
     h += `<div class="card"><h3>Upload-ready files</h3><div class="files">${finals.map((f) => `<a href="${href(f)}" target="_blank">${esc(f.label.replace("Final: ", ""))}</a>`).join("")}</div>
-      <div class="row">${finals.filter((f) => /thumb-\d\.jpg$/.test(f.path || "")).map((f) => `<img src="${fileUrl(f.path)}" style="width:300px;border-radius:6px;border:1px solid var(--line)">`).join("")}</div>
+      <div class="row">${finals.filter((f) => /thumb-(news-)?\d\.jpg$/.test(f.path || "")).map((f) => `<img src="${fileUrl(f.path)}" style="width:300px;border-radius:6px;border:1px solid var(--line)">`).join("")}</div>
       ${t.status !== "uploaded" && st.finish.status === "done" ? `<input id="yt" placeholder="YouTube link (optional)"><button class="go" id="up">Mark as uploaded</button>` : t.youtube ? `<p class="kv">Uploaded ${esc(t.uploadedAt)} · <a style="color:var(--sulphur)" href="${esc(t.youtube)}" target="_blank">${esc(t.youtube)}</a></p>` : ""}</div>`;
   }
   h += `<div class="card"><h3>Files</h3><div class="files">${(t.files || []).filter((f) => !f.label.startsWith("Final")).map((f) => `<a href="${href(f)}" target="_blank">${esc(f.label)}</a>`).join("") || '<span class="sub">none yet</span>'}</div>

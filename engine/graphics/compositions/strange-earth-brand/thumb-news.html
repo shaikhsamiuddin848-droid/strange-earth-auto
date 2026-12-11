@@ -1,0 +1,48 @@
+<!doctype html>
+<!-- Strange Earth news-style thumbnail (1280x720), rendered by headless Chrome (projects/strange-earth-auto/stages/finish.mjs; first used on campi-flegrei).
+     thumb-news.html?a=<img url>&pa=50% 50%&b=<img url, optional split>&pb=50% 50%&tag=RED LABEL&head=BIG WORDS
+       &glow=x,y,r (red hot-spot)&ring=x,y,r (green circle)&arrow=x,y,rot (red arrow)
+     Own Strange Earth branding only: no real network or agency logos, no "LIVE", no fake clock. -->
+<html lang="en"><head><meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo+Black&family=Archivo:wght@800&display=block" rel="stylesheet" />
+<script src="../../assets/strange-earth/se.js"></script>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1280px; height:720px; overflow:hidden; background:#0b0907; }
+.ph { position:absolute; top:0; bottom:0; background-size:cover; filter:saturate(.85) contrast(1.25) brightness(.82); }
+#pa { left:0; right:0; } body.split #pa { right:50%; } #pb { left:50%; right:0; display:none; } body.split #pb { display:block; }
+#div { position:absolute; left:637px; top:0; bottom:0; width:6px; background:#fff; display:none; box-shadow:0 0 12px rgba(0,0,0,.6); } body.split #div { display:block; }
+#vig { position:absolute; inset:0; background:radial-gradient(ellipse at 50% 40%,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%),linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%); }
+svg.fx { position:absolute; inset:0; overflow:visible; }
+#bug { position:absolute; left:26px; top:24px; display:flex; flex-direction:column; align-items:flex-start; filter:drop-shadow(0 4px 8px rgba(0,0,0,.6)); }
+#bug .w { background:#fff; color:#111; font-family:'Archivo Black',Arial Black,sans-serif; font-size:30px; line-height:1; padding:6px 12px 4px; display:flex; align-items:center; gap:9px; }
+#bug .w i { width:16px; height:16px; border-radius:50%; background:#d4231b; display:inline-block; }
+#bug .r { background:#d4231b; color:#fff; font-family:'Archivo Black',Arial Black,sans-serif; font-size:24px; line-height:1; padding:5px 12px 4px; letter-spacing:.04em; }
+#emb { position:absolute; right:24px; top:20px; width:132px; height:132px; background:#fff; padding:6px; box-shadow:0 6px 16px rgba(0,0,0,.6); }
+#emb .top { height:20px; background:#d4231b; margin:-6px -6px 4px; }
+#low { position:absolute; left:26px; right:26px; bottom:26px; }
+#tag { display:inline-block; background:#d4231b; color:#fff; font-family:'Archivo Black',Arial Black,sans-serif; font-size:34px; line-height:1; padding:9px 18px 7px; letter-spacing:.02em; }
+#head { background:#fff; border:5px solid #111; color:#0b0b0b; font-family:'Archivo Black',Arial Black,sans-serif; line-height:1; padding:14px 22px 8px; white-space:nowrap; letter-spacing:-.01em; }
+</style></head>
+<body>
+<div class="ph" id="pa"></div><div class="ph" id="pb"></div><div id="div"></div><div id="vig"></div>
+<svg class="fx" id="fx" width="1280" height="720" viewBox="0 0 1280 720"><defs>
+  <radialGradient id="hot"><stop offset="0%" stop-color="#ff4a1f" stop-opacity="1"/><stop offset="30%" stop-color="#ff1e10" stop-opacity=".85"/><stop offset="60%" stop-color="#d4120a" stop-opacity=".35"/><stop offset="100%" stop-color="#ff2a1a" stop-opacity="0"/></radialGradient>
+</defs></svg>
+<div id="bug"><div class="w"><i></i>STRANGE EARTH</div><div class="r">SPECIAL REPORT</div></div>
+<div id="emb"><div class="top"></div><div id="embi"></div></div>
+<div id="low"><div id="tag"></div><div id="head"></div></div>
+<script>
+const q = new URLSearchParams(location.search), $ = (id) => document.getElementById(id), N = (k) => q.get(k).split(",").map(Number);
+$("pa").style.backgroundImage = `url("${q.get("a")}")`; $("pa").style.backgroundPosition = q.get("pa") || "50% 50%";
+if (q.get("b")) { document.body.classList.add("split"); $("pb").style.backgroundImage = `url("${q.get("b")}")`; $("pb").style.backgroundPosition = q.get("pb") || "50% 50%"; }
+const fx = $("fx");
+if (q.get("glow")) { const [x, y, r] = N("glow"); fx.insertAdjacentHTML("beforeend", `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#hot)" style="mix-blend-mode:screen"/><circle cx="${x}" cy="${y}" r="${r * .75}" fill="url(#hot)" style="mix-blend-mode:color" opacity=".9"/>`); }
+if (q.get("ring")) { const [x, y, r] = N("ring"); fx.insertAdjacentHTML("beforeend", `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#2bff3a" stroke-width="7" style="filter:drop-shadow(0 0 6px rgba(0,0,0,.8))"/>`); }
+if (q.get("arrow")) { const [x, y, rot] = N("arrow"); fx.insertAdjacentHTML("beforeend", `<g transform="translate(${x} ${y}) rotate(${rot})" style="filter:drop-shadow(0 4px 6px rgba(0,0,0,.7))"><path d="M0 -20 H90 V-46 L150 0 L90 46 V20 H0Z" fill="#ff2a1a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></g>`); }
+$("embi").innerHTML = SE.emblem({ size: 120, text: false });
+$("tag").textContent = q.get("tag") || ""; if (!q.get("tag")) $("tag").style.display = "none";
+const h = $("head"); h.textContent = q.get("head") || "";
+// fit the headline to the bar width
+document.fonts.ready.then(() => { let s = 150; h.style.fontSize = s + "px"; while (h.scrollWidth > h.clientWidth && s > 60) { s -= 2; h.style.fontSize = s + "px"; } h.style.display = "inline-block"; });
+</script></body></html>
