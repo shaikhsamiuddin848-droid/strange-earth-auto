@@ -21,6 +21,7 @@ aside { border-right:1px solid var(--line); padding:14px; overflow:auto; max-hei
 .t { padding:10px 12px; border:1px solid var(--line); border-radius:8px; margin-bottom:6px; cursor:pointer; background:var(--soil2); }
 .t:hover { border-color:var(--parch2); } .t.sel { border-color:var(--sulphur); background:var(--soil3); }
 .t .nm { font-weight:700; } .t .mt { font-size:12px; color:var(--parch2); display:flex; gap:8px; align-items:center; margin-top:3px; }
+.bar.big { height:12px; border-radius:6px; margin-top:4px; } .bar.big i { background:linear-gradient(90deg,var(--lava),var(--sulphur)); }
 .bar { height:4px; background:var(--line); border-radius:2px; margin-top:6px; overflow:hidden; } .bar i { display:block; height:100%; background:var(--sulphur); }
 section { padding:22px 28px; min-width:0; }
 h2 { font:40px/1 'Bebas Neue',Impact,sans-serif; letter-spacing:.02em; }
@@ -77,6 +78,49 @@ function toast(t) { const e = $("#toast"); e.textContent = t; e.style.display = 
 const fileUrl = (p) => "/file?path=" + encodeURIComponent(p);
 const href = (f) => f.url || fileUrl(f.path); // online: big files (draft preview, final mp4) are GitHub release links
 function progress(t) { if (!t.state) return 0; const v = Object.values(t.state.stages); return Math.round(100 * v.filter((x) => x.status === "done").length / v.length); }
+// time left: minutes per automatic stage = median of past runs (stage.seconds), else these defaults (cloud runs, incl. runner start)
+const DEF_MIN = { research: 6, script: 6, voice: 4, photos: 15, draft: 45, delivery: 60, mix: 5, finish: 4 };
+function stageMinutes() {
+  const m = {};
+  for (const x of S.stages) {
+    if (x.who !== "auto") continue;
+    const secs = S.topics.map((t) => t.state?.stages?.[x.id]).filter((v) => v && v.status === "done" && v.seconds > 5).map((v) => v.seconds).sort((a, b) => a - b);
+    m[x.id] = Math.max(DEF_MIN[x.id] || 5, secs.length ? Math.round(secs[Math.floor(secs.length / 2)] / 60) + 2 : 0); // never below the cloud default
+  }
+  return m;
+}
+const fmtMin = (n) => (n >= 60 ? `${Math.floor(n / 60)} h ${n % 60 ? (n % 60) + " min" : ""}` : `${Math.max(1, n)} min`).trim();
+function eta(t) {
+  if (!t.state) return null;
+  const M = stageMinutes(), st = t.state.stages, now = Date.now();
+  const left = S.stages.filter((x) => st[x.id].status !== "done");
+  const running = left.find((x) => st[x.id].status === "running" || (t.running && (t.running === x.id || (t.running === "next" && x.who === "auto" && x === left.find((y) => y.who === "auto")))));
+  let auto = 0, toGate = null, gate = null;
+  for (const x of left) {
+    if (x.who !== "auto") { if (!gate) { gate = x; toGate = auto; } continue; }
+    let m = M[x.id];
+    if (x === running && st[x.id].started) m = Math.max(1, m - Math.round((now - Date.parse(st[x.id].started)) / 60000));
+    auto += m;
+  }
+  const done = S.stages.length - left.length;
+  return { done, total: S.stages.length, pct: Math.round((100 * done) / S.stages.length), auto, gate, toGate, running, finished: !left.length };
+}
+function etaShort(t) { const e = eta(t); if (!e || e.finished) return ""; return e.gate && e.toGate === 0 ? "" : ` · ~${fmtMin(e.gate ? e.toGate : e.auto)} left`; }
+function progressCard(t) {
+  const e = eta(t); if (!e) return "";
+  if (e.finished) return `<div class="card"><h3>Progress · 100%</h3><div class="bar big"><i style="width:100%"></i></div><p class="kv"><b>All ${e.total} steps done.</b> The video is ready to upload.</p></div>`;
+  const who = e.gate ? (e.gate.who === "user" ? "you" : "Claude") : "";
+  const until = new Date(Date.now() + (e.gate ? e.toGate : e.auto) * 60000).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+  let line;
+  if (e.gate && e.toGate === 0) line = `<b>Waiting for ${who}:</b> ${esc(e.gate.label)}. Nothing runs until that is done.`;
+  else if (e.gate) line = `<b>~${fmtMin(e.toGate)}</b> until the next step that needs ${who} (${esc(e.gate.label)}), around ${until}.`;
+  else line = `<b>~${fmtMin(e.auto)}</b> until the video is finished (around ${until}). No more approvals needed.`;
+  const total = e.gate ? `<br>Machine time still left for the whole video: ~${fmtMin(e.auto)}, plus the time you and Claude take at the approval steps.` : "";
+  return `<div class="card"><h3>Progress · ${e.pct}%</h3><div class="bar big"><i style="width:${e.pct}%"></i></div>
+    <p class="kv" style="margin-top:8px">${e.done} of ${e.total} steps done${e.running ? ` · now: <b>${esc(e.running.label)}</b>` : ""}</p>
+    <p class="kv" style="margin-top:4px">${line}${total}</p>
+    <p class="sub" style="margin-top:6px">Times are estimates from earlier videos; cloud renders can run longer when GitHub is busy.</p></div>`;
+}
 function stageNow(t) {
   if (t.running) return "▶ " + t.running;
   if (!t.state) return t.status;
@@ -92,7 +136,7 @@ function renderList() {
     const ts = S.topics.filter((t) => (t.status || "idea") === g); if (!ts.length) continue;
     h += `<div class="grp">${label} (${ts.length})</div>`;
     for (const t of ts) h += `<div class="t ${t.slug === SEL ? "sel" : ""}" data-s="${t.slug}"><div class="nm">${esc(t.state?.title || t.title || t.topic)}</div>
-      <div class="mt">${t.manual ? '<span class="pill">by hand</span>' : ""}${t.format ? `<span class="pill">${esc(t.format)}</span>` : ""}<span>${esc(t.manual ? (t.note || t.status) : stageNow(t))}</span></div>
+      <div class="mt">${t.manual ? '<span class="pill">by hand</span>' : ""}${t.format ? `<span class="pill">${esc(t.format)}</span>` : ""}<span>${esc(t.manual ? (t.note || t.status) : stageNow(t) + etaShort(t))}</span></div>
       ${t.state ? `<div class="bar"><i style="width:${progress(t)}%"></i></div>` : ""}</div>`;
   }
   $("#list").innerHTML = h;
@@ -135,7 +179,7 @@ function renderDetail() {
   }
   const st = t.state.stages, F = Object.fromEntries((t.files || []).map((f) => [f.label, f.path]));
   const sent = (gate) => ((t.pending || []).some((x) => x.gate === gate && (x.type === "approve" || x.type === "reject")) ? "disabled title=\"Already sent\"" : "");
-  h += stageCard(t);
+  h += progressCard(t) + stageCard(t);
   if (t.running) h += `<div class="card"><h3>Working in the cloud</h3><p class="sub">${esc(t.running)} is running on GitHub (your PC can be off). This page updates by itself.</p></div>`;
   if (t.failedRun && !t.running) h += `<div class="card"><h3>The last cloud run failed</h3><p class="sub">See the stage marked ✗ above; the full log is <a style="color:var(--sulphur)" href="${esc(t.failedRun)}" target="_blank" rel="noopener">here</a>. Fix the cause, then press "Run next automatic step".</p></div>`;
   if ((t.pending || []).length) h += `<div class="card"><h3>Sent to the cloud</h3><p class="sub">${t.pending.map((a) => esc(a.type + (a.gate ? " " + a.gate.replace("_", " ") : "") + " · " + a.at.slice(0, 16).replace("T", " "))).join("<br>")}<br>The cloud (GitHub Actions) runs it now, even with the PC off; this card goes away when the run has applied it.</p></div>`;
