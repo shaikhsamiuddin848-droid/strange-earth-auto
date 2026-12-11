@@ -5,6 +5,7 @@
 //   node projects/strange-earth-auto/cloud.mjs wait <slug>     wait for that cloud render, then download the final mp4 + srt into output/strange-earth/
 //   node projects/strange-earth-auto/cloud.mjs preview <slug>  720p draft preview → release (so the draft can be watched on the phone)
 //   node projects/strange-earth-auto/cloud.mjs runs            last cloud runs
+//   node projects/strange-earth-auto/cloud.mjs pc-voice [slug] voice on the PC for videos whose cloud run failed on a missing AI33_API_KEY secret (also part of sync)
 // Network quirks on this PC: Node fetch times out → curl; github.com sometimes times out → retries.
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, copyFileSync, statSync, rmSync, cpSync } from "node:fs";
 import { execFileSync, spawnSync, spawn } from "node:child_process";
@@ -132,6 +133,7 @@ export async function sync() {
   if (!existsSync(path.join(repoDir, ".git"))) throw new Error("projects/strange-earth-auto is not a git repo yet (cloud.mjs setup)");
   git("pull", "--rebase", "--autostash", "origin", "main");
   if (cfg.runIn === "cloud") { // the videos run in GitHub Actions (pipeline.yml); the PC only keeps the render engine copy up to date
+    await pcVoice();
     engine(); git("add", "-A", "engine");
     if (git("status", "--porcelain", "engine").trim()) { git("commit", "-q", "-m", "engine update from the PC"); pushRetry(); console.log("pushed engine"); } else console.log("cloud mode: nothing to do on the PC");
     return;
@@ -153,6 +155,25 @@ export async function sync() {
   git("add", "-A");
   if (git("status", "--porcelain").trim()) { git("commit", "-q", "-m", `sync ${new Date().toISOString().slice(0, 16)}`); git("push", "-q", "origin", "main"); console.log("pushed"); }
   else console.log("nothing new");
+}
+
+// Fallback while the AI33_API_KEY repo secret is missing: a cloud run that failed only on that key is picked up here
+// (PC on, key in the root .env): restore the project from the release, run voice + the next automatic stages, upload, push.
+export async function pcVoice(only) {
+  const rootEnv = path.join(ROOT, ".env");
+  if (!existsSync(rootEnv) || !/^AI33_API_KEY=\S+/m.test(readFileSync(rootEnv, "utf8"))) return;
+  for (const t of readJson(queueFile).topics.filter((t) => t.status === "active" && !t.manual && (!only || t.slug === only))) {
+    if (!readJson(path.join(STATE, t.slug, "auto.json"), null)) continue;
+    const st = readJson(path.join(STATE, t.slug, "auto.json"));
+    if (!(st.stages.voice?.status === "failed" && /AI33_API_KEY is missing/.test(st.stages.voice.error || ""))) continue;
+    console.log(`▶ ${t.slug}: voice on the PC (the AI33_API_KEY repo secret is missing)`);
+    const tgz = path.join(ROOT, `project-${t.slug}.tgz`);
+    execFileSync("curl", ["-s", "-f", "-L", "-m", "900", "--retry", "5", "-o", tgz, `https://github.com/${REPO}/releases/download/se-${t.slug}/project.tgz`]);
+    execFileSync("tar", ["-xzf", path.basename(tgz)], { cwd: ROOT, stdio: "inherit" }); // relative path: tar reads "C:" as a remote host
+    rmSync(tgz, { force: true });
+    setStage(t.slug, "voice", { status: "todo", error: null, note: "run on the PC (repo secret AI33_API_KEY missing)" });
+    try { await job(t.slug); } catch (e) { console.log(`✗ ${t.slug}: ${e.message}`); }
+  }
 }
 
 // ---------------------------------------------------------------- releases (big files: bundles, scene renders, previews, finals)
@@ -262,6 +283,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.met
   try {
     if (cmd === "sync") await sync();
     else if (cmd === "job") await job(a);
+    else if (cmd === "pc-voice") { git("pull", "--rebase", "--autostash", "origin", "main"); await pcVoice(a); }
     else if (cmd === "engine") console.log("engine →", engine());
     else if (cmd === "render") render(a, b || "delivery", process.argv.slice(5));
     else if (cmd === "wait") console.log("✓", await waitRender(a));

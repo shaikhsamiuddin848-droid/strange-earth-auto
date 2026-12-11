@@ -134,6 +134,7 @@ function renderDetail() {
     $("#detail").innerHTML = h; $("#start").onclick = () => act("/api/start", { slug: t.slug }, "Started: research + script (~20 min)"); return;
   }
   const st = t.state.stages, F = Object.fromEntries((t.files || []).map((f) => [f.label, f.path]));
+  const sent = (gate) => ((t.pending || []).some((x) => x.gate === gate && (x.type === "approve" || x.type === "reject")) ? "disabled title=\"Already sent\"" : "");
   h += stageCard(t);
   if (t.running) h += `<div class="card"><h3>Working in the cloud</h3><p class="sub">${esc(t.running)} is running on GitHub (your PC can be off). This page updates by itself.</p></div>`;
   if (t.failedRun && !t.running) h += `<div class="card"><h3>The last cloud run failed</h3><p class="sub">See the stage marked ✗ above; the full log is <a style="color:var(--sulphur)" href="${esc(t.failedRun)}" target="_blank" rel="noopener">here</a>. Fix the cause, then press "Run next automatic step".</p></div>`;
@@ -149,7 +150,7 @@ function renderDetail() {
       <div class="row" style="margin:10px 0">${F["Script"] ? `<button data-text="${F["Script"]}">Read script</button>` : ""}${F["Claude fact check"] ? `<button data-text="${F["Claude fact check"]}">Fact check notes</button>` : ""}</div>
       ${F["Script"] && openText[F["Script"]] ? `<pre>${esc(openText[F["Script"]])}</pre>` : ""}${F["Claude fact check"] && openText[F["Claude fact check"]] ? `<pre>${esc(openText[F["Claude fact check"]])}</pre>` : ""}
       <textarea id="note" placeholder="What should change? (only needed for Request changes)"></textarea>
-      <div class="row"><button class="go" data-gate="approve_script" data-ok="1">Approve script → make voice</button><button class="no" data-gate="approve_script" data-ok="">Request changes</button></div></div>`;
+      <div class="row"><button class="go" data-gate="approve_script" data-ok="1" ${sent("approve_script")}>Approve script → make voice</button><button class="no" data-gate="approve_script" data-ok="" ${sent("approve_script")}>Request changes</button></div></div>`;
   }
   if (st.plan.status === "waiting") h += `<div class="card"><h3>Claude is planning the scenes</h3><p class="sub">Photo per sentence from the contact sheets, kinds (real place / context), numbers, pin tag, 3 thumbnails → edit.json. Then the draft renders by itself.</p></div>`;
   if (st.plan.status === "waiting") h += freeCard(t, "plan", "scene plan");
@@ -160,7 +161,7 @@ function renderDetail() {
       ${dm ? `<video controls preload="metadata" src="${href(dm)}"></video>` : ""}
       ${F["Draft frame sheet"] ? `<img class="sheet" src="${fileUrl(F["Draft frame sheet"])}">` : ""}
       <textarea id="note" placeholder="Which shots are wrong? e.g. 04 @ 0:31 wrong photo, scene 07 too dark"></textarea>
-      <div class="row"><button class="go" data-gate="approve_draft" data-ok="1">Approve draft → final render</button><button class="no" data-gate="approve_draft" data-ok="">Request changes</button></div></div>`;
+      <div class="row"><button class="go" data-gate="approve_draft" data-ok="1" ${sent("approve_draft")}>Approve draft → final render</button><button class="no" data-gate="approve_draft" data-ok="" ${sent("approve_draft")}>Request changes</button></div></div>`;
   }
   // finished
   const finals = (t.files || []).filter((f) => f.label.startsWith("Final"));
@@ -170,7 +171,7 @@ function renderDetail() {
       ${t.status !== "uploaded" && st.finish.status === "done" ? `<input id="yt" placeholder="YouTube link (optional)"><button class="go" id="up">Mark as uploaded</button>` : t.youtube ? `<p class="kv">Uploaded ${esc(t.uploadedAt)} · <a style="color:var(--sulphur)" href="${esc(t.youtube)}" target="_blank">${esc(t.youtube)}</a></p>` : ""}</div>`;
   }
   h += `<div class="card"><h3>Files</h3><div class="files">${(t.files || []).filter((f) => !f.label.startsWith("Final")).map((f) => `<a href="${href(f)}" target="_blank">${esc(f.label)}</a>`).join("") || '<span class="sub">none yet</span>'}</div>
-    <div class="row" style="margin-top:8px"><button id="next" ${t.running || Object.values(st).some((v) => v.status === "running") ? "disabled" : ""}>Run next automatic step</button><span class="kv">${t.running ? "running: " + esc(t.running) : ""}</span></div></div>`;
+    <div class="row" style="margin-top:8px"><button id="next" ${(t.pending || []).some((x) => x.type === "run") || t.running || Object.values(st).some((v) => v.status === "running") ? "disabled" : ""}>Run next automatic step</button><span class="kv">${t.running ? "running: " + esc(t.running) : ""}</span></div></div>`;
   h += `<div class="card"><h3>Log</h3><div class="log">${(t.state.log || []).slice(-15).reverse().map((l) => `<div>${esc(l.at.slice(0, 16).replace("T", " "))} · ${esc(l.stage)} · ${esc(l.note)}</div>`).join("") || '<div>nothing yet</div>'}</div></div>`;
   $("#detail").innerHTML = h;
   $("#detail").querySelectorAll("[data-text]").forEach((b) => (b.onclick = () => { const p = b.dataset.text; if (openText[p] !== undefined) { delete openText[p]; render(); } else loadText(p); }));
@@ -202,7 +203,7 @@ function renderDetail() {
   if ($("#next")) $("#next").onclick = () => act("/api/run", { slug: t.slug, stage: "next" }, "Running the next steps");
   if ($("#up")) $("#up").onclick = () => act("/api/uploaded", { slug: t.slug, url: $("#yt").value.trim() }, "Marked as uploaded");
 }
-async function act(p, body, msg) { try { const r = await api(p, body); toast(r.queued ? "Sent. The cloud is starting it now (status updates in a few minutes)." : msg); } catch (e) { toast("Failed: " + e.message); } load(true); }
+async function act(p, body, msg) { $("#detail").querySelectorAll("button").forEach((x) => (x.disabled = true)); try { const r = await api(p, body); toast(r.queued ? "Sent. The cloud is starting it now (status updates in a few minutes)." : msg); } catch (e) { toast("Failed: " + e.message); } load(true); }
 function render() { if (!S) return; renderList(); const typing = document.activeElement && ["TEXTAREA", "INPUT"].includes(document.activeElement.tagName); if (!typing) renderDetail(); }
 let lastJson = "";
 async function load(force) { try { const j = await api("/api/state"); const k = JSON.stringify(j); if (!force && k === lastJson) return; lastJson = k; S = j; render(); } catch (e) { $("#detail").innerHTML = `<div class="err">Could not load: ${esc(e.message)}</div>`; } }

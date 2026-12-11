@@ -73,6 +73,9 @@ async function readJson(gh, env, p, d) { const f = await gh(`/contents/${p}?ref=
 // start the cloud pipeline for this video (GitHub Actions, PC can be off); with cloud mode off the PC picks the action up on its sync
 async function kick(gh, env, slug) {
   if (env.RUN_IN === "pc") return;
+  // a run for this video that is still waiting to start will pick the new action up: don't queue another one
+  const runs = await gh(`/actions/workflows/pipeline.yml/runs?per_page=20`).catch(() => null);
+  if ((runs?.workflow_runs || []).some((r) => ["queued", "pending", "waiting", "requested"].includes(r.status) && (r.display_title || "").endsWith(" " + slug))) return;
   const r = await gh(`/actions/workflows/pipeline.yml/dispatches`, { method: "POST", raw: true, body: { ref: env.BRANCH || "main", inputs: { slug } } });
   if (!r.ok && r.status !== 204) throw new Error(`saved, but the cloud run did not start (GitHub ${r.status}): try again`);
 }
@@ -80,6 +83,9 @@ async function addAction(gh, env, a) {
   for (let i = 0; i < 4; i++) {
     const cur = await gh(`/contents/state/inbox.json?ref=${env.BRANCH || "main"}`);
     const list = cur && cur.content ? JSON.parse(unb64(cur.content)) : [];
+    // the same click again within 10 min (double click, impatient re-click) is saved once and starts one run
+    const key = (x) => [x.type, x.slug, x.gate || "", x.stage || ""].join("|");
+    if (a.type !== "answer" && list.some((x) => key(x) === key(a) && Date.parse(a.at) - Date.parse(x.at) < 600e3)) return;
     list.push(a);
     const r = await gh(`/contents/state/inbox.json`, { method: "PUT", raw: true, body: { message: `dashboard: ${a.type} ${a.slug}${a.gate ? " " + a.gate : ""}`, content: b64(JSON.stringify(list.slice(-300), null, 1)), branch: env.BRANCH || "main", ...(cur ? { sha: cur.sha } : {}) } });
     if (r.ok) { await kick(gh, env, a.slug); return; }
