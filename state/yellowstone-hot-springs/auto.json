@@ -77,20 +77,28 @@
    "at": "2026-12-10T09:32:18.271Z"
   },
   "draft": {
-   "status": "todo",
-   "result": null,
+   "status": "done",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-yellowstone-hot-springs/draft-preview.mp4",
+    "realPct": 84,
+    "aiPct": 0,
+    "warnings": 0,
+    "summary": "real place 84% (photos 704s + maps 8s) · context 0s · own graphics 132s · AI 0% · 123 photos used"
+   },
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-08T06:12:46.744Z"
+   "at": "2026-12-11T07:27:33.762Z",
+   "started": "2026-12-11T06:39:52.682Z",
+   "seconds": 2861
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "result": null,
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-08T06:12:46.744Z"
+   "at": "2026-12-11T07:27:33.763Z"
   },
   "delivery": {
    "status": "todo",
@@ -164,5 +172,5 @@
    "note": "free Claude: real place 84% (photos 704s + maps 8s) · context 0s · own graphics 132s · AI 0% · 123 photos used"
   }
  ],
- "updated": "2026-12-10T09:32:18.272Z"
+ "updated": "2026-12-11T07:27:33.763Z"
 }
