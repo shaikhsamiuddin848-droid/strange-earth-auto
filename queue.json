@@ -197,6 +197,92 @@
    "slug": "paris-catacombs",
    "topic": "6 million skeletons under Paris: what's down there now (remake)",
    "status": "idea"
+  },
+  {
+   "slug": "mariana-trench",
+   "topic": "What They Found at the Bottom of the Mariana Trench (Challenger 1875, Trieste 1960, Cameron 2012, plastic + life, deep-sea mining race)",
+   "status": "idea"
+  },
+  {
+   "slug": "antarctica-subglacial-lakes",
+   "topic": "The Lakes Under Antarctica That Shouldn't Exist (Lake Vostok + 400 subglacial lakes, 2012 drill, Lake Whillans microbes)",
+   "status": "idea"
+  },
+  {
+   "slug": "thwaites-glacier",
+   "topic": "Why Scientists Are Drilling Into the Doomsday Glacier (Thwaites, Icefin robot, what happens to coasts)",
+   "status": "idea"
+  },
+  {
+   "slug": "camp-century",
+   "topic": "The Secret City Under Greenland's Ice (Camp Century, nuclear reactor, waste melting out)",
+   "status": "idea"
+  },
+  {
+   "slug": "krafla-magma",
+   "topic": "They Drilled Into Magma by Accident (Krafla, Iceland, 2009 well)",
+   "status": "idea"
+  },
+  {
+   "slug": "batagaika-crater",
+   "topic": "The Hole in Siberia That Keeps Growing (Batagaika crater, permafrost)",
+   "status": "idea"
+  },
+  {
+   "slug": "veryovkina-cave",
+   "topic": "The Deepest Cave on Earth (Veryovkina, Abkhazia, 2018 flood)",
+   "status": "idea"
+  },
+  {
+   "slug": "movile-cave",
+   "topic": "The Cave Sealed for 5 Million Years (Movile Cave, Romania)",
+   "status": "idea"
+  },
+  {
+   "slug": "mponeng-mine",
+   "topic": "What They Found 2 Miles Under Africa (Mponeng gold mine, radiation-eating bacteria)",
+   "status": "idea"
+  },
+  {
+   "slug": "kidd-mine-water",
+   "topic": "The Oldest Water on Earth (Kidd Mine, Canada, 2-billion-year-old water)",
+   "status": "idea"
+  },
+  {
+   "slug": "lake-baikal",
+   "topic": "What They Found at the Bottom of the World's Deepest Lake (Baikal, seals, neutrino telescope, ice roads)",
+   "status": "idea"
+  },
+  {
+   "slug": "hunga-tonga",
+   "topic": "The Island That Appeared, Then Exploded (Hunga Tonga, 2015 island, 2022 blast)",
+   "status": "idea"
+  },
+  {
+   "slug": "doggerland",
+   "topic": "The Lost Country Under the North Sea (Doggerland, Storegga tsunami)",
+   "status": "idea"
+  },
+  {
+   "slug": "zealandia",
+   "topic": "The Continent Hiding Under the Ocean (Zealandia, 2017 drilling)",
+   "status": "idea"
+  },
+  {
+   "slug": "lost-city-vents",
+   "topic": "The Underwater City That Shouldn't Exist (Lost City hydrothermal field, mining claim)",
+   "status": "idea"
+  },
+  {
+   "slug": "holes-dug-too-deep",
+   "topic": "7 Holes Humans Dug Too Deep (compilation: Mponeng, Kidd, Krafla, Kola, Bingham Canyon, Mir)",
+   "status": "idea",
+   "format": "compilation"
+  },
+  {
+   "slug": "kola-borehole",
+   "topic": "Why the Soviets Stopped Drilling at 7.5 Miles (Kola Superdeep Borehole, remake)",
+   "status": "idea"
   }
  ]
 }
