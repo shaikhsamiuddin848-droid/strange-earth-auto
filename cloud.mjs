@@ -245,6 +245,26 @@ function pushRetry() {
     catch (e) { if (i >= 4) throw e; git("pull", "--rebase", "--autostash", "origin", "main"); }
   }
 }
+// Save this video's state. Two runs (or a run + a dashboard click) can push at the same time and the rebase can conflict
+// on state/ files: then start again from the remote, keep its changes + this video's queue entry + every applied action id, and re-export.
+function pushState(slug) {
+  for (let i = 1; ; i++) {
+    exportState();
+    git("add", "-A", "state", "queue.json", "cloud/applied.json");
+    if (!git("status", "--porcelain", "state", "queue.json", "cloud/applied.json").trim()) return;
+    git("commit", "-q", "-m", `cloud: ${slug} ${new Date().toISOString().slice(0, 16)}`);
+    try { pushRetry(); console.log("state pushed"); return; }
+    catch (e) {
+      if (i >= 4 || !process.env.GITHUB_ACTIONS) throw e; // only on the throwaway cloud checkout: never reset the PC's working copy
+      console.log("· push conflict, merging with the remote state and trying again");
+      const mine = readJson(queueFile).topics.find((x) => x.slug === slug), applied = readJson(appliedFile, []);
+      try { git("rebase", "--abort"); } catch {}
+      git("fetch", "-q", "origin", "main"); git("reset", "-q", "--hard", "origin/main");
+      const q = readJson(queueFile); q.topics = q.topics.map((x) => (x.slug === slug && mine ? mine : x)); writeJson(queueFile, q);
+      writeJson(appliedFile, [...new Set([...readJson(appliedFile, []), ...applied])]);
+    }
+  }
+}
 function packProject(slug) {
   const parts = [`projects/strange-earth/${slug}`, `graphics/compositions/${slug}`, `graphics/assets/${slug}`].filter((p) => existsSync(path.join(ROOT, p)));
   if (!parts.length) return;
@@ -272,9 +292,7 @@ export async function job(slug) {
   } catch (e) { failure = e; }
   // always keep the work: project files to the release, small state to the repo
   try { packProject(slug); uploadOutputs(slug); } catch (e) { console.log("✗ could not upload the project: " + e.message); failure ||= e; }
-  exportState();
-  git("add", "-A", "state", "queue.json", "cloud/applied.json");
-  if (git("status", "--porcelain").trim()) { git("commit", "-q", "-m", `cloud: ${slug} ${new Date().toISOString().slice(0, 16)}`); pushRetry(); console.log("state pushed"); }
+  pushState(slug);
   if (failure) throw failure;
 }
 
