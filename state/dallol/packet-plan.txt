@@ -1,0 +1,347 @@
+You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Video: "The Salt Volcano That Has No Volcanic Rock" about DALLOL (AFAR REGION · ETHIOPIA; lat 14.2417, lon 40.3).
+I am attaching 4 CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return an edit plan.
+Rules (the channel's view count depends on them):
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
+- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+- 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\"num\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
+- "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
+- "pos": "50% 10%" on portrait photos so heads/tops are not cut.
+- music: 5–8 sections, each [track, first scene] with tracks: night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
+- thumbs: 3 options {"img": "cNNN", "l1": "2-4 HEAVY", "l2": "WORDS", "pos": "50% 50%", "zoom": "130%", "size": "170", "tag": "REAL PHOTO · PLACE", "news": {"tag": "RED LABEL, 2-4 WORDS", "head": "2-3 BIG WORDS!", "glow": "x,y,r", "arrow": "x,y,rot"}}; the words must NOT repeat the title; one big focal object; sharp photo. "news" is the second, news-style set (red label + white headline bar on the same photo, 1280x720 frame): glow = red hot-spot on the focal object, arrow points at it (optional ring "x,y,r" = green circle, optional "b": "cNNN" for a split second photo); the headline must still be true to the video (no "BREAKING", no "LIVE", no NASA/CNN or other logos).
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
+```json
+{
+ "kinds": { "c001": "place", "c002": "context", "c003": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
+  "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
+ },
+ "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
+ "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
+}
+```
+kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12).
+
+========== PHOTOS (id | title | description | date) ==========
+c001 | Niger, Niabéré Bella Zarma (5) and Dallol Bosso.jpg | The village of Niabéré Bella Zarma in Niger with (in the foreground) the green valley of the Dallol Bosso. The Dallol Bo | 2020-01-11
+c002 | Dallol, Ethiopia - 50409776082.jpg | Centered here is Dallol, a Cinder Cone Volcano in the Danakil Depression in North-East Ethiopia. Captured by Sentinel 2  | 2020-10-02
+c003 | Dallol (60050).jpg | water way | 10 July 20
+c004 | Niger, Dallol Bosso (2), at Niabéré Bella.jpg | The Dallol Bosso is a major and ancient seasonal river valley in southwest Niger that carries surface water in the rainy | 2020-01-11
+c005 | Dallol, Ethiopia.png | Color enhanced render of Dallol, Ethiopia, one of the lowest places on Earth. This image, centered on one of Dallol's ge | 2020-10-05
+c006 | Femme peule du Dallol Bosso( Boboye) 02.jpg | Femme peule du Dallol Bosso( Boboye) | 2021-07-08
+c007 | Niger, Dallol Bosso (1), at Niabéré Bella.jpg | The Dallol Bosso is a major and ancient seasonal river valley in southwest Niger that carries surface water in the rainy | 2020-01-11
+c008 | Femme peule du Dallol Bosso( Boboye) 03.jpg | Femme peule du Dallol Bosso( Boboye) | 2021-07-08
+c009 | Femme peule du Dallol Bosso( Boboye) 01.jpg | Femme peule du Dallol Bosso( Boboye) | 2021-07-08
+c010 | Ethiopia - Dallol.jpg | Ethiopia - an aerial view of the Dallol, the hydrothermal system in the Danakil Depression - taken during an overlanding | 2019-11-15
+c011 | Une vue de la vallée du Dallol Bosso à Harikanassou.jpg | Une vue de la vallée du Dallol Bosso à Harikanassou | 2021-05-19
+c012 | Harikanassou le dallol 06.jpg | Le Dallol de harikanassou | 2023-10-11
+c013 | Dallol, Danakil Depression.jpg | Sulfur pond in Dallol, Danakil Depression, Ethiopia | 2025-11-05
+c014 | Dallol-2001.jpg | Dallol, flaque d'acide et formation de sel, soufre et autres minéraux | 2001-02-19
+c015 | Dallol-Ethiopie (46).jpg | Dallol (Danakil, nord-est de l'Ethiopie, à proximité de la frontière érythréenne) | 2014-01-19
+c016 | Harikanassou le dallol 05.jpg | Le Dallol de harikanassou | 2023-10-11
+c017 | Dallol-Ethiopie (45).jpg | Dallol (Danakil, nord-est de l'Ethiopie, à proximité de la frontière érythréenne) | 2014-01-19
+c018 | Ethiopia Dallol (38912442905).jpg | A hole in the salt crust of lake Karum in Northern Ethiopia You are free to use this photo if you give credit to my webs | 2017-11-29
+c019 | Harikanassou le dallol 04.jpg | Le Dallol de harikanassou | 2023-10-11
+c020 | Niger, Filingué (34), Dallol Bosso.jpg | Donkey carts on the outskirts of Filingué (Filingué Department, Tillabéri Region, Niger) in the Dallol Bosso, a major se | 2019-02-15
+c021 | Harikanassou le dallol 03.jpg | Le Dallol de harikanassou | 2023-10-11
+c022 | Dallol fumarole solne - panoramio.jpg | Dallol fumarole solne | Taken on 1
+c023 | Harikanassou le dallol 01.jpg | Le Dallol de harikanassou | 2023-10-11
+c024 | Niger, Dallol Bosso (3), at Niabéré Bella.jpg | Scene in the Dallol Bosso at Niabéré Bella Zarma, in Niger. The Dallol Bosso is a major and ancient seasonal river valle | 2020-01-11
+c025 | Harikanassou le dallol 02.jpg | Le Dallol de harikanassou | 2023-10-11
+c026 | Salt workers Dallol Ethiopia.jpg | This is an image of "African people at work" from | 2011-01-24
+c027 | Harikanassou le dallol 07.jpg | Le Dallol de harikanassou | 2023-10-11
+c028 | Dallol gejzer solny - panoramio.jpg | Dallol gejzer solny | Taken on 1
+c029 | Dallol.jpg | Wiki loves Africa 2023 | 2023-03-26
+c030 | Rivière du dallol bosso 15.jpg | La rivière du dallol bosso | 2023-10-11
+c031 | Champs de production dallol 01.jpg | Champs de production dallol | 2023-10-11
+c032 | Champ de canne à sucre dans la vallée du Dallol Bosso.jpg | Un Champ de canne à sucre dans la vallée du Dallol Bosso | 2021-07-27
+c033 | Champs du Dallol Bosso 07.jpg | Champs du Dallol Bosso | 2023-10-11
+c034 | Dallol bosso harikanassou 15.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c035 | Dallol bosso harikanassou 13.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c036 | Rivière du dallol bosso 08.jpg | La rivière du dallol bosso | 2023-10-11
+c037 | Dallol bosso harikanassou 07.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c038 | Champs de production dallol 05.jpg | Champs de production dallol | 2023-10-11
+c039 | Champs de production dallol 06.jpg | Champs de production dallol | 2023-10-11
+c040 | Champs de production dallol 04.jpg | Champs de production dallol | 2023-10-11
+c041 | Rivière du dallol bosso 06.jpg | La rivière du dallol bosso | 2023-10-11
+c042 | Dallol Salt Pan in the Danakil Desert, Ethiopia.jpg | Dallol Salt Pan in the Danakil Desert, Ethiopia | 2025-11-05
+c043 | Champs du Dallol Bosso 01.jpg | Champs du Dallol Bosso | 2023-10-11
+c044 | Dallol bosso harikanassou 26.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c045 | Dallol bosso harikanassou 11.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c046 | Dallol bosso harikanassou 25.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c047 | The Danakil Depression.jpg | In the northern part of the Afar Triangle lies the Danakil Depression. At about 125 meters below sea level, it's one of  | 2020-05-05
+c048 | Champs du Dallol Bosso 06.jpg | Champs du Dallol Bosso | 2023-10-11
+c049 | Northeast Ethiopia ESA399449.jpg | The Copernicus Sentinel-1B satellite takes us over Semera in northeast Ethiopia. Semera is a new town with a population  | Taken on 5
+c050 | Rivière du dallol bosso 02.jpg | La rivière du dallol bosso | 2023-10-11
+c051 | Ruins of Dallol, Ethiopia.jpg | Aerial photograph of Dallol, Ethiopia, taken January 2020. Ruins of old Italian mining town. The ground is yellow due to | 2020-01-26
+c052 | Yellow Lake.jpg | Yellow Lake | 2017-12-12
+c053 | Dallol bosso harikanassou 21.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c054 | Gaet'ale Pond.jpg | Gaet'ale Pond, Dallol, Danakil Depression, Ethiopia | 2025-11-05
+c055 | Champs du Dallol Bosso 09.jpg | Champs du Dallol Bosso | 2023-10-11
+c056 | A Sulphur Pond, Danakil Depression, Ethiopia.jpg | A sulphur pond in the Danakil Depression, Ethiopia | 2025-11-05
+c057 | Dallol bosso harikanassou 08.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c058 | Ethiopia - dry landscape in the Danakil Depression.jpg | Ethiopia - dry landscape in the Danakil Depression - taken during an overlanding trip to Ethiopia in 2019 - taken by Tho | 2019-11-15
+c059 | Danakil 703.jpg | Dallol-spektakuläre Farben | 2008-01-31
+c060 | Dallol bosso harikanassou 04.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c061 | Danakil.jpg | Natural beautiful disaster | 2019-03-17
+c062 | Yellow Lake 2.jpg | Yellow Lake | 2017-12-12
+c063 | Dallol bosso harikanassou 17.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c064 | Dallol bosso harikanassou 14.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c065 | Rivière du dallol bosso 18.jpg | La rivière du dallol bosso | 2023-10-11
+c066 | Dallol bosso harikanassou 16.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c067 | Dallol bosso harikanassou 05.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c068 | Dallol bosso harikanassou 06.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c069 | Dallol bosso harikanassou 18.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c070 | Rivière du dallol bosso 21.jpg | La rivière du dallol bosso | 2023-10-11
+c071 | Rivière du dallol bosso 01.jpg | La rivière du dallol bosso | 2023-10-11
+c072 | Rivière du dallol bosso 03.jpg | La rivière du dallol bosso | 2023-10-11
+c073 | Champs du Dallol Bosso 11.jpg | Champs du Dallol Bosso | 2023-10-11
+c074 | Rivière du dallol bosso 22.jpg | La rivière du dallol bosso | 2023-10-11
+c075 | Rivière du dallol bosso 13.jpg | La rivière du dallol bosso | 2023-10-11
+c076 | Dallol bosso harikanassou 24.jpg | La rivière du Dallol bosso harikanassou | 2023-10-11
+c077 | Champs de production dallol 07.jpg | Champs de production dallol | 2023-10-11
+c078 | Champs du Dallol Bosso 10.jpg | Champs du Dallol Bosso | 2023-10-11
+c079 | Champs du Dallol Bosso 08.jpg | Champs du Dallol Bosso | 2023-10-11
+c080 | Rivière du dallol bosso 12.jpg | La rivière du dallol bosso | 2023-10-11
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 65.4s)
+  0.58  Walk out onto the Danakil Depression in northeastern Ethiopia and you are standing
+  5.62  in one of the lowest places on land, up to three hundred ninety four feet,
+  10.10  or one hundred twenty meters, below sea level.
+  13.39  Rising from the salt plain is a mound about one hundred thirty feet,
+  17.22  or forty meters, high.
+  19.05  Its crater like top is covered in hissing vents and colored ponds.
+  23.36  Brine in some of them reaches two hundred twenty six degrees Fahrenheit,
+  27.55  and some have a pH at or below zero.
+  30.71  The area holds an official world record,
+  33.37  the highest annual mean temperature ever recorded,
+  36.50  thirty four point five degrees Celsius, or about ninety four degrees Fahrenheit,
+  41.37  from a study published in nineteen sixty seven.
+  44.39  Less than eight inches of rain falls here in a year.
+  47.97  People call this mound a volcano, and it looks like one.
+  51.61  But the scientists who mapped it say no volcanic rock has ever been found on it.
+  56.56  It is made almost entirely of salt.
+  59.20  So how does a hill of salt behave like a volcano,
+  62.24  and is anything alive in those pools?
+SCENE 02 (length 71.2s)
+  0.49  To understand Dallol, start with the basin around it.
+  4.25  The Danakil Depression is about one hundred twenty four miles,
+  7.86  or two hundred kilometers,
+  9.86  long and between thirty one and ninety three miles wide,
+  13.33  and it sits where three tectonic plates and a small microplate meet.
+  17.61  To the west, the Ethiopian plateau climbs above six thousand five hundred feet.
+  22.49  To the east, lie the Danakil Alps.
+  25.45  Scientists think a northern arm of the Red Sea once reached into this basin.
+  30.29  Then uplift and doming, which came before magma flows from the Alid volcano,
+  35.77  closed the passage at the Gulf of Zula, in what is now Eritrea.
+  40.41  Ancient corals and giant clamshells show that seawater flooded in at least twice,
+  45.79  around two hundred thirty thousand and one hundred twenty thousand years ago.
+  50.29  Once the sea was cut off, the water evaporated, and over
+  53.59  several thousand years it left a salt sequence about one point two miles thick.
+  58.36  Geophysical surveys suggest the
+  60.23  full pile of salt and related minerals could reach at least one point four miles.
+  64.94  That buried salt is the raw material for everything that follows.
+  68.63  All it needed was heat.
+SCENE 03 (length 71.6s)
+  0.48  When did the hill appear?
+  2.32  According to a twenty twenty study in Frontiers in Earth Science by José
+  6.51  López-García and colleagues, quite recently.
+  9.94  They point to a layer of gypsum and anhydrite
+  12.58  that settled out of a large salt lake called Afrera.
+  15.78  Radiocarbon dating of shells in that lake's deposits,
+  19.06  collected about fifteen miles northwest of Lake Afrera,
+  22.60  gave an age of roughly five thousand eight hundred forty years.
+  26.62  At the foot of the Dallol mound, that layer lies about
+  29.69  three hundred sixty feet below sea level.
+  32.38  On top of the mound, it sits near two hundred sixty feet.
+  35.85  The researchers read that difference as uplift, and they conclude the dome rose
+  40.25  after the lake deposits formed, so within about the last six thousand years.
+  45.07  Their idea is that basalt magma pushed into the salt from below
+  49.45  and bent the layers upward.
+  51.53  Another team, using radar satellite data,
+  54.49  has proposed a magma chamber about one point five miles under the dome.
+  59.21  The authors present all this as a model, not a settled fact.
+  63.37  Dallol sits about twenty miles from two true volcanoes,
+  67.37  Maraho to the north and Gada Ale to the south.
+SCENE 04 (length 65s)
+  0.49  So is Dallol a volcano?
+  2.50  Many scientists have called it one.
+  4.58  It has a crater like top roughly zero point six miles across and about forty
+  9.35  nine feet deep.
+  10.50  It has geysers and vents and it lines up with the volcanoes along the rift.
+  15.22  But the dome is built from uplifted layers of salt and anhydrite, partly buried
+  19.86  under flows of salt and volcanic materials have never been found on it or close by.
+  25.20  López-Garcías team proposes that heat from magma melted and mobilized salt,
+  30.90  which then escaped through fractures and flowed much like lava.
+  34.65  They point to dense dark salt flows rich
+  37.69  in the iron mineral hematite that cracked into hexagonal columns as they cooled.
+  43.03  They call the process halo volcanism and they argue that the strict definition
+  47.95  of a volcano as molten silicate rock may need to be widened.
+  53.13  The same study describes Dallol as protovolcanic,
+  56.89  a rare chance to watch the early steps of a volcano's birth
+  60.74  and suggests it may become a full volcano in the future.
+SCENE 05 (length 67.9s)
+  0.58  This land is not empty.
+  2.78  The Afar people have cut salt here for generations.
+  6.31  The main source is Lake Asale,
+  8.65  also called Lake Karum,
+  10.69  about nineteen miles south of Dallol
+  12.98  and three hundred ninety four feet below sea level.
+  16.10  Afar miners chop slabs from the crust by hand,
+  19.49  and camels and donkeys carry them for one to two days to
+  22.95  the trading town of Berahile.
+  25.18  Abdu Ibrahim Mohammed,
+  27.14  interviewed by Reuters, began trekking with these caravans at age fifteen.
+  32.33  At fifty one he was retired and had passed his camels to his son.
+  36.88  A camel can carry up to three hundred pounds of salt,
+  40.01  which sells for about ten dollars.
+  42.35  Salt was called white gold here,
+  44.65  and it was a form of currency in Ethiopia until the twentieth century.
+  49.28  One researcher, citing earlier work,
+  52.01  estimates that about seventy thousand animals carry between ten thousand and
+  56.81  twenty thousand tons of salt along a trail of roughly one hundred miles each year.
+  62.14  Most Afar people are herders.
+  64.32  Only a minority make their living from the salt.
+SCENE 06 (length 74.7s)
+  0.49  Not everything here is slow.
+  2.61  In nineteen twenty six,
+  4.34  an Afar inhabitant watched a new lake appear after a phreatic explosion,
+  9.62  a blast caused by superheated water flashing to steam.
+  13.58  That is how the Black Lake was born,
+  15.94  and it is the best dated event in Dallol's recorded history,
+  19.70  reported in a geological study published in nineteen sixty eight.
+  23.77  The lake is small, about forty nine feet across and about thirty three feet deep,
+  28.90  and it holds an extremely salty brine at about one hundred fifty
+  32.77  eight degrees Fahrenheit.
+  34.66  It sits beside Black Mountain, about one
+  37.06  point two miles southwest of the main crater, where massive flows of bischofite,
+  41.94  a magnesium chloride salt, ooze out every few months.
+  46.10  Satellite images show them spreading across the ground in May nineteen ninety,
+  50.34  December two thousand, and January two thousand thirteen.
+  54.10  In twenty sixteen, scientists detected occasional explosive activity there, which
+  59.06  they called salt bombs, from fluids around two hundred thirty degrees Fahrenheit.
+  64.03  Huge salt boulders
+  65.30  lie near the open fissures, evidence that the ground has thrown them out.
+  69.67  The researchers say the whole system can change in a matter of days or weeks.
+SCENE 07 (length 71.9s)
+  0.50  Beneath the salt lies something worth money.
+  3.42  Between two thick layers of rock salt sits a potash unit
+  6.90  called the Houston Formation,
+  8.82  and mining companies have explored it since early in the twentieth century.
+  12.97  One estimate places a potash level about zero point six miles down,
+  17.46  and between seven and thirty three feet thick.
+  20.41  At Dallol itself, the hot vents also left sulfur.
+  24.88  Between nineteen forty nine and nineteen fifty four,
+  28.30  the Dallol Potash, Magnesium, and Sulfur Mines Ethiopian
+  32.56  Company Limited worked sulfur deposits near a mining village by the dome.
+  37.20  In nineteen fifty four, the rights passed to the Ralph M.
+  40.55  Parsons company,
+  41.83  which continued the work until nineteen sixty eight.
+  45.11  Today, a travel guide calls Dallol a ghost town,
+  48.60  and the Danakil potash deposit has
+  50.71  been the subject of more recent technical reports,
+  53.74  including resource estimates from two thousand ten and two thousand eleven.
+  57.98  For decades then, people tried to make a living from this ground.
+  61.98  The same guide notes that heat is not the only thing visitors feel here.
+  66.46  Earth tremors are frequent, and several active volcanoes lie nearby.
+SCENE 08 (length 64.4s)
+  0.50  Then there are the colors.
+  2.33  On the dome, salt builds into small cones around geysers and fumaroles,
+  7.63  and some grow into chimneys up to about six and a half feet tall.
+  11.85  Water spills down terraced pools in cascades.
+  15.35  Those pools hold iron, manganese, and sulfur in different chemical forms,
+  20.16  and together they paint the water green, orange, and yellow.
+  24.21  The brine is hyperacid, with a pH at or below zero, and it is packed with salt.
+  30.48  The geysers are modest.
+  32.13  They throw brine up about an inch, for a few seconds, at irregular intervals.
+  36.95  About two and a half miles southeast,
+  39.41  the Yellow Lake bubbles at around one hundred and four degrees Fahrenheit.
+  43.50  A twenty nineteen study reports that it emits gases toxic to animals,
+  47.98  and that numerous dead birds lie around it.
+  50.72  Visiting is not simple. A travel guide warns against going on your own because of
+  55.19  the risk of violence and the harsh desert,
+  57.57  and the scientists who worked here thank the Ethiopian army and the Afar police
+  62.05  for providing security.
+SCENE 09 (length 74.3s)
+  0.51  Dallols biggest recent change came in late two thousand four.
+  4.75  Between October twenty two and November fourth, an earthquake swarm
+  8.58  shook the area.
+  9.88  Scientists who studied radar
+  11.62  satellite data later interpreted it as a fault movement and a dike intrusion,
+  16.48  a sheet of magma forcing its way into the crust,
+  19.43  fed by a magma
+  20.41  chamber about one point five miles down that nobody had known about.
+  24.51  Landsat images taken on October thirteen and November fourteen show the result.
+  29.43  A temporary lake flooded the crater,
+  31.62  new areas of hot brine appeared on its southern rim,
+  34.97  and fresh fractures opened across the dome.
+  37.83  Hydrothermal activity then migrated north.
+  40.96  In two thousand five, the Yellow Lake saw intense geyser activity.
+  45.61  In early January two thousand eleven,
+  48.17  observers reported an explosive event at Dallol,
+  51.29  and the Smithsonians Global Volcanism Program lists
+  54.65  confirmed eruptions in nineteen twenty six and twenty eleven, both phreatic.
+  59.52  The researchers describe the domes current stage as relatively calm,
+  63.60  driven by dewatering and degassing,
+  66.08  with occasional explosions. They call the two thousand four intrusion the
+  70.40  most recent reminder of the rifting beneath this ground.
+SCENE 10 (length 74s)
+  0.48  In May two thousand nineteen,
+  2.50  a study in Scientific Reports reported evidence of ultra small
+  6.34  microorganisms living in the hot springs of Dallol. It would have been a record.
+  11.13  Five months later, a French and Spanish team led by Purificación López-García
+  16.49  published a different conclusion in Nature Ecology and Evolution.
+  20.50  After analyzing many more samples with careful controls against contamination,
+  25.69  they reported no microbial life in the hot hyperacid pools on the dome,
+  30.64  or in the magnesium rich black and yellow lakes.
+  34.07  They identified two chemical barriers,
+  36.64  including an abundance of chaotropic magnesium salts,
+  40.32  which break down the bonds that hold biological molecules together.
+  44.63  López-García also warned that some silica rich mineral particles look like cells
+  49.75  under a microscope, which may have led other studies to read them as fossils.
+  54.22  Life does exist nearby,
+  56.31  in the salt canyons, a cave reservoir,
+  59.26  the salt plain and Lake Assale.
+  61.51  The team found tiny archaea only two hundred to three hundred nanometers wide,
+  66.44  many from groups with no known salt loving members.
+  69.58  Their conclusion was that liquid water alone does not mean life.
+SCENE 11 (length 73s)
+  0.48  What is it like today?
+  2.00  The European Space Agency's Sentinel two satellite photographed the northern
+  6.58  Danakil Depression on August seventh, twenty twenty five.
+  10.32  In false color,
+  11.46  a pink expanse marks the hydrothermal system of hot springs and acid ponds,
+  16.18  with Dallol shown in green at its center.
+  18.94  Even in winter,
+  20.18  daytime temperatures can exceed one hundred thirteen degrees Fahrenheit.
+  24.42  On the ground, the place keeps changing.
+  27.30  In January two thousand sixteen,
+  29.86  researchers mapped about nine acres of active steam ground,
+  33.94  vents and ponds, less than half the area estimated in two thousand twelve.
+  39.29  A year later, in January two thousand seventeen,
+  42.75  the active surface had grown to about thirty six acres.
+  46.40  The team worked with drones and a helicopter,
+  49.07  which landed on tiny islands in Lake Assale.
+  52.05  Dallol has also drawn attention as a planetary analog,
+  55.97  a place on Earth that resembles some regions of Mars,
+  59.31  according to a twenty nineteen study in Astrobiology.
+  63.05  Meanwhile, caravans still cross the salt plain, and the pools keep forming,
+  68.37  drying and refilling,
+  70.12  sometimes in a matter of days.
+SCENE 12 (length 28.9s)
+  0.48  The twenty twenty study's authors suggest Dallol
+  3.14  could be the early stage of a true volcano,
+  5.83  like Maraho to the north, or Gada Ale to the south.
+  9.62  They point to a salt dome about twenty miles south,
+  12.74  roughly three hundred thirty feet high and cut by basalt dikes,
+  16.82  as a possible picture of what Dallol may become.
+  19.96  Nobody can say when, or whether.
+  22.50  For now, the hill keeps hissing,
+  24.47  and its pools keep forming,
+  26.24  drying and starting again.

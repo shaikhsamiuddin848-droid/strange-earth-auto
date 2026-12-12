@@ -31,17 +31,35 @@
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-12T08:39:21.590Z"
+   "status": "done",
+   "at": "2026-12-12T08:42:46.926Z",
+   "note": "approved online"
   },
   "voice": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-12T08:42:46.991Z",
+   "at": "2026-12-12T08:43:36.680Z",
+   "result": {
+    "credits": 14482,
+    "minutes": 13.4
+   },
+   "seconds": 50
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-12T08:43:36.681Z",
+   "at": "2026-12-12T08:49:18.374Z",
+   "result": {
+    "photos": 80,
+    "sheets": 4
+   },
+   "seconds": 342
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-12T08:49:18.375Z"
   },
   "draft": {
    "status": "todo"
@@ -69,7 +87,12 @@
    "at": "2026-12-12T08:39:21.527Z",
    "stage": "factcheck",
    "note": "free Claude wrote + checked it: 1961 words, 12 scenes"
+  },
+  {
+   "at": "2026-12-12T08:42:46.926Z",
+   "stage": "approve_script",
+   "note": "approved online"
   }
  ],
- "updated": "2026-12-12T08:39:21.590Z"
+ "updated": "2026-12-12T08:49:18.375Z"
 }
