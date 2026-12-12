@@ -1,0 +1,37 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Ethiopia",
+  "url": "https://en.wikipedia.org/wiki/Ethiopia",
+  "file": "wiki-Ethiopia.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "web",
+  "title": "Oldest Homo sapiens fossil claim rewrites our species' history",
+  "url": "http://www.nature.com/news/oldest-homo-sapiens-fossil-claim-rewrites-our-species-history-1.22114",
+  "file": "web-2.md"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Archaeologists Uncover Evidence of an Ancient High-Altitude Human Dwelling",
+  "url": "https://www.smithsonianmag.com/smart-news/found-earliest-evidence-high-altitude-home-humans-180972878/",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Addis Ababa Emerges From a Long, Bloody War",
+  "url": "https://www.washingtonpost.com/archive/politics/1979/03/21/addis-ababa-emerges-from-a-long-bloody-war/263ac7da-0f96-444c-ab87-03c80bb1632a/",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Why a photo of Mengistu has proved so controversial",
+  "url": "https://www.bbc.com/news/world-africa-45043811",
+  "file": "web-5.md"
+ }
+]

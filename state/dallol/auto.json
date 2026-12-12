@@ -1,0 +1,59 @@
+{
+ "slug": "dallol",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-12T08:31:19.927Z",
+   "at": "2026-12-12T08:32:30.717Z",
+   "result": {
+    "sources": 5,
+    "facts": false
+   },
+   "seconds": 71
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-12T08:32:30.718Z",
+   "at": "2026-12-12T08:32:30.720Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-12T08:32:30.721Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-12T08:32:30.721Z"
+}
