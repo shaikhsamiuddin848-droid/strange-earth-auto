@@ -250,7 +250,20 @@ function renderDetail() {
 async function act(p, body, msg) { $("#detail").querySelectorAll("button").forEach((x) => (x.disabled = true)); try { const r = await api(p, body); toast(r.queued ? "Sent. The cloud is starting it now (status updates in a few minutes)." : msg); } catch (e) { toast("Failed: " + e.message); } load(true); }
 function render() { if (!S) return; renderList(); const typing = document.activeElement && ["TEXTAREA", "INPUT"].includes(document.activeElement.tagName); if (!typing) renderDetail(); }
 let lastJson = "";
-async function load(force) { try { const j = await api("/api/state"); const k = JSON.stringify(j); if (!force && k === lastJson) return; lastJson = k; S = j; render(); } catch (e) { $("#detail").innerHTML = `<div class="err">Could not load: ${esc(e.message)}</div>`; } }
+// A failed poll (wifi blip, laptop waking up, GitHub slow) keeps the page as it is and tries again; only the very first load shows the error.
+let loadFails = 0;
+async function load(force) {
+  for (let i = 0; i < 3; i++) {
+    try { const j = await api("/api/state"); loadFails = 0; const k = JSON.stringify(j); if (!force && k === lastJson) return; lastJson = k; S = j; render(); return; }
+    catch (e) {
+      if (e.message === "login") return location.reload(); // cookie expired: back to the sign-in page
+      if (i < 2) { await new Promise((r) => setTimeout(r, 1500 * (i + 1))); continue; }
+      loadFails++;
+      if (!S) $("#detail").innerHTML = `<div class="err">Could not load: ${esc(e.message)}. Trying again every few seconds…</div>`;
+      else if (loadFails >= 3) toast("Connection problem: showing the last known status, retrying…");
+    }
+  }
+}
 load(); setInterval(load, 8000);
 </script>
 </body>
