@@ -175,5 +175,14 @@
   "slug": "dallol",
   "gate": "factcheck",
   "at": "2026-12-12T08:38:55.689Z"
+ },
+ {
+  "id": "505a63e8-d84d-459b-893a-978504f2172a",
+  "type": "approve",
+  "slug": "dallol",
+  "gate": "approve_script",
+  "note": "",
+  "url": "",
+  "at": "2026-12-12T08:42:18.386Z"
  }
 ]
