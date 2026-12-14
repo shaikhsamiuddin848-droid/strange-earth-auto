@@ -269,7 +269,7 @@ function packProject(slug) {
   const parts = [`projects/strange-earth/${slug}`, `graphics/compositions/${slug}`, `graphics/assets/${slug}`].filter((p) => existsSync(path.join(ROOT, p)));
   if (!parts.length) return;
   const tgz = path.join(ROOT, `project-${slug}.tgz`);
-  execFileSync("tar", ["-czf", tgz, "--exclude=work/draft/*.mp4", "--exclude=work/delivery", "--exclude=work/bundle", "--exclude=*.tgz", ...parts], { cwd: ROOT, stdio: "inherit" });
+  execFileSync("tar", ["-czf", path.basename(tgz), "--exclude=work/draft/*.mp4", "--exclude=work/delivery", "--exclude=work/bundle", "--exclude=*.tgz", ...parts], { cwd: ROOT, stdio: "inherit" });
   uploadAsset(release(slug), tgz, "project.tgz");
 }
 function uploadOutputs(slug) {
