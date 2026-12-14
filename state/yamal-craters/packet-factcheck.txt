@@ -1,0 +1,838 @@
+You are the writer and fact checker for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+TOPIC: Siberia's exploding craters (Yamal)
+Below are the channel rules and the RAW SOURCES (Wikipedia articles and the news/science pages they cite).
+
+YOUR JOB: write the full narration of a 12–15 minute documentary, using ONLY facts from the RAW SOURCES.
+- 12 or 13 scenes. Each scene is ONE paragraph of spoken narration, about 160–190 words; the last scene about 80 words. Total 2,000–2,300 words.
+- Format "one place, deep": the strangest concrete fact as the hook (first 15 seconds) + a question → how it formed / works → the people it affected (deaths, accidents, rescues, human stories) → the science → what it is like today → what happens next.
+- Every number, date and name must be in the sources. Say "scientists think" / "by some estimates" where it is not settled. Attribute disputed claims. No invented quotes, people or details.
+- No "This Is Real", "Welcome to Strange Earth", "in this video", no hype words; American spelling; miles/feet/°F first, metric after; numbers written so they read well aloud; no lists, headings or stage directions inside the narration.
+- Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<PIN>>>
+PLACE NAME | REGION · COUNTRY | latitude (decimal, e.g. 44.4280) | longitude (decimal, e.g. -110.5885)
+<<<TAGS>>>
+10–14 YouTube search tags, comma separated
+<<<PHOTOS>>>
+1: 3 short Wikimedia Commons search phrases for REAL photos of what scene 1 shows, separated by ;
+2: …
+(one line per scene)
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports the key numbers (e.g. "S1: 1,000 hot springs"), and anything you left out because the sources disagree
+
+========== CHANNEL RULES ==========
+# Strange Earth: channel rules
+
+The user's own existing channel (@StrangeEarth99, 50 videos before it joined this system on 2026-11-24). Keep its name, badge and topic family; fix what kept views at 1–30 per video.
+
+## What went wrong before (don't repeat)
+- **Footage didn't show the real place.** The Devil's Kettle video ran a random dark stock waterfall and a forest stream. The thumbnail promises a spectacular place, the video shows something generic → viewers leave.
+- **Videos got shorter** (8–10 min → 4–6 min) while the two best ones were 8+ min.
+- **"Pretty place" topics** (pink lake, chocolate hills, salt mirror) got 1–3 views. Danger / human story / insane scale got the views (jungle cave 231, catacombs 127).
+- **Titles**: "This Is Real" on half of them, some read like keyword lists ("The Chocolate Hills Hundreds of Matching Hills").
+- **Thumbnails**: all one formula, text repeats the title, fantasy AI picture.
+- **No chapters, no sources** in descriptions; 50 videos in 2 months (quantity over quality).
+
+## Look (what makes it a Strange Earth video)
+- 1920×1080, natural rich colour. Feel: an explorer's field journal — wonder first, then the danger.
+- **At least half of every video is the real place**: archive photos (`npm run archive`), NASA/Landsat/Sentinel satellite views, maps, licensed footage of that exact place. Every still gets a slow push/pan.
+- AI stills (`npm run kaggle`) only for what no camera can show: under the ground, cut-aways, the past, the "what would happen" moments. Never present an AI image as a photo of the place.
+- Never stock footage of a *different* place pretending to be this one. If a generic clip is used (e.g. lava, fog), the narration must be general at that moment.
+- First 30 s: globe/map zoom down to the place + a **location pin tag** (name, country, coordinates, Bebas Neue + DM Mono, sulphur yellow on dark soil).
+- **Big numbers** on 5–8 key facts (sulphur yellow Bebas count-up + parchment unit).
+- **Cut-away diagrams** when the mystery is about how it works (where the water goes, why the lake explodes): simple field-journal style drawings on parchment.
+- Cut every 4–6 s; vary shot types (map, photo, satellite, diagram, number, AI cut-away) — no two alike in a row.
+- Look must stay distinct from Decoded Planet (dark news cards), Last Light (cold teal film), Mega Machines (warm gold), Impact Desk (paper case file). See `channels/STYLES.md`.
+
+## Script
+- **Length: aim for 20–30 min (~3,000–4,500 words)**; the hard floor stays 12 min (~2,000 words). Top Earth-discovery channels (New Nature, Astrum Earth, Mr. Science: ~1M+ median views, research in `channels/_research/discovery-niche.md`) run 18–40 min. Only go long when the topic really has the story; never pad.
+- **Discovery structure (default for one-place videos):**
+  1. **Cold open (0:00–0:30)**: straight onto the real place (globe zoom + pin tag) and ONE "impossible" fact that makes the viewer ask how ("a lake under 2 miles of ice that never froze", "a hole so deep the rock flowed like plastic"). End on the question the video answers. No "Welcome to Strange Earth".
+  2. **The story of how we found out**: the history/expedition thread in order, with real people and dates (e.g. HMS Challenger 1875 → Trieste 1960 → Cameron 2012) — **or a layer-by-layer descent** (surface → 1 mile → the bottom), each layer a new strange fact and a new danger.
+  3. **Today's risk / race**: what is happening there now — who is drilling, mining, racing, what could go wrong, what the newest evidence says. End with one last strange thought, not a subscribe request.
+- Other format options still fine: **One place, deep** (mystery → people it affected → theories → answer → what next) and **Compilation** "N places where …" (5–7 places, each with its own pin tag) — good for pretty-place topics that would be thin alone.
+- Keep the danger / human-story angle in every video: someone died, nearly died, risked everything, or lives there now.
+- Every claim true and sourced; list sources in the description. Say "scientists think" where it's not settled. A discovery must be a real published finding, never "NASA confirmed" hype.
+- Narration: ai33 ElevenLabs **Adam** voice (profile.json; since video #2), calm documentary tone, second person sometimes ("If you stood here…"). Fallback edge-tts `en-GB-RyanNeural` -4%.
+
+## Titles
+- A concrete claim, number or contradiction + tension. Under ~60 characters.
+- **Discovery formats that win (use when they fit, rotate them):**
+  - "What They Found Under ___" / "What They Found at the Bottom of ___"
+  - "The ___ That Shouldn't Exist"
+  - "We Were Wrong About ___"
+  - "Why Scientists Are Drilling Into ___"
+  - plus the existing claim/number style ("This Lake Killed 1,746 People in One Night").
+- **Honest-title rule:** the title and thumbnail must be true to what the video shows. Never "NASA CONFIRMED", "SHOCKING", "BREAKING", "UNREAL", "WATCH NOW", ALL-CAPS hype, fake news bars, fake LIVE tags or other organisations' logos (NASA, CNN…). Channels doing that sit at 1–3K views; the honest-curiosity ones get millions.
+- Never "This Is Real", "Mystery No One Agrees", or the place name dumped at the end.
+- Good: "Scientists Threw Dye Into This Waterfall. Nothing Came Out." · "This Lake Killed 1,746 People in One Night" · "A Cave So Big It Makes Its Own Clouds" · "The Lakes Under Antarctica That Shouldn't Exist".
+
+## Thumbnails
+- Keep the gold STRANGE EARTH badge top-right.
+- 2–4 heavy words in yellow/white that add to the title, never repeat it ("WHERE DOES IT GO?" is OK, "THE CHOCOLATE HILLS" is not).
+- One focal object, big. Prefer a real photo pushed in colour + red circle/arrow; AI scene allowed only if it shows something that really exists there.
+- Premium look: one big cinematic visual of the real place (or a true cut-away of it). No fake news bars, LIVE tags or other organisations' logos.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Publishing
+- Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
+- 1–2 videos a week, better ones, instead of one a day.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Gas emission crater
+https://en.wikipedia.org/wiki/Gas_emission_crater
+
+Gas emission crater
+https://en.wikipedia.org/wiki/Gas_emission_crater
+
+A gas emissions crater or GEC is a crater that is left by an explosion that is believed to be caused by an overheated buildup of gas stuck below a layer of permafrost. The gas is primarily methane (also known as "natural gas") and is generally believed by experts to have seeped up from large underground reserves toward the Earth's surface "through some kind of geological fault," getting trapped when they reach the bottom of the permafrost. First known to have occurred in 2013, they are occurring solely in Siberia, where there are large stores of natural gas below a melting surface layer of permafrost. They are believed to be a byproduct of global climate change, since the warming of Siberia's climate weakens the permafrost enough to allow a sub-surface methane buildup to cause an outburst. The release of this previously trapped methane into the atmosphere is also likely to increase the speed of global climate change.
+Gas emission craters were first spotted in 2013; later satellite analysis has indicated that it was formed sometime between October 9 and November 1, 2013. Most famously, the discovery of the Yamal crater in 2014 quickly drew the attention of world media. As of 2020, there were 17 known gas emissions craters, all of which are in the circumpolar regions of Western Siberia, on either the Yamal Peninsula or the neighboring Gydan Peninsula, which both sit atop large underground methane reserves. They are variously located on land as well as at the bottom of rivers and lakes. Soon after their discovery, the term "gas emissions crater" was proposed and subsequently accepted by the scientific community.
+
+
+== Cause ==
+
+Initially, with the sudden global fame of the Yamal crater, various hypotheses of its origin were put forward, including military tests, meteorite impact, UFOs, or the collapse of an underground gas facility. Later, in September 2018, a group of researchers from Moscow State University published an article in the journal Scientific Reports that claimed that the Yamal crater was the first cryovolcano discovered on Earth. 
+
+Subsequently, however, in the course of scientific research, the scientific community has come to the general conclusion that the crater was formed as a result of the so-called gas release – an underground explosion of methane hydrates which ejects into the air all the rock and soil above it (along with releasing the methane itself). More specifically, their formation most likely occurs under the influence of fluid-dynamic processes in permafrost, which lead to the appearance of zones of accumulation of free natural gas near the surface. In this case, when the reservoir pressure of the accumulated gas fluids exceeds the pressure of the overlying strata, an avalanche-like outburst of gas-saturated rocks may occur. While thawing can promote methane release it has also been suggested that surface ice-melt water can migrate downward propelled by osmotic pressure associated to the concentration difference with a cryopeg, a lens of high-salinity water below, working as a mechanism for the accumulation of overpressure driving explosions.
+
+
+
+### SOURCE S2: Timeline of the Russo-Ukrainian war (1 December 2023 – 31 March 2024)
+https://en.wikipedia.org/wiki/Timeline_of_the_Russo-Ukrainian_war_(1_December_2023_%E2%80%93_31_March_2024)
+
+Timeline of the Russo-Ukrainian war (1 December 2023 – 31 March 2024)
+https://en.wikipedia.org/wiki/Timeline_of_the_Russo-Ukrainian_war_(1_December_2023_%E2%80%93_31_March_2024)
+
+This timeline of the Russo-Ukrainian war covers the period from 1 December 2023 to 31 March 2024.
+This period was characterized by an increased reliance on drones and missiles amid an increasing shortage of Ukrainian artillery ammunition and tanks.
+
+
+== December 2023 ==
+
+
+=== 1 December ===
+Ukraine claimed that Russian forces launched 25 Shahed drones and one Kh-59 missile. Ukrainian forces claimed to have downed 18 of the drones and the missile.
+Ukraine said it had successfully tested domestically made electromagnetic warfare systems to protect soldiers from radar-guided weapons and drones.
+Ukrainian media reported that the Security Service of Ukraine (SBU) was behind another bomb attack on a fuel train passing over a rail bridge on the Baikal-Amur Mainline in the Russian Far East. Ukrainian military intelligence (HUR) claimed that a Russian military refueling station in Melitopol was blown up by partisans, killing several soldiers and damaging military equipment.
+The Russian FSB claimed to have arrested a dual Italian-Russian citizen in relation to the derailing of a freight train near Rybnoye, Ryazan Oblast on 11 November. The FSB claimed that he had been recruited in February 2023 and received training in Latvia.
+Two pro-Russian separatists from the Donbas captured by Ukraine were sentenced to 12 years in prison for treason.
+Russian President Vladimir Putin signed a decree increasing the number of Russian military personnel by 170,000, with the Russian Defence Ministry citing NATO expansion and the war in Ukraine as one of the reasons for the decree.
+In an interview with the Associated Press in Kharkiv, Ukrainian President Volodymyr Zelenskyy acknowledged that the Ukrainian counteroffensive "did not achieve the desired results", and said the war had entered a new phase with the winter season.
+Germany delivered a military aid package to Ukraine that included four HX81 tractors, eight Zetros off-road trucks, four other vehicles, 15 HLR 338 precision rifles, 60,000 rounds of ammunition, five drone-detection systems, laser range finders, and more than 4,000 155 mm shells.
+The US imposed sanctions on three transnational firms for violating a price cap imposed by the US Treasury Department on Russian oil in response to the invasion of Ukraine.
+The International Federation of Red Cross and Red Crescent Societies suspended the membership of the Belarus Red Cross after it refused to remove its head Dzmitry Shautsou, who admitted involvement in the deportation of Ukrainian children from Russian-occupied territories.
+
+
+=== 2 December ===
+Ukraine released a video reportedly showing two unarmed Ukrainian soldiers being executed by Russian soldiers after surrendering near the frontline village of Stepove, Donetsk Oblast. The Ukrainian military later said that the perpetrators were killed on 4 December.
+The SBU said that it had prevented former Ukrainian president Petro Poroshenko from going to Hungary to meet with Prime Minister Viktor Orban, saying that Russia was planning to use the meeting "in psychological operations against Ukraine."
+
+
+=== 3 December ===
+Three people were killed in separate Russian attacks in Donetsk and Kherson oblasts.
+
+
+=== 4 December ===
+The SBU said it had launched two drone strikes that destroyed Russian ammunition and equipment depots near Svatove, occupied Luhansk Oblast. It also arrested a resident of Kyiv on suspicion of aiding Russian airstrikes on the capital and a businessman for trying to sell stolen aircraft components to Russia.
+Nepal confirmed that six of its nationals had been killed while fighting for Russia in Ukraine and that a seventh was captured. CNN later estimated that Russia had recruited thousands of Nepalis to fight its war.
+The Biden administration warned that funding for Ukrainian military aid would run out by the end of the year and requested more funding from the US Congress. Bulgarian president Rumen Radev vetoed an agreement to donate to send 100 surplus APCs to Ukraine, sending the arrangement back to the National Assembly for reconsideration. The assembly subsequently voted to override Radev's veto on 8 December.
+
+
+=== 5 December ===
+
+Two people were killed in a Russian attack on Kherson. One person was killed in a separate attack in Donetsk Oblast.
+The UK Ministry of Defence assessed that Russian forces were in control over most of Marinka, with Ukrainian forces retaining control over "pockets of territory in the western edge of the town".
+The Ukrainian Air Force claimed to have shot down a Russian Su-24M bomber aircraft preparing to launch airstrikes near Snake Island with an anti-aircraft missile from an Su-30SM fighter plane.
+Russia claimed to have shot down 35 Ukrainian drones over Crimea. Ukrainian media reported that the Marine Oil Terminal in Feodosia, a Nebo-M radar system near Baherove, as well as a military helicopter parking lot, a P-18 Terek radar complex, and a Baikal-1M anti-aircraft missile control system were targeted in the attacks, causing significant damage.
+The US imposed sanctions on the head of the Belarus Red Cross, Dzmitry Shautsou, for his role in the deportation of Ukrainian children from Russian-occupied territories, and on Belgium-based businessman Hans de Geetere, who is alleged to lead an international network procuring sophisticated electronics with potential military applications for Russia-based end-users.
+
+
+=== 6 December ===
+Ukrainian media reported that former MP Illia Kyva, who fled to Russia after the 2022 invasion and subsequently called on Putin to launch a "pre-emptive strike" on Ukraine, was shot and killed in a special operation by the SBU in Moscow. It also reported that Oleg Popov, a deputy in the Luhansk People's Republic regional assembly, was killed in a car bombing orchestrated by the SBU in Luhansk city.
+A Ukrainian court sentenced a Russian soldier in absentia to 15 years' imprisonment for shooting at civilians near Izium in June 2023, while a resident of Luhansk Oblast who was captured near Bilohorivka in May 2023 was sentenced to 12 years' imprisonment for joining a pro-Russian armed group.
+The G7 announced that it would ban imports of Russian diamonds from 2024 as part of sanctions imposed against Russia for its invasion of Ukraine.
+The US Senate blocked a funding bill that included aid for Ukraine, Israel and Taiwan, with every Republican senator voting against it.
+Documents seen by Reuters revealed that Ukraine was requesting more weapons from the United States such as three types of drones, F/A-18 Hornets, C-17 Globemasters, C-130J Super Herculess, AH-64 Apache and Black Hawk helicopters, and THAAD air defence systems.
+
+
+=== 7 December ===
+One person was killed in an overnight Russian drone attack on the port of Izmail.
+Ukrainian actor Vasyl Kukharskyy was announced to have died from injuries sustained while fighting on the front in September.
+Russian-installed authorities announced that they would start a "voluntary" evacuation of Nova Kakhovka on 13 December, citing the town's proximity to the fighting in the east bank of the Dnipro River.
+Ukraine imposed sanctions on 300 individuals and entities linked to Russia. Among those sanctioned were Apti Alaudinov, the commander of the Chechen Akhmat battalion fighting in Ukraine, Ramzan Tsitsulayev, former special envoy of Chechen leader Ramzan Kadyrov to Ukraine, Midhat Shagiakhmetov, deputy prime minister of Tatarstan, and Adil Shirinov, CEO of the Ulyanovsk Automobile Plant.
+Russian authorities claimed to have arrested a Belarusian national who was accused of bombing two trains on the Baikal-Amur Mainline on behalf of Ukrainian intelligence on 29–30 November. Two other individuals, including a former soldier were also arrested on suspicion of organizing arson attacks, spying on behalf of Ukraine and sending money to the Ukrainian military.
+A court in Chernihiv Oblast sentenced a Russian soldier to 12 years' imprisonment for abducting and taking hostage a 15-year old for four days in 2022 in an effort to coerce his mother, a soldier, to give intelligence on Ukrainian positions.
+
+
+=== 8 December ===
+One person was killed in a Russian missile attack on Pavlohrad Raion, Dnipropetrovsk Oblast.
+The SBU announced that a former director of a state-owned defense company and three others were charged with trying to embezzle Hr 3.9 million ($106,500) in funds used to procure Su-27 aircraft parts.
+Germany delivered a military aid package to Ukraine that included 11 reconnaissance drones, six border protection vehicles, eight off-road Zetros trucks, 100,000 first aid kits and other medical materials, 33 GMG automatic grenade launchers, and additional 155 mm artillery shells.
+The International Olympic Committee allowed Russian and Belarusian athletes to compete as neutrals in the 2024 Summer Games in Paris, in a decision that was criticized by both Russia and Ukraine.
+
+
+=== 9 December ===
+Two people were killed in a Russian missile attack in Kupiansk. One person was killed in a Russian drone attack on Beryslav, Kherson Oblast.
+
+
+=== 11 December ===
+The Ukrainian Air Force claimed to have downed eight ballistic missiles and 18 drones overnight. One person suffered shrapnel wounds and three others suffered acute reactions to stress in Kyiv. An unfinished apartment building was also damaged.
+One person was killed by Russian shelling in Kherson.
+The UK government announced the transfer to Ukraine of two Sandown class minehunters from the Royal Navy.
+The International Monetary Fund authorised a $900 million disbursement to Ukraine from its loan program.
+Slovak truckers began blockading the Slovakia–Ukraine border demanding that the EU restore entry restrictions on Ukrainian trucking firms that were removed following the Russian invasion.
+
+
+=== 12 December ===
+One person was killed in a Russian drone strike on Odesa.
+Russian air defences reportedly shot down a Ukrainian Tochka-U missile over Belgorod Oblast.
+A "massive" cyberattack caused disruptions at Ukraine's largest mobile phone operator Kyivstar, and Monobank, one of the country's biggest banks. Authorities reported that the attack also disabled air raid warning systems in Kyiv Oblast, Sumy and Dnipro. The Russian hacker group Solntsepek, which is believed by Ukraine to be run by Russian military intelligence, subsequently claimed responsibility for the attack.
+The HUR said that its cyber units, along with the Ukrainian Defence Ministry, hacked into the central server of the Federal Tax Service of Russia, as well as 2,300 of its regional servers, extracting sensitive information and destroying the entire tax database with malware.
+During President Zelenskyy's meeting with US President Joe Biden at the White House, the latter announced a new aid package to Ukraine valued at $200 million.
+Finland announced that it would double its manufacture of artillery shells, both for domestic defence and to ensure supplies to Ukraine.
+
+
+=== 13 December ===
+
+Ukrainian officials said Kyiv was targeted by an overnight Russian air attack. About 53 people were injured, while a hospital and several buildings were damaged. Ukraine claimed it had downed all 20 missiles and drones launched.
+Russia placed the head of the HUR, Kyrylo Budanov, on its wanted list.
+
+
+=== 14 December ===
+One person was killed in a Russian missile attack in Kherson Oblast.
+The UK Ministry of Defence assessed that the Russian 104th Guards Airborne Division likely suffered "exceptionally heavy losses" during its first combat deployment against Ukrainian forces near Krynky.
+Romanian authorities said that the remains of a Russian drone were found on its territory near Grindu, around 20 kilometres from the Ukrainian port of Reni. The drone was believed to have been launched over the previous night heading for targets in Odesa Oblast.
+In Russia, nine drones were reportedly shot down over Kaluga and Moscow Oblasts.
+In a press conference, Putin indicated that Russia would only negotiate with Ukraine "when we achieve our objectives". He stated that another mobilization was unnecessary as "617,000" Russian soldiers were fighting in Ukraine.
+Drone footage emerged appearing to show Russian soldiers in Zaporizhzhia Oblast using Ukrainian POWs as human shields as they advanced, in contravention of the Geneva Conventions that regulate treatment of POWs. One was reportedly shown killed in the video.
+Germany delivered a military aid package to Ukraine that included a Patriot missile system, 7,390 rounds of 155 mm ammunition, 14 drone detection systems, eight off-road Zetros trucks, and three mine clearing systems. Estonia pledged a military aid package worth 80 million euros ($88 million) to Ukraine, that included Javelin anti-tank missiles, ammunition, machine guns, various vehicles and vessels, and diving equipment.
+The Australian Defense Ministry announced a 186 million AUD ($125.6 million) expansion of its Operation Kudu training program for Ukrainian soldiers in the UK.
+
+
+=== 15 December ===
+The EU, minus Hungary, held a "consensus decision" vote that decided to initiate accession talks with Ukraine. However, a four-year funding package, valued at €50 billion, was blocked by Hungary, with Prime Minister Viktor Orbán blocking it because Ukraine is not part of the EU.
+Russia claimed to have shot down ten drones over Kursk Oblast and Crimea.
+The UK imposed sanctions on Novikombank, a subsidiary of the Russian state conglomerate Rostec, for being "involved in obtaining a benefit from or supporting" the Russian government.
+Patriarch Kirill, head of the Russian Orthodox Church, was placed on Ukraine's wanted list for "abetting the conflict".
+Lithuania delivered a military aid package to Ukraine that included millions of cartridges, thousands of short-range anti-tank projectiles, and about a thousand folding beds. It also returned several Leopard 2 tanks that were repaired in the country.
+
+
+=== 16 December ===
+Ukraine claimed to have downed 30 of 31 Russian drones launched overnight over 11 regions, with Kyiv recording its sixth air attack for the month.
+Russian-installed officials in Kherson Oblast claimed that two people were killed in a Ukrainian HIMARS missile attack during an aid distribution event in Nova Mayachka.
+
+
+=== 17 December ===
+A cross-border incursion was launched into Russia by Russian rebels believed to be allied with Ukraine at Terebreno, Belgorod Oblast.
+Two people were killed by Russian shelling in Kherson and Sumy Oblasts. One person was killed in Odesa by a Russian drone that was shot down in a residential area. A total of nine drones were reportedly shot down, along with a cruise missile and an Iskander missile.
+The SBU said a recording device was discovered inside offices that were set to host Ukrainian military commander-in-chief Valeriy Zaluzhnyi.
+Russian officials claimed to have shot down some 33 Ukrainian drones over Lipetsk, Rostov and Volgograd Oblasts.
+The Ukrainian National Agency on Corruption Prevention (NACP) suspended the inclusion of Raiffeisen Bank from its list of international war sponsors following Austrian opposition to new EU sanctions against Russia.
+
+
+=== 18 December ===
+One person was killed by Russian shelling in Kherson.
+The SBU said it had arrested a man in Zaporizhzhia on suspicion of aiding Russian airstrikes on the city.
+The EU imposed a new round of sanctions against Russia to come into force on 1 January 2024, which included a ban on the import of diamonds except for industrial purposes, penalties on the circumvention of the price cap on Russian oil, and sanctions on 29 firms linked to the Russian military.
+Ukrainian Brigadier General Oleksandr Tarnavskyi said that due to shortages of Soviet-era artillery ammunition and lack of Western support, Ukrainian forces had scaled back offensive operations. He also claimed that Russian forces had similar shortfalls in artillery ammunition.
+BAE Systems signed an agreement to repair and maintain artillery systems donated by the UK using Ukrainian employees based in Ukraine.
+
+
+=== 19 December ===
+In Russia, four drones were reportedly shot down over Kaluga and Bryansk Oblasts, while a fifth was intercepted near Moscow, prompting the closure of the city's airports.
+A Ukrainian court sentenced a man to 15 years' imprisonment for trying to recruit SBU agents into a Russian spy network.
+Germany announced several deals worth some $400 million to supply Ukraine with artillery shells. The orders were placed with Rheinmetall and an unidentified French company.
+
+
+=== 20 December ===
+The Ukrainian military acknowledged that Russian forces had advanced by between 1.5 and 2 kilometres in parts of the Avdiivka sector in the past two months and claimed that Russia had taken 20,000 casualties and lost 600 tanks and armored vehicles.
+Ukraine's 26th Artillery Brigade claimed that Russia had concentrated 80,000 troops around Bakhmut in preparation for an offensive on Chasiv Yar, a figure that is as many as during the peak fighting of the Battle of Bakhmut and twice as what Russia was deploying concurrently against Avdiivka.
+Ukrainian media reported that the Ukrainian hacker group Blackjack carried out a cyber attack against the Russian water utility firm Rosvodokanal with the support of the SBU, gaining access to 1.5 TB of data and deleting another 6 TB.
+The SBU placed Russian-Israeli oligarch Mikhail Fridman to its wanted list for helping to finance the Russian war effort in Ukraine.
+The Swiss government announced an emergency winter package to Ukraine worth nearly $30 million.
+
+
+=== 21 December ===
+
+Three people were killed while six others were injured by Russian airstrikes on two mines in Toretsk, Donetsk Oblast. Two people were killed by Russian shelling in Nikopol.
+Two people were injured in a Russian drone attack on a residential building in Kyiv.
+Finland pledged a military aid package to Ukraine valued at 106 million euros ($116 million).
+
+
+=== 22 December ===
+One person was killed in a Russian airstrike in Donetsk Oblast.
+Three Russian Su-34 supersonic fighter-bomber aircraft were reportedly shot down by Ukrainian forces over Kherson Oblast.
+In Russia, a drone was reportedly shot down outside Podolsk, Moscow Oblast.
+Two Russian citizens were sentenced by a court in Khabarovsk to eight and seven years' imprisonment, respectively, "for financing Ukraine's armed forces" after they were accused of donating money to a Ukrainian-linked fund.
+The Dutch government announced that it would deliver 18 F-16s to Ukraine, while Germany sent an arms shipment to Ukraine that included ammunition for Leopard tanks, three Gepard anti-aircraft systems, and two Wisent mine-clearing tanks.
+
+
+=== 23 December ===
+
+One person was killed in a Russian drone attack in Kherson Oblast.
+London Mayor Sadiq Khan agreed to send scrap cars to Ukraine, particularly vehicles that did not met the UK's new efficiency standards, following a request from Kyiv's Mayor Vitali Klitschko to send heavy 4x4 vehicles and trucks that are needed in the frontlines.
+The Institute for the Study of War (ISW), citing statements from the Russian 810th Naval Infantry Brigade, assessed that Russian forces had begun using chemical weapons, particularly CS gas, against Ukrainian forces in Krynky.
+
+
+=== 24 December ===
+Five people were killed in Russian attacks across Kherson Oblast. The Russian-installed mayor of Horlivka, Donetsk Oblast, claimed that one person was killed and six others were injured by Ukrainian shelling in the city.
+The Ukrainian Air Force claimed to have shot down a Russian Su-34 fighter-bomber jet near Mariupol. Another Su-30 was reportedly shot down over the Black Sea.
+Ukraine ordered the evacuation of residents of 19 villages in Sumy Oblast within 5 kilometres of the Russian border due to repeated shelling.
+
+
+=== 25 December ===
+Russia said that its forces had taken Marinka while Ukrainian officials said fighting was still ongoing.
+Ukraine officially celebrated Christmas on 25 December, instead of 7 January for the first time, following President Zelenskyy's decision in July to abandon what he called "Russian heritage".
+The Ukrainian Air Force claimed to have downed 28 out of 31 drones. The drones were downed over five oblasts, while two missiles, a Kh-59 and a Kh-31P, were shot down over Zaporizhzhia Oblast and the Black Sea, respectively.
+
+
+=== 26 December ===
+
+The Ukrainian Air Force claimed to have destroyed the Russian landing ship Novocherkassk in Feodosia following a missile attack by two Su-24s. Russian officials confirmed the attack, during which one person was killed and two injured. Six buildings were damaged. Russian officials also claimed that two Ukrainian Su-24s were shot down.
+Ukrainian military commander Valeriy Zaluzhnyi confirmed that Ukrainian forces had withdrawn to the northern outskirts of Marinka.
+A police officer was killed while four others, including two police officers, were injured after the Kherson railway station was shelled by Russian artillery during a civilian evacuation.
+
+
+=== 27 December ===
+Two people were killed in a Russian drone attack on Odesa.
+In Russia, a drone was reportedly shot down over Rostov Oblast.
+Ukraine sentenced Denis Pushilin, the head of the Donetsk People's Republic, to 15 years' imprisonment in absentia for collaborating with Russia and undermining Ukraine's territorial integrity following his role in organizing the region's unrecognized referendum to join Russia.
+The Ukrainian Defence Ministry announced a new kind of body armour designed specifically for female soldiers that would be manufactured by a Ukrainian company, ending female soldiers having to fund their own body armour or wear male body armour.
+
+
+=== 28 December ===
+
+Two people were killed by Russian shelling in Bilenke, Zaporizhzhia Oblast. One person was killed by Russian shelling in Kharkiv Oblast.
+A Panamanian-flagged cargo vessel on its way to pick up grain in Izmail struck a suspected Russian floating mine in the Black Sea, injuring two sailors.
+The US sent a military assistance package to Ukraine valued at up to US$250 million that includes air defence munitions, 105 mm and 155 mm shells, 15 million rounds of various types of ammunition and anti-armour weapons.
+Two Russian poets were sentenced to up to seven years' imprisonment by a Moscow court for publicly conducting poetry readings critical of the invasion of Ukraine.
+
+
+=== 29 December ===
+
+Russia launched airstrikes at several cities across Ukraine, with many explosions reported. At least 50 people were killed, and more than 160 injured. Some 122 missiles and a "score" of drones were fired according to the Ukrainian Air Force, most of which were intercepted. Air Force commander Mykola Oleshchuk called it "the most massive attack from the air". A maternity hospital in Dnipro was also struck. Ukrainian General Valerii Zaluzhnyi claimed to have intercepted 27 of the drones and 87 of the missiles. One Russian missile, according to Polish army commander Wiesław Kukuła, entered Polish airspace from Ukraine for approximately three minutes, before it "turned back" for Ukrainian airspace.
+
+President Zelenskyy visited Ukrainian positions in Avdiivka.
+The Russian Defense Ministry claimed that two Ukrainian drones were shot down over Kursk and Bryansk Oblasts.
+A Tarantul-class corvette was struck by a Ukrainian drone whilst in harbour at Sevastopol. On 20 January 2024, satellite images confirmed the sinking.
+
+
+=== 30 December ===
+
+Russia claimed to have shot down 32 drones and 13 missiles over Bryansk, Oryol, Kursk, and Moscow Oblasts. In Belgorod, 25 people, including three children, were killed and 108 were injured by shelling. Several homes and water infrastructure were damaged. In Bryansk, the governor claimed that a child was killed, while a recreational centre, 55 homes, private businesses, a pre-school and football field were damaged.
+Seven people were killed in Russian attacks in Donetsk, Kherson, Chernihiv and Zaporizhzhia Oblasts. Twenty-eight people were injured in a Russian missile attack on Kharkiv.
+
+
+=== 31 December ===
+
+Three people were killed by Russian shelling in Borova, Kharkiv Oblast. One person was killed in a Russian drone attack on Odesa. Russia launched a wave of drone and missile attacks in Kyiv and Kharkiv in response to the attack on Belgorod. At least six missiles hit Kharkiv, injuring 22 people and damaging 12 apartment buildings, 13 houses, and a kindergarten.
+
+
+== January 2024 ==
+
+
+=== 1 January ===
+
+Pro-Russian authorities in Donetsk claimed that four people were killed and 13 others were injured by Ukrainian shelling in the city. Three people were killed by Russian shelling in Donetsk, Kharkiv and Kherson Oblasts. Two people were also killed in a Russian drone attack in Sumy Oblast.
+A museum in Lviv about the controversial Ukrainian World War Two fighter Roman Shukhe
+
+### SOURCE S3: The mystery of Siberia’s exploding craters
+https://www.bbc.com/future/article/20201130-climate-change-the-mystery-of-siberias-explosive-craters
+
+The mystery of Siberia’s exploding craters
+https://www.bbc.com/future/article/20201130-climate-change-the-mystery-of-siberias-explosive-craters
+
+Title: The mystery of Siberia’s exploding craters
+
+URL Source: https://www.bbc.com/future/article/20201130-climate-change-the-mystery-of-siberias-explosive-craters
+
+Markdown Content:
+[Skip to content](https://www.bbc.com/future/article/20201130-climate-change-the-mystery-of-siberias-explosive-craters#bbc-main)
+
+[Watch Live](https://www.bbc.com/watch-live-news/)
+
+[](https://www.bbc.com/)
+
+*   [Home](https://www.bbc.com/) 
+*   [News](https://www.bbc.com/news) 
+*   [Sport](https://www.bbc.com/sport) 
+*   [Business](https://www.bbc.com/business) 
+*   [Technology](https://www.bbc.com/technology) 
+*   [Health](https://www.bbc.com/health) 
+*   [Culture](https://www.bbc.com/culture) 
+*   [Arts](https://www.bbc.com/arts) 
+*   [Travel](https://www.bbc.com/travel) 
+*   [Earth](https://www.bbc.com/future-planet) 
+*   [Audio](https://www.bbc.com/audio) 
+*   [Video](https://www.bbc.com/video) 
+*   [Live](https://www.bbc.com/live) 
+*   [Documentaries](https://www.bbc.com/video/docs) 
+
+Site search 
+
+[Home](https://www.bbc.com/)
+
+News
+
+[Sport](https://www.bbc.com/sport)
+
+Business
+
+Technology
+
+[Health](https://www.bbc.com/health)
+
+Culture
+
+Arts
+
+Travel
+
+Earth
+
+Audio
+
+Video
+
+Live
+
+Documentaries
+
+[Weather](https://www.bbc.com/weather)
+
+[Newsletters](https://www.bbc.com/newsletters)
+
+[Watch Live](https://www.bbc.com/watch-live-news/)
+
+# The mystery of Siberia’s exploding craters
+
+1 December 2020
+
+Share Save
+
+[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)
+
+![Image 1](https://static.files.bbci.co.uk/bbcdotcom/web/20261209-134231-91d48f6e06-web-3.32.0-5/grey-placeholder.png)![Image 2: By Richard Gray profile image](https://ichef.bbci.co.uk/images/ic/480xn/p07qnzlc.jpg.webp)
+
+Richard Gray Features correspondent
+
+![Image 3](https://static.files.bbci.co.uk/bbcdotcom/web/20261209-134231-91d48f6e06-web-3.32.0-5/grey-placeholder.png)![Image 4: Evgeny Chuvilin Researchers from the Russian Academcy of Sciences discovered a new crater in Yamal during an expedition in August 2020 (Credit: Evgeny Chuvilin)](https://ichef.bbci.co.uk/images/ic/480xn/p09017gy.jpg.webp)Evgeny Chuvilin
+
+Researchers from the Russian Academcy of Sciences discovered a new crater in Yamal during an expedition in August 2020 (Credit: Evgeny Chuvilin)
+
+**On a remote peninsula in the Arctic circle, enormous wounds are appearing in the permafrost – as something that is worrying scientists bursts out from underground.**
+
+It appeared suddenly and explosively, leaving a ragged pockmark on the landscape.
+
+Around the crater’s edge, the earth is a torn, grey jumble of ice and clods of permafrost. The roots of plants – newly exposed around the rim – show signs of scorching. It gives some idea of just how violently this hole in the middle of the Siberian Arctic materialised.
+
+From the air, the freshly exposed dirt stands out against the green tundra and dark lakes around it. The layers of earth and rock exposed further inside the cylindrical hole are almost black and a pool of water is already forming at the bottom by the time scientists reach it.
+
+Among them is Evgeny Chuvilin, a geologist at the Skolkovo Institute of Science and Technology, based in Moscow, Russia, who has flown out to this remote corner of the Yamal Peninsula in north-west Siberia to take a look. This 164-foot-deep(50m) hole could hold key parts of a puzzle that has been bothering him for the past six years since the first of these mysterious holes was discovered elsewhere on the Yamal Peninsula.
+
+That hole, which was around [66ft (20m) wide and up to 171ft (52m) deep](https://www.nature.com/articles/s41598-018-31858-9), was discovered by helicopter pilots passing overhead in 2014, around 26 miles (42km) from the Bovanenkovo gas field on the Yamal Peninsula. The scientists who visited it – including Mariana Leibman, chief scientist of the Earth Cryosphere Institute, who has been studying the permafrost in Siberia for more than 40 years – described it as an [entirely new feature in permafrost](https://ges.rgo.ru/jour/article/view/67). Analysis of satellite images later revealed that crater – now known as GEC-1 – formed sometime between [9 October and 1 November 2013](http://www.izdatgeo.ru/pdf/earth_cryo/2015-2/13_eng.pdf).
+
+The latest crater was spotted in August this year by a TV crew as they flew past with a team of scientists from the Russian Academy of Sciences during an expedition with local authorities in Yamal. It brings the total number of confirmed craters to have been discovered on Yamal and the neighbouring Gydan Peninsula to 17.
+
+![Image 5](https://static.files.bbci.co.uk/bbcdotcom/web/20261209-134231-91d48f6e06-web-3.32.0-5/grey-placeholder.png)![Image 6: Evgeny Chuvilin Scientists at the Russian Academy of Sciences' Institute of Oil and Gas Problems visited the newest crater during an expedition to Yamal in August 2020 (Credit: Evgeny Chuvilin)](https://ichef.bbci.co.uk/images/ic/480xn/p090189d.jpg.webp)Evgeny Chuvilin
+
+Scientists at the Russian Academy of Sciences' Institute of Oil and Gas Problems visited the newest crater during an expedition to Yamal in August 2020 (Credit: Evgeny Chuvilin)
+
+But exactly what is causing these enormous holes in the permafrost to appear and how suddenly they form is still largely a riddle. There are also unanswered questions about what they mean for the future of the Arctic, along with the people who live and work there. For many of those who study the Arctic, [they are a disquieting sign](https://www.cnbc.com/2017/07/30/siberian-craters-big-releases-of-methane-could-pose-broad-problems.html) that this cold, largely unpopulated landscape at the north of our planet is [undergoing some radical changes](https://www.mdpi.com/2076-3263/10/10/412/htm).
+
+Recent research, however, is now starting to provide some clues about what might be going on. What is clear is that these holes are not forming due to some gradual subsidence as the permafrost melts and shifts below the surface. They explode into being.
+
+“As the blast occurs, blocks of soil and ice are thrown hundreds of metres from the epicenter,” says Chuvilin. “We are faced here with a colossal force, created by very high pressure. Why it is so high still remains a mystery.”
+
+The mystery of Siberia's exploding earth (Image credit: Vasily Bogoyavlensky/OGRI RAS/Getty Images)
+
+Chuvilin is one of a group of Russian scientists – collaborating with colleagues from around the world – who have been visiting these craters to take samples and measurements in the hope of understanding more about what is going on beneath the tundra.
+
+Some scientists have[compared the craters to cryovolcanoes](https://www.nature.com/articles/s41598-018-31858-9)– volcanoes that spew ice instead of lava – thought to exist in some of the distant parts of our solar system on[Pluto](https://www.nature.com/news/icy-volcanoes-may-dot-pluto-s-surface-1.18756), Saturn’s[moon Titan](https://agupubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jgre.20062)and the[dwarf planet Ceres](https://www.nature.com/articles/s41550-018-0574-1). But as more Arctic craters have been studied in various stages of their evolution, they have become known as “gas emission craters”. The name gives some clue to how they are thought to form.
+
+“Analysis based on satellite imagery shows that a[blast makes a giant hole in the place of a pingo](https://www.mdpi.com/2072-4292/12/14/2182/htm), or mound,” says Chuvilin.[Pingos are dome-shaped hills](https://www.sciencedirect.com/science/article/pii/B9780444633699000136)that form when a layer of frozen ground is pushed up by water that has managed to flow underneath it and started to freeze. As the water freezes, it expands to create a mound. Also known in Russia by the local[Yakut name “bulgunnyakhs](https://www.geoexpro.com/articles/2015/12/gas-blowouts-on-the-yamal-and-gydan-peninsulas#:~:text=We%20have%20information%20about%20more,location%20of%20some%20of%20them.)”, they tend to rise and fall with the seasons. Some in Canada have been found to be up to[1,200 years old](https://www.sciencedirect.com/science/article/pii/B978012382225300311X). In most parts of the Arctic, however, these mounds tend to[eventually collapse in on themselves](https://www.erudit.org/en/journals/gpq/1998-v52-n3-gpq153/004847ar/)rather than explode.
+
+There is evidence that the life cycle of gas emission crater can be very short, ranging from 3-5 years – Alexander Kizyakov
+
+It is clear that the mounds in north-west Siberia are behaving differently. They swell “very fast, rising to several metres” before they blow their top suddenly, explains Chuvilin. And instead of freezing water, the uplift appears to be caused by a build-up of gas beneath the ground.
+
+“Pingos take decades to form and last a long time,” says Sue Natali, an Arctic ecologist who studies permafrost and director of the Arctic programme
+
+### SOURCE S4: Mysteries of massive holes forming in Siberian permafrost unlocked by scientists
+https://edition.cnn.com/2021/02/17/world/siberia-craters-arctic-climate-change-scn/index.html
+
+Mysteries of massive holes forming in Siberian permafrost unlocked by scientists
+https://edition.cnn.com/2021/02/17/world/siberia-craters-arctic-climate-change-scn/index.html
+
+Title: Mysteries of massive holes forming in Siberian permafrost unlocked by scientists
+
+URL Source: https://edition.cnn.com/2021/02/17/world/siberia-craters-arctic-climate-change-scn/index.html
+
+Published Time: 2021-02-17T09:11:47Z
+
+Markdown Content:
+Ad Feedback
+
+### CNN values your feedback
+
+ 1. How relevant is this ad to you? 
+
+ 2. Did you encounter any technical issues? 
+
+- [x]  No
+
+ Video player was slow to load content - [x]   Video content never loaded - [x]   Ad froze or did not finish loading - [x]   Video content did not start after ad - [x]   Audio on ad was too loud - [x]   Other issues - [x]  
+
+ Ad never loaded - [x]   Ad prevented/slowed the page from loading - [x]   Content moved around while ad loaded - [x]   Ad was repetitive to ads I've seen previously - [x]   Other issues - [x]  
+
+ Cancel  Submit 
+
+Thank You!
+
+ Your effort and contribution in providing this feedback is much appreciated. 
+
+ Close 
+
+[](https://edition.cnn.com/ "CNN logo")[World](https://edition.cnn.com/world)
+
+[Africa](https://edition.cnn.com/world/africa)
+
+[Americas](https://edition.cnn.com/world/americas)
+
+[Asia](https://edition.cnn.com/world/asia)
+
+[Australia](https://edition.cnn.com/world/australia)
+
+[China](https://edition.cnn.com/world/china)
+
+[Europe](https://edition.cnn.com/world/europe)
+
+[India](https://edition.cnn.com/world/india)
+
+[Middle East](https://edition.cnn.com/world/middle-east)
+
+[United Kingdom](https://edition.cnn.com/world/united-kingdom)
+
+ More 
+
+[Africa](https://edition.cnn.com/world/africa)[Americas](https://edition.cnn.com/world/americas)[Asia](https://edition.cnn.com/world/asia)[Australia](https://edition.cnn.com/world/australia)[China](https://edition.cnn.com/world/china)[Europe](https://edition.cnn.com/world/europe)[India](https://edition.cnn.com/world/india)[Middle East](https://edition.cnn.com/world/middle-east)[United Kingdom](https://edition.cnn.com/world/united-kingdom)
+
+[Watch](https://edition.cnn.com/watch)[Listen](https://edition.cnn.com/audio)[Live TV](https://edition.cnn.com/live-tv)Subscribe[Download app Get app](https://cnn.onelink.me/PVpf/pf4ghgl3)
+
+ Sign in 
+
+ My Account 
+
+*   [Settings](https://edition.cnn.com/account/settings)
+*   [Newsletters](https://edition.cnn.com/newsletters)
+*   [Topics you follow](https://edition.cnn.com/follow?iid=fw_var-nav)
+*   [Sign out](https://edition.cnn.com/2021/02/17/world/siberia-craters-arctic-climate-change-scn/index.html#)
+
+Your CNN account Sign in to your CNN account
+
+[](https://edition.cnn.com/account/log-in)
+
+ Sign in 
+
+ My Account 
+
+*   [Settings](https://edition.cnn.com/account/settings)
+*   [Newsletters](https://edition.cnn.com/newsletters)
+*   [Topics you follow](https://edition.cnn.com/follow?iid=fw_var-nav)
+*   [Sign out](https://edition.cnn.com/2021/02/17/world/siberia-craters-arctic-climate-change-scn/index.html#)
+
+Your CNN account Sign in to your CNN account
+
+[](https://edition.cnn.com/account/log-in)
+
+* * *
+
+[Live TV](https://edition.cnn.com/live-tv)[Listen](https://edition.cnn.com/audio)[Watch](https://edition.cnn.com/watch)
+
+* * *
+
+ Edition 
+
+[US](https://us.cnn.com/?hpt=header_edition-picker)
+
+[International](https://edition.cnn.com/?hpt=header_edition-picker)
+
+[Arabic](https://arabic.cnn.com/?hpt=header_edition-picker)
+
+[Español](https://cnnespanol.cnn.com/?hpt=header_edition-picker)
+
+ Edition
+
+*   [US](https://us.cnn.com/?hpt=header_edition-picker)
+*   [International](https://edition.cnn.com/?hpt=header_edition-picker)
+*   [Arabic](https://arabic.cnn.com/?hpt=header_edition-picker)
+*   [Español](https://cnnespanol.cnn.com/?hpt=header_edition-picker)
+
+* * *
+
+[Africa](https://edition.cnn.com/world/africa)
+
+[Americas](https://edition.cnn.com/world/americas)
+
+[Asia](https://edition.cnn.com/world/asia)
+
+[Australia](https://edition.cnn.com/world/australia)
+
+[China](https://edition.cnn.com/world/china)
+
+[Europe](https://edition.cnn.com/world/europe)
+
+[India](https://edition.cnn.com/world/india)
+
+[Middle East](https://edition.cnn.com/world/middle-east)
+
+[United Kingdom](https://edition.cnn.com/world/united-kingdom)
+
+* * *
+
+Follow CNN
+*   [](https://facebook.com/CNN "Visit us on Facebook")
+*   [](https://twitter.com/CNN "Visit us on X")
+*   [](https://instagram.com/CNN "Visit us on Instagram")
+*   [](https://www.tiktok.com/@cnn?lang=en "Visit us on TikTok")
+*   [](https://www.linkedin.com/company/cnn "Visit us on LinkedIn")
+*   [](https://www.threads.com/@cnn "Visit us on Threads")
+
+Download the CNN App
+
+[](https://cnn.onelink.me/PVpf/q9j1odhf)[](https://cnn.onelink.me/PVpf/43qg6lsp)
+
+* * *
+
+*   [World](https://edition.cnn.com/world)
+    *   [Africa](https://edition.cnn.com/world/africa)
+    *   [Americas](https://edition.cnn.com/world/americas)
+    *   [Asia](https://edition.cnn.com/world/asia)
+    *   [Australia](https://edition.cnn.com/world/australia)
+    *   [China](https://edition.cnn.com/world/china)
+    *   [Europe](https://edition.cnn.com/world/europe)
+    *   [India](https://edition.cnn.com/world/india)
+    *   [Middle East](https://edition.cnn.com/world/middle-east)
+    *   [United Kingdom](https://edition.cnn.com/world/united-kingdom)
+
+*   [US Politics](https://edition.cnn.com/politics)
+    *   [Elections 2026](https://edition.cnn.com/election/2026)
+    *   [Trump](https://edition.cnn.com/politics/president-donald-trump-47)
+    *   [Facts First](https://www.cnn.com/politics/fact-check)
+    *   [CNN Polls](https://edition.cnn.com/polling)
+    *   [2028 Candidate Tracker](https://edition.cnn.com/interactive/politics/2028-presidential-candidates-vis/)
+    *   [Epstein Files](https://edition.cnn.com/politics/epstein-files)
+
+*   [Business](https://edition.cnn.com/business)
+    *   [Tech](https://edition.cnn.com/business/tech)
+    *   [Media](https://edition.cnn.com/business/media)
+    *   [Calculators](https://edition.cnn.com/business/financial-calculators)
+    *   [Videos](https://edition.cnn.com/business/videos)
+
+*   [Markets](https://edition.cnn.com/markets)
+    *   [Pre-markets](https://edition.cnn.com/markets/premarkets)
+    *   [After-Hours](https://edition.cnn.com/markets/after-hours)
+    *   [Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)
+    *   [Investing](https://edition.cnn.com/business/investing)
+
+*   [Health](https://edition.cnn.com/health)
+    *   [Life, But Better](https://edition.cnn.com/interactive/life-but-better/)
+    *   [Fitness](https://edition.cnn.com/health/life-but-better/fitness)
+    *   [Food](https://edition.cnn.com/health/life-but-better/food)
+    *   [Sleep](https://edition.cnn.com/health/life-but-better/sleep)
+    *   [Mindfulness](https://edition.cnn.com/health/life-but-better/mindfulness)
+    *   [Relationships](https://edition.cnn.com/health/life-but-better/relationships)
+
+*   [Weather](https://edition.cnn.com/weather)
+    *   [Video](https://edition.cnn.com/weather/video)
+    *   [Climate](https://edition.cnn.com/climate)
+
+*   [Entertainment](https://edition.cnn.com/entertainment)
+    *   [Movies](https://edition.cnn.com/entertainment/movies)
+    *   [Television](https://edition.cnn.com/entertainment/tv-shows)
+    *   [Celebrity](https://edition.cnn.com/entertainment/celebrities)
+
+*   [Tech](https://edition.cnn.com/business/tech)
+    *   [Innovate](https://edition.cnn.com/business/tech/innovate)
+
+*   [Style](https://edition.cnn.com/style)
+    *   [Arts](https://edition.cnn.com/style/arts)
+    *   [Design](https://edition.cnn.com/style/design)
+    *   [Fashion](https://edition.cnn.com/style/fashion)
+    *   [Architecture](https://edition.cnn.com/style/architecture)
+    *   [Luxury](https://edition.cnn.com/style/luxury)
+    *   [Beauty](https://edition.cnn.com/style/beauty)
+    *   [Video](https://edition.cnn.com/style/videos)
+
+*   [Travel](https://edition.cnn.com/travel)
+    *   [Destinations](https://edition.cnn.com/travel/destinations)
+    *   [Food & Drink](https://edition.cnn.com/travel/food-and-drink)
+    *   [Stay](https://edition.cnn.com/travel/stay)
+    *   [News](https://edition.cnn.com/travel/news)
+    *   [Videos](https://edition.cnn.com/travel/videos)
+
+*   [Sports](https://edition.cnn.com/sport)
+    *   [Football](https://edition.cnn.com/sport/soccer)
+    *   [Tennis](https://edition.cnn.com/sport/tennis)
+    *   [Golf](https://edition.cnn.com/sport/golf)
+    *   [Motorsport](https://edition.cnn.com/sport/motorsport)
+    *   [US Sports](https://edition.cnn.com/sport/us-sports)
+    *   [Olympics](https://edition.cnn.com/sport/milan-cortina-winter-olympics-2026)
+
+*   [Science](https://edition.cnn.com/science)
+    *   [Space](https://edition.cnn.com/science/space)
+    *   [Life](https://edition.cnn.com/science/life)
+    *   [Unearthed](https://edition.cnn.com/science/unearthed)
+
+*   [Climate](https://edition.cnn.com/climate)
+    *   [Solutions](https://edition.cnn.com/climate/solutions)
+    *   [Weather](https://editio
+
+### SOURCE S5: Cryovolcanism on the Earth: Origin of a Spectacular Crater in the Yamal Peninsula (Russia)
+https://www.nature.com/articles/s41598-018-31858-9
+
+Cryovolcanism on the Earth: Origin of a Spectacular Crater in the Yamal Peninsula (Russia)
+https://www.nature.com/articles/s41598-018-31858-9
+
+Title: Cryovolcanism on the Earth: Origin of a Spectacular Crater in the Yamal Peninsula (Russia)
+
+URL Source: https://www.nature.com/articles/s41598-018-31858-9
+
+Markdown Content:
+## Your privacy, your choice
+
+We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes.
+
+By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection.
+
+See our [privacy policy](https://www.nature.com/info/privacy) for more information on the use of your personal data.
+
+Manage preferences for further information and to change your choices.
+
+Accept all cookies Reject optional cookies
+
+[Skip to main content](https://www.nature.com/articles/s41598-018-31858-9#content)
+
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.
+
+Advertisement
+
+[![Image 1: Scientific Reports](https://media.springernature.com/full/nature-cms/uploads/product/srep/header-d3c533c187c710c1bedbd8e293815d5f.svg)](https://www.nature.com/srep)
+
+*   [View all journals](https://www.nature.com/siteindex)
+*   [Saved research](https://www.nature.com/saved-research)
+*   [Search](javascript:;)
+
+## Search
+
+Search articles by subject, keyword or author  Show results from  Search   [Advanced search](https://www.nature.com/search/advanced) 
+### Quick links
+
+    *   [Explore articles by subject](https://www.nature.com/subjects)
+    *   [Find a job](https://www.nature.com/naturecareers)
+    *   [Guide to authors](https://www.nature.com/authors/index.html)
+    *   [Editorial policies](https://www.nature.com/authors/editorial_policies/)
+
+*   [Log in](https://idp.nature.com/auth/personal/springernature?redirect_uri=https://www.nature.com/articles/s41598-018-31858-9)
+
+*   [Content Explore content](javascript:;)
+
+## Explore content
+
+    *   [Research articles](https://www.nature.com/srep/research-articles)
+    *   [News & Comment](https://www.nature.com/srep/news-and-comment)
+    *   [Collections](https://www.nature.com/srep/collections)
+    *   [Subjects](https://www.nature.com/srep/browse-subjects)
+
+    *   [Follow us on Facebook](https://www.facebook.com/scientificreports)
+    *   [Follow us on X](https://twitter.com/SciReports)
+    *   [Sign up for alerts](https://journal-alerts.springernature.com/subscribe?journal_id=41598)
+    *   [RSS feed](https://www.nature.com/srep.rss)
+
+*   [About the journal](javascript:;)
+
+## About the journal
+
+    *   [About Scientific Reports](https://www.nature.com/srep/about)
+    *   [Contact](https://www.nature.com/srep/contact)
+    *   [Editors](https://www.nature.com/srep/editors)
+    *   [Journal policies](https://www.nature.com/srep/journal-policies)
+    *   [Guide to referees](https://www.nature.com/srep/guide-to-referees)
+    *   [Calls for Papers](https://www.nature.com/srep/calls-for-papers)
+    *   [Editor's Choice](https://www.nature.com/srep/editorschoice)
+    *   [Journal highlights](https://www.nature.com/srep/highlights)
+    *   [Open Access Fees and Funding](https://www.nature.com/srep/open-access)
+
+*   [Publish with us](javascript:;)
+
+## Publish with us
+
+    *   [For authors](https://www.nature.com/srep/author-instructions)
+    *   [Language editing services](https://authorservices.springernature.com/go/sn/?utm_source=For+Authors&utm_medium=Website_Nature&utm_campaign=Platform+Experimentation+2022&utm_id=PE2022)
+    *   [Open access funding](https://www.nature.com/srep/open-access-funding)
+    *   [Submit manuscript](https://author-welcome.nature.com/41598)
+
+*   [Sign up for alerts](https://journal-alerts.springernature.com/subscribe?journal_id=41598)
+*   [RSS feed](https://www.nature.com/srep.rss)
+
+1.   [nature](https://www.nature.com/)
+2.   [scientific reports](https://www.nature.com/srep)
+3.   [articles](https://www.nature.com/srep/articles?type=article)
+4.   article
+
+ Cryovolcanism on the Earth: Origin of a Spectacular Crater in the Yamal Peninsula (Russia) 
+
+[Download PDF](https://www.nature.com/articles/s41598-018-31858-9.pdf)
+
+[Download PDF](https://www.nature.com/articles/s41598-018-31858-9.pdf)
+
+*   Article
+*   [Open access](https://www.springernature.com/gp/open-science/about/the-fundamentals-of-open-access-and-open-research)
+*   Published: 10 September 2018
+
+# Cryovolcanism on the Earth: Origin of a Spectacular Crater in the Yamal Peninsula (Russia)
+
+*   [Sergey N. Buldovicz](https://www.nature.com/articles/s41598-018-31858-9#auth-Sergey_N_-Buldovicz-Aff1)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1), 
+*   [Vanda Z. Khilimonyuk](https://www.nature.com/articles/s41598-018-31858-9#auth-Vanda_Z_-Khilimonyuk-Aff1)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1), 
+*   [Andrey Y. Bychkov](https://www.nature.com/articles/s41598-018-31858-9#auth-Andrey_Y_-Bychkov-Aff1)[ORCID: orcid.org/0000-0003-2560-6423](https://orcid.org/0000-0003-2560-6423)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1), 
+*   [Evgeny N. Ospennikov](https://www.nature.com/articles/s41598-018-31858-9#auth-Evgeny_N_-Ospennikov-Aff1)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1), 
+*   [Sergey A. Vorobyev](https://www.nature.com/articles/s41598-018-31858-9#auth-Sergey_A_-Vorobyev-Aff1)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1), 
+*   [Aleksey Y. Gunar](https://www.nature.com/articles/s41598-018-31858-9#auth-Aleksey_Y_-Gunar-Aff1)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1), 
+*   [Evgeny I. Gorshkov](https://www.nature.com/articles/s41598-018-31858-9#auth-Evgeny_I_-Gorshkov-Aff1)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1), 
+*   [Evgeny M. Chuvilin](https://www.nature.com/articles/s41598-018-31858-9#auth-Evgeny_M_-Chuvilin-Aff1)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1), 
+*   [Maria Y. Cherbunina](https://www.nature.com/articles/s41598-018-31858-9#auth-Maria_Y_-Cherbunina-Aff1)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1), 
+*   [Pavel I. Kotov](https://www.nature.com/articles/s41598-018-31858-9#auth-Pavel_I_-Kotov-Aff1)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1), 
+*   [Natalia V. Lubnina](https://www.nature.com/articles/s41598-018-31858-9#auth-Natalia_V_-Lubnina-Aff1)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1), 
+*   [Rimma G. Motenko](https://www.nature.com/articles/s41598-018-31858-9#auth-Rimma_G_-Motenko-Aff1)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1)&
+*   …
+*   [Ruslan M. Amanzhurov](https://www.nature.com/articles/s41598-018-31858-9#auth-Ruslan_M_-Amanzhurov-Aff1)[1](https://www.nature.com/articles/s41598-018-31858-9#Aff1)
+
+Show authors
+[_Scientific Reports_](https://www.nature.com/srep)**volume 8**, Article number:13534 (2018) [Cite this article](https://www.nature.com/articles/s41598-018-31858-9#citeas)
+
+Save article
+
+[View saved research](https://www.nature.com/saved-research)
+
+*   25k Accesses
+
+*   107 Citations
+
+*   244 Altmetric
+
+*   [Metrics details](https://www.nature.com/articles/s41598-018-31858-9/metrics)
+
+## Abstract
+
+Geological activity on icy planets and planetoids includes cryovolcanism. Until recently, most research on terrestrial permafrost has been engineering-oriented, and many related phenomena have received too little attention. Although fast processes in the Earth’s cryosphere were known before, they have never been attributed to cryovolcanism. The discovery of a couple of tens of meters wide crater in the Yamal Peninsula aroused numerous hypotheses of its origin, including a meteorite impact or migration of deep gas as a result of global warming. However, the origin of the Yamal crater can be explained in terms of cryospheric processes. Thus, the Yamal crater appears to result from collapse of a large pingo, which formed within a thaw lake when it shoaled and dried out allowing a large talik (that is layer or body of unfrozen ground in a permafrost area) below it to freeze back. The pingo collapsed under cryogenic hydrostatic pressure built up in the closed system of the freezing talik. This happened before the freezing completed, when a core of wet ground remained unfrozen and stored a huge amount of carbon dioxide dissolved in pore water. This eventually reached gas-phase saturation, and the resulting overpressure came to exceed the lithospheric confining stress and the strength of the

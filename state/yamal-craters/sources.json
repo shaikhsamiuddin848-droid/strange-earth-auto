@@ -1,0 +1,37 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Gas emission crater",
+  "url": "https://en.wikipedia.org/wiki/Gas_emission_crater",
+  "file": "wiki-Gas_emission_crater.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Timeline of the Russo-Ukrainian war (1 December 2023 – 31 March 2024)",
+  "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Russo-Ukrainian_war_(1_December_2023_%E2%80%93_31_March_2024)",
+  "file": "wiki-Timeline_of_the_Russo_Ukrainian_war_1_December_2023_31_March_2024_.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "The mystery of Siberia’s exploding craters",
+  "url": "https://www.bbc.com/future/article/20201130-climate-change-the-mystery-of-siberias-explosive-craters",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Mysteries of massive holes forming in Siberian permafrost unlocked by scientists",
+  "url": "https://edition.cnn.com/2021/02/17/world/siberia-craters-arctic-climate-change-scn/index.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Cryovolcanism on the Earth: Origin of a Spectacular Crater in the Yamal Peninsula (Russia)",
+  "url": "https://www.nature.com/articles/s41598-018-31858-9",
+  "file": "web-5.md"
+ }
+]
