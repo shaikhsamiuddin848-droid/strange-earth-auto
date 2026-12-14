@@ -14,6 +14,17 @@ h1 { font:34px/1 'Bebas Neue',Impact,sans-serif; letter-spacing:.04em; color:var
 .sub { color:var(--parch2); font-size:13px; }
 .week { margin-left:auto; font-family:'DM Mono',monospace; font-size:13px; color:var(--parch2); }
 .week b { color:var(--sulphur); font-size:18px; }
+/* live status: is something working right now, or is it stopped (and waiting on whom) */
+.live { display:flex; gap:14px; align-items:center; border-radius:12px; padding:14px 18px; margin:0 0 14px; border:2px solid; }
+.live .ic { font-size:26px; line-height:1; } .live b { font-size:17px; letter-spacing:.02em; } .live .sub { margin-top:2px; }
+.live.work { border-color:var(--ok); background:#1d2a17; } .live.work b { color:var(--ok); }
+.live.you { border-color:var(--sulphur); background:#2d2410; } .live.you b { color:var(--sulphur); }
+.live.claude { border-color:#b48cf2; background:#241b33; } .live.claude b { color:#c9a8ff; }
+.live.fail { border-color:var(--bad); background:#331a16; } .live.fail b { color:var(--bad); }
+.live.idle { border-color:var(--line); background:var(--soil3); } .live.done { border-color:var(--ok); background:var(--soil3); } .live.done b { color:var(--ok); }
+.dot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:6px; vertical-align:1px; }
+.dot.work { background:var(--ok); box-shadow:0 0 0 0 rgba(127,191,106,.7); animation:pulse 1.4s infinite; } .dot.you { background:var(--sulphur); } .dot.claude { background:#b48cf2; } .dot.fail { background:var(--bad); } .dot.idle,.dot.done { background:var(--parch2); }
+@keyframes pulse { 0% { box-shadow:0 0 0 0 rgba(127,191,106,.7); } 70% { box-shadow:0 0 0 8px rgba(127,191,106,0); } 100% { box-shadow:0 0 0 0 rgba(127,191,106,0); } }
 main { display:grid; grid-template-columns:minmax(260px,340px) 1fr; gap:0; min-height:calc(100vh - 70px); }
 @media (max-width:860px) { main { grid-template-columns:1fr; } aside { max-height:none; border-right:0; border-bottom:1px solid var(--line); } }
 aside { border-right:1px solid var(--line); padding:14px; overflow:auto; max-height:calc(100vh - 70px); }
@@ -121,6 +132,24 @@ function progressCard(t) {
     <p class="kv" style="margin-top:4px">${line}${total}</p>
     <p class="sub" style="margin-top:6px">Times are estimates from earlier videos; cloud renders can run longer when GitHub is busy.</p></div>`;
 }
+function sinceTxt(iso) { if (!iso) return ""; const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? `${Math.max(1, m)} min` : m < 2880 ? `${Math.round(m / 60)} h` : `${Math.round(m / 1440)} days`; }
+// One clear answer: is this video being worked on RIGHT NOW, or stopped, and if stopped, on whom and since when.
+function live(t) {
+  if (!t.state) return null;
+  const st = t.state.stages, at = (x) => st[x.id].at || st[x.id].started || st[x.id].finished || t.state.updated;
+  const run = S.stages.find((x) => st[x.id].status === "running");
+  if (t.running || run) return { k: "work", ic: "⚙️", head: "WORKING NOW", sub: `${esc(run ? run.label : t.running)} is running in the cloud${run && st[run.id].started ? ` (started ${sinceTxt(st[run.id].started)} ago)` : ""}. Your PC can be off; this page updates by itself.` };
+  if ((t.pending || []).length) return { k: "work", ic: "📨", head: "STARTING", sub: "Your click reached GitHub; a cloud run is picking it up (usually within 1–2 min)." };
+  const bad = S.stages.find((x) => ["failed", "rejected"].includes(st[x.id].status));
+  if (bad || t.failedRun) return { k: "fail", ic: "⛔", head: "STOPPED: a step failed", sub: `${esc(bad ? bad.label : "The last cloud run")} failed${bad ? ` ${sinceTxt(at(bad))} ago` : ""}. Nothing runs until it is fixed: see the red card below, then "Run again".` };
+  const w = S.stages.find((x) => st[x.id].status === "waiting");
+  if (w && w.who === "user") return { k: "you", ic: "✋", head: `STOPPED: waiting for YOU · ${esc(w.label)}`, sub: `Waiting ${sinceTxt(at(w))}. Nothing runs until you approve or send it back (buttons below).` };
+  if (w) return { k: "claude", ic: "🤖", head: `STOPPED: waiting for CLAUDE · ${esc(w.label)}`, sub: `Waiting ${sinceTxt(at(w))}. Nothing runs until a Claude chat does this step (or use "free Claude" below). Tell Claude: "${esc(t.slug)} ka ${esc(w.label.toLowerCase())} karo".` };
+  const next = S.stages.find((x) => st[x.id].status !== "done");
+  if (!next) return { k: "done", ic: "✅", head: "FINISHED", sub: "All steps done: upload it, then mark it uploaded." };
+  return { k: "idle", ic: "⏹", head: `STOPPED: nothing is running · next: ${esc(next.label)}`, sub: `No cloud run is working on it. Press "Run next automatic step" below to continue.` };
+}
+const liveBanner = (t) => { const l = live(t); return l ? `<div class="live ${l.k}"><span class="ic">${l.ic}</span><div><b>${l.head}</b><div class="sub">${l.sub}</div></div></div>` : ""; };
 function stageNow(t) {
   if (t.running) return "▶ " + t.running;
   if (!t.state) return t.status;
@@ -136,14 +165,15 @@ function renderList() {
     const ts = S.topics.filter((t) => (t.status || "idea") === g); if (!ts.length) continue;
     h += `<div class="grp">${label} (${ts.length})</div>`;
     for (const t of ts) h += `<div class="t ${t.slug === SEL ? "sel" : ""}" data-s="${t.slug}"><div class="nm">${esc(t.state?.title || t.title || t.topic)}</div>
-      <div class="mt">${t.manual ? '<span class="pill">by hand</span>' : ""}${t.format ? `<span class="pill">${esc(t.format)}</span>` : ""}<span>${esc(t.manual ? (t.note || t.status) : stageNow(t) + etaShort(t))}</span></div>
+      <div class="mt">${live(t) ? `<span class="dot ${live(t).k}" title="${live(t).head.replace(/<[^>]+>/g, "")}"></span>` : ""}${t.manual ? '<span class="pill">by hand</span>' : ""}${t.format ? `<span class="pill">${esc(t.format)}</span>` : ""}<span>${esc(t.manual ? (t.note || t.status) : stageNow(t) + etaShort(t))}</span></div>
       ${t.state ? `<div class="bar"><i style="width:${progress(t)}%"></i></div>` : ""}</div>`;
   }
   $("#list").innerHTML = h;
   $("#list").querySelectorAll(".t").forEach((e) => (e.onclick = () => { SEL = e.dataset.s; try { localStorage.setItem("se-sel", SEL); } catch {} render(); }));
   const wk = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
   const up = S.topics.filter((t) => t.uploadedAt && t.uploadedAt >= wk).length;
-  const pc = S.online ? ` · cloud runs now: ${(S.cloudRuns || []).length}` : "";
+  const nRun = (S.cloudRuns || []).length, working = S.topics.filter((t) => live(t)?.k === "work").length;
+  const pc = S.online ? ` · ${nRun || working ? `<span class="dot work"></span><b style="color:var(--ok);font-size:15px">${nRun || working} working now</b>` : `<span class="dot idle"></span>nothing running now`}` : "";
   $("#week").innerHTML = `this week <b>${up}</b> / ${S.weeklyTarget || 2} uploaded · 1–2 better videos beat 1 a day${pc}`;
 }
 function stageCard(t) {
@@ -179,7 +209,7 @@ function renderDetail() {
   }
   const st = t.state.stages, F = Object.fromEntries((t.files || []).map((f) => [f.label, f.path]));
   const sent = (gate) => ((t.pending || []).some((x) => x.gate === gate && (x.type === "approve" || x.type === "reject")) ? "disabled title=\"Already sent\"" : "");
-  h += progressCard(t) + stageCard(t);
+  h += liveBanner(t) + progressCard(t) + stageCard(t);
   if (t.running) h += `<div class="card"><h3>Working in the cloud</h3><p class="sub">${esc(t.running)} is running on GitHub (your PC can be off). This page updates by itself.</p></div>`;
   if (t.failedRun && !t.running) h += `<div class="card"><h3>The last cloud run failed</h3><p class="sub">See the stage marked ✗ above; the full log is <a style="color:var(--sulphur)" href="${esc(t.failedRun)}" target="_blank" rel="noopener">here</a>. Fix the cause, then press "Run next automatic step".</p></div>`;
   if ((t.pending || []).length) h += `<div class="card"><h3>Sent to the cloud</h3><p class="sub">${t.pending.map((a) => esc(a.type + (a.gate ? " " + a.gate.replace("_", " ") : "") + " · " + a.at.slice(0, 16).replace("T", " "))).join("<br>")}<br>The cloud (GitHub Actions) runs it now, even with the PC off; this card goes away when the run has applied it.</p></div>`;
