@@ -32,7 +32,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-14T05:58:30.606Z"
+   "at": "2026-12-14T05:58:44.032Z"
   },
   "voice": {
    "status": "todo"
@@ -76,5 +76,5 @@
    "note": "checked: wrote 12 scenes from the sources, 2,190 words; 2 sources replaced/re-fetched, 4 source conflicts resolved"
   }
  ],
- "updated": "2026-12-14T05:58:30.607Z"
+ "updated": "2026-12-14T05:58:44.033Z"
 }
