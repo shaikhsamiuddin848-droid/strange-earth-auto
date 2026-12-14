@@ -16,18 +16,23 @@
    "status": "done",
    "error": null,
    "started": "2026-12-14T05:52:43.890Z",
-   "at": "2026-12-14T05:52:43.892Z",
+   "at": "2026-12-14T05:58:13.193Z",
    "result": {
     "byClaude": true
    },
-   "seconds": 0
+   "seconds": 0,
+   "note": "written by Claude (free claude.ai)"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-14T05:52:43.892Z"
+   "status": "done",
+   "at": "2026-12-14T05:58:26.624Z",
+   "note": "checked: wrote 12 scenes from the sources, 2,190 words; 2 sources replaced/re-fetched, 4 source conflicts resolved",
+   "request": null,
+   "error": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-14T05:58:30.606Z"
   },
   "voice": {
    "status": "todo"
@@ -54,6 +59,22 @@
    "status": "todo"
   }
  },
- "log": [],
- "updated": "2026-12-14T05:52:43.892Z"
+ "log": [
+  {
+   "at": "2026-12-14T05:58:13.193Z",
+   "stage": "script",
+   "note": "written by Claude (free claude.ai)"
+  },
+  {
+   "at": "2026-12-14T05:58:13.195Z",
+   "stage": "factcheck",
+   "note": "free Claude wrote + checked it: 2190 words, 12 scenes"
+  },
+  {
+   "at": "2026-12-14T05:58:26.624Z",
+   "stage": "factcheck",
+   "note": "checked: wrote 12 scenes from the sources, 2,190 words; 2 sources replaced/re-fetched, 4 source conflicts resolved"
+  }
+ ],
+ "updated": "2026-12-14T05:58:30.607Z"
 }
