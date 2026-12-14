@@ -58,14 +58,27 @@
    "seconds": 342
   },
   "plan": {
-   "status": "waiting",
-   "at": "2026-12-14T07:12:03.122Z"
+   "status": "done",
+   "at": "2026-12-14T14:34:47.966Z",
+   "note": "159 shots, real 85% (37 Dallol/Danakil photos; Niger 'Dallol Bosso' photos dropped, 16 real Danakil archive photos added)"
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-14T14:53:48.546Z",
+   "at": "2026-12-14T15:35:20.852Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-dallol/draft-preview.mp4",
+    "realPct": 85,
+    "aiPct": 0,
+    "warnings": 1,
+    "summary": "real place 85% (photos 674s + maps 6s) · context 9s · own graphics 113s · AI 0% · 37 photos used"
+   },
+   "seconds": 2492
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-14T15:35:20.852Z"
   },
   "delivery": {
    "status": "todo"
@@ -92,7 +105,12 @@
    "at": "2026-12-12T08:42:46.926Z",
    "stage": "approve_script",
    "note": "approved online"
+  },
+  {
+   "at": "2026-12-14T14:34:47.966Z",
+   "stage": "plan",
+   "note": "159 shots, real 85% (37 Dallol/Danakil photos; Niger 'Dallol Bosso' photos dropped, 16 real Danakil archive photos added)"
   }
  ],
- "updated": "2026-12-14T07:12:03.122Z"
+ "updated": "2026-12-14T15:35:20.852Z"
 }
