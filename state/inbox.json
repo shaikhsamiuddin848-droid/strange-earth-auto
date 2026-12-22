@@ -220,5 +220,14 @@
   "url": "",
   "stage": "next",
   "at": "2026-12-14T07:11:31.703Z"
+ },
+ {
+  "id": "9464c38c-d136-462c-80ba-8e3f72ff6923",
+  "type": "approve",
+  "slug": "yamal-craters",
+  "gate": "approve_script",
+  "note": "approved by the user in chat",
+  "url": "",
+  "at": "2026-12-22T13:39:52.386Z"
  }
 ]
