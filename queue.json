@@ -41,7 +41,7 @@
   {
    "slug": "hashima-island",
    "topic": "Hashima Island (Gunkanjima), Japan",
-   "status": "done",
+   "status": "uploaded",
    "angle": "5,000 people packed onto a tiny concrete rock to mine coal under the sea, forced labour in the war, then abandoned in 1974 and left to crumble",
    "wiki": [
     "Hashima Island",
@@ -81,7 +81,8 @@
     "meitetsu",
     "railroad"
    ],
-   "doneAt": "2026-11-28"
+   "doneAt": "2026-11-28",
+   "uploadedAt": "2026-12-22"
   },
   {
    "slug": "dead-sea-sinkholes",
