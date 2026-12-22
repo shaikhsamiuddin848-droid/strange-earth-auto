@@ -12,16 +12,20 @@
   {
    "slug": "berkeley-pit",
    "topic": "The Berkeley Pit",
-   "status": "done",
+   "status": "uploaded",
    "title": "Berkeley Pit (video #2)",
-   "manual": true
+   "manual": true,
+   "uploadedAt": "2026-11-27",
+   "youtube": "https://www.youtube.com/watch?v=WEYi1l_DKAE"
   },
   {
    "slug": "death-road",
    "topic": "Bolivia's Yungas Death Road",
-   "status": "done",
+   "status": "uploaded",
    "title": "This Road Killed 300 People a Year. Now Tourists Ride It for Fun.",
-   "manual": true
+   "manual": true,
+   "uploadedAt": "2026-11-28",
+   "youtube": "https://www.youtube.com/watch?v=b4RTZpWmewI"
   },
   {
    "slug": "kawah-ijen",
@@ -33,10 +37,12 @@
   {
    "slug": "earth-splits",
    "topic": "15 times the Earth split open (compilation)",
-   "status": "done",
+   "status": "uploaded",
    "manual": true,
    "title": "15 Times the Earth Split Open. One Was Caught on Camera.",
-   "note": "video #6, made by hand in its own session"
+   "note": "video #6, made by hand in its own session",
+   "uploadedAt": "2026-12-08",
+   "youtube": "https://www.youtube.com/watch?v=5BrNL5JnG-o"
   },
   {
    "slug": "hashima-island",
@@ -127,7 +133,7 @@
   {
    "slug": "yellowstone-hot-springs",
    "topic": "Yellowstone's hot springs and the people who died in them",
-   "status": "done",
+   "status": "uploaded",
    "angle": "boiling, acidic hot springs that have killed more than 20 people, from the boy who fell in 1970 to the man who dissolved in Norris Geyser Basin in 2016",
    "wiki": [
     "List of deaths in Yellowstone National Park",
@@ -157,7 +163,9 @@
     "Yellowstone boardwalk",
     "Yellowstone thermal area"
    ],
-   "doneAt": "2026-12-11"
+   "doneAt": "2026-12-11",
+   "uploadedAt": "2026-12-14",
+   "youtube": "https://www.youtube.com/watch?v=7kYroKY_LnY"
   },
   {
    "slug": "dallol",
