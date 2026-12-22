@@ -311,5 +311,14 @@
   "url": "",
   "at": "2026-12-22T14:27:56.988Z",
   "from": "network-hq"
+ },
+ {
+  "id": "a7e8ed80-cc07-46fa-a5fc-a406bbacaf5d",
+  "type": "approve",
+  "slug": "yamal-craters",
+  "gate": "plan",
+  "note": "214 shots, real place 77%, AI 0%",
+  "url": "",
+  "at": "2026-12-22T14:39:56.848Z"
  }
 ]
