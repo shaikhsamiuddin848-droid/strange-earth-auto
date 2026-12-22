@@ -87,7 +87,7 @@
   {
    "slug": "dead-sea-sinkholes",
    "topic": "The sinkholes of the Dead Sea",
-   "status": "done",
+   "status": "uploaded",
    "angle": "thousands of holes swallowing beaches, roads and a resort as the sea drops",
    "wiki": [
     "Dead Sea",
@@ -121,7 +121,8 @@
     "painting",
     "map of"
    ],
-   "note": "made with the pipeline up to voice + photos, finished by hand (se-dead-sea session)"
+   "note": "made with the pipeline up to voice + photos, finished by hand (se-dead-sea session)",
+   "uploadedAt": "2026-12-22"
   },
   {
    "slug": "yellowstone-hot-springs",
