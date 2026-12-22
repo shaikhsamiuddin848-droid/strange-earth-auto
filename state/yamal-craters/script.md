@@ -67,7 +67,7 @@ Format: one place, deep · written + fact-checked by Claude (Claude Code session
 
 ## Sources
 - Gas emission crater: https://en.wikipedia.org/wiki/Gas_emission_crater
-- Evidence of Gas Emissions from Permafrost in the Russian Arctic (Bogoyavlensky et al., Geosciences 2020): https://www.mdpi.com/2076-3263/10/10/383/htm
+- Evidence of Gas Emissions from Permafrost in the Russian Arctic (Chuvilin et al., Geosciences 2020): https://www.mdpi.com/2076-3263/10/10/383/htm
 - The mystery of Siberia’s exploding craters: https://www.bbc.com/future/article/20201130-climate-change-the-mystery-of-siberias-explosive-craters
 - Mysteries of massive holes forming in Siberian permafrost unlocked by scientists: https://edition.cnn.com/2021/02/17/world/siberia-craters-arctic-climate-change-scn/index.html
 - Cryovolcanism on the Earth: Origin of a Spectacular Crater in the Yamal Peninsula (Russia): https://www.nature.com/articles/s41598-018-31858-9

@@ -1,0 +1,313 @@
+You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Video: "The Ground in Siberia Is Exploding" about YAMAL CRATER (YAMAL PENINSULA · RUSSIA; lat 69.971, lon 68.3696).
+I am attaching 2 CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return an edit plan.
+Rules (the channel's view count depends on them):
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
+- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+- 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\"num\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
+- "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
+- "pos": "50% 10%" on portrait photos so heads/tops are not cut.
+- music: 5–8 sections, each [track, first scene] with tracks: night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
+- thumbs: 3 options {"img": "cNNN", "l1": "2-4 HEAVY", "l2": "WORDS", "pos": "50% 50%", "zoom": "130%", "size": "170", "tag": "REAL PHOTO · PLACE", "news": {"tag": "RED LABEL, 2-4 WORDS", "head": "2-3 BIG WORDS!", "glow": "x,y,r", "arrow": "x,y,rot"}}; the words must NOT repeat the title; one big focal object; sharp photo. "news" is the second, news-style set (red label + white headline bar on the same photo, 1280x720 frame): glow = red hot-spot on the focal object, arrow points at it (optional ring "x,y,r" = green circle, optional "b": "cNNN" for a split second photo); the headline must still be true to the video (no "BREAKING", no "LIVE", no NASA/CNN or other logos).
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
+```json
+{
+ "kinds": { "c001": "place", "c002": "context", "c003": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
+  "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
+ },
+ "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
+ "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
+}
+```
+kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12).
+
+========== PHOTOS (id | title | description | date) ==========
+c001 | PIA21399 - Fejokoo Crater.jpg | NASA's Dawn mission has found that craters on Ceres show a diversity of shapes that provide important clues about the st | 4 May 2015
+c002 | Reindeer herders Yamal 1975.jpg | Reindeer breeders on the Baydaratskaya tundra on the Yamal Peninsula in northern Siberia. Victor Zagumyonnov later recal | 2010-12-23
+c003 | Improvised Windsock (crater-052025-loiacono-3461).jpg | Alfredo Alan, drone pilot at Universidad de Costa Rica, improvises a windsock with a grocery bag and a pole during the C | 6 November
+c004 | Yamal Peninsula, Terra MODIS 2021.jpg | The Yamal Peninsula is shown in a natural-color image acquired by the Moderate Resolution Imaging Spectroradiometer (MOD | 2021-07-08
+c005 | Batagaika Crater (cropped).jpg | Aerial picture of the Batagaika Crater | 2022-07-08
+c006 | Volcano Etna-Sicily-Italy - Creative Commons by gnuckx (3492495940).jpg | News Etna, the Forge of Hephaestus - Etna, la fucina di Efesto by Francesco Pappalardo. This is an excellent Photography | 2008-10-27
+c007 | Mount Etna Volcano Dawn at Paternò Sicilia Italy - Creative Commons by gnuckx (4 | News Etna, the Forge of Hephaestus - Etna, la fucina di Efesto by Francesco Pappalardo. This is an excellent Photography | 2010-07-07
+c008 | PIA21397 - Dawn XMO2 Image 32.jpg | This image captures the day-night boundary, or terminator, in the north polar region of Ceres. The north pole itself, wh | 17 October
+c009 | Live Volcano Etna - Creative Commons by gnuckx (3492347402).jpg | News Etna, the Forge of Hephaestus - Etna, la fucina di Efesto by Francesco Pappalardo. This is an excellent Photography | 2008-09-28
+c010 | Mount Etna Volcano Dawn at Paternò Sicilia Italy - Creative Commons by gnuckx (4 | News Etna, the Forge of Hephaestus - Etna, la fucina di Efesto by Francesco Pappalardo. This is an excellent Photography | 2010-07-07
+c011 | Ognina Catania Sicilia Italy.jpg | News Etna, the Forge of Hephaestus - Etna, la fucina di Efesto by Francesco Pappalardo. This is an excellent Photography | 2013-11-17
+c012 | The paradise of the Pacific- the Hawaiian Islands (electronic resource) (1900) ( | Identifier: paradiseofpacifi00brow (find matches) Title: The paradise of the Pacific: the Hawaiian Islands (electronic r | 1900
+c013 | Neito.L7.20010910.jpg | Neito and Yambuto lakes NASA image | 2005-11-10
+c014 | The paradise of the Pacific- the Hawaiian Islands (electronic resource) (1900) ( | Identifier: paradiseofpacifi00brow (find matches) Title: The paradise of the Pacific: the Hawaiian Islands (electronic r | 1900
+c015 | Arctic tundra ESA521389.jpg | To mark the first anniversary of the European Space Agency’s Biomass satellite, we present a selection of striking image | 29 April 2
+c016 | PotholeLakes.Siberia.L7.20010910.jpg | Landsat image of pothole lakes in Siberia. The different colors of the lakes reflect different amounts of sediment or de | 2001-09-10
+c017 | Ice jam in the Gulf of Ob.jpg | Ice jam in the Gulf of Ob, Yamal Peninsula | 2007-06-29
+c018 | A rainbow in tundra.jpg | A rainbow in tundra. A photo from the geographical expedition to the Yamal Peninsula | 2017-08-12
+c019 | Небо (131076718).jpg | Another enhancement of an older slide. This was probably taken by my dad or my brother onto an Orwochrome film. There is | 2006-04-18
+c020 | Edn3336-fig-0001-m.jpg | Map of the study site and picture of the Batagay megaslump. (a) Location of the study area in Beringia. (b) Location FFI | 2022-07-08
+c021 | Зима на Ямале.jpg | Yamal winter long 9 months...tundra... | 2015-02-25
+c022 | Тазовская лесотундра.jpg | Тазовский полуостров | 2014-10-14
+c023 | Summer in Northwestern Siberia (MODIS 2025-08-20).jpg | This clear sky, true-color image of late summer in northwestern Siberia was acquired by the Moderate Resolution Imaging  | Taken on 1
+c024 | Thermokarst lakes, northern Siberia ESA521391.jpg | To mark the first anniversary of the European Space Agency’s Biomass satellite, we present a selection of striking image | 29 April 2
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 67.7s)
+  0.48  In the summer of twenty fourteen,
+  2.44  helicopter pilots flying over the far north of Siberia looked down at the flat
+  7.22  green tundra of the Yamal Peninsula and saw something nobody had described before.
+  12.41  A hole.
+  13.53  A clean round shaft about sixty six feet across, twenty meters,
+  18.20  with walls of ice
+  19.29  and black earth dropping straight down for more than one hundred and seventy feet.
+  23.85  Around its edge lay a ring of torn ground and thrown out clods, as if something
+  28.58  had punched its way out of the planet from below. When scientists
+  32.16  went back through the satellite pictures, they found that a year earlier, a mound
+  36.56  about twenty six feet high had stood on this exact spot.
+  40.20  Then, sometime between October ninth and November first, twenty thirteen,
+  44.99  the mound was gone, and the hole was there.
+  48.27  Nobody saw it happen.
+  49.90  It was only the first.
+  51.52  Since then, more of these holes have blown open across the Siberian Arctic.
+  56.24  Some of them with fire, some of them close to villages and gas pipelines.
+  60.78  So what is exploding under the frozen ground of Siberia, and can anyone tell
+  65.18  where the next one will appear?
+SCENE 02 (length 77.4s)
+  0.50  The Yamal Peninsula sticks out from northwest Siberia into the Kara Sea,
+  5.30  deep inside the Arctic Circle.
+  7.60  From the air it looks peaceful,
+  9.59  green tundra and thousands of small round
+  12.42  lakes scattered across it like spilled coins.
+  15.66  Very few people live here.
+  17.52  Reindeer herders cross it with their animals,
+  20.19  and a few small settlements sit along the rivers.
+  23.36  But the ground under them is not ordinary ground.
+  27.04  This is continuous permafrost,
+  29.80  earth that stays frozen all year round,
+  32.85  with average yearly
+  34.02  temperatures between about thirty and twenty three degrees Fahrenheit,
+  38.10  minus one to minus five Celsius.
+  41.01  Near the first crater, between a third and two thirds of the frozen ground,
+  45.54  by volume, is ice,
+  47.81  often in thick buried lenses.
+  50.39  And far below the ice sits something else,
+  53.48  huge reserves of natural gas.
+  55.94  When geologists found the big gas fields here and next door,
+  60.02  Urengoy in nineteen sixty six, Yamburg in nineteen sixty nine,
+  64.75  Bovanenkovo in nineteen seventy one,
+  67.54  engineers followed with roads, wells and pipelines. Those workers were the
+  72.28  first to notice that this frozen ground sometimes breathes out gas.
+SCENE 03 (length 73.6s)
+  0.49  The first crater lay roughly twenty miles, about thirty kilometers,
+  4.66  from the Bovanenkovo gas field,
+  6.89  and only about three miles from a major gas pipeline.
+  10.57  Among the scientists who reached it in July two thousand fourteen,
+  14.33  was doctor Leibman,
+  15.77  chief scientist of the Earth Cryosphere Institute,
+  18.81  who had been studying Siberia's permafrost for more than forty years.
+  23.14  Even that team called it an entirely new feature in permafrost.
+  27.27  On July sixteenth, the team
+  29.20  measured a maximum depth of one hundred and seventy one feet, fifty two meters.
+  34.07  The lower half of the hole had vertical walls,
+  36.80  the upper half opened out like a funnel,
+  39.18  ringed by a low wall of thrown out earth. The team checked the radiation
+  43.43  around the crater, and found it at normal background levels.
+  47.10  They measured methane inside it at nearly ten percent,
+  50.46  slightly above background, but below the level where the air could explode.
+  55.23  Meanwhile, the world's media had found the story,
+  58.22  and the theories arrived faster than the facts.
+  61.09  A meteorite impact,
+  62.85  a secret military test,
+  64.77  a collapsed underground gas facility,
+  67.33  even UFOs.
+  69.01  None of these fit what the scientists were seeing in the walls of ice.
+SCENE 04 (length 77.3s)
+  0.49  And the hole on Yamal was not alone.
+  3.04  Looking back, researchers realized that
+  5.54  two thousand thirteen had been a strange year across this whole corner of Siberia.
+  10.57  On the neighboring Gydan Peninsula, a local reindeer herder had found a crater
+  14.97  on the bank of the Mongoche River on April twelfth, two thousand thirteen.
+  19.45  That explosion had set the gas on fire,
+  22.00  and it threw out chunks of frozen ground and ice as big as ten by sixteen feet.
+  27.10  By the summer of two thousand fourteen,
+  29.44  that crater had widened to about two hundred thirty feet across.
+  33.52  Another one, near the village of Antipayuta,
+  36.55  formed on or around September twenty seventh, two thousand thirteen,
+  40.87  where a small mound about seven feet high had stood.
+  44.39  On July twenty sixth, two thousand thirteen,
+  47.19  someone named Osokin photographed yet another crater from a helicopter on Yamal.
+  52.22  It was named after that photographer,
+  54.47  and by twenty twenty,
+  55.90  researchers still had not managed to locate it again on the ground.
+  59.80  Scientists soon proposed a name for this new kind of hole,
+  63.33  the gas emission crater,
+  65.18  and the term stuck.
+  67.09  By twenty twenty, there were seventeen confirmed,
+  70.46  all of them on the Yamal and Gydan peninsulas,
+  73.48  sitting on top of huge underground gas reserves.
+SCENE 05 (length 80.4s)
+  0.49  The clue was the hill that came before the hole.
+  4.15  Across the Arctic there are mounds called pingos,
+  7.58  dome shaped hills that rise when water
+  10.34  gets under a layer of frozen ground and starts to freeze.
+  14.20  Ice takes up more room than water, so the ground is pushed up into a bump.
+  19.14  In Russia they also go by the Yakut name bulgunyak.
+  23.27  Some pingos in Canada have
+  24.98  been found to be up to one thousand two hundred years old,
+  28.50  and in most of the Arctic they end quietly,
+  31.27  slowly collapsing in on themselves.
+  33.77  In northwest Siberia, some mounds behave differently.
+  37.78  According to the Russian geologist Evgeny Chuvilin,
+  41.13  they swell very fast, rising several meters and then blow their top.
+  46.41  The Arctic ecologist Sue Natali of the
+  48.91  Woodwell Climate Research Center in Massachusetts puts it simply.
+  53.21  Ordinary pingos take decades to form,
+  56.01  these gas filled mounds form in a matter of years.
+  59.35  A cryolithologist at Moscow State University,
+  62.73  Alexander Kizyakov, says
+  64.66  the whole life of a gas emission crater can be as short as three to five years.
+  69.93  Yet willow shrubs thrown out of the very first crater had tree rings
+  73.93  showing stress since the nineteen forties,
+  76.55  possibly from the ground slowly deforming beneath them.
+SCENE 06 (length 77.6s)
+  0.50  For people living on the tundra,
+  2.42  the danger became real on June twenty eighth, twenty seventeen.
+  6.50  On the banks of the Myudriyakha River on Yamal,
+  9.58  the ground exploded and the gas caught fire.
+  12.97  Local reindeer herders reported seeing flames and smoke.
+  16.67  People in Seyakha,
+  18.09  a village about twenty miles, thirty three kilometers to the south,
+  22.12  said the gas kept burning for about ninety minutes,
+  25.20  with flames thirteen to sixteen feet high.
+  28.48  When researchers arrived,
+  30.22  they found a crater roughly two hundred thirty feet across and
+  33.83  more than one hundred sixty four feet deep, seventy by fifty meters.
+  38.31  Torn-up permafrost had been thrown more than half a mile around the blast site.
+  43.03  The biggest single block of frozen soil and ice, about thirteen by twenty six
+  47.90  by thirty three feet, had landed at the crater's edge and split in two.
+  52.62  Satellite images later showed
+  54.30  that the ground here had started to bulge two years earlier,
+  57.74  in two thousand fifteen.
+  59.57  Because the crater sat right beside the river,
+  62.37  it flooded in just four days.
+  64.85  In a region this empty, a blast so close to a settlement worried scientists.
+  70.28  As Natali says, nobody yet knows whether these craters could be a risk to the
+  75.08  people who live in the Arctic.
+SCENE 07 (length 67.7s)
+  0.49  The same month,
+  1.46  a second crater was found in the floodplain of the Erkuta-Yakha River,
+  5.54  about one hundred forty miles,
+  7.39  two hundred twenty kilometers, north of the city of Salekhard.
+  11.14  It was smaller,
+  12.34  about thirty five feet wide and sixty six feet deep when it was found.
+  16.66  But it had something the others did not,
+  19.06  witnesses to the warning.
+  20.79  People at a nearby research station said that a year before the crater appeared,
+  25.14  the flat ground there had heaved up and cracked.
+  28.15  Chuvilin later studied this hole, known as the Erkuta crater,
+  31.96  and found it had formed on the spot of a dried up oxbow lake,
+  35.67  a loop of old river channel. When the lake disappeared,
+  39.13  it left behind a patch of ground beneath it that had never frozen,
+  43.01  called a talik.
+  44.73  Gas then gathered in that unfrozen pocket under its frozen lid.
+  49.05  But where exactly that gas came from is still largely unclear.
+  53.45  As Chuvilin puts it, the key question in crater research is finding the
+  57.30  source of the gas that builds up under the permafrost, and once the crater is there,
+  61.93  the gas is already gone.
+  63.77  Scientists are always arriving one step too late.
+SCENE 08 (length 79.7s)
+  0.49  In September twenty eighteen, a team from Moscow State
+  4.02  University published a bold answer in the journal Scientific Reports.
+  9.14  They argued that the first Yamal crater was the first cryovolcano
+  13.40  ever found on Earth,
+  15.14  a volcano driven not by heat but by freezing.
+  19.05  Their story begins thousands of years ago with a lake about a quarter mile wide.
+  24.15  Under a lake like that, the ground stays unfrozen, and by their calculations,
+  28.85  a talik two hundred feet deep takes about three thousand years to form.
+  33.70  Then the lake shrank and dried out.
+  36.48  Cold crept in from the sides, sealing a tall cylinder of
+  40.10  wet unfrozen ground under a frozen cap about twenty to twenty six feet thick.
+  45.60  Its water held a huge amount of dissolved carbon dioxide.
+  49.45  As the cylinder kept freezing and water turned to ice,
+  53.05  the pressure inside climbed and pushed the mound up over about one hundred years.
+  57.86  To break a cap that thick,
+  59.63  the team calculated, it takes about ten times normal air pressure.
+  64.39  When it finally gave way, they think the eruption ran in stages.
+  68.69  Minutes of gas jets,
+  70.50  hours of fizzing water like an opened bottle of champagne,
+  74.23  then many hours, perhaps days of soil blasting up out of the hole.
+SCENE 09 (length 69.7s)
+  0.50  Not everyone agreed it was carbon dioxide.
+  3.32  As more craters were studied,
+  5.14  most researchers came to the general view that methane is the main player.
+  9.62  Gas building up close to the surface until its
+  12.17  pressure beats the weight of the ground above, and then bursting out all at once.
+  17.07  Researchers who lowered themselves on ropes into the craters
+  20.64  found raised levels of methane in the water pooling at the bottom,
+  24.56  as if gas were still bubbling up.
+  26.96  But where does it come from?
+  28.72  One idea is that gas from deep reservoirs
+  31.44  rises along faults until the frozen cap stops it.
+  35.14  Another is that microbes in the unfrozen pocket break down old plant matter.
+  39.99  A third is gas hydrates, a strange
+  42.75  frozen material where gas is locked inside ice crystals and escapes when it melts.
+  47.94  Sue Natali points to three things this landscape has that others do not.
+  52.62  A thick cap of buried ice, pockets of unfrozen salty ground trapped inside the
+  57.58  permafrost like the filling of a sandwich,
+  60.05  and very deep deposits of gas and oil.
+  62.77  Chuvilin thinks there may be several ways these craters form,
+  66.13  and that no single model explains them all.
+SCENE 10 (length 69.7s)
+  0.49  In the summer of twenty twenty, a seventeenth crater was spotted
+  3.94  from a helicopter, and in August, a team of Russian scientists flew out to it.
+  8.97  Satellite images later
+  10.25  showed that the mound had blown somewhere between May fifteenth and June ninth,
+  14.89  just as the spring sun was melting the snow and warming the ground.
+  18.85  This time they were lucky.
+  20.58  No water had collected inside yet, so they could study a fresh crater, untouched.
+  26.32  Blocks of soil and ice had been thrown hundreds of feet,
+  29.88  and Chuvilin called it a colossal force, created by very high pressure.
+  34.93  The hole was about a hundred feet deep, as tall as a ten story building.
+  39.94  Igor Bogoyavlensky,
+  41.91  of the Oil and Gas Research Institute of the Russian Academy of Sciences,
+  46.54  flew a drone into it,
+  48.19  lying flat on the edge and dangling his arms over the drop to steer.
+  52.62  He said they came close to losing the drone three times.
+  56.37  It reached thirty to fifty feet below ground and took about eighty images,
+  60.94  enough for a three D model.
+  63.01  At the bottom it revealed strange caverns,
+  65.81  the hollow where the gas had gathered before it blew.
+SCENE 11 (length 69.6s)
+  0.49  The craters are usually found by accident,
+  2.93  by helicopter crews or reindeer herders, and they do not stay visible for long.
+  7.86  Within a year or two,
+  9.27  the walls slump and the hole fills with water, until it looks like any of the
+  13.48  thousands of other round lakes on the tundra.
+  16.12  The first Yamal crater had become a lake by the autumn of twenty sixteen.
+  20.66  Kizyakov thinks some of the region's lakes are probably old gas emission craters,
+  25.54  but nobody can yet say how many.
+  27.85  That is a real problem in a landscape crossed by pipelines and reindeer herds.
+  32.82  So Sue Natalis team at the Woodwell Climate Research
+  35.86  Center in Massachusetts built a computer model that searches
+  39.30  satellite images for changes in the height of mounds and the size of lakes.
+  43.54  It correctly picked out all seven craters
+  45.94  that scientists had reported by twenty seventeen, and it found three new ones.
+  50.74  Across about a hundred and twenty six thousand square miles, three hundred and
+  54.93  twenty seven thousand square kilometers, some five percent
+  58.19  of the land had changed abruptly between nineteen eighty four and twenty seventeen.
+  63.46  Her goal is to spot these mounds before they blow,
+  66.42  wherever people live and work near them.
+SCENE 12 (length 39s)
+  0.50  The Arctic is warming about twice as fast as the global average, and some experts
+  5.62  estimate that permafrost soils hold twice as much carbon as the atmosphere.
+  10.49  Natali calls the craters a very shocking indicator of what is
+  14.25  happening across the Arctic.
+  16.09  And the scientists who studied the first crater left one more strange thought.
+  20.88  The same physics,
+  22.64  water freezing in a sealed pocket until the ice bursts,
+  26.41  might also explain the jets of water that shoot from Enceladus,
+  30.40  an icy moon of Saturn.
+  32.47  A process we first noticed in a Siberian field may be
+  36.07  shaping worlds we have never touched.
