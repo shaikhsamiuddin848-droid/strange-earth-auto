@@ -77,17 +77,40 @@
    "seconds": 2492
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-14T15:35:20.852Z"
+   "status": "done",
+   "at": "2026-12-22T13:57:36.920Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T13:57:36.968Z",
+   "at": "2026-12-22T14:10:28.038Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/51075738156"
+   },
+   "seconds": 771
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/dallol.mp4"
+   },
+   "at": "2026-12-22T14:10:28.038Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T14:10:28.039Z",
+   "at": "2026-12-22T14:10:40.877Z",
+   "result": {
+    "descriptionChars": 2538,
+    "thumbs": 3,
+    "newsThumbs": 3
+   },
+   "seconds": 13
   }
  },
  "log": [
@@ -110,7 +133,17 @@
    "at": "2026-12-14T14:34:47.966Z",
    "stage": "plan",
    "note": "159 shots, real 85% (37 Dallol/Danakil photos; Niger 'Dallol Bosso' photos dropped, 16 real Danakil archive photos added)"
+  },
+  {
+   "at": "2026-12-22T13:57:36.920Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-22T14:10:28.038Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-14T15:35:20.852Z"
+ "updated": "2026-12-22T14:10:40.877Z"
 }
