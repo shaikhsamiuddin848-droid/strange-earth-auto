@@ -229,5 +229,15 @@
   "note": "approved by the user in chat",
   "url": "",
   "at": "2026-12-22T13:39:52.386Z"
+ },
+ {
+  "id": "37d971e4-198a-431e-9f4a-d5a581a93292",
+  "type": "approve",
+  "slug": "dallol",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-22T13:57:00.779Z",
+  "from": "network-hq"
  }
 ]
