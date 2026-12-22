@@ -63,10 +63,22 @@
    "note": "v2: 161 shots, real 85%; satellite and Yellow Lake photos/labels corrected, pH, big timeline rows"
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T14:17:36.413Z",
+   "at": "2026-12-22T15:02:59.513Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-dallol/draft-preview.mp4",
+    "realPct": 85,
+    "aiPct": 0,
+    "warnings": 1,
+    "summary": "real place 85% (photos 674s + maps 6s) · context 9s · own graphics 113s · AI 0% · 35 photos used"
+   },
+   "seconds": 2723
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-22T15:02:59.515Z"
   },
   "delivery": {
    "status": "todo"
@@ -105,5 +117,5 @@
    "note": "v2: 161 shots, real 85%; satellite and Yellow Lake photos/labels corrected, pH, big timeline rows"
   }
  ],
- "updated": "2026-12-22T13:54:01.870Z"
+ "updated": "2026-12-22T15:02:59.515Z"
 }
