@@ -245,9 +245,11 @@ function pushRetry() {
     catch (e) { if (i >= 4) throw e; git("pull", "--rebase", "--autostash", "origin", "main"); }
   }
 }
-// Save this video's state. Two runs (or a run + a dashboard click) can push at the same time and the rebase can conflict
-// on state/ files: then start again from the remote, keep its changes + this video's queue entry + every applied action id, and re-export.
+// Save this video's state from the cloud. Another run, a progress note or a dashboard click can push at the same time and the
+// rebase then conflicts on state/ files: start again from the remote, put back this video's queue entry + applied action ids, re-export.
+// (mine/applied are read BEFORE the push: after a failed rebase the files hold conflict markers and are not valid JSON.)
 function pushState(slug) {
+  const mine = readJson(queueFile).topics.find((x) => x.slug === slug), applied = readJson(appliedFile, []);
   for (let i = 1; ; i++) {
     exportState();
     git("add", "-A", "state", "queue.json", "cloud/applied.json");
@@ -255,12 +257,12 @@ function pushState(slug) {
     git("commit", "-q", "-m", `cloud: ${slug} ${new Date().toISOString().slice(0, 16)}`);
     try { pushRetry(); console.log("state pushed"); return; }
     catch (e) {
-      if (i >= 4 || !process.env.GITHUB_ACTIONS) throw e; // only on the throwaway cloud checkout: never reset the PC's working copy
+      if (i >= 6 || !process.env.GITHUB_ACTIONS) throw e; // only on the throwaway cloud checkout: never reset the PC's working copy
       console.log("· push conflict, merging with the remote state and trying again");
-      const mine = readJson(queueFile).topics.find((x) => x.slug === slug), applied = readJson(appliedFile, []);
       try { git("rebase", "--abort"); } catch {}
       git("fetch", "-q", "origin", "main"); git("reset", "-q", "--hard", "origin/main");
-      const q = readJson(queueFile); q.topics = q.topics.map((x) => (x.slug === slug && mine ? mine : x)); writeJson(queueFile, q);
+      const q = readJson(queueFile), at = q.topics.findIndex((x) => x.slug === slug);
+      if (mine) { if (at >= 0) q.topics[at] = mine; else q.topics.push(mine); writeJson(queueFile, q); }
       writeJson(appliedFile, [...new Set([...readJson(appliedFile, []), ...applied])]);
     }
   }
