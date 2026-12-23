@@ -20,7 +20,7 @@ const TOKEN = env.SE_GH_TOKEN || process.env.SE_GH_TOKEN; // .env on the PC, the
 const need = () => { if (!TOKEN) { console.error("SE_GH_TOKEN missing in projects/strange-earth-auto/.env"); process.exit(1); } };
 
 // ---------------------------------------------------------------- GitHub (curl)
-function gh(p, { method = "GET", body, file, accept = "application/vnd.github+json", upload = false, raw = false, tries = 5 } = {}) {
+export function gh(p, { method = "GET", body, file, accept = "application/vnd.github+json", upload = false, raw = false, tries = 5 } = {}) {
   need();
   const url = upload ? p : `https://api.github.com/repos/${REPO}${p}`;
   for (let i = 1; ; i++) {
@@ -301,6 +301,8 @@ export async function job(slug) {
     await applyInbox(slug);
     const t2 = readJson(queueFile).topics.find((x) => x.slug === slug);
     if (t2.status === "active" && existsSync(path.join(dirOf(slug), "auto.json"))) {
+      // one cloud run per video at a time: a step still "running" here belongs to a run that was cut off
+      if (process.env.GITHUB_ACTIONS) for (const x of STAGES) if (loadState(slug).stages[x.id]?.status === "running") setStage(slug, x.id, { status: "todo", error: null, note: "the earlier run was cut off, started again" });
       const r = spawnSync(process.execPath, [path.join(AUTO, "studio.mjs"), "next", slug], { cwd: ROOT, stdio: "inherit", env: process.env });
       if (r.status) failure = new Error("a stage failed (see the log above and the dashboard)");
     } else console.log(`${slug}: status ${t2.status}, nothing to run`);
