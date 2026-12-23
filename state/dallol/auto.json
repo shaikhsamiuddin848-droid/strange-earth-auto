@@ -77,17 +77,40 @@
    "seconds": 2723
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-22T15:02:59.515Z"
+   "status": "done",
+   "at": "2026-12-23T09:57:02.143Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T09:57:02.209Z",
+   "at": "2026-12-23T10:09:57.864Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/51303586209"
+   },
+   "seconds": 776
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/dallol.mp4"
+   },
+   "at": "2026-12-23T10:09:57.863Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T10:09:57.864Z",
+   "at": "2026-12-23T10:10:12.940Z",
+   "result": {
+    "descriptionChars": 2520,
+    "thumbs": 3,
+    "newsThumbs": 3
+   },
+   "seconds": 15
   }
  },
  "log": [
@@ -115,7 +138,17 @@
    "at": "2026-12-22T13:54:01.868Z",
    "stage": "plan",
    "note": "v2: 161 shots, real 85%; satellite and Yellow Lake photos/labels corrected, pH, big timeline rows"
+  },
+  {
+   "at": "2026-12-23T09:57:02.143Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-23T10:09:57.863Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-22T15:02:59.515Z"
+ "updated": "2026-12-23T10:10:12.940Z"
 }
