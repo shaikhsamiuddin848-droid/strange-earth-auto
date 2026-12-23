@@ -170,8 +170,9 @@
   {
    "slug": "dallol",
    "topic": "Dallol, Danakil Depression (deep remake)",
-   "status": "done",
-   "doneAt": "2026-12-23"
+   "status": "uploaded",
+   "doneAt": "2026-12-23",
+   "uploadedAt": "2026-12-23"
   },
   {
    "slug": "yamal-craters",
