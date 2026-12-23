@@ -320,5 +320,15 @@
   "note": "214 shots, real place 77%, AI 0%",
   "url": "",
   "at": "2026-12-22T14:39:56.848Z"
+ },
+ {
+  "id": "f7fd2c02-d3e8-4355-bc47-05e7593773e0",
+  "type": "approve",
+  "slug": "dallol",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-23T09:56:24.119Z",
+  "from": "network-hq"
  }
 ]
