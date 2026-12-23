@@ -279,6 +279,19 @@ function uploadOutputs(slug) {
   const rel = release(slug);
   for (const f of readdirSync(OUT).filter((f) => f.startsWith(slug + ".") && !f.endsWith(".mp4"))) uploadAsset(rel, path.join(OUT, f));
 }
+// a gate done on the PC (projects/network-hq/gate-ai.mjs): fetch the video's project + state, send them back, let the cloud carry on
+export function pull(slug) {
+  git("pull", "--rebase", "--autostash", "origin", "main");
+  const tgz = path.join(ROOT, `project-${slug}.tgz`);
+  execFileSync("curl", ["-s", "-f", "-L", "-m", "900", "--retry", "5", "-o", tgz, `https://github.com/${REPO}/releases/download/se-${slug}/project.tgz`]);
+  execFileSync("tar", ["-xzf", path.basename(tgz)], { cwd: ROOT, stdio: "inherit" });
+  rmSync(tgz, { force: true });
+}
+export function pushBack(slug) {
+  packProject(slug); pushState(slug);
+  gh("/actions/workflows/pipeline.yml/dispatches", { method: "POST", body: { ref: "main", inputs: { slug } } });
+  console.log(`✓ ${slug}: pushed, cloud pipeline started`);
+}
 export async function job(slug) {
   const t = readJson(queueFile).topics.find((x) => x.slug === slug);
   if (!t) throw new Error(`${slug} is not in queue.json`);
