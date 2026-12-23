@@ -1,0 +1,59 @@
+{
+ "slug": "rio-tinto",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T16:58:40.134Z",
+   "at": "2026-12-23T16:58:54.452Z",
+   "result": {
+    "sources": 5,
+    "facts": false
+   },
+   "seconds": 14
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-23T16:58:54.452Z",
+   "at": "2026-12-23T16:58:54.454Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-23T16:58:54.455Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-23T16:58:54.455Z"
+}

@@ -1,0 +1,37 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Extraterrestrial life",
+  "url": "https://en.wikipedia.org/wiki/Extraterrestrial_life",
+  "file": "wiki-Extraterrestrial_life.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "web",
+  "title": "NASA Scientists Find Evidence of Water in Meteorite, Reviving Debate Over Life on Mars",
+  "url": "http://www.jpl.nasa.gov/news/news.php?release=2014-065&1",
+  "file": "web-2.md"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Page Not Found - NASA",
+  "url": "http://www.nasa.gov/topics/solarsystem/features/dna-meteorites.html",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "BBC News - Stephen Hawking warns over making contact with aliens",
+  "url": "http://news.bbc.co.uk/2/hi/uk_news/8642558.stm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Scientists in US are urged to seek contact with aliens",
+  "url": "https://www.bbc.com/news/science-environment-31442952",
+  "file": "web-5.md"
+ }
+]

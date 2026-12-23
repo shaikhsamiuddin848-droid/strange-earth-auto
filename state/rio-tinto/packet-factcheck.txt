@@ -1,0 +1,727 @@
+You are the writer and fact checker for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+TOPIC: Rio Tinto, the red acid river NASA studies to find life on Mars
+Below are the channel rules and the RAW SOURCES (Wikipedia articles and the news/science pages they cite).
+
+YOUR JOB: write the full narration of a 12–15 minute documentary, using ONLY facts from the RAW SOURCES.
+- 12 or 13 scenes. Each scene is ONE paragraph of spoken narration, about 160–190 words; the last scene about 80 words. Total 2,000–2,300 words.
+- Format "one place, deep": the strangest concrete fact as the hook (first 15 seconds) + a question → how it formed / works → the people it affected (deaths, accidents, rescues, human stories) → the science → what it is like today → what happens next.
+- Every number, date and name must be in the sources. Say "scientists think" / "by some estimates" where it is not settled. Attribute disputed claims. No invented quotes, people or details.
+- No "This Is Real", "Welcome to Strange Earth", "in this video", no hype words; American spelling; miles/feet/°F first, metric after; numbers written so they read well aloud; no lists, headings or stage directions inside the narration.
+- Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<PIN>>>
+PLACE NAME | REGION · COUNTRY | latitude (decimal, e.g. 44.4280) | longitude (decimal, e.g. -110.5885)
+<<<TAGS>>>
+10–14 YouTube search tags, comma separated
+<<<PHOTOS>>>
+1: 3 short Wikimedia Commons search phrases for REAL photos of what scene 1 shows, separated by ;
+2: …
+(one line per scene)
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports the key numbers (e.g. "S1: 1,000 hot springs"), and anything you left out because the sources disagree
+
+========== CHANNEL RULES ==========
+# Strange Earth: channel rules
+
+The user's own existing channel (@StrangeEarth99, 50 videos before it joined this system on 2026-11-24). Keep its name, badge and topic family; fix what kept views at 1–30 per video.
+
+## What went wrong before (don't repeat)
+- **Footage didn't show the real place.** The Devil's Kettle video ran a random dark stock waterfall and a forest stream. The thumbnail promises a spectacular place, the video shows something generic → viewers leave.
+- **Videos got shorter** (8–10 min → 4–6 min) while the two best ones were 8+ min.
+- **"Pretty place" topics** (pink lake, chocolate hills, salt mirror) got 1–3 views. Danger / human story / insane scale got the views (jungle cave 231, catacombs 127).
+- **Titles**: "This Is Real" on half of them, some read like keyword lists ("The Chocolate Hills Hundreds of Matching Hills").
+- **Thumbnails**: all one formula, text repeats the title, fantasy AI picture.
+- **No chapters, no sources** in descriptions; 50 videos in 2 months (quantity over quality).
+
+## Look (what makes it a Strange Earth video)
+- 1920×1080, natural rich colour. Feel: an explorer's field journal — wonder first, then the danger.
+- **At least half of every video is the real place**: archive photos (`npm run archive`), NASA/Landsat/Sentinel satellite views, maps, licensed footage of that exact place. Every still gets a slow push/pan.
+- AI stills (`npm run kaggle`) only for what no camera can show: under the ground, cut-aways, the past, the "what would happen" moments. Never present an AI image as a photo of the place.
+- Never stock footage of a *different* place pretending to be this one. If a generic clip is used (e.g. lava, fog), the narration must be general at that moment.
+- First 30 s: globe/map zoom down to the place + a **location pin tag** (name, country, coordinates, Bebas Neue + DM Mono, sulphur yellow on dark soil).
+- **Big numbers** on 5–8 key facts (sulphur yellow Bebas count-up + parchment unit).
+- **Cut-away diagrams** when the mystery is about how it works (where the water goes, why the lake explodes): simple field-journal style drawings on parchment.
+- Cut every 4–6 s; vary shot types (map, photo, satellite, diagram, number, AI cut-away) — no two alike in a row.
+- Look must stay distinct from Decoded Planet (dark news cards), Last Light (cold teal film), Mega Machines (warm gold), Impact Desk (paper case file). See `channels/STYLES.md`.
+
+## Script
+- **Length: aim for 20–30 min (~3,000–4,500 words)**; the hard floor stays 12 min (~2,000 words). Top Earth-discovery channels (New Nature, Astrum Earth, Mr. Science: ~1M+ median views, research in `channels/_research/discovery-niche.md`) run 18–40 min. Only go long when the topic really has the story; never pad.
+- **Discovery structure (default for one-place videos):**
+  1. **Cold open (0:00–0:30)**: straight onto the real place (globe zoom + pin tag) and ONE "impossible" fact that makes the viewer ask how ("a lake under 2 miles of ice that never froze", "a hole so deep the rock flowed like plastic"). End on the question the video answers. No "Welcome to Strange Earth".
+  2. **The story of how we found out**: the history/expedition thread in order, with real people and dates (e.g. HMS Challenger 1875 → Trieste 1960 → Cameron 2012) — **or a layer-by-layer descent** (surface → 1 mile → the bottom), each layer a new strange fact and a new danger.
+  3. **Today's risk / race**: what is happening there now — who is drilling, mining, racing, what could go wrong, what the newest evidence says. End with one last strange thought, not a subscribe request.
+- Other format options still fine: **One place, deep** (mystery → people it affected → theories → answer → what next) and **Compilation** "N places where …" (5–7 places, each with its own pin tag) — good for pretty-place topics that would be thin alone.
+- Keep the danger / human-story angle in every video: someone died, nearly died, risked everything, or lives there now.
+- Every claim true and sourced; list sources in the description. Say "scientists think" where it's not settled. A discovery must be a real published finding, never "NASA confirmed" hype.
+- Narration: ai33 ElevenLabs **Adam** voice (profile.json; since video #2), calm documentary tone, second person sometimes ("If you stood here…"). Fallback edge-tts `en-GB-RyanNeural` -4%.
+
+## Titles
+- A concrete claim, number or contradiction + tension. Under ~60 characters.
+- **Discovery formats that win (use when they fit, rotate them):**
+  - "What They Found Under ___" / "What They Found at the Bottom of ___"
+  - "The ___ That Shouldn't Exist"
+  - "We Were Wrong About ___"
+  - "Why Scientists Are Drilling Into ___"
+  - plus the existing claim/number style ("This Lake Killed 1,746 People in One Night").
+- **Honest-title rule:** the title and thumbnail must be true to what the video shows. Never "NASA CONFIRMED", "SHOCKING", "BREAKING", "UNREAL", "WATCH NOW", ALL-CAPS hype, fake news bars, fake LIVE tags or other organisations' logos (NASA, CNN…). Channels doing that sit at 1–3K views; the honest-curiosity ones get millions.
+- Never "This Is Real", "Mystery No One Agrees", or the place name dumped at the end.
+- Good: "Scientists Threw Dye Into This Waterfall. Nothing Came Out." · "This Lake Killed 1,746 People in One Night" · "A Cave So Big It Makes Its Own Clouds" · "The Lakes Under Antarctica That Shouldn't Exist".
+
+## Thumbnails
+- Keep the gold STRANGE EARTH badge top-right.
+- 2–4 heavy words in yellow/white that add to the title, never repeat it ("WHERE DOES IT GO?" is OK, "THE CHOCOLATE HILLS" is not).
+- One focal object, big. Prefer a real photo pushed in colour + red circle/arrow; AI scene allowed only if it shows something that really exists there.
+- Premium look: one big cinematic visual of the real place (or a true cut-away of it). No fake news bars, LIVE tags or other organisations' logos.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Publishing
+- Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
+- 1–2 videos a week, better ones, instead of one a day.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Extraterrestrial life
+https://en.wikipedia.org/wiki/Extraterrestrial_life
+
+Extraterrestrial life
+https://en.wikipedia.org/wiki/Extraterrestrial_life
+
+Extraterrestrial life, or alien life (colloquially aliens), is life that originates from another world rather than on Earth. No extraterrestrial life has yet been detected. Such life might range from simple forms such as microbes to intelligent beings, possibly bringing forth civilizations that might be far more, or far less, advanced than humans. The science of extraterrestrial life is known as astrobiology.
+Speculation about inhabited worlds beyond Earth dates back to antiquity. Early Christian writers, including Augustine, discussed ideas from thinkers like Democritus and Epicurus about countless worlds in the vast universe. Pre-modern writers typically assumed extraterrestrial "worlds" were inhabited by living beings. William Vorilong, in the 15th century, acknowledged the possibility Jesus could have visited extraterrestrial worlds to redeem their inhabitants. In 1440, Nicholas of Cusa suggested Earth is a "brilliant star"; he theorized that all celestial bodies, even the Sun, could host life. Descartes wrote that there were no means to prove the stars were not inhabited by "intelligent creatures", but their existence was a matter of speculation.
+In comparison to the life-abundant Earth, the vast majority of intrasolar and extrasolar planets and moons have harsh surface conditions and disparate atmospheric chemistry, or lack an atmosphere. However, there are many extreme and chemically harsh ecosystems on Earth that do support forms of life and are often hypothesized to be the origin of life on Earth. Examples include life surrounding hydrothermal vents, acidic hot springs, and volcanic lakes, as well as halophiles and the deep biosphere.
+Since the mid-20th century, researchers have searched for extraterrestrial life and intelligence, such as with the Project Ozma experiment in 1960, and the NASA Viking program's search for life on Mars. Thought experiments such as the Drake equation have been developed, speculating on the existence and probability of sapient life elsewhere in the universe. Current solar system studies focus on Venus, Mars, Europa, and Titan as candidates for potential life; meanwhile, exoplanet discoveries from 1989 to the present day now total 6,464 confirmed planets in 4,849 systems as of November 2026. Depending on the category of search, methods range from analysis of telescope and specimen data to radios used to detect and transmit interstellar communication. Interstellar travel remains largely hypothetical, with only the Voyager 1 and Voyager 2 probes confirmed to have entered the interstellar medium. 
+The concept of extraterrestrial life, especially intelligent life, has greatly influenced culture and fiction, being a major staple of science fiction. A key debate centres on contacting extraterrestrial intelligence: some advocate active attempts, while others warn it could be risky, given human history of exploiting other societies.
+
+
+== Context ==
+
+Using Big Bang models for the timeline of the universe, it was too hot for life for the first 15 million years and the elements of organic life, created through stellar fusion, did not exist for at least 50 million years. The first organic compounds may have formed in the protoplanetary disk of dust grains that would eventually create rocky planets like Earth. Although Earth was in a molten state after its birth and may have burned any organics that fell on it, it would have been more hospitable as it cooled. Once the right conditions were present, life on Earth started by a chemical process known as abiogenesis.
+During most of its stellar evolution, stars combine hydrogen nuclei to make helium nuclei by stellar fusion, and the comparatively lighter weight of helium allows the star to release the extra energy. The process continues until the star uses all of its available fuel, with the speed of consumption being related to the size of the star. During its last stages, stars start combining helium nuclei to form carbon nuclei. The larger stars can further combine carbon nuclei to create oxygen and silicon, oxygen into neon and sulphur, and so on until iron. Ultimately, the star blows much of its content back into the stellar medium, where it would join clouds that would eventually become new generations of stars and planets. Many of those materials are the raw components of life on Earth. As this process takes place in all the universe, said materials are ubiquitous in the cosmos and not a rarity unique to the Solar System.
+The Solar System is a planetary system and part of the Milky Way galaxy. The Milky Way is part of the Local Group, a galaxy group that is in turn part of the Laniakea Supercluster. The universe is composed of all similar structures in existence. The immense distances between celestial objects are a difficulty for studying extraterrestrial life. So far, humans have only set foot on the Moon and sent robotic probes to other planets and moons in the Solar System. Although probes can withstand conditions that may be lethal to humans, the distances cause time delays: the New Horizons took nine years after launch to reach Pluto. No probe has ever reached extrasolar planetary systems. The Voyager 2 left the Solar System at a speed of 50,000 kilometres per hour; if it headed towards the Alpha Centauri system, the closest one to Earth at 4.4 light years, it would reach it in 100,000 years. Under current technology, such systems can only be studied by telescopes, which have limitations. It is estimated that dark matter has a larger amount of combined matter than stars and gas clouds, but as it plays no role in the stellar evolution of stars and planets, it is usually not taken into account by astrobiology.
+In the circumstellar habitable zone or "Goldilocks zone" around a star, water may be at the right temperature to exist in liquid form at a planetary surface. This area is neither too close to the star, where water would be heated to steam, nor too far away, where water would be frozen to ice. However, planetary habitability is also defined by several additional factors. Being in the habitable zone is not enough to guarantee a planet is habitable, or that it even contains liquid water. Venus is located in the solar system's habitable zone, but does not have liquid water because of the conditions of its atmosphere. In contrast, the planetary mass moon Europa that is beyond the habitable zone likely contains liquid water under its frozen surface; heat from tidal flexing likely causes the subsurface ocean to remain liquid. Jovian planets or gas giants are not considered habitable even if they orbit close enough to their stars as hot Jupiters, due to crushing atmospheric pressures. The actual distances for the habitable zones vary according to the type of star, and even the solar activity of each specific star influences the local habitability. The type of star also defines the time the habitable zone will exist, as its presence and limits will change along with the star's stellar evolution.
+The Big Bang occurred 13.8 billion years ago, the Solar System was formed 4.6 billion years ago, and the first hominids appeared 6 million years ago. Life on other planets may have started, evolved, given birth to extraterrestrial intelligences, and perhaps even faced a planetary extinction event millions or billions of years ago. When considered from a cosmic perspective, the brief times of existence of Earth's species may suggest that extraterrestrial life may be equally fleeting under such a scale.
+During a period of about 7 million years, from about 10 to 17 million years after the Big Bang, the background temperature was between 373 and 273 K (100 and 0 °C; 212 and 32 °F), allowing the possibility of liquid water if any planets existed. Avi Loeb (2014) speculated that primitive life might in principle have appeared during this window, which he called "the Habitable Epoch of the Early Universe".
+Life on Earth is ubiquitous across the planet and has adapted to almost all available environments; extremophiles and the deep biosphere thrive at even the most hostile ones. As a result, it is inferred that life in other celestial bodies may be equally adaptive. However, the origin of life is unrelated to its ease of adaptation and may have stricter requirements. A celestial body may not have any life on it, even if it were habitable.
+
+
+== Likelihood of existence ==
+
+Life in the cosmos beyond Earth has never been observed, but it is expected. The hypothesis of ubiquitous extraterrestrial life relies on three main ideas. The first one, the size of the universe, allows for plenty of planets to have a similar habitability to Earth, and the age of the universe gives enough time for a long process analogue to the history of Earth to happen there. The second is that the substances that make life, such as carbon and water, are ubiquitous in the universe. The third is that the physical laws are universal, which means that the forces that would facilitate or prevent the existence of life would be the same ones as on Earth. According to this argument, made by scientists such as Carl Sagan and Stephen Hawking, it would be improbable for life not to exist somewhere else other than Earth. This argument is embodied in the Copernican principle, which states that Earth does not occupy a unique position in the Universe, and the mediocrity principle, which states that there is nothing special about life on Earth.
+Other authors consider instead that life in the cosmos, or at least multicellular life, may actually be rare. The Rare Earth hypothesis maintains that life on Earth is possible because of a series of factors that range from the location in the galaxy and the configuration of the Solar System to local characteristics of the planet, and that it is unlikely that another planet simultaneously meets all such requirements. The proponents of this hypothesis consider that very little evidence suggests the existence of extraterrestrial life and that, at this point, it is just a desired result and not a reasonable scientific explanation for any gathered data. Some historians have argued that a review of the history of the idea of extraterrestrial life supports this view.
+
+
+=== Drake equation ===
+In 1961, astronomer and astrophysicist Frank Drake devised the Drake equation as a way to stimulate scientific dialogue at a meeting on the search for extraterrestrial intelligence (SETI). The Drake equation is a probabilistic argument used to estimate the number of active, communicative extraterrestrial civilizations in the Milky Way galaxy. The Drake equation is:
+
+N=R∗⋅fp⋅ne⋅fℓ⋅fi⋅fc⋅L
+where:
+
+N = the number of Milky Way galaxy civilizations communicating across interplanetary space
+and
+
+R* = the rate of formation of stars suitable for intelligent life in our galaxy
+fp = the fraction of those stars that have planets
+ne = the average number of planets that can potentially support life
+fl = the fraction of planets that actually support life
+fi = the fraction of planets with life that evolves to become intelligent life (civilisations)
+fc = the fraction of civilizations that develop a technology to broadcast detectable signs of their existence into space
+L = the length of time over which such civilizations broadcast detectable signals into space
+Drake's proposed estimates are as follows, but numbers on the right side of the equation are agreed as speculative and open to substitution:
+10,000=5⋅0.5⋅2⋅1⋅0.2⋅1⋅10,000
+The Drake equation has proved controversial since, although it is written as a math equation, none of its values were known at the time. Although some values may eventually be measured, others are based on social sciences and are not knowable by their very nature. This does not allow one to make noteworthy conclusions from the equation.
+Based on observations from the Hubble Space Telescope, there are nearly 2 trillion galaxies in the observable universe. It is estimated that at least ten percent of all Sun-like stars have a system of planets. In other words, there are 6.25×1018 stars with planets orbiting them in the observable universe. Even if it is assumed that only one out of a billion of these stars has planets supporting life, there would be some 6.25 billion life-supporting planetary systems in the observable universe. A 2013 study based on results from the Kepler spacecraft estimated that the Milky Way contains at least as many planets as it does stars, resulting in 100–400 billion exoplanets. The nebular hypothesis that explains the formation of the Solar System and other planetary systems would suggest that those can have several configurations, and not all of them may have rocky planets within the habitable zone.
+The apparent contradiction between high estimates of the probability of the existence of extraterrestrial civilisations and the lack of evidence for such civilisations is known as the Fermi paradox. Zhi-Wei Wang and Samuel L. Braunstein suggest that a random universe capable of supporting life is likely to be just barely able to do so, giving a potential explanation to the Fermi paradox. Dennis Danielson and Christopher Graney have argued that the Paradox is an artefact of history rather than of science. They show that, in the 17th and 18th centuries, the presumption that planets suitable for organic life are abundant became established in the absence of scientific evidence to support it, or even despite the scientific evidence then available against it. The presumption endured into the present day despite evidence for planetary and stellar diversity that has accumulated since the late 19th century. Thus, in their view, what is seen as the Fermi Paradox is simply science overcoming a historical presumption that never adequately recognized the importance of discoveries about, for example, the nature of planets or the origin of life.
+
+
+== Biochemical basis ==
+
+If extraterrestrial life exists, it could range from simple microorganisms and multicellular organisms similar to animals or plants, to complex alien intelligences akin to humans. When scientists talk about extraterrestrial life, they consider all those types. Although it is possible that extraterrestrial life may have other configurations, scientists use the hierarchy of lifeforms from Earth for simplicity, as it is the only one known to exist.
+The first basic requirement for life is an environment with non-equilibrium thermodynamics, which means that the thermodynamic equilibrium must be broken by a source of energy. The traditional sources of energy in the cosmos are the stars, such as for life on Earth, which depends on the energy of the sun. However, there are other alternative energy sources, such as volcanoes, plate tectonics, and hydrothermal vents. There are ecosystems on Earth in deep areas of the ocean that do not receive sunlight, and take energy from black smokers instead. Magnetic fields and radioactivity have also been proposed as sources of energy, although they would be less efficient.
+Life on Earth requires water in a liquid state as a solvent in which biochemical reactions take place. It is highly unlikely that an abiogenesis process can start within a gaseous or solid medium: the atom speeds, either too fast or too slow, make it difficult for specific ones to meet and start chemical reactions. A liquid medium also allows the transport of nutrients and substances required for metabolism. Sufficient quantities of carbon and other elements, along with water, might enable the formation of living organisms on terrestrial planets with a chemical make-up and temperature range similar to that of Earth. Life based on ammonia rather than water has been suggested as an alternative, though this solvent appears less suitable than water. It is also conceivable that there are forms of life whose solvent is a liquid hydrocarbon such as methane, ethane or propane.
+Another unknown aspect of potential extraterrestrial life would be the chemical elements that would compose it. Life on Earth is largely composed of carbon, but there could be other hypothetical types of biochemistry. A replacement for carbon would need to be able to create complex molecules, store information required for evolution, and be freely available in the medium. To create DNA, RNA, or a close analogue, such an element should be able to bind its atoms with many others, creating complex and stable molecules. It should be able to create at least three covalent bonds: two for making long strings and at least a third to add new links and allow for diverse information. Only nine elements meet this requirement: boron, nitrogen, phosphorus, arsenic, antimony (three bonds), carbon, silicon, germanium and tin (four bonds). As for abundance, carbon, nitrogen, and silicon are the most abundant in the universe. On Earth's crust, the most abundant of those elements is silicon; in the hydrosphere, it is carbon; and in the atmosphere, it is carbon and nitrogen. Silicon has disadvantages over carbon; for example, molecules formed with silicon atoms are less stable and more vulnerable to acids, oxygen, and light. An ecosystem of silicon-based lifeforms would require very low temperatures, high atmospheric pressure, an atmosphere devoid of oxygen, and a solvent other than water. The low temperatures required would add the difficulty of kickstarting abiogenesis to create life in the first place. Norman Horowitz, head of the Jet Propulsion Laboratory bioscience section for the Mariner and Viking missions from 1965 to 1976 considered that the great versatility of the carbon atom makes it the element most likely to provide solutions, even exotic solutions, to the problems of survival of life on other planets.  However, he also considered that the conditions found on Mars were incompatible with carbon based life.
+Even if extraterrestrial life is based on carbon and uses water as a solvent, like Earth life, it may still have a radically different biochemistry.  Life is generally considered to be a product of natural selection.  It has been proposed that to undergo natural selection a living entity must have the capacity to replicate itself, the capacity to avoid damage and decay, and the capacity to acquire and process resources in support of the first two capacities. Life on Earth may have started with an RNA world and later evolved to its current form, where some of the RNA tasks were transferred to DNA and proteins. Extraterrestrial life may be using RNA, or it may have evolved into other configurations. It is unclear if our biochemistry is the most efficient one that could be generated, or which elements would follow a similar pattern. However, it is likely that, even if cells had a different composition to those from Earth, they would still have a cell membrane. Life on Earth jumped from prokaryotes to eukaryotes and from unicellular organisms to multicellular organisms through evolution. So far no alternative process to achieve such a result has been conceived, even if hypothetical. Evolution requires life to be divided into individual organisms, and no alternative organization has yet been satisfactorily proposed. At the basic level, membranes define a cell's boundary between it and its environment, while remaining partially open to that environment for the exchange of energy and resources.
+The evolution from simple cells to eukaryotes, and from them to multicellular lifeforms, is not guaranteed. The Cambrian explosion took place thousands of millions of years after the origin of life, and its causes are not fully known yet. On the other hand, the jump to multicellularity took place several times, which suggests that it could be a case of convergent evolution, and so likely to take place on other planets as well. Palaeontologist Simon Conway Morris considers that convergent evolution would lead to kingdoms similar to our plants and animals, and that many features are likely to develop in alien animals as well, such as bilateral symmetry, limbs, digestive systems and heads with sensory organs. Scientists from the University of Oxford analysed it from the perspective of evolutionary theory and wrote in a study in the International Journal of Astrobiology that aliens may be similar to humans. The planetary context would also have an influence: a planet with higher gravity would have smaller animals, and other types of stars can lead to non-green photosynthesizers. The amount of energy available would also affect biodiversity, as an ecosystem sustained by black smokers or hydrothermal vents would have less energy available than those sustained by a star's light and heat, and so its lifeforms would not grow beyond a certain complexity. There is also research in assessing the capacity of life for developing intelligence. It has been suggested that this capacity arises with the number of potential niches a planet contains, and that the complexity of life itself is reflected in the information density of planetary environments, which in turn can be computed from its niches.
+
+
+=== Harsh environmental conditions on Earth harbouring life ===
+It is common knowledge that the conditions on other planets in the solar system, in addition to the many galaxies outside of the Milky Way galaxy, are very harsh and seem to be too extreme to harbour any life. The environmental conditions on these planets can have intense UV radiation paired with extreme temperatures, lack of water, and much more that can lead to conditions that don't seem to favour the creation or maintenance of extraterrestrial life. However, there has been much historical evidence that some of the earliest and most basic forms of life on Earth originated in some extreme environments that seem unlikely to have harboured life at least at one point in Earth's history. Fossil evidence as well as many historical theories backed up by years of research and studies have marked environments like hydrothermal vents or acidic hot springs as some of the first places that life could have originated on Earth. These environments can be considered extreme when compared to the typical ecosystems that the majority of life on Earth now inhabit, as hydrothermal vents are scorching hot due to the magma escaping from the Earth's mantle and meeting the much colder oceanic water. Even in today's world, there can be a diverse population of bacteria found inhabiting the area surrounding these hydrothermal vents which can suggest that some form of life can be supported even in the harshest of environments like the other planets in the solar system.
+The aspects of these harsh environments that make them ideal for the origin of life on Earth, as well as the possibility of creation of life on other planets, is the chemical reactions forming spontaneously. For example, the hydrothermal vents found on the ocean floor are known to support many chemosynthetic processes which allow organisms to utilize energy through reduced chemical compounds that fix carbon. In return, these reactions will allow for organisms to live in relatively low oxygenated environments while maintaining enough energy to support themselves. The early Earth environment was reducing and therefore, these carbon fixing compounds were necessary for the survival and possible origin of life on Earth. With the little amount of information that scientists have found regarding the atmosphere on other planets in the Milky Way galaxy and beyond, the atmospheres are most likely reducing or with very low oxygen levels, especially when compared with Earth's atmosphere. If there were the necessary elements and ions on these planets, the same carbon fixing, reduced chemical compounds occurring around hydrothermal vents could also occur on these planets' surfaces and possibly result in the origin of extraterrestrial life.
+
+
+== Planetary habitability in the Solar System ==
+
+ 
+The Solar System has a wide variety of planets, dwarf planets, and moons, and each one is studied for its potential to host life. Each one has its own specific conditions that may benefit or harm life. So far, the only lifeforms found are those from Earth. No extraterrestrial intelligence other than humans exists or has ever existed within the Solar System. Astrobiologist Mary Voytek points out that it would be unlikely to find large ecosystems, as they would have already been detected by now.
+The inner Solar System is likely devoid of life. However, Venus is still of interest to astrobiologists, as it is a terrestrial planet that was likely similar to Earth in its early stages and developed in a different way. There is a greenhouse effect, the surface is the hottest in the Solar System, it is covered in sulphuric acid clouds, all surface liquid water is lost, and it has a thick carbon-dioxide atmosphere with huge pressure. Comparing both helps to understand the precise differences that lead to beneficial or harmful conditions for
+
+### SOURCE S2: NASA Scientists Find Evidence of Water in Meteorite, Reviving Debate Over Life on Mars
+http://www.jpl.nasa.gov/news/news.php?release=2014-065&1
+
+NASA Scientists Find Evidence of Water in Meteorite, Reviving Debate Over Life on Mars
+http://www.jpl.nasa.gov/news/news.php?release=2014-065&1
+
+Title: NASA Scientists Find Evidence of Water in Meteorite, Reviving Debate Over Life on Mars
+
+URL Source: http://www.jpl.nasa.gov/news/news.php?release=2014-065&1
+
+Final URL: https://www.jpl.nasa.gov/news/nasa-scientists-find-evidence-of-water-in-meteorite-reviving-debate-over-life-on-mars/?1=null
+
+Markdown Content:
+[](https://www.jpl.nasa.gov/news/nasa-scientists-find-evidence-of-water-in-meteorite-reviving-debate-over-life-on-mars/?1=null)
+
+ Skip to main content 
+
+[JPL](https://www.jpl.nasa.gov/)
+
+[Careers](https://www.jpl.jobs/)
+
+[Education](https://www.jpl.nasa.gov/edu/)
+
+[Science & Technology](https://www.jpl.nasa.gov/science-and-technology/)
+
+[](https://www.nasa.gov/ "NASA")
+
+[](https://www.jpl.nasa.gov/ "JPL Home")
+
+![Image 1: JPL Logo](https://www.jpl.nasa.gov/_nuxt/logo-tribrand-color.CrK_FdfP.svg)
+
+About JPL
+
+Missions
+
+News
+
+Galleries
+
+Events
+
+Visit
+
+Topics
+
+[](https://www.nasa.gov/ "NASA")
+
+[](https://www.jpl.nasa.gov/ "JPL Home")
+
+![Image 2: JPL Logo](https://www.jpl.nasa.gov/_nuxt/logo-tribrand-color.CrK_FdfP.svg)
+
+[Mars](https://www.jpl.nasa.gov/topics/mars/)
+
+.4 min read
+
+# NASA Scientists Find Evidence of Water in Meteorite, Reviving Debate Over Life on Mars
+
+ Jet Propulsion Laboratory  https://www.jpl.nasa.gov/ Feb. 27, 2014
+
+[![Image 3](https://d2pn8kiwq2w21t.cloudfront.net/images/imagesmeteor20140227pia17953-640.width-1024.jpg)](https://d2pn8kiwq2w21t.cloudfront.net/original_images/imagesmeteor20140227pia17953-640.jpg)
+
+This scanning electron microscope image of a polished thin section of a meteorite from Mars shows tunnels and curved microtunnels.[› Full image and caption](http://www.jpl.nasa.gov/spaceimages/details.php?id=PIA17953)
+
+ Credit: NASA
+
+[![Image 4](https://d2pn8kiwq2w21t.cloudfront.net/images/imagesmeteor20140227pia17954-640.width-1024.jpg)](https://d2pn8kiwq2w21t.cloudfront.net/original_images/imagesmeteor20140227pia17954-640.jpg)
+
+This scanning electron microscope image shows speroidal features embedded in a layer of iddingsite, a mineral formed by action of water, in a meteorite that came from Mars.[› Full image and caption](http://www.jpl.nasa.gov/spaceimages/details.php?id=PIA17954)
+
+ Credit: NASA
+
+[](https://www.facebook.com/dialog/feed?app_id=361412888534196&link=https%3A%2F%2Fwww.jpl.nasa.gov%2Fnews%2Fnasa-scientists-find-evidence-of-water-in-meteorite-reviving-debate-over-life-on-mars)[](https://twitter.com/share?url=https%3A%2F%2Fwww.jpl.nasa.gov%2Fnews%2Fnasa-scientists-find-evidence-of-water-in-meteorite-reviving-debate-over-life-on-mars&text=NASA%20Scientists%20Find%20Evidence%20of%20Water%20in%20Meteorite%2C%20Reviving%20Debate%20Over%20Life%20on%20Mars&via=NASAJPL)[](https://reddit.com/submit?url=https%3A%2F%2Fwww.jpl.nasa.gov%2Fnews%2Fnasa-scientists-find-evidence-of-water-in-meteorite-reviving-debate-over-life-on-mars&title=NASA%20Scientists%20Find%20Evidence%20of%20Water%20in%20Meteorite%2C%20Reviving%20Debate%20Over%20Life%20on%20Mars)[](mailto:?body=NASA%20Scientists%20Find%20Evidence%20of%20Water%20in%20Meteorite%2C%20Reviving%20Debate%20Over%20Life%20on%20Mars:%20https%3A%2F%2Fwww.jpl.nasa.gov%2Fnews%2Fnasa-scientists-find-evidence-of-water-in-meteorite-reviving-debate-over-life-on-mars&subject=NASA%20Scientists%20Find%20Evidence%20of%20Water%20in%20Meteorite%2C%20Reviving%20Debate%20Over%20Life%20on%20Mars)
+
+Scientists at NASA's Johnson Space Center in Houston and JPL have found evidence of past water movement throughout a Martian meteorite, reviving debate over life on Mars.
+
+A team of scientists at NASA's Johnson Space Center in Houston and the Jet Propulsion Laboratory in Pasadena, Calif., has found evidence of past water movement throughout a Martian meteorite, reviving debate in the scientific community over life on Mars. 
+In 1996, a group of scientists at Johnson led by David McKay, Everett Gibson and Kathie Thomas-Keprta published an article in Science announcing the discovery of biogenic evidence in the Allan Hills 84001(ALH84001) meteorite. In this new study, Gibson and his colleagues focused on structures deep within a 30-pound (13.7-kilogram) Martian meteorite known as Yamato 000593 (Y000593). The team reports that newly discovered different structures and compositional features within the larger Yamato meteorite suggest biological processes might have been at work on Mars hundreds of millions of years ago.
+
+The team's findings have been published in the February issue of the journal Astrobiology. The lead author, Lauren White, is based at the Jet Propulsion Laboratory. Co-authors are Gibson, Thomas-Keprta, Simon Clemett and McKay, all based at Johnson. McKay, who led the team that studied the ALH84001 meteorite, died a year ago.
+
+"While robotic missions to Mars continue to shed light on the planet's history, the only samples from Mars available for study on Earth are Martian meteorites," said White. "On Earth, we can utilize multiple analytical techniques to take a more in-depth look into meteorites and shed light on the history of Mars. These samples offer clues to the past habitability of this planet. As more Martian meteorites are discovered, continued research focusing on these samples collectively will offer deeper insight into attributes which are indigenous to ancient Mars. Furthermore, as these meteorite studies are compared to present day robotic observations on Mars, the mysteries of the planet's seemingly wetter past will be revealed."
+
+Analyses found that the rock was formed about 1.3 billion years ago from a lava flow on Mars. Around 12 million years ago, an impact occurred on Mars which ejected the meteorite from the surface of Mars. The meteorite traveled through space until it fell in Antarctica about 50,000 years ago.
+
+The rock was found on the Yamato Glacier in Antarctica by the Japanese Antarctic Research Expedition in 2000. The meteorite was classified as a nakhlite, a subgroup of Martian meteorites. Martian meteoritic material is distinguished from other meteorites and materials from Earth and the moon by the composition of the oxygen atoms within the silicate minerals and trapped Martian atmospheric gases.
+
+The team found two distinctive sets of features associated with Martian-derived clay. They found tunnel and micro-tunnel structures that thread their way throughout Yamato 000593. The observed micro-tunnels display curved, undulating shapes consistent with bio-alteration textures observed in terrestrial basaltic glasses, previously reported by researchers who study interactions of bacteria with basaltic materials on Earth.
+
+The second set of features consists of nanometer- to-micrometer-sized spherules that are sandwiched between layers within the rock and are distinct from carbonate and the underlying silicate layer. Similar spherical features have been previously seen in the Martian meteorite Nakhla that fell in 1911 in Egypt. Composition measurements of the Y000593 spherules show that they are significantly enriched in carbon compared to the nearby surrounding iddingsite layers.
+
+A striking observation is that these two sets of features in Y000593, recovered from Antarctica after about 50,000 years residence time, are similar to features found in Nakhla, an observed fall collected shortly after landing.
+
+The authors note that they cannot exclude the possibility that the carbon-rich regions in both sets of features may be the product of abiotic mechanisms: however, textural and compositional similarities to features in terrestrial samples, which have been interpreted as biogenic, imply the intriguing possibility that the Martian features were formed by biotic activity.
+
+"The unique features displayed within the Martian meteorite Yamato 000593 are evidence of aqueous alterations as seen in the clay minerals and the presence of carbonaceous matter associated with the clay phases which show that Mars has been a very active body in its past," said Gibson. "The planet is revealing the presence of an active water reservoir that may also have a significant carbon component.
+
+"The nature and distribution of Martian carbon is one of the major goals of the Mars Exploration Program. Since we have found indigenous carbon in several Mars meteorites, we cannot overstate the importance of having Martian samples available to study in earth-based laboratories. Furthermore, the small sizes of the carbonaceous features within the Yamato 000593 meteorite present major challenges to any analyses attempted by remote techniques on Mars," Gibson added.
+
+"This is no smoking gun," said JPL's White. "We can never eliminate the possibility of contamination in any meteorite. But these features are nonetheless interesting and show that further studies of these meteorites should continue."
+
+## Media Contacts
+
+Guy Webster
+
+818-354-6278
+
+[guy.webster@jpl.nasa.gov](mailto:guy.webster@jpl.nasa.gov)
+
+2014-065
+
+## Related News
+
+[
+
+### SOURCE S3: Page Not Found - NASA
+http://www.nasa.gov/topics/solarsystem/features/dna-meteorites.html
+
+Page Not Found - NASA
+http://www.nasa.gov/topics/solarsystem/features/dna-meteorites.html
+
+Title: Page Not Found - NASA
+
+URL Source: http://www.nasa.gov/topics/solarsystem/features/dna-meteorites.html
+
+Final URL: https://www.nasa.gov/topics/solarsystem/features/dna-meteorites.html
+
+Warning: Target URL returned error 404: Not Found
+
+Markdown Content:
+[![Image 1: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/)
+
+*   Explore
+
+Search 
+
+[![Image 2: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/)
+
+*   News & Events
+    ### [News & Events](https://www.nasa.gov/news/)
+    *   [News Releases](https://www.nasa.gov/2026-news-releases/)
+    *   [Recently Published](https://www.nasa.gov/news/recently-published/)
+    *   [Video Series on NASA+](https://plus.nasa.gov/series/)
+    *   [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/)
+    *   [Blogs](https://www.nasa.gov/nasa-blogs/)
+    *   [Newsletters](https://www.nasa.gov/newsletters/)
+    *   [Social Media](https://www.nasa.gov/social-media/)
+    *   [Media Resources](https://www.nasa.gov/news/media-contacts/)
+    *   [Events](https://www.nasa.gov/events)
+    *   [Upcoming Launches & Landings](https://www.nasa.gov/event-type/launch-schedule/)
+    *   [Virtual Guest Program](https://www.nasa.gov/nasa-virtual-guest-program/)
+
+*   Multimedia
+    ### [Multimedia](https://www.nasa.gov/multimedia/)
+    *   [NASA+](https://plus.nasa.gov/)
+    *   [Images](https://www.nasa.gov/images/)
+    *   [NASA Live](https://www.nasa.gov/live)
+    *   [NASA Apps](https://www.nasa.gov/apps/)
+    *   [Podcasts](https://www.nasa.gov/podcasts/)
+    *   [Image of the Day](https://www.nasa.gov/image-of-the-day/)
+    *   [e-Books](https://www.nasa.gov/ebooks/)
+    *   [3D Resources](https://science.nasa.gov/3d-resources/)
+    *   [Interactives](https://www.nasa.gov/interactives/)
+    *   [STEM Multimedia](https://www.nasa.gov/learning-resources/search/?terms=8058%2C8059%2C8061%2C8062%2C8068)
+    *   [NASA Brand & Usage Guidelines](https://www.nasa.gov/nasa-brand-center/)
+
+*   [NASA+](https://plus.nasa.gov/)
+
+Search 
+
+## Suggested Searches
+
+*   [Artemis](https://www.nasa.gov/?search=Artemis)
+*   [ISS](https://www.nasa.gov/?search=ISS)
+*   [Roman](https://www.nasa.gov/?search=Roman)
+*   [Webb](https://www.nasa.gov/?search=Webb)
+*   [Quesst](https://www.nasa.gov/?search=Quesst)
+*   [Moon Base](https://www.nasa.gov/?search=Moon%20Base)
+*   [View All Topics A-Z](https://www.nasa.gov/a-to-z-topics-listing/)
+
+*   [Home](https://www.nasa.gov/)
+*   [Missions](https://www.nasa.gov/nasa-missions/)
+*   [Humans in Space](https://www.nasa.gov/humans-in-space/)
+*   [Earth](https://science.nasa.gov/earth/)
+*   [The Solar System](https://science.nasa.gov/solar-system/)
+*   [The Universe](https://science.nasa.gov/universe/)
+*   [Science](https://science.nasa.gov/)
+*   [Aeronautics](https://www.nasa.gov/aeronautics/)
+*   [Technology](https://www.nasa.gov/technology/)
+*   [Learning Resources](https://www.nasa.gov/learning-resources/)
+*   [About NASA](https://www.nasa.gov/about/)
+*   [Español](https://www.nasa.gov/es/)
+
+* * *
+
+*   [News & Events](https://www.nasa.gov/topics/solarsystem/features/dna-meteorites.html#)
+*   [Multimedia](https://www.nasa.gov/topics/solarsystem/features/dna-meteorites.html#)
+*   [NASA+](https://plus.nasa.gov/)
+
+### Featured
+
+[![Image 3: ADAPT and EXCITE in Antarctica](https://www.nasa.gov/wp-content/uploads/2026/12/hrk01034.jpg?w=1024) 1 min read ### NASA Launches First Balloon of 2026-2027 Antarctic Season article 2 days ago](https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/)[![Image 4: NASA’s Dragonfly Gears Up to Probe Titan, Element by Element](https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=1024) 4 min read ### NASA’s Dragonfly Gears Up to Probe Titan, Element by Element article 5 days ago](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/)[![Image 5: Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form](https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?w=1024) 6 min read ### Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form article 5 days ago](https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/)
+
+Back
+
+* * *
+
+### [Missions](https://www.nasa.gov/nasa-missions/)
+*   [Search All NASA Missions](https://www.nasa.gov/missions/)
+*   [A to Z List of Missions](https://www.nasa.gov/a-to-z-of-nasa-missions/)
+*   [Upcoming Launches and Landings](https://www.nasa.gov/events/)
+*   [Spaceships and Rockets](https://www.nasa.gov/humans-in-space/spaceships-and-rockets/)
+*   [Communicating with Missions](https://www.nasa.gov/communicating-with-missions/)
+*   [Artemis](https://www.nasa.gov/humans-in-space/artemis/)
+*   [James Webb Space Telescope](https://science.nasa.gov/mission/webb/)
+*   [Hubble Space Telescope](https://science.nasa.gov/mission/hubble/)
+*   [International Space Station](https://www.nasa.gov/international-space-station/)
+*   [OSIRIS-Rex](https://science.nasa.gov/mission/osiris-rex/)
+
+### [Humans in Space](https://www.nasa.gov/humans-in-space/)
+*   [Why Go to Space](https://www.nasa.gov/humans-in-space/why-go-to-space/)
+*   [Astronauts](https://www.nasa.gov/humans-in-space/astronauts/)
+*   [Commercial Space](https://www.nasa.gov/humans-in-space/commercial-space/)
+*   [Destinations](https://www.nasa.gov/humans-in-space/destinations/)
+*   [Spaceships and Rockets](https://www.nasa.gov/humans-in-space/spaceships-and-rockets/)
+*   [Living in Space](https://www.nasa.gov/humans-in-space/living-in-space/)
+
+### [Earth](https://science.nasa.gov/earth/)
+*   [Explore Earth Science](https://science.nasa.gov/earth/explore)
+*   [Climate Change](https://science.nasa.gov/climate-change)
+*   [Earth, Our Planet](https://science.nasa.gov/earth/facts)
+*   [Earth Science in Action](https://science.nasa.gov/earth/in-action)
+*   [Earth Multimedia](https://science.nasa.gov/earth/multimedia)
+*   [Earth Data](https://science.nasa.gov/earth/data)
+*   [Earth Science Researchers](https://science.nasa.gov/earth-science)
+
+### [The Solar System](https://science.nasa.gov/solar-system/)
+*   [The Sun](https://science.nasa.gov/sun/)
+*   [Mercury](https://science.nasa.gov/mercury/)
+*   [Venus](https://science.nasa.gov/venus)
+*   [Earth](https://science.nasa.gov/earth/facts/)
+*   [The Moon](https://science.nasa.gov/moon/)
+*   [Mars](https://science.nasa.gov/mars)
+*   [Jupiter](https://science.nasa.gov/jupiter)
+*   [Saturn](https://science.nasa.gov/saturn)
+*   [Uranus](https://science.nasa.gov/uranus/)
+*   [Neptune](https://science.nasa.gov/neptune/)
+*   [Pluto & Dwarf Planets](https://science.nasa.gov/dwarf-planets/)
+*   [Asteroids, Comets & Meteors](https://science.nasa.gov/asteroids-comets-meteors/)
+*   [The Kuiper Belt](https://science.nasa.gov/solar-system/kuiper-belt/)
+*   [The Oort Cloud](https://science.nasa.gov/solar-system/oort-cloud/)
+*   [Skywatching](https://science.nasa.gov/skywatching/)
+
+### [The Universe](https://science.nasa.gov/universe/)
+*   [Exoplanets](https://science.nasa.gov/exoplanets/)
+*   [The Search for Life in the Universe](https://science.nasa.gov/universe/search-for-life/)
+*   [Stars](https://science.nasa.gov/universe/stars/)
+*   [Galaxies](https://science.nasa.gov/universe/galaxies/)
+*   [Black Holes](https://science.nasa.gov/universe/black-holes/)
+*   [The Big Bang](https://science.nasa.gov/universe/the-big-bang/)
+*   [Dark Energy](https://science.nasa.gov/dark-energy)
+*   [Dark Matter](https://science.nasa.gov/dark-matter)
+
+### [Science](https://science.nasa.gov/)
+*   [Earth Science](https://science.nasa.gov/earth-science/)
+*   [Planetary Science](https://science.nasa.gov/planetary-science/)
+*   [Astrophysics & Space Science](https://science.nasa.gov/astrophysics/)
+*   [The Sun & Heliophysics](https://science.nasa.gov/heliophysics/)
+*   [Biological & Physical Sciences](https://science.nasa.gov/biological-physical)
+*   [Lunar Science](https://science.nasa.gov/lunar-science)
+*   [Citizen Science](https://science.nasa.gov/citizen-science/)
+*   [Astromaterials](https://science.nasa.gov/astromaterials/)
+*   [Aeronautics Research](https://www.nasa.gov/aeronautics-research/)
+*   [Human Space Travel Research](https://www.nasa.gov/human-space-travel-research/)
+
+### [Aeronautics](https://www.nasa.gov/aeronautics/)
+*   [Science in the Air](https://www.nasa.gov/aeronautics/science-in-the-air/)
+*   [NASA Aircraft](https://www.nasa.gov/aeronautics/aircraft/)
+*   [Flight Research Innovation](https://www.nasa.gov/aeronautics/flight-innovation/)
+*   [Supersonic Flight](https://www.nasa.gov/aeronautics/supersonic-flight/)
+*   [Air Traffic Solutions](https://www.nasa.go
+
+### SOURCE S4: BBC News - Stephen Hawking warns over making contact with aliens
+http://news.bbc.co.uk/2/hi/uk_news/8642558.stm
+
+BBC News - Stephen Hawking warns over making contact with aliens
+http://news.bbc.co.uk/2/hi/uk_news/8642558.stm
+
+Title: BBC News - Stephen Hawking warns over making contact with aliens
+
+URL Source: http://news.bbc.co.uk/2/hi/uk_news/8642558.stm
+
+Final URL: http://news.bbc.co.uk/1/hi/uk/8642558.stm
+
+Markdown Content:
+[](http://news.bbc.co.uk/1/hi/uk/8642558.stm)
+
+[BBC News Updated every minute of every day](http://news.bbc.co.uk/)
+
+[![Image 1](http://newsimg.bbc.co.uk/nol/shared/img/v4/icons/video_live.gif) BBC NEWS CHANNEL](http://news.bbc.co.uk/1/hi/uk/7459669.stm)
+
+![Image 2](http://stats.bbc.co.uk/o.gif?~RS~s~RS~News~RS~t~RS~HighWeb_Legacy~RS~i~RS~8642558~RS~p~RS~38251~RS~u~RS~/1/hi/uk/8642558.stm~RS~r~RS~(none)~RS~a~RS~Domestic~RS~q~RS~~RS~z~RS~48~RS~)  
+
+[News Front Page](http://news.bbc.co.uk/1/hi/default.stm)
+
+[World](http://news.bbc.co.uk/1/hi/world/default.stm)
+
+[UK](http://news.bbc.co.uk/1/hi/uk/default.stm)
+
+[England](http://news.bbc.co.uk/1/hi/england/default.stm)
+
+[Northern Ireland](http://news.bbc.co.uk/1/hi/northern_ireland/default.stm)
+
+[Scotland](http://news.bbc.co.uk/1/hi/scotland/default.stm)
+
+[Wales](http://news.bbc.co.uk/1/hi/wales/default.stm)
+
+[Business](http://news.bbc.co.uk/1/hi/business/default.stm)
+
+[Politics](http://news.bbc.co.uk/1/hi/uk_politics/default.stm)
+
+[Health](http://news.bbc.co.uk/1/hi/health/default.stm)
+
+[Education](http://news.bbc.co.uk/1/hi/education/default.stm)
+
+[Science & Environment](http://news.bbc.co.uk/1/hi/sci/tech/default.stm)
+
+[Technology](http://news.bbc.co.uk/1/hi/technology/default.stm)
+
+[Entertainment](http://news.bbc.co.uk/1/hi/entertainment/default.stm)
+
+[Also in the news](http://news.bbc.co.uk/1/hi/also_in_the_news/default.stm)
+
+-----------------
+
+[Video and Audio](http://news.bbc.co.uk/1/hi/video_and_audio/default.stm)
+
+-----------------
+
+[Have Your Say](http://news.bbc.co.uk/1/hi/talking_point/default.stm)
+
+[Magazine](http://news.bbc.co.uk/1/hi/magazine/default.stm)
+
+[In Pictures](http://news.bbc.co.uk/1/hi/in_pictures/default.stm)
+
+[Country Profiles](http://news.bbc.co.uk/1/hi/country_profiles/default.stm)
+
+[Special Reports](http://news.bbc.co.uk/1/hi/in_depth/default.stm)
+
+### Related BBC sites
+
+*   [Sport](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http://news.bbc.co.uk/sport1/hi/default.stm "Home of BBC Sport on the internet")
+*   [Weather](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http:/www.bbc.co.uk/weather "Weather information from around the world")
+*   [Democracy Live](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http://news.bbc.co.uk/democracylive/hi/ "Democracy Live")
+*   [Radio 1 Newsbeat](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http://www.bbc.co.uk/newsbeat "Radio 1 Newsbeat")
+*   [CBBC Newsround](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http://news.bbc.co.uk/cbbcnews/default.stm "CBBC Newsround")
+*   [On This Day](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http://www.bbc.co.uk/onthisday "BBC On This Day")
+*   [Editors' Blog](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http://www.bbc.co.uk/blogs/theeditors/ "Editors' Blog")
+
+Languages
+
+*   [Newyddion](http://news.bbc.co.uk/welsh/default.stm "BBCNewyddion.com")
+
+![Image 3](http://stats.bbc.co.uk/o.gif?~RS~s~RS~News~RS~t~RS~HighWeb_Story~RS~i~RS~8642558~RS~p~RS~38251~RS~a~RS~Domestic~RS~u~RS~/1/hi/uk/8642558.stm~RS~r~RS~(none)~RS~q~RS~~RS~z~RS~48~RS~)[](http://news.bbc.co.uk/1/hi/uk/8642558.stm) Page last updated at 09:35 GMT, Sunday, 25 April 2010 10:35 UK [![Image 4](http://newsimg.bbc.co.uk/nol/shared/img/v3/email.gif) E-mail this to a friend](http://newsvote.bbc.co.uk/mpapps/pagetools/email/news.bbc.co.uk/1/hi/uk/8642558.stm)[![Image 5](http://newsimg.bbc.co.uk/nol/shared/img/v3/print.gif) Printable version](http://newsvote.bbc.co.uk/mpapps/pagetools/print/news.bbc.co.uk/1/hi/uk/8642558.stm?ad=1) # Stephen Hawking warns over making contact with aliens ![Image 6: Stephen Hawking](http://newsimg.bbc.co.uk/media/images/47711000/jpg/_47711957_003516709-1.jpg) Mr Hawking says it is 'perfectly rational' to believe in aliens **Aliens almost certainly exist but humans should avoid making contact, Professor Stephen Hawking has warned.** In a series for the Discovery Channel the renowned astrophysicist said it was "perfectly rational" to assume intelligent life exists elsewhere. But he warned that aliens might simply raid Earth for resources, then move on. "If aliens visit us, the outcome would be much as when Columbus landed in America, which didn't turn out well for the Native Americans," he said. Prof Hawking thinks that, rather than actively trying to communicate with extra-terrestrials, humans should do everything possible to avoid contact. He explained: "We only have to look at ourselves to see how intelligent life might develop into something we wouldn't want to meet." ![Image 7](http://newsimg.bbc.co.uk/shared/img/o.gif)![Image 8](http://newsimg.bbc.co.uk/nol/shared/img/v3/start_quote_rb.gif)**The real challenge is to work out what aliens might actually be like**![Image 9](http://newsimg.bbc.co.uk/nol/shared/img/v3/end_quote_rb.gif) Stephen Hawking In the past, probes have been sent into space with engravings of human beings on board and diagrams showing the location of our planet. Radio beams have been fired into space in the hope of reaching alien civilisations. Prof Hawking said: "To my mathematical brain, the numbers alone make thinking about aliens perfectly rational. "The real challenge is to work out what aliens might actually be like." The programme envisages numerous alien species including two-legged herbivores and yellow, lizard-like predators. But Prof Hawking conceded most life elsewhere in the universe is likely to consist of simple microbes. [HAVE YOUR SAY](http://news.bbc.co.uk/1/hi/talking_point/default.stm) > I believe that it is inevitable that different forms of life exist within our universe Rogerjohn [**Send us your comments**](http://www.bbc.co.uk/blogs/haveyoursay/) In the recent BBC series Wonders of the Solar System, Professor Brian Cox, a physicist from the University of Manchester, also suggested life may exist elsewhere within our solar system. He said organisms could be present under the ice sheet that envelops Europa, one of Jupiter's moons. Professor Cox added: "Closer to home, the evidence that life could exist on Mars is growing. "We will only know for sure when the next generation of spacecraft, fine-tuned to search for life, are launched to the moons of Jupiter and the arid plains of Mars in the coming decades." ### Bookmark with: * [Delicious](http://del.icio.us/post?url=http://news.bbc.co.uk/1/hi/uk/8642558.stm&title=Hawking%20warns%20over%20alien%20beings "Post this story to Delicious") * [Digg](http://digg.com/submit?url=http://news.bbc.co.uk/1/hi/uk/8642558.stm&title=Hawking%20warns%20over%20alien%20beings "Post this story to Digg") * [reddit](http://reddit.com/submit?url=http://news.bbc.co.uk/1/hi/uk/8642558.stm&title=Hawking%20warns%20over%20alien%20beings "Post this story to reddit") * [Facebook](http://www.facebook.com/sharer.php?u=http://news.bbc.co.uk/1/hi/uk/8642558.stm "Post this story to Facebook") * [StumbleUpon](http://www.stumbleupon.com/submit?url=http://news.bbc.co.uk/1/hi/uk/8642558.stm&title=Hawking%20warns%20over%20alien%20beings "Post this story to StumbleUpon") [What are these?](http://news.bbc.co.uk/1/hi/help/6915817.stm) [![Image 10](http://newsimg.bbc.co.uk/nol/shared/img/v3/email.gif) E-mail this to a friend](http://newsvote.bbc.co.uk/mpapps/pagetools/email/news.bbc.co.uk/1/hi/uk/8642558.stm)[![Image 11](http://newsimg.bbc.co.uk/nol/shared/img/v3/print.gif) Printable version](http://newsvote.bbc.co.uk/mpapps/pagetools/print/news.bbc.co.uk/1/hi/uk/8642558.stm?ad=1) Print Sponsor![Image 12](http://newsimg.bbc.co.uk/shared/img/o.gif) SEE ALSO [Number of alien worlds quantified](http://news.bbc.co.uk/1/hi/sci/tech/7870562.stm) 05 Feb 09| Science & Environment [Odds on finding aliens 'too low'](http://news.bbc.co.uk/1/hi/england/norfolk/7352181.stm) 17 Apr 08| Norfolk [Can our TV signals be picked up on other planets?](http://news.bbc.co.uk/1/hi/magazine/7544915.stm) 06 Aug 08| Magazine ![Image 13](http://newsimg.bbc.co.uk/shared/img/o.gif) RELATED INTERNET LINKS [Discovery Channel](http://dsc.discovery.com/) [Professor Stephen Hawking](http://www.hawking.org.uk/) The BBC is not responsible for the content of external internet sites ![Image 14](http://newsimg.bbc.co.uk/shared/img/o.gif) ![Image 15](http://newsimg.bbc.co.uk/shared/img/o.gif) [TOP UK STORIES](http://news.bbc.co.uk/1/hi/uk/default.stm) [Major manhunt for Afghan soldier](http://news.bbc.co.uk/news/10628025) [Unemployment dips to 2.47 million](http://news.bbc.co.uk/news/10628641) [PM condemns sympathy for Moat](http://news.bbc.co.uk/news/uk-england-10633297) ![Image 16](http://newsimg.bbc.co.uk/shared/img/o.gif) ![Image 17](http://newsimg.bbc.co.uk/shared/img/o.gif) #### [MOST POPULAR STORIES NOW](http://news.bbc.co.uk/1/shared/bsp/hi/live_s
+
+### SOURCE S5: Scientists in US are urged to seek contact with aliens
+https://www.bbc.com/news/science-environment-31442952
+
+Scientists in US are urged to seek contact with aliens
+https://www.bbc.com/news/science-environment-31442952
+
+Title: Scientists in US are urged to seek contact with aliens
+
+URL Source: https://www.bbc.com/news/science-environment-31442952
+
+Published Time: 2015-02-12T19:38:13.000Z
+
+Markdown Content:
+[BBC Homepage](https://www.bbc.com/)
+
+*   [Skip to content](https://www.bbc.com/news/science-environment-31442952#main-heading)
+*   [Accessibility Help](https://www.bbc.co.uk/accessibility/)
+
+*   [Sign in](https://session.bbc.com/session?lang=en-GB&ptrt=https%3A%2F%2Fwww.bbc.com%2Fnews%2Fscience-environment-31442952&sequenceId=9fd1bf17-ff41-49af-8076-bf0ea9e6ca7f)
+
+*   [Home](https://www.bbc.com/)
+*   [News](https://www.bbc.com/news)
+*   [Sport](https://www.bbc.com/sport)
+*   [Business](https://www.bbc.com/business)
+*   [Technology](https://www.bbc.com/technology)
+*   [Health](https://www.bbc.com/health)
+*   [Culture](https://www.bbc.com/culture)
+*   [Arts](https://www.bbc.com/arts)
+*   [Travel](https://www.bbc.com/travel)
+*   [Earth](https://www.bbc.com/future-planet)
+*   [Audio](https://www.bbc.com/audio)
+*   [Video](https://www.bbc.com/video)
+*   [Live](https://www.bbc.com/live)
+
+[More menu](https://www.bbc.com/news/science-environment-31442952#global-navigation-more-menu)
+
+[More menu](https://www.bbc.com/news/science-environment-31442952#global-navigation-more-menu)
+
+[Search BBC](https://www.bbc.com/search?d=NEWS_GNL)
+
+*   [Home](https://www.bbc.com/)
+*   [News](https://www.bbc.com/news)
+*   [Sport](https://www.bbc.com/sport)
+*   [Business](https://www.bbc.com/business)
+*   [Technology](https://www.bbc.com/technology)
+*   [Health](https://www.bbc.com/health)
+*   [Culture](https://www.bbc.com/culture)
+*   [Arts](https://www.bbc.com/arts)
+*   [Travel](https://www.bbc.com/travel)
+*   [Earth](https://www.bbc.com/future-planet)
+*   [Audio](https://www.bbc.com/audio)
+*   [Video](https://www.bbc.com/video)
+*   [Live](https://www.bbc.com/live)
+
+Close menu
+
+[BBC News](https://www.bbc.com/news)
+
+[Menu](https://www.bbc.com/news/science-environment-31442952#product-navigation-menu)
+
+*   [Home](https://www.bbc.com/news)
+*   [Climate](https://www.bbc.com/news/topics/cmj34zmwm1zt)
+*   [World](https://www.bbc.com/news/world)
+*   [US & Canada](https://www.bbc.com/news/world/us_and_canada)
+*   [UK](https://www.bbc.com/news/uk)
+*   [Business](https://www.bbc.com/news/business)
+*   [Tech](https://www.bbc.com/news/technology)
+*   [Science](https://www.bbc.com/news/science_and_environment)
+*   [Entertainment & Arts](https://www.bbc.com/news/entertainment_and_arts)
+*   [Health](https://www.bbc.com/news/health)
+
+[More](https://www.bbc.com/news/science-environment-31442952#product-navigation-more-menu)
+
+*   [In Pictures](https://www.bbc.com/news/in_pictures)
+*   [BBC Verify](https://www.bbc.com/news/bbcverify)
+*   [Newsbeat](https://www.bbc.com/news/newsbeat)
+
+*   [Science](https://www.bbc.com/news/science_and_environment)
+
+# Scientists in US are urged to seek contact with aliens
+
+*   Published 12 February 2015 
+
+Share
+
+close panel
+
+Share page
+
+Copy link
+
+[About sharing](https://www.bbc.co.uk/usingthebbc/terms/can-i-share-things-from-the-bbc)
+
+Figure caption, 
+
+BBC World viewers write their messages to aliens
+
+By Pallab Ghosh
+
+Science correspondent, BBC News, San Jose
+
+**Scientists at a US conference have said it is time to try actively to contact intelligent life on other worlds.**
+
+Researchers involved in the search for extra-terrestrial life are considering what the message from Earth should be.
+
+The call was made by the Search for Extra Terrestrial Intelligence institute at a meeting of the American Association for the Advancement of Science in San Jose.
+
+But others argued that making our presence known might be dangerous.
+
+Researchers at the Seti institute have been listening for signals from outer space for more than 30 years using radio telescope facilities in the US. So far there has been no sign of ET.
+
+The organisation's director, Dr Seth Shostak, told attendees to the AAAS meeting that it was now time to step up the search.
+
+"Some of us at the institute are interested in 'active Seti', not just listening but broadcasting something to some nearby stars because maybe there is some chance that if you wake somebody up you'll get a response," he told BBC News.
+
+The concerns are obvious, but sitting in his office at the institute in Mountain View, California, in the heart of Silicon Valley, he expresses them with characteristic, impish glee.
+
+## Game over?
+
+"A lot of people are against active Seti because it is dangerous. It is like shouting in the jungle. You don't know what is out there; you better not do it. If you incite the aliens to obliterate the planet, you wouldn't want that on your tombstone, right?"
+
+I couldn't argue with that. But initially, I could scarcely believe I was having this conversation at a serious research institute rather than at a science fiction convention. The sci-fi feel of our talk was underlined by the toy figures of bug-eyed aliens that cheerfully decorate the office.
+
+But Dr Shostak is a credible and popular figure and has been invited to present his arguments.
+
+Leading astronomers, anthropologists and social scientists will gather at his institute after the AAAS meeting for a symposium to flesh out plans for a proposal for active Seti to put to the public and politicians.
+
+Figure caption, 
+
+Seth Shostak on search for extra-terrestrial life: "Just send it all, because if you send a lot of information there's some chance they'll figure it out"
+
+High on the agenda is whether such a move would, as he put it so starkly, lead to the "obliteration" of the planet.
+
+"I don't see why the aliens would have any incentive to do that," Dr Shostak tells me.
+
+"Beyond that, we have been telling them willy-nilly that we are here for 70 years now. They are not very interesting messages but the early TV broadcasts, the early radio, the radar from the Second World War - all that has leaked off the Earth.
+
+"Any society that could come here and ruin our whole day by incinerating the planet already knows we are here."
+
+## Clash of cultures
+
+His argument isn't entirely reassuring. But neither is the one made by David Brin, a science fiction writer invited to speak at the AAAS meeting, who opposes the plan.
+
+"Historians will tell you that first contact between industrial civilisations and indigenous people does not go well," he told me.
+
+Mr Brin believes that those in favour of active Seti have been "railroading the public into sending a message without a wide and detailed discussion of what the cultural impact might be".
+
+He does not fear a Hollywood-style alien invasion and thinks the likelihood of making contact is extremely low. But the risks, he argues, are extremely high and so merit careful consideration before anyone sends out a signal to potentially habitable worlds.
+
+"The arrogance of shouting into the cosmos without any proper risk assessment defies belief. It is a course that would put our grandchildren at risk," he said.
+
+Also on the agenda at the active Seti symposium is that if we are to send a message to ET - what should it be?
+
+Some involved in the discussions believe we should send a sanitised account of ourselves, leaving out parts of our history we aren't proud of and putting a positive spin on our achievements - as if our species were attending a job interview or first date. Dr Shostak disagrees. He thinks the only way to win over the aliens is to be ourselves.
+
+"My personal preference is to send the internet - send it all because if you send a lot of information then there's some chance that they'll work it out".
+
+## More on this story
+
+*   
+[Alien hunters: An array of hope](https://www.bbc.com/news/science-environment-16265519) 
+
+    
+
+    *   Published 9 January 2012 
+
+*   
+[Alien hunters: What if ET ever phones our home?](https://www.bbc.com/news/science-environment-16273512) 
+
+    
+
+    *   Published 16 January 2012 
+
+![Image 1: Aliens](https://ichef.bbci.co.uk/ace/standard/464/mcs/media/images/57877000/jpg/_57877929_aliens_thinkstock.jpg)
+
+*   
+[Why haven't we found aliens yet?](https://www.bbc.com/news/science-environment-11982757) 
+
+    
+
+    *   Published 14 December 2010 
+
+*   
+[Aliens 'may be thinking machines'](https://www.bbc.com/news/science-environment-11041449) 
+
+    
+
+    *   Published 23 August 2010 
+
+## The video playlist
+
+Watch our pick of standout clips from across the BBC
+
+Previous Next, 2 to 4 of 20
+
+*   0:41 Two polar bears shot dead in Iceland after rare sighting. 00:00:41, play video Two polar bears shot dead in Iceland after rare sighting![Image 2: A polar bear walks down a snowy street with mountains in the background.](https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1d47/live/ecce9ea0-fed1-11f1-b462-6bbda1ac84cb.jpg) 
+*   2:33 Former Kitty Cafe staff outline mistreatment claims. 00:02:33, play video Former Kitty Cafe staff outline mistreatment claims![Image 3: A black and white cat inside 
