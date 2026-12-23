@@ -172,7 +172,48 @@
    "topic": "Dallol, Danakil Depression (deep remake)",
    "status": "uploaded",
    "doneAt": "2026-12-23",
-   "uploadedAt": "2026-12-23"
+   "uploadedAt": "2026-12-23",
+   "photoQueries": [
+    "Dallol Ethiopia",
+    "Dallol hydrothermal",
+    "Dallol sulfur",
+    "Dallol volcano",
+    "Danakil Depression",
+    "Danakil Depression salt",
+    "Lake Asale",
+    "Lake Karum",
+    "Afar salt caravan",
+    "Danakil salt mining",
+    "Hamed Ela",
+    "Dallol Yellow Lake",
+    "Black Lake Dallol",
+    "Dallol acid pool",
+    "Danakil camel caravan"
+   ],
+   "photoKeywords": [
+    "dallol",
+    "danakil",
+    "asale",
+    "assale",
+    "karum",
+    "hamed ela",
+    "ahmed ela",
+    "berahile",
+    "afar salt",
+    "afar depression"
+   ],
+   "photoExclude": [
+    "bosso",
+    "niger",
+    "harikanassou",
+    "boboye",
+    "niabéré",
+    "niabere",
+    "filingué",
+    "filingue",
+    "dosso",
+    "tillabéri"
+   ]
   },
   {
    "slug": "yamal-craters",
