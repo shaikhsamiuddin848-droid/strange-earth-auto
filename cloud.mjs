@@ -114,6 +114,7 @@ async function applyInbox(onlySlug) {
       } else if (a.type === "uploaded") { t.status = "uploaded"; t.uploadedAt = a.at.slice(0, 10); if (a.url) t.youtube = a.url; writeJson(queueFile, q); }
       else if (a.type === "run") started.push(a.slug);
       else if (a.type === "redo") { // run a stage again (and everything after it), e.g. research with better sources
+        reopen(a.slug);
         const i = STAGES.findIndex((x) => x.id === a.stage); if (i < 0) throw new Error("unknown stage " + a.stage);
         for (const x of STAGES.slice(i)) setStage(a.slug, x.id, { status: "todo", result: null, error: null, request: null, note: x.id === a.stage ? "redo: " + (a.note || "") : null });
         started.push(a.slug);
@@ -290,8 +291,14 @@ export function pull(slug) {
   execFileSync("tar", ["-xzf", path.basename(tgz)], { cwd: ROOT, stdio: "inherit" });
   rmSync(tgz, { force: true });
 }
-export function pushBack(slug) {
-  packProject(slug); pushState(slug);
+// a finished video that is made again: "done" topics are skipped by the cloud, so it must be active first
+function reopen(slug) {
+  const q = readJson(queueFile), t = q.topics.find((x) => x.slug === slug);
+  if (t?.status === "done") { t.status = "active"; delete t.doneAt; writeJson(queueFile, q); }
+}
+export function pushBack(slug, { pack = true } = {}) {
+  reopen(slug);
+  if (pack) packProject(slug); pushState(slug);
   gh("/actions/workflows/pipeline.yml/dispatches", { method: "POST", body: { ref: "main", inputs: { slug } } });
   console.log(`✓ ${slug}: pushed, cloud pipeline started`);
 }
