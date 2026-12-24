@@ -1,6 +1,6 @@
 // Stage "finish": YouTube description (npm run explainer -- describe, then shortened under 5,000 chars: bare source links, photo credits
 // grouped by author, only photos on screen, per-track music credits, honest disclaimer) + 3 thumbnails (edit.json "thumbs") → output/strange-earth/
-import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, readdirSync, rmSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { ROOT, OUT, run, logTo, dirOf, readJson } from "../lib.mjs";
@@ -52,7 +52,7 @@ export default async function finish(slug) {
   thumbs.slice(0, 3).forEach((v, i) => {
     const png = tmp + ".png", out = path.join(OUT, `${slug}.thumb-${i + 1}.jpg`);
     const params = { side: "left", ...v, img: u(fileOf(v.img)) };
-    execFileSync(chrome, ["--headless=new", "--disable-gpu", "--hide-scrollbars", `--user-data-dir=${tmp}-profile`, "--virtual-time-budget=6000", "--window-size=1280,720", `--screenshot=${png}`, u(path.join(ROOT, "graphics/compositions/strange-earth-brand/thumb.html")) + "?" + new URLSearchParams(params)], { stdio: "ignore" });
+    shoot(chrome, png, ["--headless=new", "--disable-gpu", "--hide-scrollbars", `--user-data-dir=${tmp}-profile`, "--virtual-time-budget=6000", "--window-size=1280,720", `--screenshot=${png}`, u(path.join(ROOT, "graphics/compositions/strange-earth-brand/thumb.html")) + "?" + new URLSearchParams(params)]);
     execFileSync("ffmpeg", ["-v", "error", "-y", "-i", png, "-q:v", "2", out]);
     log(`✓ thumbnail ${i + 1}: "${v.l1} ${v.l2}" (title: ${pub.title})`);
   });
@@ -64,9 +64,19 @@ export default async function finish(slug) {
     const params = { a: u(fileOf(n.img || v.img)), pa: n.pa || v.pos || "50% 50%", tag, head };
     if (n.b) { params.b = u(fileOf(n.b)); params.pb = n.pb || "50% 50%"; }
     for (const k of ["glow", "ring", "arrow"]) if (n[k]) params[k] = n[k];
-    execFileSync(chrome, ["--headless=new", "--disable-gpu", "--hide-scrollbars", `--user-data-dir=${tmp}-profile`, "--virtual-time-budget=6000", "--window-size=1280,720", `--screenshot=${png}`, u(path.join(ROOT, "graphics/compositions/strange-earth-brand/thumb-news.html")) + "?" + new URLSearchParams(params)], { stdio: "ignore" });
+    shoot(chrome, png, ["--headless=new", "--disable-gpu", "--hide-scrollbars", `--user-data-dir=${tmp}-profile`, "--virtual-time-budget=6000", "--window-size=1280,720", `--screenshot=${png}`, u(path.join(ROOT, "graphics/compositions/strange-earth-brand/thumb-news.html")) + "?" + new URLSearchParams(params)]);
     execFileSync("ffmpeg", ["-v", "error", "-y", "-i", png, "-q:v", "2", out]);
     log(`✓ news thumbnail ${i + 1}: [${tag}] ${head}`);
   });
   return { descriptionChars: body.length, thumbs: Math.min(3, thumbs.length), newsThumbs: Math.min(3, thumbs.length) };
+}
+
+// Chrome sometimes writes the picture but never exits (this stopped a finished video for 50 minutes): 90 s per try, 3 tries
+function shoot(chrome, png, args) {
+  for (let i = 1; ; i++) {
+    rmSync(png, { force: true });
+    try { execFileSync(chrome, args, { stdio: "ignore", timeout: 90000, killSignal: "SIGKILL" }); } catch (e) { if (i >= 3 && !existsSync(png)) throw e; }
+    if (existsSync(png)) return;
+    if (i >= 3) throw new Error("Chrome made no thumbnail picture");
+  }
 }
