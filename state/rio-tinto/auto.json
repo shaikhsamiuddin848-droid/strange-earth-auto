@@ -79,17 +79,40 @@
    "seconds": 2897
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-24T06:45:40.449Z"
+   "status": "done",
+   "at": "2026-12-24T09:51:33.505Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-24T09:51:33.551Z",
+   "at": "2026-12-24T10:04:34.109Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/51559628812"
+   },
+   "seconds": 781
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/rio-tinto.mp4"
+   },
+   "at": "2026-12-24T10:04:34.109Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-24T10:04:34.110Z",
+   "at": "2026-12-24T10:04:47.321Z",
+   "result": {
+    "descriptionChars": 1929,
+    "thumbs": 3,
+    "newsThumbs": 3
+   },
+   "seconds": 13
   }
  },
  "log": [
@@ -137,7 +160,17 @@
    "at": "2026-12-24T05:39:21.027Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: real place 98% (photos 769s + maps 8s) · context 5s · own graphics 9s · AI 0% · 39 photos used"
+  },
+  {
+   "at": "2026-12-24T09:51:33.505Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-24T10:04:34.109Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-24T06:45:40.449Z"
+ "updated": "2026-12-24T10:04:47.321Z"
 }

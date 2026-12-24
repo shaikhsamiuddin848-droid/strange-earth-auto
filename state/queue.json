@@ -223,7 +223,8 @@
   {
    "slug": "rio-tinto",
    "topic": "Rio Tinto, the red acid river NASA studies to find life on Mars",
-   "status": "active"
+   "status": "done",
+   "doneAt": "2026-12-24"
   },
   {
    "slug": "kilauea-2018",
