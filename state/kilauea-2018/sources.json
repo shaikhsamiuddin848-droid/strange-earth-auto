@@ -1,0 +1,51 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Kīlauea",
+  "url": "https://en.wikipedia.org/wiki/K%C4%ABlauea",
+  "file": "wiki-K_lauea.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "2018 lower Puna eruption",
+  "url": "https://en.wikipedia.org/wiki/2018_lower_Puna_eruption",
+  "file": "wiki-2018_lower_Puna_eruption.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Halemaʻumaʻu",
+  "url": "https://en.wikipedia.org/wiki/Halema%CA%BBuma%CA%BBu",
+  "file": "wiki-Halema_uma_u.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "M 6.9 - 18 km SSW of Leilani Estates, Hawaii",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us1000dyad#shakemap",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Hawaii volcano: Warning of toxic gas plumes from Kilauea",
+  "url": "https://www.bbc.com/news/world-us-canada-44195898",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Chronology%20of%20events%202018.pdf",
+  "url": "https://volcanoes.usgs.gov/vsc/file_mngr/file-179/Chronology%20of%20events%202018.pdf",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Hawaii Volcanoes National Park",
+  "url": "https://whc.unesco.org/en/list/409",
+  "file": "web-7.md"
+ }
+]

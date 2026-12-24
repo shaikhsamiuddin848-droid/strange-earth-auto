@@ -1,0 +1,59 @@
+{
+ "slug": "kilauea-2018",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-24T05:23:53.321Z",
+   "at": "2026-12-24T05:25:53.696Z",
+   "result": {
+    "sources": 7,
+    "facts": false
+   },
+   "seconds": 120
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-24T05:25:53.697Z",
+   "at": "2026-12-24T05:25:53.699Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-24T05:25:53.700Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-24T05:25:53.700Z"
+}
