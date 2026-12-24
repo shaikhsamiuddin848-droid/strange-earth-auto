@@ -70,6 +70,8 @@ function exportState() {
   if (!hb.at || Date.now() - Date.parse(hb.at) > 3600e3) writeJson(path.join(STATE, "heartbeat.json"), { at: new Date().toISOString() });
   for (const t of q.topics) {
     if (t.manual || !existsSync(path.join(dirOf(t.slug), "auto.json"))) continue;
+    // state/ is newer than this copy (the PC may hold an old one of another video): keep it, never overwrite it
+    if (String(readJson(path.join(STATE, t.slug, "auto.json"), {}).updated || "") > String(readJson(path.join(dirOf(t.slug), "auto.json"), {}).updated || "")) continue;
     const d = dirOf(t.slug), S = path.join(STATE, t.slug); mkdirSync(S, { recursive: true });
     const cp = (src, dst = path.basename(src)) => { if (existsSync(src)) copyFileSync(src, path.join(S, dst)); };
     cp(path.join(d, "auto.json")); cp(path.join(d, "script.md")); cp(path.join(d, "factcheck.md")); cp(path.join(d, "publish.json")); cp(path.join(d, "research/sources.json"), "sources.json");
@@ -135,7 +137,8 @@ export async function sync() {
   if (cfg.runIn === "cloud") { // the videos run in GitHub Actions (pipeline.yml); the PC only keeps the render engine copy up to date
     await pcVoice();
     engine(); git("add", "-A", "engine");
-    if (git("status", "--porcelain", "engine").trim()) { git("commit", "-q", "-m", "engine update from the PC"); pushRetry(); console.log("pushed engine"); } else console.log("cloud mode: nothing to do on the PC");
+    if (git("status", "--porcelain", "engine").trim()) { git("commit", "-q", "-m", "engine update from the PC"); pushRetry(); console.log("pushed engine"); }
+  if (git("rev-list", "--count", "origin/main..HEAD").trim() !== "0") { pushRetry(); console.log("pushed code changes"); } else console.log("cloud mode: nothing to do on the PC");
     return;
   }
   const go = await applyInbox();
