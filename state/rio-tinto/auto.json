@@ -65,22 +65,10 @@
    "error": null
   },
   "draft": {
-   "status": "done",
-   "error": null,
-   "started": "2026-12-24T05:57:23.145Z",
-   "at": "2026-12-24T06:45:40.448Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-rio-tinto/draft-preview.mp4",
-    "realPct": 98,
-    "aiPct": 0,
-    "warnings": 7,
-    "summary": "real place 98% (photos 769s + maps 8s) · context 5s · own graphics 9s · AI 0% · 39 photos used"
-   },
-   "seconds": 2897
+   "status": "todo"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-24T06:45:40.449Z"
+   "status": "todo"
   },
   "delivery": {
    "status": "todo"
@@ -139,5 +127,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: real place 98% (photos 769s + maps 8s) · context 5s · own graphics 9s · AI 0% · 39 photos used"
   }
  ],
- "updated": "2026-12-24T06:45:40.449Z"
+ "updated": "2026-12-24T05:39:21.027Z"
 }
