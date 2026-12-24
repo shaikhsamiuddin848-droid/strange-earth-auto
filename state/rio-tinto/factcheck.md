@@ -1,8 +1,6 @@
 🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude
 
-## ⚠ 2 points are NOT confirmed by the sources: check them before you approve
-- Scene 5: This chemical transformation occurs independently of any biological activity — Source S1 states that acid drainage occurs when sulphides are exposed to air, water, and microorganisms, and that anaerobic bacteria contribute to the river's low pH.
-- Scene 5: Even without the presence of extremophiles, the fundamental geological and industrial reality of the region ensures the water remains intensely acidic — Source S1 indicates that microorganisms are a factor in the oxidation process that generates the acidic liquid.
+## ✓ The 2 points the sources did not confirm (scene 5, acid without biology) were cut from the video on 2026-12-24
 
 # Fact check: rio-tinto (free AI, free claude.ai, 2026-12-23)
 

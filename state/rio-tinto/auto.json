@@ -84,34 +84,26 @@
    "note": "approved online"
   },
   "delivery": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-24T09:51:33.551Z",
-   "at": "2026-12-24T10:04:34.109Z",
-   "result": {
-    "where": "cloud",
-    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/51559628812"
-   },
-   "seconds": 781
+   "at": "2026-12-24T10:57:41.242Z",
+   "result": null,
+   "seconds": 781,
+   "note": "rebuilt: two wrong sentences cut, pictures repeated less (user asked)"
   },
   "mix": {
-   "status": "done",
-   "note": "mixed in the cloud (-14 LUFS, no watermark)",
-   "result": {
-    "file": "output/strange-earth/rio-tinto.mp4"
-   },
-   "at": "2026-12-24T10:04:34.109Z"
+   "status": "todo",
+   "result": null,
+   "at": "2026-12-24T10:57:41.245Z",
+   "error": null
   },
   "finish": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-24T10:04:34.110Z",
-   "at": "2026-12-24T10:04:47.321Z",
-   "result": {
-    "descriptionChars": 1929,
-    "thumbs": 3,
-    "newsThumbs": 3
-   },
+   "at": "2026-12-24T10:57:41.248Z",
+   "result": null,
    "seconds": 13
   }
  },
@@ -170,7 +162,17 @@
    "at": "2026-12-24T10:04:34.109Z",
    "stage": "mix",
    "note": "mixed in the cloud (-14 LUFS, no watermark)"
+  },
+  {
+   "at": "2026-12-24T10:52:45.124Z",
+   "stage": "delivery",
+   "note": "rebuilt: two wrong sentences cut, pictures repeated less (user asked)"
+  },
+  {
+   "at": "2026-12-24T10:57:41.242Z",
+   "stage": "delivery",
+   "note": "rebuilt: two wrong sentences cut, pictures repeated less (user asked)"
   }
  ],
- "updated": "2026-12-24T10:04:47.321Z"
+ "updated": "2026-12-24T10:57:41.248Z"
 }
