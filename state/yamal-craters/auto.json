@@ -78,7 +78,7 @@
   },
   "approve_draft": {
    "status": "waiting",
-   "at": "2026-12-23T22:06:07.868Z"
+   "at": "2026-12-22T15:28:16.965Z"
   },
   "delivery": {
    "status": "todo"
@@ -117,5 +117,5 @@
    "note": "approved online: 214 shots, real place 77%, AI 0%"
   }
  ],
- "updated": "2026-12-23T22:06:07.868Z"
+ "updated": "2026-12-22T15:28:16.965Z"
 }
