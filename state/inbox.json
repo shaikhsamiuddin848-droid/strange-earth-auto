@@ -357,5 +357,15 @@
   "url": "",
   "at": "2026-12-24T05:23:23.462Z",
   "from": "network-hq"
+ },
+ {
+  "id": "a159db1c-89b2-49f4-bec4-2082ba5ca4b9",
+  "type": "approve",
+  "slug": "rio-tinto",
+  "gate": "approve_script",
+  "note": "",
+  "url": "",
+  "at": "2026-12-24T05:24:16.489Z",
+  "from": "network-hq"
  }
 ]
