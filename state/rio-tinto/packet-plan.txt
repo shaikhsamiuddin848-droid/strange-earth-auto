@@ -1,0 +1,337 @@
+You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Video: "The Red River NASA Studies to Find Life on Mars" about Río Tinto (Andalusia · Spain; lat 37.6983, lon -6.5956).
+I am attaching 5 CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return an edit plan.
+Rules (the channel's view count depends on them):
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
+- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+- 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\"num\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
+- "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
+- "pos": "50% 10%" on portrait photos so heads/tops are not cut.
+- music: 5–8 sections, each [track, first scene] with tracks: night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
+- thumbs: 3 options {"img": "cNNN", "l1": "2-4 HEAVY", "l2": "WORDS", "pos": "50% 50%", "zoom": "130%", "size": "170", "tag": "REAL PHOTO · PLACE", "news": {"tag": "RED LABEL, 2-4 WORDS", "head": "2-3 BIG WORDS!", "glow": "x,y,r", "arrow": "x,y,rot"}}; the words must NOT repeat the title; one big focal object; sharp photo. "news" is the second, news-style set (red label + white headline bar on the same photo, 1280x720 frame): glow = red hot-spot on the focal object, arrow points at it (optional ring "x,y,r" = green circle, optional "b": "cNNN" for a split second photo); the headline must still be true to the video (no "BREAKING", no "LIVE", no NASA/CNN or other logos).
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
+```json
+{
+ "kinds": { "c001": "place", "c002": "context", "c003": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
+  "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
+ },
+ "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
+ "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
+}
+```
+kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PHOTOS (id | title | description | date) ==========
+c001 | Rio Tinto Arvida aluminum complex in Jonquière, QC.jpg | Aerial view of Rio Tinto's Arvida aluminum complex in Jonquière, Quebec. The original Arvida smelter, which began produc | 2026-06-12
+c002 | Plano de los ríos Tinto y Odiel desde su barra hasta los fondeaderos de Palos y  | Plano de los ríos Tinto y Odiel desde su barra hasta los fondeaderos de Palos y Huelva | between 18
+c003 | Kennecott Rio Tinto Smelting and Refinery UT201 Aerial (50728866968).jpg | Kennecott Rio Tinto Smelting and Refinery UT201 Aerial (50728866968).jpg | 2018-07-30
+c004 | Rio Tinto near Huelva, Spain - 6 January 2023 (52619270818).jpg | Contains modified Copernicus Sentinel data [2023], processed by Pierre Markuse Rio Tinto near Huelva, Spain - 6 January  | Taken on 1
+c005 | Rio Tinto Alcan (Saint-Jean-de-Maurienne).JPG | Sight of Rio Tinto Alcan (Canadian aluminium producer) industrial area, in Saint-Jean-de-Maurienne (Maurienne valley), S | 2013-07-26
+c006 | Ferrocarril turístico de Río Tinto.jpg | El ferrocarril turístico minero de Riotinto camino de la estación de Talleres Mina. | 2022-06-04
+c007 | Kennecott Rio Tinto Mine (50729693662).jpg | Kennecott Rio Tinto Mine (50729693662).jpg | 2018-07-30
+c008 | Río Tinto entre naturaleza y minerales.jpg | El río Tinto fluye lentamente a través de la vegetación mediterránea, con su característico color rojo producido por la  | 2025-07-06
+c009 | Vue aérienne de l'usine Rio-Tinto-Alcan Laterrière.jpg | Vue aérienne de l'usine Rio Tinto Alcan de Laterrière, au Québec. | 2010-04-29
+c010 | La Granada de Rio-Tinto 09.jpg | La Granada de Rio-Tinto - Cementerio | 2022-06-04
+c011 | Aguas rojizas del río Tinto reflejando el bosque.jpg | Las aguas del río Tinto reflejan los árboles del entorno como un espejo natural. El color intenso es el resultado de la  | 2025-07-06
+c012 | Kennecott Rio Tinto Mine Routes (50729596036).jpg | Kennecott Rio Tinto Mine Routes (50729596036).jpg | 2018-07-30
+c013 | La Granada de Rio-Tinto 04.jpg | La Granada de Rio-Tinto - Iglesia de Nuestra Señora de la Granada | 2022-06-04
+c014 | Reflejo de los colores minerales en el río Tinto, Andalucía.jpg | Vista de las aguas ácidas del río Tinto con reflejos rojizos y formaciones minerales, en la provincia de Huelva, Andaluc | 2025-07-06
+c015 | La Granada de Rio-Tinto 03.jpg | La Granada de Rio-Tinto - Iglesia de Nuestra Señora de la Granada | 2022-06-04
+c016 | Paisaje de las Minas de Río Tinto.jpg | Paisaje de las Minas de Riointo, junto al complejo ferroviario de Zarandas-Naya y la vía general del ferrocarril minero. | 2013-11-09
+c017 | El río Tinto serpenteando entre pinares andaluces.jpg | Vista aérea del curso del río Tinto entre pinares, destacando el contraste entre la vegetación verde y los tonos rojizos | 2025-07-06
+c018 | Zona Patrimonial Cuenca Minera de Riotinto-Nerva (8093498127).jpg | Rio Tinto Mines | 2011-02-08
+c019 | La Granada de Rio-Tinto 07.jpg | La Granada de Rio-Tinto - Lavadero | 2022-06-04
+c020 | Río Tinto, Niebla.jpg | Vista del río Tinto a su paso por el municipio de Niebla, justo al sur del casco urbano. | 2025-05-12
+c021 | La Granada de Rio-Tinto 01.jpg | La Granada de Rio-Tinto - Ayuntamiento | 2022-06-04
+c022 | Rocas y aguas oxidadas en el lecho del río Tinto.jpg | Las aguas del río Tinto muestran tonos intensos de rojo y naranja debido a la alta concentración de hierro y minerales.  | 2025-07-06
+c023 | Zona Patrimonial Cuenca Minera de Riotinto-Nerva (8093504336).jpg | Rio Tinto Mines | 2012-10-16
+c024 | La Granada de Rio-Tinto 02.jpg | La Granada de Rio-Tinto Plaza | 2022-06-04
+c025 | Chus77-rio-tinto-2-2701960.jpg | River Tinto | 2014-01-03
+c026 | Vista aérea de la cuenca minera de Riotinto-Nerva.jpg | Vista aérea de la cuenca minera Riotinto-Nerva (Huelva, España), que abarca los términos municipales de El Campillo, Min | 2017-07-24
+c027 | La Granada de Rio-Tinto 06.jpg | La Granada de Rio-Tinto - Lavadero | 2022-06-04
+c028 | Río Tinto, Las Mallas.jpg | Vista del río Tinto a su paso por la zona de Las Mallas, en Niebla, provincia de Huelva. | 2025-05-12
+c029 | La Granada de Rio-Tinto 08.jpg | La Granada de Rio-Tinto - Cementerio | 2022-06-04
+c030 | Ría del Río Tinto. Huelva.jpg | Lugar de encuentro de los ríos Tinto y Odiel | 2013-08
+c031 | MTN25-0939c1-2003-La Granada de Rio Tinto.jpg | Fragment 0939c1 of the National Topographic Map of Spain in 2003 at a scale of 1:25000 printed and scanned with a resolu | 2003
+c032 | Río Tinto.jpg | Río Tinto | 2022-06-04
+c033 | MTN25-0939c1-2012-La Granada de Rio Tinto.jpg | Fragment 0939c1 of the National Topographic Map of Spain in 2012 at a scale of 1:25000 printed and scanned with a resolu | 2012
+c034 | Curvas de minerales y colores en la ribera del río Tinto.jpg | El entorno árido contrasta con los intensos colores de las aguas del río Tinto. Esta región es conocida por su similitud | 2025-07-06
+c035 | La Granada de Rio-Tinto 05.jpg | La Granada de Rio-Tinto - Colegio Público Rural | 2022-06-04
+c036 | Acción, Unión Explosivos Río Tinto.jpg | Acción de 500 pesetas del grupo Unión Explosivos Río Tinto (UERT) de 1975, preservada en el Museo Minero de Riotinto. | 2026-05-01
+c037 | Dormitorio, Casa 21 - Minas de Rio Tinto.jpg | Vista de un dormitorio de la Casa 21 en Minas de Rio Tinto (Huelva, España). | 2026-05-01
+c038 | Paisaje del río Tinto, Huelva.jpg | Paisaje del río Tinto y las antiguas actividades mineras, en Minas de Riotinto, Huelva. | 2023-04-30
+c039 | MTN25-0939c1-1982-La Granada de Rio-Tinto.jpg | Fragment 0939c1 of the National Topographic Map of Spain in 1982 at a scale of 1:25000 printed and scanned with a resolu | 1982
+c040 | Ferrocarril de Río Tinto 2.jpg | Vista general de la estación de Talleres Mina, perteneciente al ferrocarril de Riotinto. | 2022-06-04
+c041 | Royal Albert Hotel and Rio Tinto building at 123 Albert Street, Brisbane.jpg | Royal Albert Hotel and former Rio Tinto building at 123 Albert Street, Brisbane | 2020-09-09
+c042 | La Granada de Río Tinto 04.jpg | La Granada de Río Tinto | 2022-06-04
+c043 | Rio Tinto Building at 155 Charlotte Street, Brisbane City, Queensland, 2023, 02. | Rio Tinto Building at 155 Charlotte Street, Brisbane City, Queensland, 2023 | 2023-11-16
+c044 | La Granada de Río Tinto 07.jpg | La Granada de Río Tinto | 2022-06-04
+c045 | Retrato victoriano, Casa 21 - Minas de Rio Tinto.jpg | Retrato de la reina Victoria conservado en la Casa 21 de Minas de Rio Tinto (España). | 2026-05-01
+c046 | La Granada de Río Tinto 01.jpg | La Granada de Río Tinto | 2022-06-04
+c047 | Rio Tinto Building at 155 Charlotte Street, Brisbane City, Queensland, 2023, 01. | Rio Tinto Building at 155 Charlotte Street, Brisbane City, Queensland, 2023 | 2023-11-16
+c048 | La Granada de Río Tinto 06.jpg | La Granada de Río Tinto | 2022-06-04
+c049 | La Granada de Río Tinto 02.jpg | La Granada de Río Tinto | 2022-06-04
+c050 | Rio Tinto river birth.jpg | Rio Tinto river birth near Nerva, Spain | 2018-06-26
+c051 | La Granada de Río Tinto 08.jpg | La Granada de Río Tinto | 2022-06-04
+c052 | Rio Tinto-Berrocal-panoramio.jpg | Rio Tinto | Taken on 2
+c053 | La Granada de Río Tinto 09.jpg | La Granada de Río Tinto | 2022-06-04
+c054 | CP 0600 em Rio Tinto.jpg | CP 0600 em RIo Tinto | 2010-10-14
+c055 | La Granada de Río Tinto 03.jpg | La Granada de Río Tinto | 2022-06-04
+c056 | Minas de Río Tinto - ferrocarril.jpg | Vista de la estación de Talleres Mina y los alrededores, en Minas de Riotinto (Huelva). | 2022-06-04
+c057 | Río Tinto 7.jpg | The Río Tinto (« red river »), spanish river of Andalusia (Spain) photographied from the touristic train of the Parque M | 2017-04-15
+c058 | La Granada de Río Tinto 05.jpg | La Granada de Río Tinto | 2022-06-04
+c059 | Río Tinto 5.jpg | The Río Tinto (« red river »), spanish river of Andalusia (Spain) photographied from the touristic train of the Parque M | 2017-04-15
+c060 | Río Tinto 6.jpg | The Río Tinto (« red river »), spanish river of Andalusia (Spain) photographied from the touristic train of the Parque M | 2017-04-15
+c061 | Rio Tinto Paisagem.jpg | Paisagem da cidade de Rio Tinto, Portugal | 13 October
+c062 | Río Tinto 4.jpg | The Río Tinto (« red river »), spanish river of Andalusia (Spain) photographied from the touristic train of the Parque M | 2017-04-15
+c063 | Rio Tinto Alcan Planetarium, Montreal.jpg | Rio Tinto Alcan Planetarium i Monteral, Kanada | 2019-09-07
+c064 | Río Tinto 3.jpg | The Río Tinto (« red river »), spanish river of Andalusia (Spain) photographied from the touristic train of the Parque M | 2017-04-15
+c065 | Río Tinto 1.jpg | The Río Tinto (« red river »), spanish river of Andalusia (Spain) photographied from the touristic train of the Parque M | 2017-04-15
+c066 | Rio Tinto Company Ltd share.jpg | Ten shares Rio Tinto Company Ltd (1897). Seen in Museo Minero de Riotinto. | 2026-03-13
+c067 | Río Tinto 2.jpg | The Río Tinto (« red river »), spanish river of Andalusia (Spain) photographied from the touristic train of the Parque M | 2017-04-15
+c068 | ISS-37 former US Borax mine.jpg | This detailed image, photographed by an Expedition 37 crew member on the International Space Station, features the forme | 2013-10-30
+c069 | Rio Tinto-PB - Fábrica Rio Tinto 04.jpg | Rio Tinto, Paraíba, Brasil. Fábrica de Tecidos Rio Tinto. Integra o centro histórico de Rio Tinto, em processo de tombam | 2021-08-04
+c070 | Río Tinto entre piedras 4153.jpg | Este río nos proporciona un paisaje de singular belleza, especialmente cuando baja el nivel de las aguas. | 2024-05-11
+c071 | Évacuateur de l’Isle-Maligne-7, lac Saint-Jean, Saint-Gédéon, Québec, Canada.jpg | The Évacuateur de L'Isle-Maligne-7 (Isle-Maligne No. 7 spillway) is a water-control structure located in Saint-Gédéon, a | 2026-07-12
+c072 | Rio Tinto-PB - Fábrica Rio Tinto.jpg | Rio Tinto, Paraíba, Brasil. Fábrica de Tecidos Rio Tinto. Integra o centro histórico de Rio Tinto, em processo de tombam | 2021-08-04
+c073 | River Douro Valley Portugal - Vallée de la rivière Douro Portugal - Wine Vin Por | The Douro (Portuguese: Douro [ˈdowɾu, ˈdoɾu]; Spanish: Duero [ˈdweɾo]; Latin: Durius) is one of the major rivers of the  | 2014-07-22
+c074 | New Rio Tinto Zinc Road in Anglesey (1545958).jpg | New Rio Tinto Zinc Road in Anglesey | 21 Novembe
+c075 | Rio Tinto-PB - Fábrica Rio Tinto 02.jpg | Rio Tinto, Paraíba, Brasil. Fábrica de Tecidos Rio Tinto. Integra o centro histórico de Rio Tinto, em processo de tombam | 2021-08-04
+c076 | Nerva 05 mina by-dpc.jpg | Landscape in the road to the touristic mining train in Nerva. (Huelva, Spain) | 2016-03-19
+c077 | Rio Tinto Alcan track - geograph.org.uk - 4826871.jpg | Rio Tinto Alcan track | 2016-02-13
+c078 | NASA's Shuttle Carrier Aircraft 905 (front) and 911 (rear).jpg | For the first time ever, the NASA Shuttle Carrier Aircraft 905 (foreground) and NASA 911 aircraft (rear) were captured t | Taken on 2
+c079 | Rio Tinto-PB - Fábrica Rio Tinto 03.jpg | Rio Tinto, Paraíba, Brasil. Fábrica de Tecidos Rio Tinto. Integra o centro histórico de Rio Tinto, em processo de tombam | 2021-08-04
+c080 | Nerva 03 mina by-dpc.jpg | Landscape in the road to the touristic mining train in Nerva. (Huelva, Spain) | 2016-03-19
+c081 | New Rio Tinto Zinc Road in Anglesey (1545957).jpg | New Rio Tinto Zinc Road in Anglesey | 21 Novembe
+c082 | Nerva 04 malacate by-dpc.jpg | Landscape with mining winches in the road to the touristic mining train in Nerva. (Huelva, Spain) | 2016-03-19
+c083 | New Rio Tinto Zinc Road in Anglesey (1545952).jpg | New Rio Tinto Zinc Road in Anglesey | 21 Novembe
+c084 | Nacimiento del río Tinto - panoramio.jpg | Nacimiento del río Tinto. | Taken on 2
+c085 | New Rio Tinto Zinc Road in Anglesey (1545959).jpg | New Rio Tinto Zinc Road in Anglesey | 21 Novembe
+c086 | Boues rouges d'Arvida.JPG | Vue aérienne des boues rouges d'Arvida. | 2009-08-05
+c087 | Minas de Río Tinto 1.JPG | Minas de Río Tinto Huelva, Andalucía España. Vista parcial. | 2015-08-06
+c088 | New Rio Tinto Zinc Road in Anglesey (1545955).jpg | New Rio Tinto Zinc Road in Anglesey | 21 Novembe
+c089 | NF-15B NASA 837 over US Borax Mine during IFCS testing flight (EC02-0281-2).jpg | NASA Dryden's highly modified F-15B, tail number 837, seen here with the Boron Mine as a backdrop, resumed Intelligent F | Taken on 6
+c090 | Locomotora 200 Río Tinto.jpg | Antigua locomotora n.º 200 del ferrocarril de Río Tinto, abandonada y fuera de servicio. | 2012-03-25
+c091 | New Rio Tinto Zinc Road in Anglesey (1545953).jpg | New Rio Tinto Zinc Road in Anglesey | 21 Novembe
+c092 | NASA ED11-0237-18 Shuttle Carrier Aircraft.jpg | For the first time ever, NASA's Shuttle Carrier Aircraft 905 (foreground) and 911 (rear) were captured by photographer C | 2011-08-02
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 60.7s)
+  0.50  The Río Tinto, or Red River,
+  3.38  is a waterway in southwestern Spain that defies the natural order of most rivers.
+  9.29  While typical rivers run clear, the Río Tinto is a striking deep red and orange,
+  15.05  a visual consequence of its extreme chemical composition.
+  18.64  It is a highly toxic environment with an acidity level of pH two.
+  23.52  This acidity is not just a surface feature, it is a fundamental
+  27.36  characteristic of the river's entire one hundred kilometer, or sixty two mile,
+  32.23  journey from the Sierra Morena mountains to the Gulf of Cádiz at Huelva.
+  36.95  The river's unique chemistry is so potent that it dissolves heavy metals
+  41.26  into the water, creating a landscape that looks more like an alien world
+  45.74  than a terrestrial waterway.
+  47.83  Scientists are drawn to this place not for its beauty,
+  51.17  but for the extreme conditions that persist within its flow, conditions
+  55.41  that may hold the key to understanding how life could survive on other planets.
+SCENE 02 (length 60.7s)
+  0.65  It flows through the Iberian Pyrite Belt,
+  3.53  a region containing massive deposits of ore.
+  6.74  The Río Tinto itself is the largest known sulfide deposit in the world,
+  11.49  and this rich mineralogy dictates the waterway's character.
+  15.22  Its distinctive hue
+  16.42  is derived from high levels of iron and heavy metals dissolved within the flow.
+  21.30  For approximately fifty kilometers, the river maintains this intense,
+  25.70  unnatural coloration.
+  27.62  It is only after passing the town of Niebla that the chemistry begins to shift,
+  32.34  as it blends with other streams and the acidity is slowly neutralized
+  36.74  before reaching the Atlantic Ocean.
+  38.98  This transition zone serves as a reminder of the river's volatile nature.
+  43.61  The surrounding landscape is equally scarred by the geological and industrial
+  48.02  history of the region,
+  49.38  where the earth has been rich in copper, silver, gold, and iron,
+  53.46  extracted for five thousand years,
+  55.78  an activity that has fundamentally altered the topography of the land.
+SCENE 03 (length 67.3s)
+  0.49  The history of the Río Tinto is a story
+  3.08  of human ambition and extraction that spans five thousand years.
+  7.82  The region's mineral wealth has attracted civilizations since three thousand BC,
+  13.05  starting with the Tartessans and the Iberians.
+  16.57  They were followed by a long succession of empires, including the Phoenicians,
+  21.21  Greeks, Romans, Visigoths, and Moors, all of whom sought to exploit the copper,
+  26.89  silver, gold, and other minerals hidden within the earth.
+  30.64  This relentless activity has left deep marks on the landscape,
+  34.64  with mining occurring as far as twenty kilometers from the river's shores.
+  39.12  The scale of this historical extraction is difficult to overstate.
+  43.36  The region has been a site of chemical refinement and ore
+  46.56  processing for centuries.
+  48.47  By the time modern industrial operations arrived,
+  51.75  the area had already been transformed by thousands of years of human intervention,
+  56.95  creating a complex legacy where it is often difficult to distinguish between
+  61.45  the natural geological processes and the environmental impact of ancient mining.
+SCENE 04 (length 61.7s)
+  0.49  Despite the harsh acidic conditions that would be lethal to most life,
+  4.70  the Río Tinto is not a dead zone.
+  7.37  It is home to a specialized community of extremophiles,
+  10.97  including certain species of bacteria,
+  13.69  algae, and heterotrophs that thrive in this environment.
+  17.85  These microorganisms are not merely surviving,
+  20.88  they are actively participating in the river's chemical cycles.
+  24.72  Even in the most acidic waters, both red and green algae have been observed
+  29.28  in relatively high concentrations,
+  31.52  accounting for over half of the total biomass in the river.
+  35.11  These life forms have adapted to utilize the iron and sulfide minerals as a food
+  39.51  source, allowing them to flourish where nothing else can.
+  43.11  This resilience is of immense interest to researchers,
+  46.30  as it demonstrates the limits of life on Earth.
+  49.26  The presence of these organisms proves that life can persist and
+  53.11  even thrive in conditions that were once thought to be completely uninhabitable,
+  57.63  challenging our understanding of biological survival.
+SCENE 05 (length 74.1s)
+  0.49  While these organisms adapt to the river's chemistry, the acidity itself originates
+  5.06  from a fundamental geological and industrial process known as acid
+  9.14  mine drainage.
+  10.50  The river flows through the Iberian Pyrite Belt, a region
+  13.86  containing massive sulfide deposits formed
+  16.44  over three hundred fifty million years ago by ancient hydrothermal activity.
+  21.20  When these mineral rich rocks are exposed to air and water,
+  24.98  a chemical reaction occurs,
+  26.98  generating an acidic liquid that leaches heavy metals into the waterway.
+  31.42  While natural weathering plays a role,
+  33.77  human extraction has significantly exacerbated this phenomenon.
+  38.17  Centuries of industrial excavation have vastly expanded the surface
+  42.25  area of exposed sulfides,
+  44.65  accelerating the oxidation process that drives the river's low pH.
+  49.13  This chemical transformation occurs independently of any biological activity,
+  53.96  creating a toxic,
+  55.29  metal laden environment that persists throughout the river's course.
+  59.64  Even without the presence of extremophiles,
+  62.22  the fundamental geological and industrial reality of the region ensures the water
+  67.21  remains intensely acidic,
+  69.41  maintaining the harsh conditions that define this unique landscape.
+SCENE 06 (length 65.5s)
+  0.50  A central debate among scientists concerns whether the Río Tintos extreme chemistry
+  5.38  is a natural phenomenon or the result of thousands of years of mining.
+  9.69  Evidence for a natural origin includes the discovery of multiple oxide terraces
+  14.57  mediated by microorganisms situated up to sixty meters above the current
+  18.89  water level and as far as twenty kilometers from the river's path.
+  22.78  These formations suggest that the unusual ecosystem existed
+  26.72  long before human mining activities began.
+  29.81  Conversely, it is well documented that toxic water emanates from the
+  33.91  vast underground and open pit mines that have been active for millennia.
+  38.63  Mining activities have greatly increased the surface area of exposed sulfides,
+  43.43  which accelerates the production of acid. It is possible that the
+  47.13  river's chemical makeup is a combination of both natural geological causes and the
+  52.14  cumulative effects of acid mine drainage from centuries of human activity.
+  56.86  The reality is likely a complex interplay between the region's ancient geology
+  61.81  and the long standing human history of extraction.
+SCENE 07 (length 63.6s)
+  0.50  The Río Tinto has become a primary site
+  2.98  for astrobiological research because the extreme conditions here may be analogous
+  7.86  to environments on Mars. Scientists have directly compared the chemistry of
+  12.36  the water in which Mars rocks at Meridiani Planum were deposited with the Río Tinto.
+  17.86  The river is rich in iron and sulfur minerals, such as hematite,
+  22.66  which is common in the Meridiani Planum area explored by the Opportunity rover.
+  28.26  Furthermore, the mineral jarosite, which was discovered on Mars by Opportunity,
+  33.62  forms on Earth in acid mine drainage and during the oxidation of sulfide minerals,
+  39.38  much like the processes occurring at Río Tinto.
+  42.81  By studying how these minerals form and how life survives within them,
+  47.53  researchers can better interpret the data sent back from Mars.
+  51.37  The river serves as a terrestrial laboratory,
+  54.25  allowing scientists to test equipment and theories about planetary habitability
+  59.30  and the potential for past or present life on the Red Planet.
+SCENE 08 (length 61s)
+  0.66  The relevance of the Río Tinto extends beyond Mars to other bodies in the Solar
+  5.69  System, such as the moon Europa.
+  8.47  Europa is thought to contain an acidic ocean of water underneath its icy surface,
+  13.62  and the extremophiles found at Río Tinto provide a model for how life might exist
+  18.64  in such environments.
+  20.32  The bacteria in the riverbed, which feed on iron and sulfide minerals,
+  24.96  survive independently of the Sun, a trait
+  27.67  that could be essential for life in the dark, subsurface oceans of icy moons.
+  32.82  This research helps astrobiologists
+  35.10  define the environmental limits of life and planetary habitability.
+  39.47  By studying the metabolic processes of these microorganisms,
+  43.42  scientists are gaining insights into how life might adapt to extreme pressure,
+  48.21  cold, and chemical toxicity.
+  50.77  The Río Tinto is not just a river, it is a window into the potential for life in
+  55.81  the hidden, extreme environments that may exist throughout our solar system.
+SCENE 09 (length 64.7s)
+  0.49  This river serves as a crucial terrestrial laboratory, providing a
+  4.82  framework for interpreting data returned from missions exploring other worlds.
+  9.78  By studying the unique chemical and geological conditions present here,
+  14.09  scientists can better evaluate the potential for habitability
+  17.69  in environments that share similar extreme characteristics.
+  21.66  This work is essential for refining the theories and models
+  25.05  used to assess the possibility of past or present life beyond Earth.
+  29.36  Rather than relying on direct simulation, researchers use the site to test
+  33.84  hypotheses about how life interacts with toxic, mineral-rich landscapes.
+  39.04  This comparative approach allows experts
+  41.39  to better interpret the complex information sent back from space,
+  45.36  ensuring that our understanding of planetary evolution remains
+  49.04  grounded in rigorous scientific analysis.
+  51.99  By bridging the gap between terrestrial science and space exploration,
+  56.07  the river remains an indispensable partner in our ongoing quest to detect
+  60.31  biosignatures and unlock the secrets of the cosmos.
+SCENE 10 (length 66.9s)
+  0.49  The scientific study of Rio Tinto is part of a broader effort to
+  4.43  understand how life might exist in subsurface environments on Mars.
+  9.03  Researchers often look to other terrestrial analogs,
+  12.33  such as sulfur caves, to build a complete picture of potential Martian habitability.
+  17.43  For instance,
+  18.48  Lechuguilla Cave is investigated as a Mars
+  21.21  analog for sulfur-based ecosystems that could exist underground on Mars,
+  26.16  where hydrogen sulfide meets oxygenated zones to form sulfuric acid.
+  31.07  Similarly, the toxic sulfur cave Cueva de
+  34.04  Villa Luz contains snottites that flourish on hydrogen sulfide gas,
+  39.03  demonstrating that some species can survive independent of oxygen.
+  43.43  These cave systems offer insight into subsurface thermal systems on Mars,
+  48.14  where similar environments could potentially occur.
+  51.10  By comparing the microbial life in these caves to the extremophiles
+  54.78  found in the Rio Tinto, scientists are developing a more robust understanding of
+  59.58  how life might thrive in the dark, chemically complex environments that could
+  63.84  be present beneath the Martian surface.
+SCENE 11 (length 76.3s)
+  0.49  While cave systems like Cueva de Villa Luz offer insights
+  3.94  into subsurface thermal dynamics,
+  6.33  the Río Tinto presents a distinct surface
+  8.98  level microbial puzzle defined by its unique metabolic diversity.
+  13.94  The river's waters, saturated with metal sulfides,
+  17.38  sustain a complex community of chemolithoautotrophic microorganisms
+  22.00  that operate independently of solar energy.
+  25.25  These organisms
+  26.34  utilize the abundant iron and sulfide minerals as their primary food source,
+  31.29  a process that drives the oxidation of metal sulfides into ferric iron
+  35.70  and acidic liquid.
+  37.17  Beyond the surface, the river's sediments harbor anaerobic bacteria that further
+  42.02  contribute to the water's characteristically low pH,
+  45.35  which in turn facilitates the dissolution of heavy metals.
+  48.99  This intricate biological network demonstrates a sophisticated level of
+  53.93  adaptation, where the metabolic byproducts
+  56.58  of one group of organisms create the very conditions that sustain others.
+  61.49  By examining these specific metabolic pathways, researchers are mapping the
+  66.17  functional diversity of life in extreme environments,
+  69.37  revealing how such communities maintain stability despite the harsh,
+  73.78  toxic chemical landscape.
+SCENE 12 (length 31.1s)
+  0.49  The Río Tinto remains a place of profound scientific importance,
+  4.74  acting as a mirror to the conditions that may exist on other worlds.
+  8.90  Whether it is a natural geological wonder or a product of human industry,
+  13.14  the river offers a rare glimpse into the limits of life.
+  16.58  As scientists continue to explore its red, acidic waters, they are not just studying
+  21.66  a river in Spain, they are learning how to search for life among the stars,
+  26.34  using this toxic landscape to unlock the mysteries of the universe.
+SCENE 13 (length 37s)
+  0.58  Yet this site faces an uncertain future as industrial activity returns.
+  6.39  Following years of efforts,
+  8.28  Atalaya Mining secured permits to reopen the area,
+  11.78  resuming commercial copper production in twenty sixteen.
+  15.13  While this brings economic activity,
+  17.38  it introduces complex challenges for the river's long term preservation.
+  21.62  Environmental experts remain concerned that
+  24.33  long disused water reservoirs may struggle
+  26.97  to withstand the stress of renewed waste inputs, potentially compromising
+  31.32  the very conditions that allow researchers to study this unique extreme environment.

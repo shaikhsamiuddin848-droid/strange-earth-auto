@@ -31,17 +31,35 @@
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-23T20:12:42.194Z"
+   "status": "done",
+   "at": "2026-12-24T05:25:02.218Z",
+   "note": "approved online"
   },
   "voice": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-24T05:25:02.375Z",
+   "at": "2026-12-24T05:26:46.020Z",
+   "result": {
+    "credits": 15652,
+    "minutes": 13.2
+   },
+   "seconds": 104
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-24T05:26:46.021Z",
+   "at": "2026-12-24T05:33:49.355Z",
+   "result": {
+    "photos": 92,
+    "sheets": 5
+   },
+   "seconds": 423
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-24T05:33:49.357Z"
   },
   "draft": {
    "status": "todo"
@@ -89,7 +107,12 @@
    "at": "2026-12-23T20:11:54.322Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 1886 words · ⚠ 2 unconfirmed points, see the fact check"
+  },
+  {
+   "at": "2026-12-24T05:25:02.218Z",
+   "stage": "approve_script",
+   "note": "approved online"
   }
  ],
- "updated": "2026-12-23T20:12:42.194Z"
+ "updated": "2026-12-24T05:33:49.357Z"
 }
