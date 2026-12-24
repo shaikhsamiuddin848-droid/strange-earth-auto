@@ -87,7 +87,7 @@
    "status": "todo",
    "error": null,
    "started": "2026-12-24T09:51:33.551Z",
-   "at": "2026-12-24T10:57:41.242Z",
+   "at": "2026-12-24T13:58:49.163Z",
    "result": null,
    "seconds": 781,
    "note": "rebuilt: two wrong sentences cut, pictures repeated less (user asked)"
@@ -95,14 +95,14 @@
   "mix": {
    "status": "todo",
    "result": null,
-   "at": "2026-12-24T10:57:41.245Z",
+   "at": "2026-12-24T13:58:49.166Z",
    "error": null
   },
   "finish": {
    "status": "todo",
    "error": null,
    "started": "2026-12-24T10:04:34.110Z",
-   "at": "2026-12-24T10:57:41.248Z",
+   "at": "2026-12-24T13:58:49.168Z",
    "result": null,
    "seconds": 13
   }
@@ -172,7 +172,12 @@
    "at": "2026-12-24T10:57:41.242Z",
    "stage": "delivery",
    "note": "rebuilt: two wrong sentences cut, pictures repeated less (user asked)"
+  },
+  {
+   "at": "2026-12-24T13:58:49.163Z",
+   "stage": "delivery",
+   "note": "rebuilt: two wrong sentences cut, pictures repeated less (user asked)"
   }
  ],
- "updated": "2026-12-24T10:57:41.248Z"
+ "updated": "2026-12-24T13:58:49.168Z"
 }
