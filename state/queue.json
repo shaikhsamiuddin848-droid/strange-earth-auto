@@ -231,8 +231,10 @@
   {
    "slug": "kilauea-2018",
    "topic": "The Kilauea lava lake that drained in a day (2018 Leilani Estates)",
-   "status": "done",
-   "doneAt": "2026-12-25"
+   "status": "uploaded",
+   "doneAt": "2026-12-25",
+   "uploadedAt": "2026-12-25",
+   "youtube": "https://youtu.be/D9PN2NGySRw"
   },
   {
    "slug": "mexico-city-sinking",
