@@ -377,5 +377,15 @@
   "url": "",
   "at": "2026-12-24T08:56:22.990Z",
   "from": "network-hq"
+ },
+ {
+  "id": "855616d9-fd63-443b-aaee-efc1186c03ff",
+  "type": "approve",
+  "slug": "kilauea-2018",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T09:15:43.919Z",
+  "from": "network-hq"
  }
 ]
