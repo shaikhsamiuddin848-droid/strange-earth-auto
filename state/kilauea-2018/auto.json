@@ -79,17 +79,40 @@
    "seconds": 2974
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-25T10:46:09.399Z"
+   "status": "done",
+   "at": "2026-12-25T18:16:18.586Z",
+   "note": "approved online: automatic approval"
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T18:16:18.647Z",
+   "at": "2026-12-25T18:30:31.814Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/51827856991"
+   },
+   "seconds": 853
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/kilauea-2018.mp4"
+   },
+   "at": "2026-12-25T18:30:31.814Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T18:30:31.815Z",
+   "at": "2026-12-25T18:30:45.808Z",
+   "result": {
+    "descriptionChars": 2264,
+    "thumbs": 3,
+    "newsThumbs": 3
+   },
+   "seconds": 14
   }
  },
  "log": [
@@ -137,7 +160,17 @@
    "at": "2026-12-25T09:36:57.097Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: real place 72% (photos 691s + maps 4s) · context 171s · own graphics 102s · AI 0% · 79 photos used"
+  },
+  {
+   "at": "2026-12-25T18:16:18.586Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-25T18:30:31.814Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-25T10:46:09.399Z"
+ "updated": "2026-12-25T18:30:45.808Z"
 }
