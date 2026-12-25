@@ -65,10 +65,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T09:56:35.497Z",
+   "at": "2026-12-25T10:46:09.398Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-kilauea-2018/draft-preview.mp4",
+    "realPct": 72,
+    "aiPct": 0,
+    "warnings": 46,
+    "summary": "real place 72% (photos 691s + maps 4s) · context 171s · own graphics 102s · AI 0% · 79 photos used"
+   },
+   "seconds": 2974
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T10:46:09.399Z"
   },
   "delivery": {
    "status": "todo"
@@ -127,5 +139,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: real place 72% (photos 691s + maps 4s) · context 171s · own graphics 102s · AI 0% · 79 photos used"
   }
  ],
- "updated": "2026-12-25T09:36:57.097Z"
+ "updated": "2026-12-25T10:46:09.399Z"
 }
