@@ -5,6 +5,7 @@ import { writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from "node:
 import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { dirOf, topicOf, readJson, writeJson, curl, wikiApi, logTo, sleep } from "../lib.mjs";
+import { clips } from "./clips.mjs";
 
 const MAX = 170;
 const SKIP = /logo|flag of|coat of arms|\bicon\b|signature|seal of|stamp|banknote|coin|\bmap of (the )?world|locator|\.svg|poster|cover|screenshot/i;
@@ -71,16 +72,24 @@ export default async function photos(slug) {
     writeJson(path.join(foot, "credits.json"), credits); writeJson(path.join(foot, "index.json"), index);
     log(`✓ ${n} photos so far`);
   }
-  // contact sheets: 20 numbered thumbs per sheet
-  const cs = path.join(dir, "work/photos"), tdir = path.join(cs, "t");
-  rmSync(tdir, { recursive: true, force: true }); mkdirSync(tdir, { recursive: true });
-  index.forEach((x, i) => spawnSync("ffmpeg", ["-v", "error", "-y", "-i", path.join(foot, x.file), "-vf", `scale=384:216:force_original_aspect_ratio=decrease,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=0x14110c,drawtext=${font}text='${x.id}':x=6:y=6:fontsize=26:fontcolor=yellow:box=1:boxcolor=black@0.7`, "-frames:v", "1", path.join(tdir, `t-${String(i + 1).padStart(4, "0")}.jpg`)]));
-  for (const f of readdirSync(cs).filter((f) => /^contact-\d+\.jpg$/.test(f))) rmSync(path.join(cs, f));
-  contactSheets(cs, index.length);
-  const sheets = readdirSync(cs).filter((f) => /^contact-\d+\.jpg$/.test(f)).length;
+  // real video clips of the place (Commons; the PC adds stock clips before the scene plan); a fault here never stops a video
+  try { await clips(slug, index, log); writeJson(path.join(foot, "index.json"), index); } catch (e) { log(`· video clips skipped: ${String(e.message).slice(0, 160)}`); }
+  const sheets = makeSheets(slug, index);
   log(`photos done: ${index.length} free-licence photos · ${sheets} contact sheets in work/photos/`);
   if (index.length < 60) log("⚠ fewer than 60 photos: the real-place rule (≥50%) may be hard; add photoQueries in queue.json or NASA/archive images by hand");
   return { photos: index.length, sheets };
+}
+
+export function makeSheets(slug, index) {
+  const dir = dirOf(slug), foot = path.join(dir, "footage");
+  // contact sheets: 20 numbered thumbs per sheet
+  const cs = path.join(dir, "work/photos"), tdir = path.join(cs, "t");
+  rmSync(tdir, { recursive: true, force: true }); mkdirSync(tdir, { recursive: true });
+  index.forEach((x, i) => spawnSync("ffmpeg", ["-v", "error", "-y", "-i", path.join(foot, x.file), "-vf", `scale=384:216:force_original_aspect_ratio=decrease,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=0x14110c,drawtext=${font}text='${x.id}${x.clip ? " VIDEO" : ""}':x=6:y=6:fontsize=26:fontcolor=yellow:box=1:boxcolor=black@0.7`, "-frames:v", "1", path.join(tdir, `t-${String(i + 1).padStart(4, "0")}.jpg`)]));
+  for (const f of readdirSync(cs).filter((f) => /^contact-\d+\.jpg$/.test(f))) rmSync(path.join(cs, f));
+  contactSheets(cs, index.length);
+  writeJson(path.join(cs, "contact.json"), index.map((x) => x.id)); // the order on the sheets, for the free-AI plan gate
+  return readdirSync(cs).filter((f) => /^contact-\d+\.jpg$/.test(f)).length;
 }
 
 // numbered contact sheets: 20 thumbs (work/photos/t/t-NNNN.jpg, 384x216) per sheet, placed with xstack (the tile filter reorders/drops frames here)

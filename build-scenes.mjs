@@ -29,12 +29,13 @@ export function buildScenes(slug, only = []) {
 
   const media = {}, fileOf = {};
   for (const f of readdirSync(path.join(proj, "footage"))) {
-    const m = f.match(/^((c\d{3}).*)\.(jpe?g|png)$/i); if (!m) continue;
+    const m = f.match(/^((c\d{3}|v\d{2}).*)\.(jpe?g|png)$/i); if (!m) continue;
     const dst = path.join(assets, "photo", f);
     if (!existsSync(dst)) copyFileSync(path.join(proj, "footage", f), dst);
     media[m[2]] = "photo/" + f; fileOf[m[2]] = f;
   }
-  const kindOf = (id) => (index.find((x) => x.id === id) || {}).kind || "place";
+  const clipOf = (id) => { const x = index.find((x) => x.id === id && x.clip); return x && existsSync(path.join(proj, "footage", x.clip)) ? x : null; };
+  const kindOf = (id) => { const x = index.find((x) => x.id === id) || {}; return x.stock ? "context" : x.kind || "place"; }; // stock footage never counts as the real place
   const credit = (id) => {
     const c = credits.find((c) => c.file === fileOf[id]); if (!c) return null;
     const a = c.author.replace(/^(Image|Photo) (by|created by) /i, "").replace(/,? using .*/i, "").replace(/\s*\(.*?\)\s*/g, " ").replace(/\s+/g, " ").trim().slice(0, 40);
@@ -46,7 +47,7 @@ export function buildScenes(slug, only = []) {
   const CAMS = [[{ scale: 1.03 }, { scale: 1.13 }], [{ scale: 1.12, x: 40 }, { scale: 1.12, x: -40 }], [{ scale: 1.14 }, { scale: 1.04 }], [{ scale: 1.12, x: -40 }, { scale: 1.12, x: 40 }], [{ scale: 1.05, y: 20 }, { scale: 1.13, y: -20 }]];
   const clampCam = (cam) => cam.map((c) => { const s = c.scale || 1, mx = 960 * (s - 1) - 4, my = 540 * (s - 1) - 4; return { ...c, x: Math.max(-mx, Math.min(mx, c.x || 0)), y: Math.max(-my, Math.min(my, c.y || 0)) }; });
   const SHADE = '<div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,17,12,.55),rgba(20,17,12,0) 38%),linear-gradient(180deg,rgba(20,17,12,.35),rgba(20,17,12,0) 25%)"></div>';
-  const stats = { place: 0, map: 0, own: 0, context: 0, ai: 0, warn: [], used: new Set() };
+  const stats = { place: 0, map: 0, own: 0, context: 0, ai: 0, clips: 0, warn: [], used: new Set() };
   let camI = 0;
 
   function build(n) {
@@ -72,6 +73,10 @@ export function buildScenes(slug, only = []) {
         if (b.pos) s.imgPos = b.pos;
         s.over = SHADE;
         s.cam = clampCam(b.cam || CAMS[camI++ % CAMS.length]);
+        const v = clipOf(id); // a video clip moves by itself; a shot longer than the clip shows its still
+        if (v && d + 0.45 <= v.dur) { mkdirSync(path.join(assets, "clips"), { recursive: true }); const to = path.join(assets, "clips", v.clip); if (!existsSync(to)) copyFileSync(path.join(proj, "footage", v.clip), to);
+          delete s.img; delete s.imgPos; s.video = { src: v.clip, start: 0, zoom: [1, 1.03] }; s.over = ""; s.cam = [{ scale: 1 }, { scale: 1 }]; stats.clips++; }
+        else if (v) stats.warn.push(`${id}: shot of ${d}s is longer than the clip (${v.dur}s), its still is shown`);
         const kind = kindOf(id);
         stats[kind] = (stats[kind] || 0) + d;
         if (kind === "ai") extra.push(I(`SE.recon()`, 1560, 40, null, 0.2, "fade"));
@@ -138,7 +143,7 @@ ${shots.map(shotJs).join(",\n")}
   // channel rule gates
   if (realPct < 50) stats.warn.push(`REAL PLACE ONLY ${realPct}% (rule: at least 50%)`);
   if (aiPct > 25) stats.warn.push(`AI ${aiPct}% (keep AI to what no camera can show)`);
-  const summary = `real place ${realPct}% (photos ${stats.place.toFixed(0)}s + maps ${stats.map.toFixed(0)}s) · context ${stats.context.toFixed(0)}s · own graphics ${stats.own.toFixed(0)}s · AI ${aiPct}% · ${stats.used.size} photos used`;
+  const summary = `real place ${realPct}% (photos ${stats.place.toFixed(0)}s + maps ${stats.map.toFixed(0)}s) · context ${stats.context.toFixed(0)}s · own graphics ${stats.own.toFixed(0)}s · AI ${aiPct}% · ${stats.used.size} photos used${stats.clips ? ` · ${stats.clips} video clips` : ""}`;
   return { summary, realPct, aiPct, warn: stats.warn, used: [...stats.used] };
 }
 

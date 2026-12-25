@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync, rmSync } from "no
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { ROOT, OUT, run, logTo, dirOf, readJson } from "../lib.mjs";
+import { isStock, stockLine } from "./clips-core.mjs";
 import { buildScenes } from "../build-scenes.mjs";
 
 const TRACKS = { "night-vigil": "Night Vigil", "floating-cities": "Floating Cities", "echoes-of-time": "Echoes of Time v2", "lost-time": "Lost Time" };
@@ -24,15 +25,16 @@ export default async function finish(slug) {
   }).join("\n") + "\n\n");
   const by = new Map();
   for (const c of credits) {
-    if (!used.has(c.file.slice(0, 4))) continue;
+    if (isStock(c) || !used.has(c.file.split("-")[0])) continue;
     const a = c.author.replace(/^Photo by |\.$/g, "").replace(/ from .*$/, "").trim();
     if (!by.has(a)) by.set(a, new Set()); by.get(a).add(c.license);
   }
+  const stock = stockLine(credits.filter((c) => used.has(c.file.split("-")[0])));
   const img = [...by].map(([a, l]) => `${a} (${[...l].join(", ")})`).join("; ");
   const edit = readJson(path.join(dir, "edit.json"), {});
   const tracks = [...new Set((edit.music && edit.music.length ? edit.music.map((m) => m[0]) : ["night-vigil", "floating-cities", "echoes-of-time", "lost-time"]))];
   const music = tracks.map((t) => `Music: "${TRACKS[t] || t}" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License`).join("\n");
-  d = d.replace(/Credits:\n[\s\S]*?\n\nSTRANGE EARTH/, `Credits:\n${music}\nPhotos via Wikimedia Commons: ${img}. Licences: creativecommons.org/licenses\n\nSTRANGE EARTH`);
+  d = d.replace(/Credits:\n[\s\S]*?\n\nSTRANGE EARTH/, `Credits:\n${music}\nPhotos via Wikimedia Commons: ${img}. Licences: creativecommons.org/licenses\n${stock ? stock + "\n" : ""}\nSTRANGE EARTH`);
   let body = d.split("\n----- tags")[0];
   if (body.length > 4900) { // last resort: cut the photo author list
     const over = body.length - 4850;

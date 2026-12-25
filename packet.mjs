@@ -6,6 +6,7 @@
 import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { ROOT, dirOf, readJson, writeJson, setStage, loadState, rel, topicOf } from "./lib.mjs";
+import { useClips, clipRule, clipTag } from "./stages/clips-core.mjs";
 
 const RULES = readFileSync(path.join(ROOT, "channels/strange-earth/rules.md"), "utf8").replace(/\r/g, "");
 const words = (s) => (s.match(/\b[\w'’-]+\b/g) || []).length;
@@ -118,17 +119,17 @@ function planPacket(slug) {
   const request = loadState(slug).stages.plan.request;
   const sheets = readdirSync(path.join(d, "work/photos")).filter((f) => /^contact-\d+\.jpg$/.test(f)).sort((a, b) => parseInt(a.slice(8)) - parseInt(b.slice(8)));
   const cues = Object.keys(plan).sort().map((n) => `SCENE ${n} (length ${plan[n].sceneSeconds}s)\n${plan[n].cues.map((c) => `  ${c[0].toFixed(2)}  ${c[1]}`).join("\n")}`).join("\n");
-  const photos = index.map((x) => `${x.id} | ${x.title.slice(0, 80)} | ${(x.desc || "").slice(0, 120)} | ${(x.date || "").slice(0, 10)}`).join("\n");
+  const photos = index.map((x) => `${x.id} | ${x.clip ? clipTag(x) + " | " : ""}${x.title.slice(0, 80)} | ${(x.desc || "").slice(0, 120)} | ${(x.date || "").slice(0, 10)}`).join("\n");
   const p = outline.pin || {};
   return `You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
 Video: "${pub.title || slug}" about ${p.name || slug} (${p.country || ""}; lat ${p.lat ?? "?"}, lon ${p.lon ?? "?"}).
-I am attaching ${sheets.length} CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+I am attaching ${sheets.length} CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …; vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
 
 YOUR JOB: choose the picture for every sentence and return an edit plan.
 Rules (the channel's view count depends on them):
 - At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
 - One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
-- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+${clipRule(index, "ph:")}- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
 - 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\\"num\\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
 - "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
 - "pos": "50% 10%" on portrait photos so heads/tops are not cut.
@@ -250,8 +251,9 @@ async function applyPlan(slug, ans) {
   }
   if (errs.length) throw new Error("Claude's plan was not used: " + errs.slice(0, 8).join("; ") + (errs.length > 8 ? ` (+${errs.length - 8} more)` : "") + ". Paste these errors back to Claude and ask for a corrected JSON.");
   // write kinds + edit.json, then let the real-place gate decide
-  for (const x of index) if (j.kinds?.[x.id]) x.kind = j.kinds[x.id];
+  for (const x of index) if (j.kinds?.[x.id]) x.kind = x.stock && j.kinds[x.id] === "place" ? "context" : j.kinds[x.id]; // stock footage is never the real place
   writeJson(path.join(d, "footage/index.json"), index);
+  useClips(j.scenes, plan, index, "ph:");
   const outline = readJson(path.join(d, "research/outline.json"), {}), old = readJson(path.join(d, "edit.json"), {}), p = outline.pin || {};
   const fmt = (v, pos, neg) => `${Math.abs(v).toFixed(2)}° ${v >= 0 ? pos : neg}`;
   const pin = old.pin && !old.auto ? old.pin : { name: (p.name || slug).toUpperCase(), sub: (p.country || "").toUpperCase(), coords: p.lat != null ? `${fmt(p.lat, "N", "S")} · ${fmt(p.lon, "E", "W")}` : "", lat: p.lat || 0, lon: p.lon || 0 };
