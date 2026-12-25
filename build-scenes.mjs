@@ -13,6 +13,7 @@
 import { writeFileSync, mkdirSync, readFileSync, existsSync, copyFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { ROOT, dirOf, readJson } from "./lib.mjs";
+import { moodShots } from "./stages/moods-core.mjs";
 
 export function buildScenes(slug, only = []) {
   const proj = dirOf(slug);
@@ -47,7 +48,7 @@ export function buildScenes(slug, only = []) {
   const CAMS = [[{ scale: 1.03 }, { scale: 1.13 }], [{ scale: 1.12, x: 40 }, { scale: 1.12, x: -40 }], [{ scale: 1.14 }, { scale: 1.04 }], [{ scale: 1.12, x: -40 }, { scale: 1.12, x: 40 }], [{ scale: 1.05, y: 20 }, { scale: 1.13, y: -20 }]];
   const clampCam = (cam) => cam.map((c) => { const s = c.scale || 1, mx = 960 * (s - 1) - 4, my = 540 * (s - 1) - 4; return { ...c, x: Math.max(-mx, Math.min(mx, c.x || 0)), y: Math.max(-my, Math.min(my, c.y || 0)) }; });
   const SHADE = '<div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,17,12,.55),rgba(20,17,12,0) 38%),linear-gradient(180deg,rgba(20,17,12,.35),rgba(20,17,12,0) 25%)"></div>';
-  const stats = { place: 0, map: 0, own: 0, context: 0, ai: 0, clips: 0, warn: [], used: new Set() };
+  const stats = { place: 0, map: 0, own: 0, context: 0, ai: 0, clips: 0, moods: 0, warn: [], used: new Set() };
   let camI = 0;
 
   function build(n) {
@@ -93,6 +94,7 @@ export function buildScenes(slug, only = []) {
       s.items = extra.map((it) => ({ ...it, ...(it.out !== undefined ? { out: Math.min(it.out, d - 0.3) } : {}) }));
       shots.push(s);
     });
+    stats.moods += moodShots(shots, beats);
     const sum = +shots.reduce((a, s) => a + s.d, 0).toFixed(2);
     if (Math.abs(sum - total) > 0.05) stats.warn.push(`${n}: shots ${sum}s vs voice ${total}s`);
     return { total, shots };
@@ -143,7 +145,7 @@ ${shots.map(shotJs).join(",\n")}
   // channel rule gates
   if (realPct < 50) stats.warn.push(`REAL PLACE ONLY ${realPct}% (rule: at least 50%)`);
   if (aiPct > 25) stats.warn.push(`AI ${aiPct}% (keep AI to what no camera can show)`);
-  const summary = `real place ${realPct}% (photos ${stats.place.toFixed(0)}s + maps ${stats.map.toFixed(0)}s) · context ${stats.context.toFixed(0)}s · own graphics ${stats.own.toFixed(0)}s · AI ${aiPct}% · ${stats.used.size} photos used${stats.clips ? ` · ${stats.clips} video clips` : ""}`;
+  const summary = `real place ${realPct}% (photos ${stats.place.toFixed(0)}s + maps ${stats.map.toFixed(0)}s) · context ${stats.context.toFixed(0)}s · own graphics ${stats.own.toFixed(0)}s · AI ${aiPct}% · ${stats.used.size} photos used${stats.clips ? ` · ${stats.clips} video clips` : ""}${stats.moods ? ` · ${stats.moods} mood shots` : ""}`;
   return { summary, realPct, aiPct, warn: stats.warn, used: [...stats.used] };
 }
 

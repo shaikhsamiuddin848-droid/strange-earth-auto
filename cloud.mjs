@@ -207,7 +207,7 @@ export function render(slug, quality = "delivery", only = []) {
   const tmp = path.join(dirOf(slug), "work/bundle"); rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp, { recursive: true });
   const put = (rel) => { const s = path.join(ROOT, rel); if (existsSync(s)) cpSync(s, path.join(tmp, rel), { recursive: true }); };
   put(`graphics/compositions/${slug}`); put(`graphics/assets/${slug}`);
-  for (const f of ["vo", "video.json", "work/music-bed.mp3", "script.md", "publish.json"]) put(`projects/strange-earth/${slug}/${f}`);
+  for (const f of ["vo", "video.json", "work/music-bed.mp3", "work/fx-bed.mp3", "script.md", "publish.json"]) put(`projects/strange-earth/${slug}/${f}`);
   const tgz = path.join(dirOf(slug), "work/bundle.tgz");
   execFileSync("tar", ["-czf", "../bundle.tgz", "."], { cwd: tmp, stdio: "inherit" }); // relative paths: tar reads "C:" as a remote host
   const rel = release(slug);

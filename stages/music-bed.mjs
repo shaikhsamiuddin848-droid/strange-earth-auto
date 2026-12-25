@@ -2,7 +2,15 @@
 import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { ROOT, dirOf, readJson } from "../lib.mjs";
+import { moodSound } from "./moods-core.mjs";
+// the music + the sound effects of the story's moods (work/fx-bed.mp3, picked up by scripts/mix-explainer.mjs); a fault in the effects never stops a video
 export function musicBed(slug) {
+  const bed = plainBed(slug), proj = dirOf(slug), outline = readJson(path.join(proj, "research/outline.json"), {});
+  try { const r = moodSound({ proj, plan: readJson(path.join(proj, "vo/plan.json")), edit: readJson(path.join(proj, "edit.json"), {}), chapters: outline.chapters || {}, bed }); if (r) console.log(`sound: ${r.cues} effects, ${r.music} music moves`); }
+  catch (e) { console.log("· sound effects skipped: " + String(e.message).slice(0, 200)); }
+  return bed;
+}
+function plainBed(slug) {
   const proj = dirOf(slug), plan = readJson(path.join(proj, "vo/plan.json")), edit = readJson(path.join(proj, "edit.json"), {});
   const keys = Object.keys(plan).sort(), start = {}; let acc = 0;
   for (const n of keys) { start[n] = acc; acc += plan[n].sceneSeconds; }
