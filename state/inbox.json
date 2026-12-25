@@ -396,5 +396,15 @@
   "url": "https://youtu.be/qiTdaxeoBzY",
   "at": "2026-12-25T13:54:12.850Z",
   "from": "network-hq"
+ },
+ {
+  "id": "7eb76bd7-0cf6-4a27-8ebe-a571473b5e54",
+  "type": "approve",
+  "slug": "kilauea-2018",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-25T18:15:44.334Z",
+  "from": "network-hq"
  }
 ]
