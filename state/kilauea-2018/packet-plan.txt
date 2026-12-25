@@ -1,0 +1,394 @@
+You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Video: "What They Found Under Leilani Estates" about LEILANI ESTATES (HAWAII · USA; lat 19.4647, lon -154.9142).
+I am attaching 5 CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return an edit plan.
+Rules (the channel's view count depends on them):
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
+- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+- 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\"num\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
+- "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
+- "pos": "50% 10%" on portrait photos so heads/tops are not cut.
+- music: 5–8 sections, each [track, first scene] with tracks: night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
+- thumbs: 3 options {"img": "cNNN", "l1": "2-4 HEAVY", "l2": "WORDS", "pos": "50% 50%", "zoom": "130%", "size": "170", "tag": "REAL PHOTO · PLACE", "news": {"tag": "RED LABEL, 2-4 WORDS", "head": "2-3 BIG WORDS!", "glow": "x,y,r", "arrow": "x,y,rot"}}; the words must NOT repeat the title; one big focal object; sharp photo. "news" is the second, news-style set (red label + white headline bar on the same photo, 1280x720 frame): glow = red hot-spot on the focal object, arrow points at it (optional ring "x,y,r" = green circle, optional "b": "cNNN" for a split second photo); the headline must still be true to the video (no "BREAKING", no "LIVE", no NASA/CNN or other logos).
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
+```json
+{
+ "kinds": { "c001": "place", "c002": "context", "c003": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
+  "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
+ },
+ "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
+ "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
+}
+```
+kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PHOTOS (id | title | description | date) ==========
+c001 | 20180519 USGS Leilani Estates Hawaii Volcanic EruptionDSC 0411 medium.jpg | Pāhoa, Hawaii, May 19, 2018 – U.S. Geological Survey (USGS) volunteer Allan Lerner uses hydrogen sulfide (H2S) and sulfu | 2018-05-19
+c002 | Kilauea Volcano and lava flows from fissures near Leilani Estates, Hawaii, USA ( | Contains modified Copernicus Sentinel data [2018], processed by &lt;a href="https://twitter.com/Pierre_Markuse" rel="nor | 2018-05-25
+c003 | Panoramic view of the lava in Leilani.jpg | A panoramic view of fissure 7 from the intersection of Leilani and Makamae Streets in the Leilani Estates subdivision. I | 2018-05-04
+c004 | Kilauea leilani mark (41598011634).jpg | Contains modified Copernicus Sentinel data [2018], processed by &lt;a href="https://twitter.com/Pierre_Markuse" rel="nof | 2018-05-24
+c005 | Leilani nat col mark (41419329275).jpg | Contains modified Copernicus Sentinel data [2018], processed by &lt;a href="https://twitter.com/Pierre_Markuse" rel="nof | 2018-05-24
+c006 | Rattus Norvegicus 03-17-2013.jpg | This Rattus Norvegicus was caught by my Cat and Rodent Control Manager 'Sheeba' on March 17th, 2013. It is the size of t | 2013-03-25
+c007 | May 9, 2018- Halemaumau ash cloud (49888154838).jpg | Clouds of volcanic ash created by rocks and debris falling into the receding lava lake in the summit crater of Kīlauea v | Taken on 1
+c008 | USGS Kīlauea multimediaFile-1932.jpg | Kīlauea's 2018 lower Puna eruption. After a long period of rain and low clouds, improved weather and high clouds today a | 2018-05-03
+c009 | 2018 Kilauea East Rift Zone Eruption (ASTER).jpg | The 2018 Kilauea, Hawaii eruption began in May on Kilauea’s East Rift Zone. Lava fountains up to 100 meters high, lava f | Taken on 1
+c010 | USGS Kīlauea multimediaFile-2079.jpg | Aerial view of erupting fissure 22 and lava channels flowing southward from the fissure during an early morning overflig | 2018-05-21
+c011 | Lava fountaining (11 September 2023) (summit of Kilauea Volcano, Hawaii) 1.jpg | Lava fountaining in September 2023 at Hawaii's Kilauea Volcano. (public domain photo by Johanne Schmith &amp; provided b | 2023-09-11
+c012 | Halemaumau Crater quadrupled from Uwekahuna bluff (44101540681).jpg | Panoramic photograph of Halemaumau Crater and Kilauea Caldera on August 17, 2018. The diameter of the deep inner pit is  | Taken on 1
+c013 | 20180514 Collapse Event Plume FHouse JFerracane (40629703593).jpg | A large plume of volcanic ash and debris wafts upward on May 14, 2018 after a collapse event at the summit of Kīlauea. N | Taken on 1
+c014 | Jaggar Museum Overlook damage (44101893911).jpg | Crumbling rock walls at Jaggar Museum, with reddish Puu Puai mound in background. NPS Photo/Janice Wei | Taken on 1
+c015 | Halema‘uma‘u lava lake depth compared to Empire State Building (96968).jpg | On September 29, 2021, fissure vents opened in Halema‘uma‘u crater. A new lava lake began to form on the one previously  | 2021-10-06
+c016 | USGS Kīlauea multimediaFile-1936.jpg | While HVO geologists were working on Pu‘u ‘Ō‘ō, a magnitude-5.0 earthquake shook the ground around the cone. Moments lat | Taken on 3
+c017 | 2018rift-aster (ASTER).jpg | The 2018 Kilauea, Hawaii eruption began in May on Kilauea’s East Rift Zone. Lava fountains up to 100 meters high, lava f | Taken on 1
+c018 | Eruption at the summit of Kīlauea (118575).jpeg | From the Uēkahuna overlook, the new eruption at the summit of Kīlauea is visible. The farthest east fissure is near the  | Taken on 1
+c019 | USGS Kīlauea multimediaFile-2071.jpg | Lava from the Fissure 20 complex enters the ocean generating a white laze plume. Helicopter overflight on May 20, 2018,  | 2018-05-20
+c020 | Lava fountaining (5 June 2018) (Kilauea Volcano, Hawaii) (52030467811).jpg | (public domain image provided by the United States Geological Survey) Mt. Kilauea is the world’s most active volcano. It | 2018-06-05
+c021 | Crater Rim Drive in the crater (43382827294).jpg | Photo taken by USGS on mapping mission, August 10, 2018. The section of road has been closed since 2008, and fell into H | Taken on 1
+c022 | Kīlauea Eruption Captured by Gemini North CloudCam (iotw2605a).tiff | The eruption of Kīlauea on 24 January 2026 was captured here by one of the Cloudcams of Gemini North, one half of the In | 4 February
+c023 | Damage to Jaggar Museum 5 5 EQ on 6 3 18 NPS Photo (28694113088).jpg | Damage to Jaggar Museum 5_5 EQ on 6_3_18_NPS Photo | Taken on 3
+c024 | Kilauea-solidified-lava-in-toothpaste-shape.jpg | Solidified lava from Fissure 17 (located to the east of the currently active fissure complex) has a consistency similar  | 2018-05-23
+c025 | Kilauea eastern rift zone fissure eruption May 2018.jpg | Original description from USGS website: A new fissure erupted in the evening of 5/5/18, beginning with small lava spatte | 2018-05-05
+c026 | Halemaumau Lava Lake, April 19th 2018, Vulcanoes National Park, Big Island, Hawa | Halemaumau Lava Lake, April 19th 2018, Vulcanoes National Park, Big Island, Hawaii | Taken on 1
+c027 | Aerial view of Kīlauea’s summit on July 13, 2018.jpg | Килауэа, Халемаумау, Гавайи. | Taken on 1
+c028 | USGS Kīlauea multimediaFile-1931.jpeg | Kīlauea's 2018 lower Puna eruption. At 10:30 HST, ground shaking from a preliminary magnitude-5.0 earthquake south of Pu | 2018-05-03
+c029 | USGS Kīlauea multimediaFile-2069.jpg | Fissure 20 flow reaches the ocean: Lava from the Fissure 20 complex is entering the ocean in two locations, separated by | 2018-05-20
+c030 | USGS Kīlauea multimediaFile-2209 (2018-06-09).jpg | Kīlauea's 2018 lower Puna eruption. As of 6:30 a.m. HST today, fissure 8 continued to feed a vigorous channelized lava f | 2018-06-09
+c031 | HAVO 20190315 SWRift Halemaumau broll (32741027997).jpg | Footage showing the changes and expansion of Halema‘uma‘u, the summit crater of Kīlauea volcano,following the dramatic c | Taken on 2
+c032 | Actor Dick Hershberger as Dr Thomas A Jaggar (44082463300).jpg | NPS Photo/Janice Wei Walk back to 1912, and meet the founder of the Hawaiian Volcano Observatory, Dr. Thomas A. Jaggar,  | Taken on 1
+c033 | Flower - panoramio (29).jpg | Flower | Taken on 1
+c034 | Boiling Lava at Halemaumau Lava Lake, April 19th 2018, Vulcanoes National Park,  | Boiling Lava at Halemaumau Lava Lake, April 19th 2018, Vulcanoes National Park, Big Island, Hawaii | Taken on 1
+c035 | USGS Kīlauea multimediaFile-2066.jpg | Fissure 20 flow reaches the ocean: Late last night, the fissure 20 lava flow reached the ocean. Hot lava entering the oc | 2018-05-20
+c036 | 20180727 Ash after 3 6MEQ (41938675940).jpg | A magnitude-3.6 earthquake around 3:10 p.m. Friday, July 27 caused a small collapse within Halema‘uma‘u Crater and a dar | Taken on 2
+c037 | Jaggar Museum overlook following earthquake (40090816340).jpg | Visitors at Jaggar Museum in Hawaii are told to back away from the caldera edge following a series of strong and damagin | Taken on 4
+c038 | HAVO 2020 0320 Byron Ledge Trail on Kilauea crater floor JWei (49999528867).jpg | Byron Ledge Trail, which has been closed since the 2018 eruption and summit collapse of Kīlauea volcano, is one of the K | Taken on 2
+c039 | White Hibiscus - panoramio (2).jpg | White Hibiscus | Taken on 1
+c040 | Boiling Lava at Halemaumau Lava Lake, April 19th 2018, Vulcanoes National Park,  | Boiling Lava at Halemaumau Lava Lake, April 19th 2018, Vulcanoes National Park, Big Island, Hawaii | Taken on 1
+c041 | USGS Kīlauea multimediaFile-2080.jpg | Lava continues to enter the sea at two locations this morning. During this morning's overflight, the wind was blowing th | 2018-05-21
+c042 | HAVO 20180804 Deep crack at Jaggar Museum Overlook NPS Photo (52240439132).jpg | Volcanic ash coats the outdoor overlook at Jaggar Museum, and deep cracks resulting from the summit collapse of Kīlauea  | Taken on 2
+c043 | Kīlauea Eruption Captured by Gemini North CloudCam (iotw2605a).jpg | The eruption of Kīlauea on 24 January 2026 was captured here by one of the Cloudcams of Gemini North, one half of the In | 4 February
+c044 | Pelehonuamea and pantheon giclee Herb Kane (32432389048).jpg | The pantheon of Hawaiian deities by artist Herb Kawainui Kane was formerly displayed in Jaggar Museum and is now on loan | Taken on 1
+c045 | HAVO 2020 0801 Ranger at Kilauea Overlook JWei (50252576691).jpg | A park ranger stands at the newly repaired and reopened Kīlauea Overlook, which sustained damage during the 2018 eruptio | Taken on 3
+c046 | White Hibiscus - panoramio (1).jpg | White Hibiscus | Taken on 1
+c047 | Halemaumau Lava Lake, April 17th 2018, Vulcanoes National Park, Big Island, Hawa | Halemaumau Lava Lake, April 17th 2018, Vulcanoes National Park, Big Island, Hawaii | Taken on 1
+c048 | May 25 Kilauea map.jpg | Kilauea Volcano East Rift Zone Map as of 2:00 p.m. HST, May 25. Shaded purple areas indicate lava flows erupted in 1840, | 2018-05-25
+c049 | USGS Kīlauea multimediaFile-2078.jpg | Ocean entry photograph from Civil Air Patrol (CAP) overflight taken at about 12:50PM. CAP operates to support the missio | 2018-05-20
+c050 | Damage to Jaggar Museum building (43823883942).jpg | NPS Photo/J.Christenen | Taken on 2
+c051 | White Hibiscus - panoramio.jpg | White Hibiscus | Taken on 1
+c052 | Halemaumau Lava Lake at daytime, Vulcanoes National Park, Big Island, Hawaii (28 | Halemaumau Lava Lake at daytime, Vulcanoes National Park, Big Island, Hawaii | Taken on 1
+c053 | EQ damage to Jaggar Museum interior (30002693198).jpg | NPS Photo. | Taken on 2
+c054 | USGS Lava on Makamae Street.jpg | A lava flow moves on Makamae Street in Leilani Estates at 09:32 am HST on May 6, 2018. | 2018-05-06
+c055 | USGS Kīlauea multimediaFile-2059 (2018-05-19).jpg | Kīlauea's 2018 lower Puna eruption. Lava fountains from Fissure 20 in Kīlauea Volcano's lower East Rift Zone. Photo take | 2018-05-19
+c056 | USGS Kīlauea multimediaFile-1938.jpg | An eruption has commenced in the Leilani Estates subdivision in the lower East Rift Zone of Kīlauea Volcano. White, hot  | Taken on 3
+c057 | Halema‘uma‘u lava lake overflow (41642087032).jpg | This photo was taken Monday, April 23, 2018 around 3 a.m. by NPS volunteer Janice Wei. The lava within Halema‘uma‘u Crat | Taken on 2
+c058 | Incident Management Team surveys damage to Jaggar Museum Deck (43031015174).jpg | NPS Photo/Jon Christensen taken 7.24.2018 | Taken on 2
+c059 | USGS Kīlauea multimediaFile-1955.jpg | At 07:45 a.m. local time on 5/5/18, lava from a fissure slowly advanced to the northeast on Hoʻokupu Street in Leilani E | Taken on 5
+c060 | Volcanic Activity in Hawaii (MODIS 2020-12-24).jpg | After several weeks of steadily increasing seismic rumbling and ground deformation, Kilauea Volcano began a dramatic eru | Taken on 2
+c061 | Crumbling wall of Jaggar Museum (43031017304).jpg | NPS Photo/Jon Christensen, 7.24.2018 | Taken on 2
+c062 | November 4, 2021—Kīlauea summit eruption reference map (101076).png | This reference map depicts the ongoing Kīlauea summit eruption on November 4, 2021. One eruptive vent is active within H | 2021-11-04
+c063 | Large crack at Jaggar Museum Overlook Deck (43699003592).jpg | NPS Photo/Jon Christensen, 7.24.2018. The deepening, widening changes to Halema‘uma‘u are visible in the background. | Taken on 2
+c064 | USGS Kīlauea image-409.jpg | Map of the locations of eruptive fissures and the steepest descent paths in area of eruptive fissures, Kīlauea East Rift | 2018-05-05
+c065 | Halemaumau Crater (17 February 2021) (Kilauea Volcano, Hawaii).jpg | (photo by Matthew Patrick; public domain image provided by the United States Geological Survey) Mt. Kilauea is the world | Taken on 1
+c066 | USGS Kīlauea multimediaFile-2469 (2018-07-21).jpg | Kīlauea's 2018 lower Puna eruption. Fissure 8, source of the white gas plume in the distance, continues to erupt lava in | 2018-07-21
+c067 | HAVO 2020 0806 Caldera view towards Halema‘uma‘u from Kīlauea Overlook JWei (502 | Panoramic views of Kīlauea caldera, the expansive "new" Halema‘uma‘u Crater and newly exposed sulfur deposits (yellow/ba | Taken on 5
+c068 | Hawaii National Guard (41683124385).jpg | Tech. Sgt. Tara Broad from the Washington State National Guard, 10th Civil Support Team and Staff Sgt. Brandon Santos, G | 2018-06-03
+c069 | 20180724 JaggarOverlookDamageandCrater (43031016154).jpg | NPS Photo/Jon Christensen | Taken on 2
+c070 | USGS Kīlauea image-437.jpg | Kīlauea Lower East Rift Zone Fissures and Flows, May 21 at 8:00 a.m. HST: Shaded purple areas indicate lava flows erupte | 2018-05-21
+c071 | Spatter cones & Halemaumau Crater (11 March 2021) (Kilauea Volcano, Hawaii).jpg | (photo taken by Natalia Deligne; public domain image provided by the United States Geological Survey) Mt. Kilauea is the | Taken on 1
+c072 | USGS Kīlauea MultimediaFile-2422 (2018-07-13).jpg | Kīlauea's 2018 lower Puna eruption. A tiny new island of lava has formed on the northernmost part of the ocean entry. Du | 2018-07-13
+c073 | USGS Kīlauea multimediaFile-2380 (2018-07-06).jpg | Kīlauea's 2018 lower Puna eruption. Dawn at Fissure 8. USGS | 2018-07-06
+c074 | USGS Kīlauea image-405.jpg | Map of ongoing intrusion and earthquake activity along Kīlauea's East Rift Zone (May 2, 2018) Starting on the afternoon  | 2018-05-02
+c075 | USGS Kīlauea multimediaFile-2355 (2018-07-02).jpg | Kīlauea's 2018 lower Puna eruption. Fountains from Fissure 8 spatter cone continue to supply lava to the open channel wi | 2018-07-02
+c076 | HAVO 2020 0806 earth crack near edge by Kīlauea Overlook JWei (50252761312).jpg | A pre-existing fracture near the edge of Kīlauea caldera appears to have gotten deeper and wider since the 2018 eruption | Taken on 5
+c077 | Kilauea Fissure 8 cone erupting on 6-28-2018.jpg | Kilauea's Fissure 8 cone erupting in the early morning of June 28, 2018, in the Lower East Rift Zone. | 2018-06-28
+c078 | New eruption in Halemaʻumaʻu crater at Kīlauea summit - September 29 (96743).jpg | At approximately 3:20 p.m. HST on September 29, 2021, the USGS Hawaiian Volcano Observatory (HVO) detected glow in Kīlau | 2021-09-29
+c079 | USGS Kīlauea multimediaFile-2481 (2018-07-22).jpg | Kīlauea's 2018 lower Puna eruption. Fissure 8 on Kīlauea's lower East Rift Zone continues to erupt, feeding a channel th | 2018-07-22
+c080 | USGS Kīlauea multimediaFile-2185 (2018-06-06).jpg | Kīlauea's 2018 lower Puna eruption. Views from HVO's helicopter overflight at 1PM HST, show the remains of the Kapoho Be | 2018-06-06
+c081 | NASA-Kīlauea2018-Plume.jpg | IDL TIFF file | 2018-05-09
+c082 | North portion of Kilauea volcano.jpg | The summit of Kilauea lava lake in Hawaii has dropped significantly roughly 220 meters below the crater rim in this very | 2018-05-06
+c083 | USGS Kīlauea multimediaFile-2444 (2018-07-17).jpg | Kīlauea's 2018 lower Puna eruption. During this morning's overflight, USGS scientists captured this image of sunrise abo | 2018-07-17
+c084 | USGS Kīlauea multimediaFile-2554.jpg | Halemaʻumaʻu Crater in Kīlauea, Hawaii* Left: April 13, 2018* Right: July 28, 2018 Here's another "then and now" look at | Left: Apri
+c085 | USGS Kīlauea multimediaFile-2618 (2018-09-02).jpg | Kīlauea's 2018 lower Puna eruption. This UAS oblique image of fissure 8 shows that the new lava is mostly confined to th | 2018-09-02
+c086 | Pele's hair & achneliths (Pele's tears) (2025 eruption(s) of Kilauea Volcano, Ha | Pele's hair and achneliths from an April 2025 eruption of Kilauea Volcano, Hawaii, USA. Mt. Kilauea is the world’s most  | 2025-07-04
+c087 | USGS Kīlauea multimediaFile-2175(2018-06-05).jpg | Kīlauea's 2018 lower Puna eruption. Lava fountains continue at fissure 8, although overnight USGS field crews reported r | 2018-06-05
+c088 | Pele's hair & achneliths (Pele's tears) (2025 eruption(s) of Kilauea Volcano, Ha | Pele's hair and achneliths from an April 2025 eruption of Kilauea Volcano, Hawaii, USA. Mt. Kilauea is the world’s most  | 2025-07-04
+c089 | Eruption at the summit of Kilauea volcano (118574).jpeg | An eruption at the summit of Kīlauea volcano began on September 10, 2023. The main fountain, which HVO geologists estima | Taken on 1
+c090 | USGS-Kīlauea2018-EasternRiftZoneMap.jpg | A map from the USGS of fissure and flow activity on the Eastern Rift Zone of Kīlauea in 2018 | 2018-05-09
+c091 | Pele's hair & achneliths (Pele's tears) (2025 eruption(s) of Kilauea Volcano, Ha | Pele's hair and achneliths from an April 2025 eruption of Kilauea Volcano, Hawaii, USA. Mt. Kilauea is the world’s most  | 2025-07-04
+c092 | A1. mark (42428408381).jpg | Contains modified Copernicus Sentinel data [2018], processed by &lt;a href="https://twitter.com/Pierre_Markuse" rel="nof | 2018-05-29
+c093 | Pele's hair & achneliths (Pele's tears) (2025 eruption(s) of Kilauea Volcano, Ha | Pele's hair and achneliths from an April 2025 eruption of Kilauea Volcano, Hawaii, USA. Mt. Kilauea is the world’s most  | 2025-07-04
+c094 | 1 mark (28342192998).jpg | Contains modified Copernicus Sentinel data [2018], processed by &lt;a href="https://twitter.com/Pierre_Markuse" rel="nof | 2018-05-19
+c095 | Pele's hair & achneliths (Pele's tears) (2025 eruption(s) of Kilauea Volcano, Ha | Pele's hair and achneliths from an April 2025 eruption of Kilauea Volcano, Hawaii, USA. Mt. Kilauea is the world’s most  | 2025-07-04
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 74.6s)
+  0.48  On April thirtieth, two thousand and eighteen, a massive lake of molten
+  4.74  rock began a rapid descent, dropping seven hundred and twenty two feet,
+  9.22  two hundred and twenty meters, into the earth in just a few days.
+  13.35  How does a pool of liquid fire that has burned for a decade simply disappear?
+  18.09  For ten years, the Halemaumau crater at the summit of Kilauea had hosted a
+  22.65  persistent glowing lava lake that served as a window into the volcano's heart.
+  27.97  This lake, contained within the informally named Overlook crater,
+  32.41  usually fluctuated between sixty five and four hundred and ninety feet,
+  36.65  twenty and one hundred and fifty meters, below the rim.
+  40.25  But on that spring day,
+  41.92  the stability of the volcano broke.
+  44.40  The floor of the Puu Oo vent, twelve miles, nineteen kilometers away,
+  49.12  collapsed, and the summit lava lake began to drop at a terrifying rate.
+  53.92  By May tenth, the lake was gone,
+  56.40  leaving behind a dark steaming pit.
+  59.39  Geologists realized the magma had not cooled, it was moving through
+  63.64  a hidden network of underground plumbing,
+  66.17  searching for a weak point to burst through the surface.
+  69.42  The question was no longer where the lava went, but where it would reappear.
+SCENE 02 (length 73.9s)
+  0.58  Scientists think the disappearance of the lava lake was driven by a steady
+  4.43  withdrawal of magma from Kilauea's summit to feed a new eruption miles down rift.
+  10.16  Kilauea is a shield volcano, a broad giant built by countless layers of fluid lava.
+  16.31  Its internal structure is defined by two active rift zones that act
+  20.82  like subterranean pipes.
+  22.84  One extends seventy eight miles, one hundred and twenty five kilometers,
+  27.38  to the east, while the other stretches twenty two miles,
+  30.98  thirty five kilometers, to the southwest.
+  34.16  When the Puu Oo crater floor collapsed,
+  36.50  it opened a path for magma to migrate into the lower Puna region.
+  40.71  This was not a slow leak, but a massive relocation of molten rock.
+  45.45  As the magma moved, it forced its way through the East
+  48.58  Rift Zone, creating hundreds of small earthquakes that signaled the ground was
+  52.94  about to tear open. The pressure from the summit reservoir was being transferred
+  57.37  directly into the residential neighborhoods of the lower Puna district.
+  61.28  This underground migration was so powerful
+  64.17  that it caused the entire summit of the volcano to begin a slow, violent collapse,
+  69.21  as the earth above the emptying magma chamber lost its support.
+SCENE 03 (length 73.9s)
+  0.50  The residents of Leilani Estates were the first to feel the earth betray them.
+  5.14  On May second, two thousand and eighteen,
+  8.34  strange, steaming cracks began to appear across the neighborhood's
+  12.33  paved roads and private driveways.
+  15.05  By the next day,
+  16.49  following a magnitude five point zero earthquake,
+  19.69  the first fissure opened.
+  21.69  It began as a line of vents spewing steam and toxic gas in the forest,
+  26.49  but it quickly escalated into a fountain of lava that burst
+  30.25  through the pavement of Mohala Street.
+  32.72  Hawaii Governor David Ige activated the
+  35.61  National Guard as nearly two thousand residents were ordered to evacuate.
+  40.40  Families had only minutes to grab their belongings as the smell of sulfur dioxide
+  44.80  became overwhelming. The Civil Defense Agency reported that power lines were
+  49.39  melting off their poles from the intense heat radiating from the ground.
+  53.66  This was the beginning of a three month long crisis that would see two dozen
+  58.35  fissures open across the subdivision.
+  60.87  The suburban dream was being systematically erased by a line of
+  64.63  fire that stretched across the landscape,
+  67.18  turning quiet streets into a volcanic war zone where the ground itself was
+  71.74  no longer stable.
+SCENE 04 (length 79.5s)
+  0.58  On May fourth,
+  1.78  the situation escalated from a local emergency to a geological catastrophe.
+  7.03  A magnitude six point nine earthquake struck eighteen kilometers south-southwest
+  11.80  of Leilani Estates at a depth of nearly four miles, six kilometers.
+  16.81  It was the strongest earthquake to hit Hawaii since nineteen seventy five.
+  21.13  The tremor was a direct result of the volcano's southern flank shifting seaward
+  26.01  to accommodate the massive volume of magma pushing into the rift.
+  30.32  This seismic event opened even more fissures,
+  33.84  some of which sent lava fountains screaming three hundred feet,
+  37.60  ninety meters, into the air.
+  40.07  The Hawaii County Civil Defense reported that the heat was so
+  43.99  intense it was melting infrastructure before the lava even touched it.
+  48.76  By May ninth, twenty seven houses had been destroyed in Leilani Estates alone.
+  54.23  The earthquake had effectively broken the dam,
+  56.87  allowing a relentless river of molten rock to begin its march toward the ocean.
+  61.74  For the residents,
+  63.03  the sound of the eruption was a constant, low frequency roar,
+  67.10  punctuated by the explosive blasts of gas rich magma.
+  71.34  The island's geography was being rewritten in real time,
+  74.87  fueled by the emptying reservoir at the summit miles away.
+SCENE 05 (length 81s)
+  0.49  As the lava reached the Pacific Ocean on May nineteenth,
+  3.78  a new and deadly threat emerged.
+  6.42  When molten rock at two thousand degrees Fahrenheit,
+  9.74  one thousand ninety three degrees Celsius,
+  12.40  hits seawater, a violent chemical reaction occurs.
+  16.37  This creates laze,
+  18.10  a portmanteau of lava and haze.
+  20.91  These thick white clouds are not steam.
+  23.78  They are a corrosive mixture of hydrochloric acid and microscopic
+  27.86  volcanic glass particles.
+  29.94  The U.S. Geological Survey warned that even the wispy edges of these
+  34.27  plumes could cause severe skin and eye irritation and breathing difficulties.
+  39.91  At the same time, sulfur dioxide emissions from the fissures tripled,
+  44.66  creating a hazardous vog that drifted across the island.
+  48.60  Several first responders were sickened by the gas, and
+  51.78  the Coast Guard was forced to monitor a safety zone around the ocean entry points.
+  56.58  The laze plumes were so large,
+  58.98  they were visible from space, rising high into the atmosphere, where they eventually
+  64.10  condensed and fell as freezing rain and ice on the summit of Mauna Kea,
+  69.38  forty five miles,
+  70.92  seventy two kilometers away.
+  73.33  The air had become as dangerous as the ground,
+  76.25  trapping residents between the advancing fire and the toxic wind.
+SCENE 06 (length 74.2s)
+  0.50  The human cost of the eruption was measured in more than just lost property.
+  5.27  While there were no deaths in the two thousand and eighteen Puna event,
+  9.44  there were harrowing escapes and life altering injuries.
+  13.28  On May twentieth,
+  14.58  a homeowner sitting on his balcony was struck by a piece of lava spatter,
+  19.14  projectile molten rock that can weigh as much as a refrigerator.
+  23.54  The impact shattered his leg from the shin down.
+  27.05  In another incident, a tour boat observing the lava ocean entry was pelted by
+  31.85  rocks thrown by a hydrovolcanic explosion.
+  35.45  Twenty three people were injured, including one
+  38.17  woman who suffered a broken thighbone when a large rock pierced the boat's roof.
+  43.40  Rescues were constant.
+  45.16  Four people had to be evacuated by helicopter after lava cut
+  48.76  off their only exit,
+  50.35  and three more were airlifted from the Kapoho area as the flows closed in.
+  55.53  By the time the eruption subsided, the County of Hawaii reported that
+  59.37  seven hundred and sixteen dwellings had been destroyed. The recovery efforts were
+  63.88  estimated to cost more than eight hundred million dollars,
+  67.13  leaving hundreds of families to rely on a voluntary housing buyout program to
+  71.38  rebuild their lives elsewhere.
+SCENE 07 (length 81s)
+  0.49  To understand why Kilauea behaves this way,
+  3.30  scientists look back at centuries of recorded history.
+  6.65  The volcano's name means much spreading, a reference to its frequent outpourings.
+  12.31  The first modern account
+  13.86  came from British missionary William Ellis in eighteen twenty three, who described a
+  18.98  vast flood of burning matter in a state of terrific ebullition.
+  23.37  In eighteen sixty six,
+  25.05  Mark Twain hiked to the caldera floor, describing white hot chimneys of lava
+  29.77  and fiery fountains that fascinated the eye with unapproachable splendor.
+  34.84  Historically, the volcano has cycled between periods of effusive lava flows
+  39.93  and violent explosive activity.
+  42.41  In seventeen ninety, an explosive eruption killed more than four hundred people,
+  47.69  making it the deadliest volcanic event in what would become the United States.
+  52.64  Footprints of the victims are still preserved in the ash today.
+  56.56  The two thousand and eighteen event was the sixty second episode
+  59.84  of an eruption that had been ongoing since January nineteen eighty three.
+  64.45  This long term activity has resurfaced ninety percent of the volcano in the
+  69.36  last one thousand years,
+  71.46  proving that the recent destruction in Leilani Estates is part
+  75.17  of a relentless geological cycle that has defined the island for millennia.
+SCENE 08 (length 80.4s)
+  0.74  By late May, the chaotic activity of two dozen fissures began to concentrate
+  5.70  into a single dominant vent,
+  8.06  Fissure eight.
+  9.29  This vent, later given the traditional name, Ahuailaau,
+  13.69  became the primary engine of the eruption.
+  16.73  It built a new cinder cone that peaked at one hundred and eighty feet,
+  20.80  fifty five meters, high,
+  23.02  fountaining lava with such intensity that it created a stable river of fire.
+  28.08  At its peak, this channel was estimated to be flowing at twenty six thousand gallons,
+  33.33  ninety eight cubic meters, per second.
+  36.15  This was enough to fill an Olympic-sized swimming pool every twenty five seconds.
+  40.86  The lava from Ahuailaau was exceptionally fluid, allowing it to travel eight miles,
+  46.30  thirteen kilometers, to the sea in a matter of hours.
+  49.82  As it moved, it formed a widening coastal lava field that eventually covered
+  54.46  thirteen point seven square miles, thirty five square kilometers, of land.
+  59.81  The flow was so massive that it created a tiny new island offshore,
+  64.05  which was later connected to the mainland by an isthmus.
+  67.57  This single vent was responsible for the majority of the destruction, proving
+  71.72  that a volcano doesn't need dozens of openings to reshape an entire coastline.
+  76.28  It only needs one with a direct connection to the source.
+SCENE 09 (length 78.4s)
+  0.49  The relentless geological shifts at the summit created a crisis for the scientists
+  5.46  tasked with monitoring the volcano.
+  7.94  The Hawaiian Volcano Observatory, which
+  10.49  had served as the primary investigative body on Kilauea since nineteen twelve,
+  15.29  found its home on the caldera rim increasingly compromised.
+  19.29  As the ground beneath the summit began to fail,
+  22.09  the structural integrity of the facility became a major concern.
+  25.92  The iconic Jaggar Museum, a fixture of the Hawaii Volcanoes National Park,
+  30.88  was not spared from the constant violent shaking.
+  34.08  As segments of the crater rim slumped inward, the museum and
+  37.52  its surrounding infrastructure were lost, effectively erasing a critical hub for
+  41.99  volcanic research. Beyond the physical destruction of the building,
+  45.91  the loss was compounded by the damage to vital monitoring instruments
+  49.83  that had been positioned to track the volcano's behavior.
+  53.19  With the landscape shifting so rapidly,
+  55.58  the park was forced into a months long closure,
+  58.39  severing the observatory's access to its own backyard.
+  61.98  This forced a massive unplanned relocation of operations,
+  66.22  as the very ground that had supported decades of scientific discovery literally
+  71.02  fell away, leaving the researchers to scramble to maintain their vital watch
+  75.65  over the island's restless heart.
+SCENE 10 (length 79s)
+  0.64  The engine behind this destruction is the Hawaiian hotspot,
+  4.34  a plume of intense heat rising from the Earth's mantle.
+  8.16  As the Pacific tectonic plate moves over this stationary
+  11.46  spot at a rate of a few inches per year, it creates a chain of volcanoes that
+  15.99  stretches three thousand seven hundred miles, six thousand kilometers, to Russia.
+  21.29  Kilauea is the second youngest product of this process,
+  24.82  preceded by the million year old Kohala,
+  27.46  and followed by the still submerged Kamaehuakanaloa.
+  31.46  Because Kilauea lacks a prominent peak,
+  34.05  it was once thought to be a satellite of Mauna Loa,
+  37.14  but lava analysis proved they have separate magma chambers.
+  41.32  However, they do communicate.
+  44.02  When Kilauea lay dormant between nineteen thirty four and nineteen fifty two,
+  49.05  Mauna Loa became active.
+  51.19  In two thousand and twenty two,
+  53.13  both volcanoes erupted simultaneously for the first time since nineteen eighty four.
+  58.70  Geologists suggest that pulses of magma entering the deeper system can increase
+  63.69  pressure in both volcanoes at once.
+  66.46  This complex relationship means that an eruption at Kilauea is often just
+  71.45  one part of a much larger island wide geological adjustment that
+  75.80  involves the heaviest mountain on Earth.
+SCENE 11 (length 76.4s)
+  0.52  During the two thousand and eighteen eruption,
+  3.30  scientists discovered something unusual in the chemistry of the lava.
+  7.54  While Kilauea typically produces basalt,
+  10.42  fissure seventeen erupted the volcano's first documented andesitic lava.
+  15.71  This type of magma is higher in silica and more viscous,
+  19.46  making it much more explosive than the fluid flows usually seen in Hawaii.
+  24.03  This old lava had likely been trapped underground for decades, cooling and
+  28.83  evolving in a separate pocket,
+  30.73  until the new magma migration pushed it to the surface.
+  34.29  This discovery changed how scientists view the volcano's internal plumbing,
+  39.20  suggesting that Kilauea is not just one large tank of magma,
+  43.28  but a complex network of isolated chambers that can hold different
+  47.36  types of molten rock for long periods.
+  50.48  The transition from this thick explosive andesite
+  53.76  back to fast moving basalt marked a turning point in the eruption,
+  57.83  as the new magma from the summit finally reached the lower rift.
+  62.15  This shift led to the massive pooling of lava over Leilani Estates and the
+  66.46  eventual formation of the Ahuailaau lava river, illustrating how the chemical
+  71.03  makeup of the earth itself dictates the speed and violence of a disaster.
+SCENE 12 (length 73.5s)
+  0.49  After the eruption ended in September two thousand and eighteen,
+  4.24  the much deepened Halemaumau crater fell silent,
+  7.54  but it didn't stay empty.
+  9.22  In July two thousand and nineteen,
+  11.34  helicopter pilots spotted something never before seen in recorded history,
+  15.94  a green pond of water at the bottom of the crater. The collapse had dropped
+  20.34  the crater floor below the local water table, allowing groundwater to seep in.
+  25.20  By December two thousand and twenty, this
+  27.69  pond had grown into a lake one hundred and sixty seven feet, fifty one meters,
+  32.68  deep, containing over one hundred and twenty five million gallons of water.
+  37.37  The presence of water in a volcanic crater is a major safety concern,
+  42.16  as it can lead to phreatic, or steam driven explosions, if magma returns.
+  47.98  That exact scenario played out on December twentieth, two thousand and twenty,
+  52.72  when a new eruption began.
+  54.80  The returning lava hit the lake and completely
+  57.44  boiled away the water in a matter of hours,
+  60.13  replacing it with a new lava lake.
+  62.61  This cycle of water and fire has repeated several times since,
+  66.55  as the volcano continues to fill the massive hole left behind by
+  70.34  the two thousand and eighteen collapse.
+SCENE 13 (length 42.6s)
+  0.50  This cycle of water and fire continues to evolve.
+  4.02  On December twenty third, two thousand and twenty four, a new eruption began
+  8.49  within the crater, marking another chapter in the volcano's restless history.
+  13.51  By late two thousand and twenty six,
+  15.84  the summit had experienced fifty five episodic eruptions.
+  19.94  These events feature powerful lava fountains reaching heights of one
+  24.15  thousand seven hundred and seventy feet,
+  26.74  five hundred and forty meters.
+  28.95  Typically, these episodes last less than twelve hours,
+  32.70  with gaps of two weeks or more between them.
+  35.66  Kilauea remains a volatile living laboratory,
+  39.16  forever reshaping the landscape of the island.
