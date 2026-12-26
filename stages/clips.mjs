@@ -6,7 +6,7 @@ import { addClips, needsClips, queriesOf } from "./clips-core.mjs";
 export async function clips(slug, index, log) {
   const dir = dirOf(slug), outline = readJson(path.join(dir, "research/outline.json"), { scenes: [] }), t = topicOf(slug) || {};
   const name = (outline.pin?.name || t.topic || "").replace(/\(.*?\)/g, "").trim();
-  return addClips({ root: ROOT, dir, queries: [...(name ? [[name, 1]] : []), ...queriesOf(outline.scenes, t.topic)], index, curl, log, kinds: { real: "place", stock: "context" } });
+  return addClips({ root: ROOT, dir, queries: [...(name ? [[name, 1]] : []), ...queriesOf(outline.scenes, t.topic)], index, curl, log, kinds: { real: "place", stock: "context" }, max: 26, maxStock: 14 });
 }
 // PC, right before the scene plan: a cloud run searched without the stock keys, or the pictures are older than the clips → add clips now
 export async function beforePlan(slug, log = console.log) {
