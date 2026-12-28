@@ -1,0 +1,368 @@
+You are the writer and fact checker for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+TOPIC: 7 places on Earth that can kill you without warning (compilation)
+Below are the channel rules and the RAW SOURCES (Wikipedia articles and the news/science pages they cite).
+
+YOUR JOB: write the full narration of a 12–15 minute documentary, using ONLY facts from the RAW SOURCES.
+- 12 or 13 scenes. Each scene is ONE paragraph of spoken narration, about 160–190 words; the last scene about 80 words. Total 2,000–2,300 words.
+- Format "one place, deep": the strangest concrete fact as the hook (first 15 seconds) + a question → how it formed / works → the people it affected (deaths, accidents, rescues, human stories) → the science → what it is like today → what happens next.
+- Every number, date and name must be in the sources. Say "scientists think" / "by some estimates" where it is not settled. Attribute disputed claims. No invented quotes, people or details.
+- No "This Is Real", "Welcome to Strange Earth", "in this video", no hype words; American spelling; miles/feet/°F first, metric after; numbers written so they read well aloud; no lists, headings or stage directions inside the narration.
+- Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<PIN>>>
+PLACE NAME | REGION · COUNTRY | latitude (decimal, e.g. 44.4280) | longitude (decimal, e.g. -110.5885)
+<<<TAGS>>>
+10–14 YouTube search tags, comma separated
+<<<PHOTOS>>>
+1: 3 short Wikimedia Commons search phrases for REAL photos of what scene 1 shows, separated by ;
+2: …
+(one line per scene)
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports the key numbers (e.g. "S1: 1,000 hot springs"), and anything you left out because the sources disagree
+
+========== CHANNEL RULES ==========
+# Strange Earth: channel rules
+
+The user's own existing channel (@StrangeEarth99, 50 videos before it joined this system on 2026-11-24). Keep its name, badge and topic family; fix what kept views at 1–30 per video.
+
+## What went wrong before (don't repeat)
+- **Footage didn't show the real place.** The Devil's Kettle video ran a random dark stock waterfall and a forest stream. The thumbnail promises a spectacular place, the video shows something generic → viewers leave.
+- **Videos got shorter** (8–10 min → 4–6 min) while the two best ones were 8+ min.
+- **"Pretty place" topics** (pink lake, chocolate hills, salt mirror) got 1–3 views. Danger / human story / insane scale got the views (jungle cave 231, catacombs 127).
+- **Titles**: "This Is Real" on half of them, some read like keyword lists ("The Chocolate Hills Hundreds of Matching Hills").
+- **Thumbnails**: all one formula, text repeats the title, fantasy AI picture.
+- **No chapters, no sources** in descriptions; 50 videos in 2 months (quantity over quality).
+
+## Look (what makes it a Strange Earth video)
+- 1920×1080, natural rich colour. Feel: an explorer's field journal — wonder first, then the danger.
+- **At least half of every video is the real place**: archive photos (`npm run archive`), NASA/Landsat/Sentinel satellite views, maps, licensed footage of that exact place. Every still gets a slow push/pan.
+- AI stills (`npm run kaggle`) only for what no camera can show: under the ground, cut-aways, the past, the "what would happen" moments. Never present an AI image as a photo of the place.
+- Never stock footage of a *different* place pretending to be this one. If a generic clip is used (e.g. lava, fog), the narration must be general at that moment.
+- First 30 s: globe/map zoom down to the place + a **location pin tag** (name, country, coordinates, Bebas Neue + DM Mono, sulphur yellow on dark soil).
+- **Big numbers** on 5–8 key facts (sulphur yellow Bebas count-up + parchment unit).
+- **Cut-away diagrams** when the mystery is about how it works (where the water goes, why the lake explodes): simple field-journal style drawings on parchment.
+- Cut every 4–6 s; vary shot types (map, photo, satellite, diagram, number, AI cut-away) — no two alike in a row.
+- Look must stay distinct from Decoded Planet (dark news cards), Last Light (cold teal film), Mega Machines (warm gold), Impact Desk (paper case file). See `channels/STYLES.md`.
+
+## Script
+- **Length: aim for 20–30 min (~3,000–4,500 words)**; the hard floor stays 12 min (~2,000 words). Top Earth-discovery channels (New Nature, Astrum Earth, Mr. Science: ~1M+ median views, research in `channels/_research/discovery-niche.md`) run 18–40 min. Only go long when the topic really has the story; never pad.
+- **Discovery structure (default for one-place videos):**
+  1. **Cold open (0:00–0:30)**: straight onto the real place (globe zoom + pin tag) and ONE "impossible" fact that makes the viewer ask how ("a lake under 2 miles of ice that never froze", "a hole so deep the rock flowed like plastic"). End on the question the video answers. No "Welcome to Strange Earth".
+  2. **The story of how we found out**: the history/expedition thread in order, with real people and dates (e.g. HMS Challenger 1875 → Trieste 1960 → Cameron 2012) — **or a layer-by-layer descent** (surface → 1 mile → the bottom), each layer a new strange fact and a new danger.
+  3. **Today's risk / race**: what is happening there now — who is drilling, mining, racing, what could go wrong, what the newest evidence says. End with one last strange thought, not a subscribe request.
+- Other format options still fine: **One place, deep** (mystery → people it affected → theories → answer → what next) and **Compilation** "N places where …" (5–7 places, each with its own pin tag) — good for pretty-place topics that would be thin alone.
+- Keep the danger / human-story angle in every video: someone died, nearly died, risked everything, or lives there now.
+- Every claim true and sourced; list sources in the description. Say "scientists think" where it's not settled. A discovery must be a real published finding, never "NASA confirmed" hype.
+- Narration: ai33 ElevenLabs **Adam** voice (profile.json; since video #2), calm documentary tone, second person sometimes ("If you stood here…"). Fallback edge-tts `en-GB-RyanNeural` -4%.
+
+## Titles
+- A concrete claim, number or contradiction + tension. Under ~60 characters.
+- **Discovery formats that win (use when they fit, rotate them):**
+  - "What They Found Under ___" / "What They Found at the Bottom of ___"
+  - "The ___ That Shouldn't Exist"
+  - "We Were Wrong About ___"
+  - "Why Scientists Are Drilling Into ___"
+  - plus the existing claim/number style ("This Lake Killed 1,746 People in One Night").
+- **Honest-title rule:** the title and thumbnail must be true to what the video shows. Never "NASA CONFIRMED", "SHOCKING", "BREAKING", "UNREAL", "WATCH NOW", ALL-CAPS hype, fake news bars, fake LIVE tags or other organisations' logos (NASA, CNN…). Channels doing that sit at 1–3K views; the honest-curiosity ones get millions.
+- Never "This Is Real", "Mystery No One Agrees", or the place name dumped at the end.
+- Good: "Scientists Threw Dye Into This Waterfall. Nothing Came Out." · "This Lake Killed 1,746 People in One Night" · "A Cave So Big It Makes Its Own Clouds" · "The Lakes Under Antarctica That Shouldn't Exist".
+
+## Thumbnails
+- Keep the gold STRANGE EARTH badge top-right.
+- 2–4 heavy words in yellow/white that add to the title, never repeat it ("WHERE DOES IT GO?" is OK, "THE CHOCOLATE HILLS" is not).
+- One focal object, big. Prefer a real photo pushed in colour + red circle/arrow; AI scene allowed only if it shows something that really exists there.
+- Premium look: one big cinematic visual of the real place (or a true cut-away of it). No fake news bars, LIVE tags or other organisations' logos.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Publishing
+- Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
+- 1–2 videos a week, better ones, instead of one a day.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Takopi's Original Sin
+https://en.wikipedia.org/wiki/Takopi%27s_Original_Sin
+
+Takopi's Original Sin
+https://en.wikipedia.org/wiki/Takopi%27s_Original_Sin
+
+Takopi's Original Sin (Japanese: タコピーの原罪, Hepburn: Takopī no Genzai) is a Japanese web manga series written and illustrated by Taizan 5. It was published on Shueisha's web platform Shōnen Jump+ from December 2021 to March 2022, with its chapters collected in two tankōbon volumes. An original net animation (ONA) adaptation produced by Enishiya was released from June to August 2025. An anime compilation film titled Takopi's Original Sin: Thank You, See You Tomorrow was released theatrically in Japan in November 2026.
+
+
+== Plot ==
+In 2016, Nueinukf, an alien hailing from the Happy Planet, crash-lands on Earth on his mission to spread happiness to others. After evading capture, he comes across Shizuka Kuze, a 9-year-old girl who is bullied at school and only finds solace with her Border Collie, Chappy. Shizuka, noting that he resembles an octopus, names the alien Takopi. Takopi decides to use his planet's Happy Gadgets to help Shizuka, but after seeing her, face scratched and bruised all over as she holds Chappy's leash, Shizuka asks for one of Takopi's gadgets and uses it to take her life. Realizing the gravity of the situation, Takopi uses a Happy Camera to travel back in time, hoping to prevent Shizuka's suicide.
+In one of these loops, during a confrontation between Shizuka and her bully Marina Kirarazaka, whose father had an affair with Shizuka's mother, Takopi accidentally hurls the Camera at Marina, breaking it after failing to save Chappy in 101 attempts, killing her and preventing them from reversing time again. Desperate to conceal the crime, Takopi, with the help of Shizuka's classmate, Naoki Azuma, buries Marina's body inside one of his gadgets before assuming her identity. The ruse quickly unravels: Takopi's imitation of Marina is unconvincing, and a group of workers soon stumbles upon the hidden corpse. At the same time, Shizuka exploits Naoki's deteriorating mental state—his spiral into paranoia over hiding the crime, his frantic attempts to save her dog, and the crushing weight of being compared to older brother Junya and condemnation after a poor grade. Ultimately, Takopi tries to reason with Shizuka, preventing her from making any more mistakes, but Shizuka knocks him out with a rock.
+An unconscious Takopi recalls his previously erased memories; he initially came to Earth in 2022 to spread joy. The first person he ran into, however, was not Shizuka but Marina, who lived in an abusive household. With Takopi's help, Marina's life begins to improve, and she starts dating Naoki. However, Naoki leaves Marina for Shizuka, who survives her suicide attempt. When Marina's mother learns about the failed relationship, she attacks Marina. Marina kills her mother in self-defense. After Takopi overhears Marina say that she regrets not killing Shizuka in fourth grade, he misunderstands and believes that Marina blames herself. Unable to fix her situation, she commits suicide. This failed timeline leads Takopi to plot killing a 9-year-old Shizuka in the past, which caused the erasure of his memories as a violation of Planet Happy's law, making him forget his original plan upon traveling back in time.
+When Takopi returns to where Marina and Shizuka first met, he remembers all the horrible things Marina did to Shizuka, as well as the kindness Shizuka showed him. He realizes that Shizuka was never at fault. Takopi is consoled by Naoki, who thanks him for their friendship and returns to him his Camera. Months later, Takopi finds Shizuka looking for Chappy, and apologizes for initially causing her pain. He reactivates the Camera to rewind to 2016 back when Shizuka met Takopi, which would cost him his life. Afterward, Shizuka and Marina are tearfully reminiscing of Takopi upon noticing Shizuka's sketch of him; Naoki reconciles with Junya and his friends, and Takopi wishes them happiness despite their suffering before disappearing. Six years later in 2022, Shizuka and Marina remain best friends growing up together.
+
+
+== Characters ==
+Takopi (タコピー, Takopī) / Nueinukf (んうえいぬkf)
+Voiced by: Kurumi Mamiya (PV, voice comic, anime) (Japanese); Abigail Blythe (English)
+A Happian alien from the Happy Planet who resembles an octopus. Takopi's goal is to spread happiness to others through his various gadgets, though his worldview is called into question as he confronts the convoluted nature of human beings. It is revealed later that Takopi had first met a teenage Marina. Marina revealed how she thought that Shizuka was responsible for all her misfortune and wanted her dead, prompting Takopi to go back in time to fulfill Marina's goal. Takopi lost his memories when he was enacting Marina's wish and forgot his objective, leading him to befriend Shizuka instead. After seeing his actions were doing more harm than good, Takopi reset the timeline to give both Shizuka and Marina a better future, which cost him his life.
+Shizuka Kuze (久世 しずか, Kuze Shizuka)
+Voiced by: Reina Ueda (PV, voice comic, anime) (Japanese); Emily Fajardo (English)
+A young girl whom Takopi befriends upon his arrival on Earth. She is the subject of bullying in her school due to her mother's work as a hostess and only finds solace at home with her pet Border Collie Chappy. She commits suicide after Marina had Chappy taken away, only to be saved by Takopi turning back time. After Marina's death, it is revealed that Shizuka has a cold personality and cares only about herself, just like her mother. Shizuka even begins to manipulate Naoki. As time goes on, she slowly starts to unravel as she feels like she is alone. Eventually, she travels to where her biological father is but learns that he has a new family and decides to kidnap his daughters, which Takopi thwarts after seeing his actions did more harm than good. In the original timeline, Shizuka survives her suicide attempt and moves away. Years later, she returns to her hometown and starts dating Naoki. In the new timeline, Shizuka realizes her situation does not change, even if Marina was not in her life, and they end up becoming best friends after subconsciously realizing that they are bonded together through their latent memories of Takopi.
+Marina Kirarazaka (雲母坂 まりな, Kirarazaka Marina)
+Voiced by: Honoka Kuroki (voice comic), Konomi Kohara (anime) (Japanese); Jill Harris (English)
+Shizuka's classmate who is her bully, often mocking her family situation. It is later revealed that Marina is a victim of abuse from her mother, due to her father cheating on her with Shizuka's mother. Marina takes out her anger on Shizuka, to the point of assaulting her, thinking that if Shizuka were gone, her mother would return to her former self. Later, Takopi remembers meeting Marina before the series started, when her fake friends had left her and she was still being abused by her mother. He had decided to kill Shizuka by sending himself back in time, as Marina wanted. However, Takopi lost his memories and forgot his objective. Takopi then accidentally kills Marina with the Happy Camera and ends up taking her place. In the new timeline, Marina realizes her situation does not change, even if Shizuka was not in her life, and they end up becoming best friends as they passively realize that they were bonded together through Takopi.
+Naoki Azuma (東 直樹, Azuma Naoki)
+Voiced by: Anna Nagase (anime) (Japanese); Ciarán Strange (English)
+Shizuka's classmate who tries to support her in any way he can, despite Shizuka repeatedly turning down his help. It is revealed later on that Naoki was being pressured by his mother as she compared him to his older brother Junya who was much more talented than him. Naoki was depressed due to his mother constantly calling him a failure and always expecting him to do just as well as Junya. Naoki eventually learns about Takopi and Marina's death and helps Shizuka by covering it up. Later on, Naoki and Junya reconcile, with Naoki confessing to being involved in Marina's homicide. In the final timeline, Naoki is shown interacting more with his other friends and distancing himself from Shizuka and Marina.
+
+
+== Production ==
+
+
+=== Manga production ===
+Author Taizan 5 stated that he originally chose to serialize his work on Shōnen Jump+ because he had read works such as Spy × Family. From there, his editor encouraged him to draw whatever he liked, so he decided to draw a slightly darker version of Doraemon. Using family issues as the theme to suit his preferences, he made it a time loop story in order to develop the story. When asked about how he came up with this worldview, which combines the real-world darkness of bullying and family problems with the unrealistic idea of life forms from outer space, Taizan 5 replied in an interview, "I've always liked suspense novels, and I also like children's topics, so I thought it would be interesting to combine the two worldviews." In an interview with Oricon News about the manga, Taizan 5 explained how he dealt with themes like bullying, domestic violence, and abusive parenting. He went on to explain that he chose to depict scenarios where the issue of blame was not clear and could not be laid solely on one individual.
+
+
+=== Anime production ===
+The Takopi's Original Sin anime was produced by the studio Enishiya. It was the first time that the studio has produced an anime TV series. It is a six-episode series written and directed by Shinya Iino. He was responsible in making the anime based on the story of the manga which is emotionally charged and deep.
+
+
+==== Direction ====
+When Iino and producer Kotaro Sudo were making the anime, they emphasized the necessity of maintaining the original themes and the emotional core of the manga during the production. Iino stressed that he strived to present the issues featured in the manga, such as bullying, neglect, and cruelty, without diminishing their impact, as well as to accentuate the animated version of Takopi's expressive personality. The staff tried to balance Takopi's cheerful personality and the difficult stories of the humans' lives, as well as their problems and possibilities to be saved. Sudo stated that the issue of communication is one of the major themes of the adaptation, as well as the fact that there was a warning about the content before the release of the anime.
+During a round table discussion at Anime NYC 2025, director and series composition writer Shinya Iino highlighted some of his objectives in the anime adaptation of Takopi's Original Sin. One of his chief objectives was bringing out the charm and expressiveness of Takopi in anime form, in terms of the actions and dialogues which were not as easy to bring out as in the manga form. Another important objective was ensuring that the structure and atmosphere of the original manga was retained along with the story elements and portrayal of the struggles and quest for happiness of the characters.
+In his interview, Iino described how the production crew deliberately refrained from imposing any limits to the scripting and storyboard process so that the staff would be free to choose the best method for adaptation of the manga. According to Sudo, although broadcasting on television could have attracted more viewers, the choice of another format enabled the staff to focus on maintaining the integrity of the original work. The ending of the anime was decided based on the reactions to the early episodes, and ended up being different from what was originally planned.
+
+
+==== Art and animation ====
+The framework of the story was decided at the initial meeting. As a result of the limited duration of the anime to six episodes, Iino and his crew managed to allocate a different storyboard artist and an episode director for each of the episodes from the start, and every one of the staff members could devote their attention solely to individual episodes. According to Iino, the limited number of episodes allowed the crew to pay greater attention to the quality of individual episodes. As was stated by the producer, Kotaro Sudo, the same amount of time was allocated for the production of the series as is usually spent on a television anime, albeit with less episodes, making it possible for the team to dedicate more effort to each one.
+
+
+==== Music ====
+Besides taking note of the theme song in the anime, Iino also focused on ensuring that the anime had a suitable soundtrack which would match the mood of Takopi's Original Sin. However, in order to provide contrast against the dark themes in the anime, Iino felt that there should be an upbeat and vibrant portrayal of Takopi through music, especially through use of percussions.
+
+
+== Media ==
+
+
+=== Manga ===
+Written and illustrated by Taizan 5, Takopi's Original Sin was published on Shueisha's web platform Shōnen Jump+ from December 10, 2021, to March 25, 2022. Shueisha collected its 16 chapters in two tankōbon volumes, released on March 4 and April 4, 2022.
+Shueisha's Manga Plus service published chapters of the series in English simultaneously with their Japanese release. In February 2023, Viz Media announced that it licensed the manga for English publication; the series was released as a single volume on November 21 of that same year.
+
+
+==== Volumes ====
+
+
+=== Anime ===
+In December 2024, it was announced that the series would receive an anime adaptation. It was later revealed to be an original net animation (ONA) produced by Enishiya, with TBS handling planning and production duties. The six-episode miniseries was directed and written by Shinya Iino, with character designs and chief animation direction handled by Keita Nagahara, and music composed by Yoshiaki Fujisawa. The series was released from June 28 to August 2, 2025, on various streaming platforms, including Netflix, Amazon Prime Video, Abema, and U-Next. The opening theme song is "Happy Lucky Chappy" (ハッピーラッキーチャッピー), performed by Ano, and the ending theme song is "Glass no Sen" (がらすの線), performed by Tele. Crunchyroll streamed the series outside Asia, with a dub being later produced. Medialink licensed the series in the Asia-Pacific for streaming on Ani-One Asia's YouTube channel.
+
+
+==== Episodes ====
+
+
+=== Compilation film ===
+In May 2026, it was announced that the anime would receive a compilation film titled Takopi's Original Sin: Thank You, See You Tomorrow (タコピーの原罪 -ありがとう、また明日-, Takopī no Genzai: Arigatō, Mata Ashita). The film was released theatrically in Japan on November 27, 2026. The film compiled the six episodes of the anime with additional scenes. The film's theme song is "Rabyū" (らびゅー; lit. 'Love You'), performed by Tele.
+
+
+== Reception ==
+
+
+=== Critical reception ===
+
+
+==== Manga reception ====
+The manga of Takopi's Original Sin received limited critical coverage, though the reviews were generally positive. Jenni Lada of Siliconera commended Takopi's Original Sin for its complex character development and the theme of perspective. This was because the story promoted the notion of a supposed lack of a clear-cut hero or villain. She appreciated the fact that the characters Takopi, Shizuka, and Marina were slowly revealed and understood through their backstories. Another element that earned praise from her included the discussion of the themes of trauma, relationships, and what can happen when one tries to help other people before completely comprehending what they have gone through.
+Writing for Anime News Network, Christopher Farris rated the manga four out of five stars. He commended it for its ability to maintain balance between its dark ideas and themes by having a fun premise and dark humor without resorting to exploiting them. However, the review stated that, because of its heavy emphasis on suffering and certain developments in the plot, the work was inconsistent but emotionally powerful. Another writer, who uses the alias "MrAJCosplay", who wrote on the same review, praised Takopi's Original Sin for its strong contrast between its softly-designed characters and its disturbing theme, saying that the way it was drawn added to the intensity of the plot. He enjoyed the story for being very intriguing and touching on themes like human cruelty and psychological trauma as well as how hard it is to help people; he thought that there were some convenient plot devices in the latter part of the story.
+
+
+==== Anime reception ====
+The anime adaptation of Takopi's Original Sin received generally positive reviews. It was praised for its storytelling, direction, animation, and visual presentation. Marko Jovanovic of Anime Corner described the first episode as "gorgeous but devastatingly painful." Melvyn Tan from Anime Trending highlighted the graphics and portrayal of disturbing topics contributed greatly to an unforgettable experience.
+A reviewer from Anime News Network, who goes under the name "Bolts", explained that Takopi's Original Sin is an extremely difficult and thought-provoking series due to the intensity with which it deals with the issue of bullying, abuse, neglect, and traumatization. The critic commended the anime for the way it has been directed, the contrast in its visuals and the use of Takopi's views as a device through which to emphasize the difficult life that the human characters are leading, although it is not entirely exploitative since it focuses on the issues of empathy and understanding. The themes of communication and support, as well as the cycle of suffering, were appreciated.
+
+
+=== Accolades ===
+
+
+==== Manga accolades ====
+Takopi's Original Sin won the Excellence Prize at the 51st Japan Cartoonists Association Awards in 2022. The series ranked third in the 2023 edition of Takarajimasha's Kono Manga ga Sugoi! list of best manga for male readers. The series ranked ninth on "The Best Manga 2023 Kono Manga wo Yome!" ranking by Freestyle magazine. It was nominated for the 16th Manga Taishō in 2023, and ranked 10th out of 11 nominees; it has been nominated for the 27th Tezuka Osamu Cultural Prize in the same year. The manga was nominated for the 54th Seiun Award in the Best Comic category in 2023.
+In February 2022, it was reported that the series surpassed the 2 million views per day on the Shōnen Jump+ platform. The first volume sold 41,277 copies in its first week, and the second volume sold 198,505 copies in its first week. By May 2022, the manga had over 1.2 million copies in circulation, including digital versions.
+
+
+==== Anime accolades ====
+
+
+
+### SOURCE S2: Planet Earth II
+https://en.wikipedia.org/wiki/Planet_Earth_II
+
+Planet Earth II
+https://en.wikipedia.org/wiki/Planet_Earth_II
+
+Planet Earth II is a 2016 British nature documentary series co-produced by the BBC Natural History Unit, BBC Studios, BBC America, ZDF, France Télévisions and Tencent, and distributed by BBC Worldwide. It functions as a sequel to Planet Earth, which was broadcast in 2006. The series is presented and narrated by Sir David Attenborough with the main theme music composed by Hans Zimmer.
+Announced in 2013, Planet Earth II is the first television series produced by the BBC in ultra high definition (4K), and set out to utilise new filmmaking technologies that had been developed since the first series.
+The first trailer was released on 9 October 2016, and the series premiered on 6 November 2016 in the United Kingdom on BBC One and BBC One HD. It aired internationally on BBC Earth and other networks.
+The series received universal critical acclaim, with many reviewers commending the use of new filmmaking technology and declaring it among the best nature documentaries of all time. It won two Television Awards and two Television Craft Awards from the British Academy of Film and Television Arts, and two Primetime Emmy Awards.
+A sequel titled Planet Earth III aired in 2023.
+
+
+== Production ==
+
+The series was announced by the BBC in 2013 with the working title One Planet, but the title was later changed to Planet Earth II.
+The BBC trailer for the series used the same music featured in the trailer for the original Planet Earth, "Hoppípolla" by Icelandic post-rock band Sigur Rós.
+The original Planet Earth, airing in 2006, was one of the first natural documentary series to be made in high definition (HD) and Planet Earth II utilised new technologies developed since the first series, including ultra high definition (4K), improved camera stabilisation, remote recording and aerial drone technology.
+
+
+== Broadcast ==
+
+
+=== British television ===
+The premiere of Planet Earth II took place at Bristol's Cinema de Lux on 2 November 2016 with special guest appearance by Attenborough. Bristol has been the global home of BBC's Natural History programme making for almost 60 years. The series debuted on BBC One and BBC One HD the following Sunday (6 November) from 8 p.m. to 9 p.m. Each of the six episodes included a 10-minute making-of documentary called Planet Earth II Diaries. The previous week's episode was repeated in an earlier time slot the following Sunday.
+
+
+=== International ===
+The series was broadcast internationally on BBC Earth channel with a few exceptions for some countries.
+The series aired in Belgium on the Flemish channel Canvas, narrated in Dutch by Vic De Wachter, with episodes airing each Wednesday from 7 December 2016. In the Netherlands the series is airing on the Dutch channel NPO 1, narrated by Peter Drost, with episodes airing each Sunday from 1 January 2017.
+In Japan, the series aired on NHK—with four special episodes aired on 23 December 2016 and concluded on 19 February 2017, while all the six original episodes were broadcast from 29 March 2017 until 6 May 2017.
+In Australia, the series premiered on 15 February 2017 on the Nine Network. As for New Zealand, it aired from 9 July 2017 at Prime channel.
+The series debuted in Canada and the United States on 18 February 2017, with the Canadian broadcast on the local BBC Earth channel (which recently launched). In the United States, the series premiered with a three-network simulcast across BBC America, AMC and SundanceTV (owned by AMC Networks, who manages BBC America on behalf of BBC Worldwide). The series and Planet Earth was available to stream on Netflix until December 2, 2019.
+In Israel, the series premiered on 20 May 2017 on the new public broadcasting network KAN 11.
+In the Philippines, the series premiered on 17 June 2018 on GMA Network through its version Amazing Earth for the first season.
+In Greece, all the six original episodes were broadcast daily from 12 April until 17 April 2020 at 9:30 p.m. on the free-to-air television network Skai TV.
+In India, all the episodes are available for streaming through Amazon Prime. All the episodes are also available in Discovery Plus.
+
+
+== Episodes ==
+The series comprises six episodes plus the compilation episode "A World of Wonder". Official episode viewing figures are from BARB. The first episode gained 12.26 million viewers in the United Kingdom, which broke the record for the highest under the current system of viewing figures for a nature documentary.
+
+"It's been ten years since we explored these wonders in the first series of Planet Earth, and since then much has changed. We can now show life on our planet in entirely new ways; bring you closer to animals than ever before and reveal new wildlife dramas for the very first time. But that is not all; the planet has changed too. Never have our wildernesses been as fragile and as precious as they are today. At this crucial time for the natural world we will journey to every corner of the globe; to explore the greatest treasures of our living planet, and reveal the extreme lengths animals go to to survive."
+
+"Now, over half of us live in an urban environment. My home, too, is here, in the city of London. Looking down on this great metropolis, the ingenuity with which we continue to reshape the surface of our planet is very striking. But it's also sobering. It reminds me of just how easy it is for us to lose our connection with the natural world. Yet, it's on this connection that the future of both humanity and the natural world will depend. And surely, it is our responsibility to do everything within our power to create a planet that provides a home not just for us, but for all life on Earth."
+
+
+== Reception ==
+
+
+=== Critical reception ===
+On the review aggregator website Rotten Tomatoes, 100% of 28 critics' reviews are positive, with an average rating of 9.7/10. The website's consensus reads: "Planet Earth II offers a spectacular, moving, unprecedented account of the natural world."
+The Independent's Christopher Hooton said of the series: "It is undoubtedly the greatest TV nature documentary to date and there's a strong case for it being one of the best TV series full stop." Michael Hogan from The Telegraph compared this series to the original Planet Earth series and said that "advances in technology have enabled intimate high-definition close-ups and gasp-inducing aerial shots" and said "It has become predictable to heap superlatives upon the BBC Natural History Unit and wax lyrical about Attenborough's status. But both institutions should be treasured while we're lucky enough to still have them." Gerard O'Donovan gave the series 5 out of 5 stars in The Telegraph, calling it "one of the most stunningly vivid and engaging natural history films I've ever seen".
+In The New York Times, Neil Glenzinger said "nature photography has rarely been as spectacular as it is in Planet Earth II." The Hollywood Reporter's Tim Goodman called the series a "truly sublime accomplishment, an epic achievement that everyone should watch".
+Several outlets particularly highlighted the racer snake and marine iguana sequence from "Islands" as a memorable highlight of the series.
+However, The Guardian's Martin Hughes-Games, while calling the series "spectacular and fascinating", accused programmes such as this of breeding complacency about the destruction of wildlife by painting a misleading picture of the planet. He wrote that series such as Planet Earth had "become a disaster for the world's wildlife" and that while world animal populations are decreasing, "the producers [of this show] continue to go to the fast shrinking parks and reserves to make their films—creating a beautiful, beguiling fantasy world".
+Planet Earth II initially held the top position on IMDb's Top 250 TV Shows, which was called a "substantial achievement" by The Independent. As of 2024, it is ranked second on this list. The Guardian listed the series as the best television show of 2016 and in 2019 ranked it along with the first Planet Earth series 72nd on a list of the 100 best TV shows of the 21st century.
+
+
+=== Awards and nominations ===
+
+
+== Merchandise ==
+
+
+=== DVD and Blu-ray ===
+In the UK, the series was released as a two-disc DVD or Blu-ray set on 5 December 2016, while a four-disc 4K UHD Blu-ray + Blu-ray set was released later on 13 March 2017. These releases were distributed by BBC Worldwide.
+In the US and Canada, the DVD, Blu-ray, and 4K UHD Blu-ray sets were released on 28 March 2017 and distributed by BBC Worldwide Americas. Each of the six episodes includes the 10-minute segment of the making-of documentary Planet Earth II: Diaries that had followed the original broadcast of each episode.
+In Australia and New Zealand, the DVD, Blu-ray and 4K UHD Blu-ray sets were released by ABC DVD/Roadshow Entertainment on 29 March 2017.
+
+
+=== Books ===
+An accompanying hardback book was written by Steven Moss with a foreword by David Attenborough and published by BBC Books (ISBN 978-1849909655). It was released on 6 October 2016 in the UK, and on 15 February 2017 for the US release.
+
+
+== Soundtrack ==
+
+The soundtrack was released with a compilation of the incidental music specially commissioned for Planet Earth II. The main theme was composed by Hans Zimmer, with the original music for each episode composed by Jacob Shea and Jasha Klebe for Bleeding Fingers Music. A digital soundtrack was released worldwide on 11 November 2016, while a two-disc soundtrack became available on 2 December 2016 in the UK.
+
+
+=== Track listing ===
+
+
+
+### SOURCE S3: Green Day
+https://en.wikipedia.org/wiki/Green_Day
+
+Green Day
+https://en.wikipedia.org/wiki/Green_Day
+
+Green Day is an American rock band formed in Rodeo, California, in 1987 by lead singer and guitarist Billie Joe Armstrong and bassist and backing vocalist Mike Dirnt, with drummer Tré Cool joining in 1990. In 1994, their third album Dookie, released through Reprise Records, became a breakout success and eventually shipped over 20 million copies in the United States. Green Day has been credited with reigniting mainstream interest in punk rock.
+Before taking its current name in 1989, the band was named Sweet Children. They were part of the late 1980s and early 1990s Bay Area punk scene that emerged from 924 Gilman Street, a club in Berkeley, California. The band's early releases were with Lookout! Records, including their first album 39/Smooth (1990). For most of the band's career, they have been a power trio with Cool, who replaced John Kiffmeyer in 1990, before the recording of the band's second studio album Kerplunk (1991). Though the albums Insomniac (1995), Nimrod (1997), and Warning (2000) did not match the success of Dookie, they were still successful, with Insomniac and Nimrod reaching double platinum status, while Warning achieved gold. Green Day's seventh album, a rock opera called American Idiot (2004), found popularity with a younger generation and sold six million copies in the US. Their next album 21st Century Breakdown was released in 2009. It was followed by a trilogy of albums, ¡Uno!, ¡Dos!, and ¡Tré!, released in September, November, and December 2012, respectively. The trilogy did not commercially perform as well as expected, in comparison to their previous albums, largely due to a lack of promotion and Armstrong entering rehab. These albums were followed by Revolution Radio (2016)—their third to debut at No. 1 on the  Billboard 200—Father of All Motherfuckers (2020), and Saviors (2024).
+In 2010, a stage adaptation of American Idiot debuted on Broadway. The musical was nominated for three Tony Awards: Best Musical, Best Scenic Design, and Best Lighting Design, winning the latter two. The band was inducted into the Rock and Roll Hall of Fame in 2015, their first year of eligibility. Members of the band have collaborated on the side projects Pinhead Gunpowder, the Network, Foxboro Hot Tubs, the Longshot, the Coverups, and have also worked on solo careers.
+Green Day has sold roughly 75 million records worldwide as of 2024, making them one of the best-selling music artists. The group has been nominated for 20 Grammy Awards and won five: Best Alternative Album for Dookie, Best Rock Album for American Idiot and 21st Century Breakdown, Record of the Year for "Boulevard of Broken Dreams", and Best Musical Show Album for American Idiot: The Original Broadway Cast Recording.
+
+
+== History ==
+
+
+=== 1987–1993: Formation and Lookout! years ===
+
+In 1987, guitarist friends Billie Joe Armstrong and Mike Dirnt, both 15 years old at the time, along with bassist Sean Hughes and drummer Raj Punjabi, a fellow student from Pinole Valley High School, formed the band Desecrated Youth and played together in Punjabi's house garage in Rodeo, California.
+A few months later, the band renamed to Sweet Children. One of their first songs written together was "Best Thing in Town". The group's first live performance took place on October 17, 1987, at Rod's Hickory Pit in Vallejo, California. In 1988, Armstrong and Dirnt began working with former Isocracy drummer John Kiffmeyer, also known as "Al Sobrante", who replaced Punjabi. It was around this time that Hughes also left the band, causing Dirnt to switch from guitar to bass. Armstrong cites the band Operation Ivy (featuring Tim Armstrong and Matt Freeman, who would later contact Armstrong to fill in as a second guitarist for their band Rancid) as a major influence in inspiring him to form a band.
+In 1988, Larry Livermore, owner of Lookout! Records, saw the band play an early gig and signed them to his label. In April 1989, the band released its debut extended play 1,000 Hours. Shortly before the EP's release, the group dropped the name Sweet Children. According to Livermore, this was done to avoid confusion with another local band Sweet Baby. Sweet Children adopted the name Green Day, instead, due to the members' fondness for cannabis. In the Bay Area, where the band was formed, "green day" was slang for spending a day doing nothing but smoking marijuana. Armstrong admitted in 2001 that he considered it to be "the worst band name in the world".
+Lookout! released Green Day's debut studio album 39/Smooth in early 1990. Green Day recorded two extended plays later that year, Slappy and Sweet Children, the latter of which included older songs the band recorded for Minneapolis independent label Skene! Records. In 1991, Lookout! Records re-released 39/Smooth as 1,039/Smoothed Out Slappy Hours and added the songs from the band's first two EPs, Slappy and 1,000 Hours. In late 1990, shortly after the band's first nationwide tour, Kiffmeyer left the East Bay area to attend Humboldt State University in Arcata, California. The Lookouts' drummer Tré Cool began filling in temporarily, and later permanently, a situation which Kiffmeyer "graciously accepted". The band went on tour for most of 1992 and 1993 and played a number of shows overseas in Europe. By then, the band's second studio album Kerplunk had sold 50,000 copies in the US. Green Day supported another California punk band Bad Religion as an opening act for their Recipe for Hate Tour for most of 1993.
+
+
+=== 1993–1995: Signing with Reprise Records and breakthrough success ===
+
+Kerplunk's underground success led to interest from major record labels and a bidding war to sign Green Day. The band eventually left Lookout! and signed with Reprise Records after attracting the attention of producer Rob Cavallo. The group was impressed by his work with fellow Californian band the Muffs and later remarked that Cavallo "was the only person we could talk to and connect with". Reflecting on this period, Armstrong told Spin magazine in 1999, "I couldn't go back to the punk scene, whether we were the biggest success in the world or the biggest failure ... The only thing I could do was get on my bike and go forward." After signing with Reprise, the band began recording its major-label debut, Dookie. On September 3, 1993, Green Day played their last show at 924 Gilman under the pseudonym Blair Hess before being banned permanently because of their major label signing.
+Recorded in three weeks and released in February 1994, Dookie became a commercial success, helped by extensive MTV airplay for the videos of the songs "Longview", "Basket Case", and "When I Come Around", all of which reached the number one position on the Modern Rock Tracks chart. The album went on to sell over 10 million copies in the US. At a performance on September 9, 1994, at Hatch Memorial Shell in Boston, mayhem broke out during the band's set (cut short to seven songs), and by the end of the rampage 100 people were injured and 45 arrested. The band also joined the lineups of both the festivals Lollapalooza and Woodstock '94, at the latter of which the group started an infamous mud fight. During the concert a security guard mistook Dirnt for a stage-invading fan and punched out some of his teeth. Viewed by millions on pay-per-view television, the Woodstock 1994 performance further aided Green Day's growing publicity and recognition. In 1995, Dookie won the Grammy Award for Best Alternative Album, and the band was nominated for nine MTV Video Music Awards, including Video of the Year.
+In the band's homestead East Bay following Dookie's success, the band felt a sense of hostility. Armstrong recalled aggressive glares and furtive whispers. The band's success would trickle onto other East Bay bands such as Jawbreaker, a local favorite of Armstrong's, which garnered accusations of selling out during a concert he attended.
+
+
+=== 1995–2002: Middle years and decline in popularity ===
+
+In 1995, a single titled "J.A.R." for the Angus soundtrack was released and debuted at number one on the Billboard Modern Rock Tracks chart. The band's fourth studio album, Insomniac, was released on October 10, 1995. Compared to the more melodic Dookie, Insomniac was a much darker and heavier response to the band's newfound popularity. The album opened to warm critical reception, earning 4 of 5 stars from Rolling Stone, which said "In punk, the good stuff unfolds and gains meaning as you listen without sacrificing any of its electric, haywire immediacy. And Green Day are as good as this stuff gets." The singles released from Insomniac were "Geek Stink Breath", "Stuck with Me", "Brain Stew/Jaded", and "Walking Contradiction".
+Though the album did not approach the success of Dookie, it sold three million copies in the United States. The album earned the band award nominations for Favorite Artist, Favorite Hard Rock Artist, and Favorite Alternative Artist at the 1996 American Music Awards, and the video for "Walking Contradiction" earned the band nominations for Best Video, Short Form, at the Grammys, in addition to Best Special Effects at the MTV Video Music Awards. After that, the band abruptly canceled a European tour, citing exhaustion.
+Following a brief hiatus in 1996, Green Day began work on their next album in 1997. From the outset, Cavallo and the band agreed it had to be different from previous albums. The result was Nimrod, an experimental deviation from the band's standard melodic punk rock. The album was released in October 1997 and provided a variety of music, from punk, pop, hardcore, folk, surf rock, and ska, to the acoustic ballad "Good Riddance (Time of Your Life)". Nimrod entered the Billboard charts at Number 10. The mainstream success of "Good Riddance (Time of Your Life)" won the band an MTV Video Award for Best Alternative Video. The song was used in the second clip show episode of Seinfeld and two episodes of ER. The other singles released from Nimrod were "Nice Guys Finish Last", "Hitchin' a Ride", and "Redundant". The band made a guest appearance in an episode of King of the Hill later that year. In late 1997 and most of 1998, Green Day embarked on a tour in support of Nimrod. In 1999, Jason White began supporting the band during concerts as guitarist.
+In 2000, Green Day released their folk punk-inspired sixth studio album Warning, and, in support, participated in that year's Warped Tour. In November 2000, in a show produced by Ian Brennan, the band performed for free on the steps on San Francisco's City Hall to protest the eviction of artists from the city. The band also launched an independent tour to support the album in 2001. Critics' reviews of the album were varied. AllMusic gave it 4.5/5, saying, "Warning may not be an innovative record per se, but it's tremendously satisfying." Rolling Stone was more critical, giving it 3/5 and saying, "Warning ... invites the question: Who wants to listen to songs of faith, hope and social commentary from what used to be snot core's biggest-selling band?" Though it produced the hit "Minority" and smaller hits "Warning" and "Waiting", some observers were coming to the conclusion that the band was losing relevance, and a decline in popularity followed. While all of Green Day's previous albums had reached at least triple platinum sales, Warning was only certified gold.
+At the 2001 California Music Awards, Green Day won all eight awards for which they were nominated: Outstanding Album (Warning), Outstanding Punk Rock/Ska Album (Warning), Outstanding Group, Outstanding Male Vocalist, Outstanding Bassist, Outstanding Drummer, Outstanding Songwriter, and Outstanding Artist. The release of two compilation albums, International Superhits! in 2001 and Shenanigans in 2002, followed Warning. International Superhits! had a companion collection of music videos, International Supervideos! Shenanigans contained collected B-sides, including "Espionage", which was featured in the 1999 film Austin Powers: The Spy Who Shagged Me and nominated for a Grammy Award for Best Rock Instrumental Performance. In Spring 2002, Green Day co-headlined the Pop Disaster Tour with Blink-182, documented on the DVD Riding in Vans with Boys.
+
+
+=== 2003–2006: American Idiot and renewed success ===
+
+In 2002, Green Day recorded an album tentatively titled Cigarettes and Valentines, set for release in August 2003. After the master recordings were stolen from the studio, Green Day decided to create a new album, American Idiot, feeling they could do better.
+A band called the Network was signed to Armstrong's record label Adeline Records with little fanfare and information. After the band, who concealed their identities with masks and costumes, released an album called Money Money 2020 in September 2003, it was rumored that the Network was a Green Day side project, due to similarities in the bands' sounds. At the time, these rumors were not addressed by the band or Adeline Records, except for a statement on the Adeline website discussing an ongoing dispute between the two bands. The bands "feuded" via press releases and statements from Armstrong. Several journalists openly referred to the group as a Green Day side project, although this was not confirmed until 2013.
+
+Green Day collaborated with Iggy Pop on two tracks for his album Skull Ring in November 2003. On February 1, 2004, a cover of "I Fought the Law" (originally performed by the Crickets) made its debut on a commercial for iTunes during NFL Super Bowl XXXVIII. American Idiot was released in September 2004 and debuted at number one on the Billboard 200 chart. Backed by the success of the first single, "American Idiot", it was the band's first album to reach this pinnacle. American Idiot was labeled a punk rock opera and follows the journey of the fictitious "Jesus of Suburbia". It depicts modern American life under the control of an idiot ruler who lets people be misinformed by the media and a "redneck agenda". It gives different angles on an everyman, modern icons, and leaders. Released two months before US President George W. Bush was reelected, it became protest art and went on to sell 6 million copies in the US.
+
+American Idiot won the 2005 Grammy for Best Rock Album and was nominated in six other categories, including Album of the Year. The album helped Green Day win seven of the eight awards it was nominated for at the 2005 MTV Video Music Awards; the "Boulevard of Broken Dreams" video won six of those awards. A year later, "Boulevard of Broken Dreams" won Grammy Award for Record of the Year. In 2009, Kerrang! named American Idiot the best album of the decade, NME ranked it number 60 in a similar list, and Rolling Stone ranked it 22nd. Rolling Stone also listed "Boulevard of Broken Dreams" and "American Idiot" among the 100 best songs of the 2000s, at number 65 and 47, respectively. In 2005, the album ranked 420 in Rock Hard magazine's book The 500 Greatest Rock & Metal Albums of All Time. In 2012, the album was ranked number 225 on Rolling Stone's list of the 500 Greatest Albums of All Time.
+
+During the American Idiot World Tour, Green Day filmed and recorded the two concerts at the Milton Keynes National Bowl in England. These recordings were released as a live CD and DVD set Bullet in a Bible on November 15, 2005. The DVD featured behind-the-scenes footage of the band and showed how its members prepared to put on the show. The final concerts of the 2005 world tour were in Sydney and Melbourne, Australia, on December 14 and 17, respectively.
+On August 1, 2005, Green Day announced it had rescinded the master rights to its pre-Dookie material from Lookout Records, citing a continuing breach of contract regarding unpaid royalties, a complaint shared with other Lookout! bands. On January 10, 2006, Green Day received People's Choice Award for favorite musical group or band.
+
+
+=== 2007–2011: 21st Century Breakdown and American Idiot's stage adaptation ===
+
+Green Day engaged in many smaller projects in the time following the success of American Idiot. In 2008, under the name Foxboro Hot Tubs, the group released a garage-rock-inspired album, Stop Drop and Roll!!!. Foxboro Hot Tubs went on a mini tour to promote the record, hitting tiny Bay Area venues such as the Stork Club in Oakland and Toot's Tavern in Crockett, California.
+
+In an interview with Carson Daly, Garbage lead singer Shirley Manson revealed that the band's drummer Butch Vig would be producing Green Day's forthcoming album. The span of nearly five years between American Idiot and 21st Century Breakdown was the longest gap between studio albums in Green Day's career. The band had been working on new material since January 2006. By October 2007, Armstrong had 45 songs written, but the band showed no further signs of progress until October 2008, when two videos showing the band recording with producer Vig were posted on YouTube. The writing and recording process, spanning three years and four recording studios, was finally finished in April 2009.
+
+21st Century Breakdown was released on May 15, 2009. The album received mainly positive reception from critics, who gave it an average rating between 3 and 4 stars. It reached number one in fourteen countries and was certified gold or platinum in each, achieving Green Day's best overall chart performance to date. The band started playing shows in California in April and early May. These were the group's first live shows in about three years. Green Day went on a world tour starting in North America in July 2009, and continued through the rest of 2009 and early 2010. The album won Grammy Award for Best Rock Album at the 52nd Grammy Awards on January 31, 2010. As of December 2010, 21st Century Breakdown has sold 1,005,000 copies in the US.
+Walmart refused to carry the album, as it contains a Parental Advisory sticker, and requested that Green Day release a censored edition. The band members did not wish to change any lyrics on the album and responded by stating, "There's nothing dirty about our record ... They want artists to censor their records in order to be carried in there. We just said no. We've never done it before. You feel like you're in 1953 or something."
+In 2009, the band met with award-winning director Michael Mayer, along with many cast and crew members of the Tony Award-winning musical Spring Awakening, to create a stage version of American Idiot. The musical American Idiot opened in the Berkeley Repertory Theatre at the end of 2009. The show featured an expanded story of the original album, with new characters such as Will, Extraordinary Girl, and Favorite Son. On April 20, 2010, American Idiot opened on Broadway, and Green Day released the soundtrack to the musical, featuring a new song titled "When It's Time". In June 2010, it was released as a single on iTunes.
+
+During the Spike TV Video Game Awards 2009, it was announced that Green Day was set to have its own Rock Band video game titled Green Day: Rock Band (2010), as a follow-up to the last band-specific game, The Beatles: Rock Band (2009). The game features the full albums of Dookie, American Idiot, and 21st Century Breakdown, as well as select songs from the rest of Green Day's discography.
+During the second leg of the 21st Century Breakdown World Tour, the band members stated they were writing new material. In an interview with Kerrang! magazine, Armstrong spoke about the possible new album: "We did some demos in Berlin, some in Stockholm, some just outside of Glasgow, and some in Amsterdam. We wanted get [the songs] down in some early form." The band members also stated that the group was recording a live album of the tour, featuring the previously unreleased song "Cigarettes and Valentines". In October 2010, Dirnt was interviewed by Radio W and mentioned that the group had completed the writing process of their ninth studio album. Dirnt also mentioned that a new live album would most likely be released. The live CD/DVD and CD/Blu-ray titled Awesome as Fuck was released on March 22, 2011.
+
+
+=== 2011–2014: ¡Uno! ¡Dos! ¡Tré! ===
+
+During the end of 2011, the band played several secret shows (under the name Foxboro Hot Tubs) whose setlists consisted almost entirely of previously unheard songs. Green Day entered the studio and began recording new material in February 2012, later announcing a trilogy of albums titled ¡Uno!, ¡Dos!, and ¡Tré! which would be released in fall 2012. The trilogy featured longtime touring guitarist Jason White joining the band in the studio as an additional musician. This marks the first time that White had played guitar on a Green Day album. That summer, Green Day played several festivals and promotional shows, including the Rock en Seine festival in France, the Rock am See festival in Germany, and the Reading Festival in the United Kingdom.
+
+¡Uno!, ¡Dos!, and ¡Tré! were released on September 21, November 9, and December 7, 2012, respectively, and were met with generally positive reviews from critics, though fans were more lukewarm towards the albums. On January 22, 2013, the band announced that ¡Cuatro!, a documentary about the making of ¡Uno!, ¡Dos! and ¡Tré!, would premiere on January 26 in Aspen, Colorado as part of the X Games FILM showcase, and would be released on DVD April 9, 2013. Another documentary was announced called Broadway Idiot which focuses on the creation on the American Idiot musical and Armstrong's run as playing the character of St. Jimmy. On March 10, 2013, Green Day began its 99 Revolutions Tour to support the trilogy. In June, Green Day broke Emirates Stadium attendance record with 60,000 tickets sold. The band played Dookie from start to finish on several dates on the tour's European leg, including during the Reading Festival 2013 headline show.
+Demolicious, a compilation album that contains alternate versions and demos of songs from ¡Uno!, ¡Dos! and ¡Tré! recorded during the studio sessions of these albums, was released on April 19, 2014, for Record Store Day. It also contains a previously unreleased song called "State of Shock" and an acoustic version of "Stay the Night", from ¡Uno!.
+
+
+=== 2014–2018: Rock and Roll Hall of Fame and Revolution Radio ===
+
+Green Day performed their first concert in a year on April 16, 2015. The group first played a set as Sweet Children with John Kiffmeyer, followed by a set as Green Day. On April 18, 2015, Green Day were inducted into the Rock and Roll Hall of Fame by Fall Out Boy.
+On April 24, 2015, Rob Cavallo revealed Green Day were recording a twelfth studio album. Cavallo claimed to have heard "five new songs that Billie has written and demoed", and that the fans should be "sure that when they do return, the music will be amazing". On December 24, 2015, Green Day released a Christmas song, "Xmas Time of the Year".
+On August 11, 2016, Green Day released the first single, "Bang Bang", from the group's twelfth studio album, Revolution Radio, which was released on October 7, 2016. The band went on a world tour supporting the album. In November 2016, the band performed at the American Music Awards in Los Angeles and made a political statement about the then-recent US election of Donald Trump by chanting "No Trump, No KKK, No Fascist USA" during their rendition of "Bang Bang".
+Aaron Burgess at Alternative Press observed, "It's the first time in years Green Day haven't had all the answers. But as a statement on how it feels to fight, it's the closest to the truth they've ever gotten." Gwilym Mumford of The Guardian stated "[after their last few albums] the band have decided to get back to basics: Revolution Radio is their most focused work in years. Lead single "Bang Bang" sets the tone, with a caustic consideration of the fame-hungry psychosis of a mass shooter".
+The band released their second greatest hits compilation, God's Favorite Band, on November 17, 2017. It contains 20 of their hits, along with two new tracks: a different version of the Revolution Radio track "Ordinary World", featuring country singer Miranda Lambert, and a previously unreleased song titled "Back in the USA".
+
+
+=== 2019–2023: Father of All Motherfuckers ===
+
+On April 13, 2019, for Record Store Day, the band released their Woodstock 1994 performance on vinyl for the first time. It contains all 9 songs they played live, as well as audio of the ensuing mud fight. On September 10, 2019, the band announced the Hella Mega Tour with Fall Out Boy and Weezer as headliners alongside themselves, with the Interrupters as the opening act. They also released the single, "Father of All..." off their thirteenth album, Father of All Motherfuckers. The same day, in an interview with KROQ, Armstrong announced the band would be parting ways with Reprise after the album's release, as they were off their contract with Warner. On September 30, 2019, Green Day signed a two-year agreement with the National Hockey League (NHL). The album's second single, "Fire, Ready, Aim", was rele
