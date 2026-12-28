@@ -1,0 +1,51 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Mexico City",
+  "url": "https://en.wikipedia.org/wiki/Mexico_City",
+  "file": "wiki-Mexico_City.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Cuauhtémoc, Mexico City",
+  "url": "https://en.wikipedia.org/wiki/Cuauht%C3%A9moc,_Mexico_City",
+  "file": "wiki-Cuauht_moc_Mexico_City.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "New York City",
+  "url": "https://en.wikipedia.org/wiki/New_York_City",
+  "file": "wiki-New_York_City.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Mexico City, Parched and Sinking, Faces a Water Crisis",
+  "url": "https://www.nytimes.com/interactive/2017/02/17/world/americas/mexico-city-sinking.html?emc=edit_ta_20170217&nl=top-stories&nlid=73270920&ref=headline&_r=0",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Chapultepec Park: Mexico in Microcosm",
+  "url": "https://www.nytimes.com/1987/12/13/travel/chapultepec-park-mexico-in-microcosm.html",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "A Chronicle of Mexico City and Its Multitudes (Published 2021)",
+  "url": "https://www.nytimes.com/2021/04/06/books/review/horizontal-vertigo-mexsico-city-juan-villoro.html",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Express Route to Divorce Has Familiar Delays",
+  "url": "https://www.nytimes.com/2009/07/22/world/americas/22divorce.html",
+  "file": "web-7.md"
+ }
+]

@@ -1,0 +1,59 @@
+{
+ "slug": "mexico-city-sinking",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-28T11:46:13.834Z",
+   "at": "2026-12-28T11:46:47.860Z",
+   "result": {
+    "sources": 7,
+    "facts": false
+   },
+   "seconds": 34
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-28T11:46:47.861Z",
+   "at": "2026-12-28T11:46:47.863Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-28T11:46:47.864Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-28T11:46:47.864Z"
+}
