@@ -32,7 +32,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-29T17:41:07.503Z",
+   "at": "2026-12-29T17:41:51.134Z",
    "note": "corrected script ready"
   },
   "voice": {
@@ -107,5 +107,5 @@
    "note": "corrected script ready"
   }
  ],
- "updated": "2026-12-29T17:41:07.504Z"
+ "updated": "2026-12-29T17:41:51.134Z"
 }
