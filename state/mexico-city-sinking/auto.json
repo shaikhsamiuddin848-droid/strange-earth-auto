@@ -66,10 +66,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T12:02:41.411Z",
+   "at": "2026-12-29T12:38:19.003Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-mexico-city-sinking/draft-preview.mp4",
+    "realPct": 76,
+    "aiPct": 0,
+    "warnings": 39,
+    "summary": "real place 76% (photos 619s + maps 8s) · context 176s · own graphics 26s · AI 0% · 87 photos used · 12 video clips · 11 mood shots"
+   },
+   "seconds": 2138
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-29T12:38:19.004Z"
   },
   "delivery": {
    "status": "todo"
@@ -138,5 +150,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: real place 76% (photos 619s + maps 8s) · context 176s · own graphics 26s · AI 0% · 87 photos used · 12 video clips"
   }
  ],
- "updated": "2026-12-29T10:47:21.222Z"
+ "updated": "2026-12-29T12:38:19.004Z"
 }
