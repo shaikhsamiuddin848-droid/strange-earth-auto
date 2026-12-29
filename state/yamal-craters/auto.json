@@ -77,17 +77,40 @@
    "seconds": 2844
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-22T15:28:16.965Z"
+   "status": "done",
+   "at": "2026-12-29T10:03:09.082Z",
+   "note": "approved online: draft checked by Claude"
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T10:03:09.149Z",
+   "at": "2026-12-29T10:15:15.374Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/52497078400"
+   },
+   "seconds": 726
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/yamal-craters.mp4"
+   },
+   "at": "2026-12-29T10:15:15.374Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T10:15:15.375Z",
+   "at": "2026-12-29T10:15:30.606Z",
+   "result": {
+    "descriptionChars": 2432,
+    "thumbs": 3,
+    "newsThumbs": 3
+   },
+   "seconds": 15
   }
  },
  "log": [
@@ -115,7 +138,17 @@
    "at": "2026-12-22T14:40:52.750Z",
    "stage": "plan",
    "note": "approved online: 214 shots, real place 77%, AI 0%"
+  },
+  {
+   "at": "2026-12-29T10:03:09.082Z",
+   "stage": "approve_draft",
+   "note": "approved online: draft checked by Claude"
+  },
+  {
+   "at": "2026-12-29T10:15:15.374Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-22T15:28:16.965Z"
+ "updated": "2026-12-29T10:15:30.606Z"
 }

@@ -218,7 +218,8 @@
   {
    "slug": "yamal-craters",
    "topic": "Siberia's exploding craters (Yamal)",
-   "status": "active"
+   "status": "done",
+   "doneAt": "2026-12-29"
   },
   {
    "slug": "rio-tinto",
