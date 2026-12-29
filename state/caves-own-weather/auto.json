@@ -32,7 +32,8 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-29T17:40:37.545Z"
+   "at": "2026-12-29T17:41:07.503Z",
+   "note": "corrected script ready"
   },
   "voice": {
    "status": "todo"
@@ -94,7 +95,17 @@
    "at": "2026-12-29T17:39:46.272Z",
    "stage": "factcheck",
    "note": "Claude corrected the last open point"
+  },
+  {
+   "at": "2026-12-29T17:40:36.883Z",
+   "stage": "approve_script",
+   "note": "corrected script ready"
+  },
+  {
+   "at": "2026-12-29T17:41:07.503Z",
+   "stage": "approve_script",
+   "note": "corrected script ready"
   }
  ],
- "updated": "2026-12-29T17:40:37.545Z"
+ "updated": "2026-12-29T17:41:07.504Z"
 }
