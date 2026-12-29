@@ -248,8 +248,9 @@
   {
    "slug": "places-that-kill",
    "topic": "7 places on Earth that can kill you without warning (compilation)",
-   "status": "active",
-   "format": "compilation"
+   "status": "done",
+   "format": "compilation",
+   "doneAt": "2026-12-29"
   },
   {
    "slug": "caves-own-weather",
