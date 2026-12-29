@@ -68,20 +68,20 @@
   "draft": {
    "status": "done",
    "error": null,
-   "started": "2026-12-29T21:09:26.805Z",
-   "at": "2026-12-29T21:45:09.242Z",
+   "started": "2026-12-29T22:40:49.227Z",
+   "at": "2026-12-29T23:42:08.367Z",
    "result": {
     "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-caves-own-weather/draft-preview.mp4",
-    "realPct": 70,
+    "realPct": 84,
     "aiPct": 0,
-    "warnings": 57,
-    "summary": "real place 70% (photos 592s + maps 8s) · context 179s · own graphics 76s · AI 0% · 21 photos used · 10 video clips · 13 mood shots"
+    "warnings": 18,
+    "summary": "real place 84% (photos 713s + maps 8s) · context 82s · own graphics 51s · AI 0% · 62 photos used · 5 video clips · 18 mood shots"
    },
-   "seconds": 2142
+   "seconds": 3679
   },
   "approve_draft": {
    "status": "waiting",
-   "at": "2026-12-29T21:45:09.243Z"
+   "at": "2026-12-29T23:42:08.368Z"
   },
   "delivery": {
    "status": "todo"
@@ -165,5 +165,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 70% (photos 592s + maps 8s) · context 179s · own graphics 76s · AI 0% · 21 photos used · 10 video clips"
   }
  ],
- "updated": "2026-12-29T21:45:09.243Z"
+ "updated": "2026-12-29T23:42:08.368Z"
 }
