@@ -242,7 +242,8 @@
   {
    "slug": "mexico-city-sinking",
    "topic": "Mexico City is sinking 20 inches a year",
-   "status": "active"
+   "status": "done",
+   "doneAt": "2026-12-29"
   },
   {
    "slug": "places-that-kill",

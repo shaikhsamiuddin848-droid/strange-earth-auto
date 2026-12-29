@@ -80,17 +80,40 @@
    "seconds": 2138
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-29T12:38:19.004Z"
+   "status": "done",
+   "at": "2026-12-29T15:41:18.420Z",
+   "note": "approved online: automatic approval"
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T15:41:18.486Z",
+   "at": "2026-12-29T16:19:57.054Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/52555220852"
+   },
+   "seconds": 2319
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/mexico-city-sinking.mp4"
+   },
+   "at": "2026-12-29T16:19:57.054Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T16:19:57.055Z",
+   "at": "2026-12-29T16:20:09.150Z",
+   "result": {
+    "descriptionChars": 3498,
+    "thumbs": 3,
+    "newsThumbs": 3
+   },
+   "seconds": 12
   }
  },
  "log": [
@@ -148,7 +171,17 @@
    "at": "2026-12-29T10:47:21.222Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: real place 76% (photos 619s + maps 8s) · context 176s · own graphics 26s · AI 0% · 87 photos used · 12 video clips"
+  },
+  {
+   "at": "2026-12-29T15:41:18.420Z",
+   "stage": "approve_draft",
+   "note": "approved online: automatic approval"
+  },
+  {
+   "at": "2026-12-29T16:19:57.054Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-29T12:38:19.004Z"
+ "updated": "2026-12-29T16:20:09.150Z"
 }
