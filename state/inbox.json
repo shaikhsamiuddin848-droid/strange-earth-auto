@@ -559,5 +559,15 @@
   "url": "",
   "at": "2026-12-29T21:25:45.482Z",
   "from": "network-hq"
+ },
+ {
+  "id": "40df1058-4800-4d0e-8fba-d06cf7a1ce40",
+  "type": "approve",
+  "slug": "caves-own-weather",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-29T23:45:47.920Z",
+  "from": "network-hq"
  }
 ]
