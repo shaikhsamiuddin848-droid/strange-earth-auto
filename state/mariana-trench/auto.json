@@ -1,0 +1,59 @@
+{
+ "slug": "mariana-trench",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T21:26:17.123Z",
+   "at": "2026-12-29T21:26:17.379Z",
+   "result": {
+    "sources": 0,
+    "facts": false
+   },
+   "seconds": 0
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T21:26:17.379Z",
+   "at": "2026-12-29T21:26:17.381Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-29T21:26:17.382Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-29T21:26:17.382Z"
+}
