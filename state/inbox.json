@@ -531,5 +531,15 @@
   "url": "",
   "at": "2026-12-29T18:00:43.835Z",
   "from": "network-hq"
+ },
+ {
+  "id": "f944c000-67a2-4205-9f67-b367dfea242c",
+  "type": "approve",
+  "slug": "places-that-kill",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-29T18:01:34.073Z",
+  "from": "network-hq"
  }
 ]
