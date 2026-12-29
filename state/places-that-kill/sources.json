@@ -2,22 +2,50 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Takopi's Original Sin",
-  "url": "https://en.wikipedia.org/wiki/Takopi%27s_Original_Sin",
-  "file": "wiki-Takopi_s_Original_Sin.txt"
+  "title": "Ilha da Queimada Grande",
+  "url": "https://en.wikipedia.org/wiki/Ilha_da_Queimada_Grande",
+  "file": "more-4.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Planet Earth II",
-  "url": "https://en.wikipedia.org/wiki/Planet_Earth_II",
-  "file": "wiki-Planet_Earth_II.txt"
+  "title": "Lake Nyos",
+  "url": "https://en.wikipedia.org/wiki/Lake_Nyos",
+  "file": "more-5.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "title": "Green Day",
-  "url": "https://en.wikipedia.org/wiki/Green_Day",
-  "file": "wiki-Green_Day.txt"
+  "title": "Danakil Depression",
+  "url": "https://en.wikipedia.org/wiki/Danakil_Depression",
+  "file": "more-6.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Mount Sinabung",
+  "url": "https://en.wikipedia.org/wiki/Mount_Sinabung",
+  "file": "more-7.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "wikipedia",
+  "title": "North Sentinel Island",
+  "url": "https://en.wikipedia.org/wiki/North_Sentinel_Island",
+  "file": "more-8.txt"
+ },
+ {
+  "id": "S6",
+  "kind": "wikipedia",
+  "title": "Darvaza gas crater",
+  "url": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+  "file": "more-9.txt"
+ },
+ {
+  "id": "S7",
+  "kind": "wikipedia",
+  "title": "Tornado records",
+  "url": "https://en.wikipedia.org/wiki/Tornado_records",
+  "file": "more-19.txt"
  }
 ]
