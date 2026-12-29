@@ -59,10 +59,10 @@
    "seconds": 596
   },
   "plan": {
-   "status": "done",
-   "at": "2026-12-29T15:52:03.713Z",
+   "status": "waiting",
+   "at": "2026-12-29T17:01:07.767Z",
    "note": "free Claude: real place 83% (photos 677s + maps 39s) · context 48s · own graphics 97s · AI 0% · 63 photos used · 7 video clips · 23 mood shots · 5 warnings",
-   "request": null,
+   "request": "Scene 10 has three claims the sources do not support (no arrests, body dragged into the forest, armed tribesmen). The text is being corrected.",
    "error": null
   },
   "draft": {
@@ -80,8 +80,9 @@
    "seconds": 2517
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-29T16:55:53.183Z"
+   "status": "rejected",
+   "at": "2026-12-29T17:01:07.723Z",
+   "note": "Scene 10 has three claims the sources do not support (no arrests, body dragged into the forest, armed tribesmen). The text is being corrected."
   },
   "delivery": {
    "status": "todo"
@@ -158,7 +159,17 @@
    "at": "2026-12-29T15:52:03.713Z",
    "stage": "plan",
    "note": "free Claude: real place 83% (photos 677s + maps 39s) · context 48s · own graphics 97s · AI 0% · 63 photos used · 7 video clips · 23 mood shots · 5 warnings"
+  },
+  {
+   "at": "2026-12-29T17:01:07.721Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-29T17:01:07.723Z",
+   "stage": "approve_draft",
+   "note": "Scene 10 has three claims the sources do not support (no arrests, body dragged into the forest, armed tribesmen). The text is being corrected."
   }
  ],
- "updated": "2026-12-29T16:55:53.183Z"
+ "updated": "2026-12-29T17:01:07.767Z"
 }
