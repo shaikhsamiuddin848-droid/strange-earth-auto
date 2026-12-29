@@ -1,0 +1,59 @@
+{
+ "slug": "paris-catacombs",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T19:21:15.760Z",
+   "at": "2026-12-29T19:21:32.036Z",
+   "result": {
+    "sources": 7,
+    "facts": false
+   },
+   "seconds": 16
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T19:21:32.036Z",
+   "at": "2026-12-29T19:21:32.038Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-29T19:21:32.039Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-29T19:21:32.039Z"
+}
