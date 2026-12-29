@@ -1,9 +1,7 @@
 🤖 FREE AI (gemini/gemini-3.7-flash), not Claude
 
-## ⚠ 3 points are NOT confirmed by the sources: check them before you approve
-- Scene 10: Indian authorities made no arrests, recognizing that the islanders exercise de facto sovereignty and will kill trespassers on sight. — The source states there were no prosecutions for the 2006 incident, but does not state that no arrests were made, nor does it state that authorities recognized de facto sovereignty as the reason for no arrests.
-- Scene 10: Fishermen waiting offshore watched helplessly as tribesmen dragged his body into the forest. — The source states that fishermen saw tribesmen drag his body along a beach and bury it, not into the forest.
-- Scene 10: Indian search vessels attempted several recovery missions, but authorities eventually abandoned them after spotting armed tribesmen massing along the shore. — The source states that authorities abandoned recovery efforts because an anthropologist noted that the risk of a dangerous clash was too great, not because they spotted armed tribesmen massing along the shore.
+## Scene 10 corrected by Claude, 2026-12-29
+Three claims the sources did not support were replaced with what S(North Sentinel Island, Wikipedia) says: no prosecutions, body dragged along a beach and buried, seven people in custody, recovery attempts abandoned.
 
 # Fact check: places-that-kill (free AI, free claude.ai, 2026-12-29)
 

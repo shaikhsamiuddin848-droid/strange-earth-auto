@@ -59,30 +59,17 @@
    "seconds": 596
   },
   "plan": {
-   "status": "waiting",
-   "at": "2026-12-29T17:01:07.767Z",
-   "note": "free Claude: real place 83% (photos 677s + maps 39s) · context 48s · own graphics 97s · AI 0% · 63 photos used · 7 video clips · 23 mood shots · 5 warnings",
-   "request": "Scene 10 has three claims the sources do not support (no arrests, body dragged into the forest, armed tribesmen). The text is being corrected.",
+   "status": "done",
+   "at": "2026-12-29T17:03:54.767Z",
+   "note": "free Claude: real place 82% (photos 670s + maps 39s) · context 56s · own graphics 97s · AI 0% · 63 photos used · 8 video clips · 23 mood shots · 4 warnings",
+   "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
-   "error": null,
-   "started": "2026-12-29T16:13:55.843Z",
-   "at": "2026-12-29T16:55:53.182Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-places-that-kill/draft-preview.mp4",
-    "realPct": 83,
-    "aiPct": 0,
-    "warnings": 5,
-    "summary": "real place 83% (photos 677s + maps 39s) · context 48s · own graphics 97s · AI 0% · 63 photos used · 7 video clips · 23 mood shots"
-   },
-   "seconds": 2517
+   "status": "todo"
   },
   "approve_draft": {
-   "status": "rejected",
-   "at": "2026-12-29T17:01:07.723Z",
-   "note": "Scene 10 has three claims the sources do not support (no arrests, body dragged into the forest, armed tribesmen). The text is being corrected."
+   "status": "todo"
   },
   "delivery": {
    "status": "todo"
@@ -161,15 +148,10 @@
    "note": "free Claude: real place 83% (photos 677s + maps 39s) · context 48s · own graphics 97s · AI 0% · 63 photos used · 7 video clips · 23 mood shots · 5 warnings"
   },
   {
-   "at": "2026-12-29T17:01:07.721Z",
-   "stage": "approve_draft",
-   "note": "approved online"
-  },
-  {
-   "at": "2026-12-29T17:01:07.723Z",
-   "stage": "approve_draft",
-   "note": "Scene 10 has three claims the sources do not support (no arrests, body dragged into the forest, armed tribesmen). The text is being corrected."
+   "at": "2026-12-29T17:03:54.767Z",
+   "stage": "plan",
+   "note": "free Claude: real place 82% (photos 670s + maps 39s) · context 56s · own graphics 97s · AI 0% · 63 photos used · 8 video clips · 23 mood shots · 4 warnings"
   }
  ],
- "updated": "2026-12-29T17:01:07.767Z"
+ "updated": "2026-12-29T17:03:54.768Z"
 }
