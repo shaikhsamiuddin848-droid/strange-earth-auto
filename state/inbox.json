@@ -491,5 +491,15 @@
   "url": "",
   "at": "2026-12-29T15:40:43.880Z",
   "from": "network-hq"
+ },
+ {
+  "id": "5b0925cb-ec78-4575-89e6-835fc2daa1b8",
+  "type": "reject",
+  "slug": "places-that-kill",
+  "gate": "approve_draft",
+  "note": "The globe always shows Lake Nyos, Africa, also for Brazil, Indonesia, India, Turkmenistan and the USA. A waterfall stands for Mount Sinabung. Every place needs its own globe pin and its own photos.",
+  "url": "",
+  "at": "2026-12-29T15:46:13.037Z",
+  "from": "network-hq"
  }
 ]
