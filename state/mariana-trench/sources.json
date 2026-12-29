@@ -1,1 +1,58 @@
-[]
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Mariana Trench",
+  "url": "https://en.wikipedia.org/wiki/Mariana_Trench",
+  "file": "more-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Challenger expedition",
+  "url": "https://en.wikipedia.org/wiki/Challenger_expedition",
+  "file": "more-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Trieste (bathyscaphe)",
+  "url": "https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)",
+  "file": "more-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Deepsea Challenger",
+  "url": "https://en.wikipedia.org/wiki/Deepsea_Challenger",
+  "file": "more-4.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "wikipedia",
+  "title": "Deep sea mining",
+  "url": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+  "file": "more-7.txt"
+ },
+ {
+  "id": "S6",
+  "kind": "wikipedia",
+  "title": "Challenger Deep",
+  "url": "https://en.wikipedia.org/wiki/Challenger_Deep",
+  "file": "more-8.txt"
+ },
+ {
+  "id": "S7",
+  "kind": "wikipedia",
+  "title": "Kaikō ROV",
+  "url": "https://en.wikipedia.org/wiki/Kaik%C5%8D_ROV",
+  "file": "more-9.txt"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "astrobiology.com/2025/03/life-thrives-in-the-deepest-ocean-new-discoveries-from-the-mariana-trench.html",
+  "url": "https://astrobiology.com/2025/03/life-thrives-in-the-deepest-ocean-new-discoveries-from-the-mariana-trench.html",
+  "file": "more-18.md"
+ }
+]
