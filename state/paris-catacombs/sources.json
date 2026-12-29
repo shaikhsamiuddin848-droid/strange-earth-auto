@@ -2,50 +2,57 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Popeye (film)",
-  "url": "https://en.wikipedia.org/wiki/Popeye_(film)",
-  "file": "wiki-Popeye_film_.txt"
+  "title": "Catacombs of Paris",
+  "url": "https://en.wikipedia.org/wiki/Catacombs_of_Paris",
+  "file": "more-8.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "An American Werewolf in London",
-  "url": "https://en.wikipedia.org/wiki/An_American_Werewolf_in_London",
-  "file": "wiki-An_American_Werewolf_in_London.txt"
+  "title": "Ossuary",
+  "url": "https://en.wikipedia.org/wiki/Ossuary",
+  "file": "more-11.txt"
  },
  {
   "id": "S3",
-  "kind": "wikipedia",
-  "title": "Walt Disney Animation Studios",
-  "url": "https://en.wikipedia.org/wiki/Walt_Disney_Animation_Studios",
-  "file": "wiki-Walt_Disney_Animation_Studios.txt"
+  "kind": "web",
+  "title": "What really happens in Paris's skeleton-filled tunnels",
+  "url": "https://www.thetimes.com/travel/destinations/europe-travel/france/paris/what-really-happens-in-pariss-skeleton-filled-tunnels-hxfm32cmq",
+  "file": "more-26.md"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "'MY FOURTH COMEBACK' : A ROBERT ALTMAN PRODUCTION - Los Angeles Times",
-  "url": "https://www.latimes.com/archives/la-xpm-1992-04-26-tm-1290-story.html",
-  "file": "web-4.md"
+  "title": "The Dark Origins of the Paris Catacombs - HISTORY",
+  "url": "https://www.history.com/articles/paris-catacombs-origins",
+  "file": "more-27.md"
  },
  {
   "id": "S5",
   "kind": "web",
-  "title": "Alas, Poor 'Popeye'",
-  "url": "https://www.washingtonpost.com/archive/lifestyle/1980/12/13/alas-poor-popeye/66109577-f508-4455-815c-18aefca98d78/",
-  "file": "web-5.md"
+  "title": "Six Million Skeletons Beneath the City of Light - Missed History",
+  "url": "https://www.missedhistory.com/article/six-million-skeletons-paris-catacombs",
+  "file": "more-28.md"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "Awards - Los Angeles Times",
-  "url": "http://theenvelope.latimes.com/extras/lostmind/year/1980/1980st.htm",
-  "file": "web-6.md"
+  "title": "The Paris Catacombs | Official website",
+  "url": "https://www.catacombes.paris.fr/en",
+  "file": "more-30.md"
  },
  {
   "id": "S7",
   "kind": "web",
-  "title": "Robert Altman, 81; Maverick Director Of 'M*A*S*H,' 'Nashville,' 'The Player'",
-  "url": "https://www.washingtonpost.com/archive/local/2006/11/22/robert-altman-81/991fb2ad-bf34-41e6-ae6d-f3b47ff4baff/",
-  "file": "web-7.md"
+  "title": "Breaking Down the Massive Scale of Paris' Underground Catacombs",
+  "url": "https://twoscotsabroad.com/breaking-down-the-massive-scale-of-paris-underground-catacombs/",
+  "file": "more-31.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "The ossuary | Catacombes de Paris",
+  "url": "https://www.catacombes.paris.fr/en/history/ossuary",
+  "file": "more-32.md"
  }
 ]
