@@ -59,10 +59,10 @@
    "seconds": 596
   },
   "plan": {
-   "status": "done",
-   "at": "2026-12-29T14:35:51.752Z",
+   "status": "waiting",
+   "at": "2026-12-29T15:46:47.410Z",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: real place 64% (photos 315s + maps 233s) · context 181s · own graphics 130s · AI 0% · 24 photos used · 11 video clips",
-   "request": null,
+   "request": "The globe always shows Lake Nyos, Africa, also for Brazil, Indonesia, India, Turkmenistan and the USA. A waterfall stands for Mount Sinabung. Every place needs its own globe pin and its own photos.",
    "error": null
   },
   "draft": {
@@ -80,8 +80,9 @@
    "seconds": 2893
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-29T15:38:56.727Z"
+   "status": "rejected",
+   "at": "2026-12-29T15:46:47.349Z",
+   "note": "The globe always shows Lake Nyos, Africa, also for Brazil, Indonesia, India, Turkmenistan and the USA. A waterfall stands for Mount Sinabung. Every place needs its own globe pin and its own photos."
   },
   "delivery": {
    "status": "todo"
@@ -148,7 +149,12 @@
    "at": "2026-12-29T14:35:51.752Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: real place 64% (photos 315s + maps 233s) · context 181s · own graphics 130s · AI 0% · 24 photos used · 11 video clips"
+  },
+  {
+   "at": "2026-12-29T15:46:47.349Z",
+   "stage": "approve_draft",
+   "note": "The globe always shows Lake Nyos, Africa, also for Brazil, Indonesia, India, Turkmenistan and the USA. A waterfall stands for Mount Sinabung. Every place needs its own globe pin and its own photos."
   }
  ],
- "updated": "2026-12-29T15:38:56.727Z"
+ "updated": "2026-12-29T15:46:47.410Z"
 }
