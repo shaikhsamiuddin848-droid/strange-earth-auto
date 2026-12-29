@@ -443,5 +443,15 @@
   "url": "",
   "at": "2026-12-29T09:40:44.113Z",
   "from": "network-hq"
+ },
+ {
+  "id": "dd4fb4e0-7544-4cd7-8d21-e396d6b540f6",
+  "type": "approve",
+  "slug": "yamal-craters",
+  "gate": "approve_draft",
+  "note": "draft checked by Claude",
+  "url": "",
+  "at": "2026-12-29T10:02:38.189Z",
+  "from": "network-hq"
  }
 ]
