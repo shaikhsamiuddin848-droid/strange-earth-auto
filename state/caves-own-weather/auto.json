@@ -1,0 +1,59 @@
+{
+ "slug": "caves-own-weather",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T14:01:12.585Z",
+   "at": "2026-12-29T14:01:12.845Z",
+   "result": {
+    "sources": 0,
+    "facts": false
+   },
+   "seconds": 0
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T14:01:12.845Z",
+   "at": "2026-12-29T14:01:12.847Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-29T14:01:12.848Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-29T14:01:12.848Z"
+}
