@@ -1,0 +1,326 @@
+You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Video: "Why Scientists Are Drilling Into a Sinking City" about Mexico City (Valley of Mexico · Mexico; lat 19.4326, lon -99.1332).
+I am attaching 10 CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …; vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return an edit plan.
+Rules (the channel's view count depends on them):
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
+- VIDEO CLIPS (vNN, written "ph:v01") bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+- 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\"num\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
+- "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
+- "pos": "50% 10%" on portrait photos so heads/tops are not cut.
+- music: 5–8 sections, each [track, first scene] with tracks: night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
+- thumbs: 3 options {"img": "cNNN", "l1": "2-4 HEAVY", "l2": "WORDS", "pos": "50% 50%", "zoom": "130%", "size": "170", "tag": "REAL PHOTO · PLACE", "news": {"tag": "RED LABEL, 2-4 WORDS", "head": "2-3 BIG WORDS!", "glow": "x,y,r", "arrow": "x,y,rot"}}; the words must NOT repeat the title; one big focal object; sharp photo. "news" is the second, news-style set (red label + white headline bar on the same photo, 1280x720 frame): glow = red hot-spot on the focal object, arrow points at it (optional ring "x,y,r" = green circle, optional "b": "cNNN" for a split second photo); the headline must still be true to the video (no "BREAKING", no "LIVE", no NASA/CNN or other logos).
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
+```json
+{
+ "kinds": { "c001": "place", "c002": "context", "c003": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
+  "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
+ },
+ "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
+ "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
+}
+```
+kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PHOTOS (id | title | description | date) ==========
+c001 | Mexico City Streetcar Map 1910.jpg | Mexico City Streetcar Map 1910 | 1910-01-01
+c002 | Krah HDPE pipe instalation in Mexico.jpg | 120" inch high density polyethylene (HDPE) sewer pipe instalation in Mexico City. Pipe manufactured by Krah Mexico. | 2017-05-24
+c003 | Map by the US Army Map Service - Mexico City - mexico 250k - txu-pclmaps-oclc-21 | Mexico City - Sheet E-14 N-II, 1:250,000 1947 (4.7 MB) - Mexico, Series F541, 1:250,000, U.S. Army Map Service, 1947- | 1947
+c004 | Map by the US Army Map Service - Mexico City - mexico 500k - txu-pclmaps-oclc-64 | Mexico City - Sheet NE 14 N, 1:500,000 (14.6 MB) - Mexico, Series F401, 1:500,000, U.S. Army Map Service, 1933- | 
+c005 | 'Mexico City Map to Organize Waste Collection' (1720) by Antonio Alvarez and Mig | 'Mexico City Map to Organize Waste Collection' (1720) by Antonio Alvarez and Miguel Rivera - Museo Soumaya - Mexico | 2024-06-09
+c006 | Mexico City Palacio de bellas artes.jpg | Mexico City - Palace of fine arts seen from top of Torre Latinoamericana | 2006-09-15
+c007 | Mexico City, Cuauhtémoc, Mexico City, Mexico (CAPELLA C13 SP GEO HH 202411260453 | Mexico City, Cuauhtémoc, Mexico City, Mexico | Taken on 2
+c008 | Hotel Plaza Suites Mexico City 2020.jpg | North view of Hotel Plaza Suites Mexico City | 2020-02-08
+c009 | Mexico City, Cuauhtémoc, Mexico City, Mexico (CAPELLA C13 SP GEO HH 202411260453 | Mexico City, Cuauhtémoc, Mexico City, Mexico | Taken on 2
+c010 | Albuquerque, New Mexico skyline.jpg | The skyline of downtown Albuquerque, New Mexico. The city is home to 564,000 residents and is the 32nd most populous cit | 2026-03-23
+c011 | 'Venice,Santa Maria della Sallute viewed from the Grand Canal' (1739-1740) by Mi | 'Venice,Santa Maria della Sallute viewed from the Grand Canal' (1739-1740) by Michele Marieschi - Museo Soumaya - Mexico | 2024-06-09
+c012 | ISS009-E-8184 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 9. | 2004-05-22
+c013 | Angel of Independence Mexico City.jpg | Angel of Independence in Mexico City in 2016. | 2016-08-26
+c014 | Santa Fe, Mexico City sunset.jpg | Santa Fe, Mexico City | Taken on 1
+c015 | Chihuahuan Dust over New Mexico, Texas, and Mexico (MODIS 2021-03-21).jpg | Gusty springtime winds turned the skies yellow and beige in mid-March 2021 across northern Mexico, New Mexico, and west  | Taken on 1
+c016 | Map by the US Army Map Service - Guatemala City - mexico 500k - txu-pclmaps-oclc | Guatemala City - Sheet ND 15 N, 1:500,000 (9.4 MB) - Mexico, Series F401, 1:500,000, U.S. Army Map Service, 1933- | 
+c017 | Catrina in the Zocalo in Mexico City.jpg | A 33.4 meter tall Catrina in the Zocalo in Mexico City | 2026-11-12
+c018 | Mexico City traffic cop.jpg | Mexico City traffic cop, 1948 | 1948
+c019 | The Spanish Conquest of Mexico-Tenochtitlan (9755254373).jpg | Aztec (Mexica) Gallery, INAH, National Museum of Anthropology, Mexico City. Complete indexed photo collection at WorldHi | 2012-07-04
+c020 | 'Santa Maria della Salute, Venice, View from the Grand Canal' (ca. 1739-1740) by | Sala 4 "Del Romanticismo a las vanguardias" - Museo Soumaya - Mexico | 2024-07-28
+c021 | ISS006-E-49130 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 6. | 2003-04-17
+c022 | US-Indian Spacecraft Captures Mexico City Subsidence (PIA26709).jpg | A scientist produced this map of land subsidence (sinking) in Mexico City using data from the NISAR (NASA-ISRO Synthetic | 2026-04-29
+c023 | Map of Mexico City and environs, showing some buildings) - Samuel Estradanus scu | Title: Map of Mexico City and environs, showing some buildings] / Samuel Estradanus sculptist, Didac Cisneros inventor A | 1618
+c024 | Park in Mexico City.jpg | View of a lake in Mexico City, small boats are visible in the background, along with the city skyline. | 2025-08-26
+c025 | Plaza del Zócalo, Mexico City, Dec93.jpg | Plaza del Zócalo, Mexico City, Dec93 | 1993-12-01
+c026 | ISS006-E-47806 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 6. | 2003-04-20
+c027 | Looking N-NW towards the main entrance to City of Rocks State Park near Faywood, | Looking N-NW towards the main entrance to City of Rocks State Park near Faywood, New Mexico at sunset on 2 Feb 2023 | 2023-02-20
+c028 | Portales, New Mexico.jpg | Aerial view of downtown Portales, New Mexico, a city of about 12,000 people and the Roosevelt County seat, best known as | 2024-10-21
+c029 | Mexico City Skyline (5604867225).jpg | Mexico City Skyline | 2011-04-06
+c030 | Plaza del Zócalo, Mexico City, Dec93 - 50978872101.jpg | Plaza del Zócalo, Mexico City, Dec93 | 1993-12-01
+c031 | ISS006-E-39059 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 6. | 2003-03-17
+c032 | Fires in Mexico and Central America (13028).jpg | Numerous fires were detected by the Moderate Resolution Imaging Spectroradiometer (MODIS) on the Terra satellite on Apri | Taken on 1
+c033 | Mexico City Skyline (32507119557).jpg | Mexico City Skyline | 2019-02-14
+c034 | Plaza del Zócalo, Mexico City, Dec93 - 50978169573.jpg | Plaza del Zócalo, Mexico City, Dec93 | 1993-12-01
+c035 | ISS006-E-49131 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 6. | 2003-04-17
+c036 | Silver City 1-125,000 1907 - PCL Map Collection - txu-pclmaps-topo-nm-silver cit | Silver City 1:125,000 1907 (3.4MB) - New Mexico Historical Topographic Maps | 
+c037 | Plaza del Zócalo, Mexico City, Dec93 - 50978989827.jpg | Plaza del Zócalo, Mexico City, Dec93 | 1993-12-01
+c038 | ISS006-E-47807 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 6. | 2003-04-20
+c039 | Memorial - Leon Trotsky House Museum - Coyoacan - Mexico City - Mexico.jpg | This is a photo of a monument in Mexico, identified by ID | 2019-02-03
+c040 | Mexico (MODIS 2018-04-12).jpg | On April 8, 2018, the Moderate Resolution Imaging Spectroradiometer (MODIS) aboard NASA’s Aqua satellite acquired a true | Taken on 8
+c041 | Oil City 1-62,500 1942 - PCL Map Collection - txu-pclmaps-topo-nm-oil city-1942. | Oil City 1:62,500 1942 (3MB) - New Mexico Historical Topographic Maps | 
+c042 | Mexico City skyline.jpg | Buildings in Mexico City as viewed from Hospital Angeles del Pedregal | 2017-05-16
+c043 | Plaza del Zócalo, Mexico City, Dec93 - 50978170758.jpg | Plaza del Zócalo, Mexico City, Dec93 | 1993-12-01
+c044 | ISS006-E-25137 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 6. | 2003-02-10
+c045 | Mexico City 8 Feb 2024 - Flickr themed sky.jpg | Mexico City's sky celebrating Flickr Birthday! | 2024-02-08
+c046 | Uxmal-mexico.jpg |  | 
+c047 | Sanborn Fire Insurance Map of Mexico City, 1905, sheets 2-9 combined.jpg | Sheets 2–9 of the 1905 Sanborn Map Company fire insurance atlas of Mexico City (Insurance Maps of City of Mexico) joined | 1905
+c048 | Fires in Mexico (MODIS 2019-05-16).jpg | Fires have raged for many weeks in central Mexico, creating so much smoke and haze that on May 11, 2019, authorities dec | Taken on 1
+c049 | Azerbaijan Mexico.jpg | The stone map of Azerbaijan in Parque de la Amistad México-Azerbaiyán in Mexico City, Mexico | 2026-12-06
+c050 | Mexico City Skyline.jpg | Mexico City Skyline | 2009-10-11
+c051 | Plaza del Zócalo, Mexico City, Dec93 - 50978869701.jpg | Plaza del Zócalo, Mexico City, Dec93 | 1993-12-01
+c052 | ISS006-E-25136 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 6. | 2003-02-10
+c053 | Latinoamerica tower, Mexico City 2022 p2.jpg | Latinoamerica tower, Mexico City | 2022-01-22
+c054 | Mexico and Texas (MODIS 2018-12-29).jpg | On December 20, 2018, the Moderate Resolution Imaging Spectroradiometer (MODIS) on board NASA’s Aqua satellite acquired  | Taken on 2
+c055 | Mexico City Reforma skyline (cropped2).jpg | A view of Reforma avenue skyline and Chapultepec park. | 2016-09-15
+c056 | Cleansing at zocalo in Mexico City.jpg | This photo has been taken in the country: Mexico | 2019-05-11
+c057 | ISS008-E-10640 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 8. | 2003-12-27
+c058 | Sunset at Mexico City.JPG | Photo of a sunset over Circuito Bicentenario in Mexico City | 2011-05-12
+c059 | DHS Secretary Alejandro Mayorkas Departs Mexico City, Mexico (51941575085).jpg | Mexico City, Mexico (March 14, 2022) Homeland Security Secretary Alejandro Mayorkas greets Mexican staff and law enforce | Taken on 1
+c060 | Mexico (MODIS 2022-01-02).jpg | On December 25, 2021, the Moderate Resolution Imaging Spectroradiometer (MODIS) on board NASA's Terra satellite acquired | Taken on 2
+c061 | Map of Tenochtitlan and Gulf of Mexico, 1524.jpg | The map of Mexico City and the Gulf of Mexico included in Hernán Cortés' Praeclara Ferdina[n]di Cortesii de noua maris o | 
+c062 | Mexico City Reforma skyline (cropped).jpg | A view of Reforma avenue skyline and Chapultepec park. | 2016-09-15
+c063 | Plaza del Zócalo, Mexico City, Dec93 - 50978169018.jpg | Plaza del Zócalo, Mexico City, Dec93 | 1993-12-01
+c064 | ISS034-E-5091 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 34. | 2012-11-20
+c065 | Mexico City street market 1885.jpg | Photo shows the Calle La Academia and Calle República de Guatemala located a few blocks behind the National Palace, in t | 
+c066 | Texas and the Gulf of Mexico (MODIS 2018-05-14).jpg | On May 8, 2018, the Moderate Resolution Imaging Spectroradiometer (MODIS) aboard NASA’s Terra satellite acquired a true- | Taken on 8
+c067 | Albuquerque, New Mexico.jpg | The skyline of downtown Albuquerque, New Mexico. The city is home to 564,000 residents and is the 32nd most populous cit | 2026-03-23
+c068 | Plaza del Zócalo, Mexico City, Dec93 - 50978167153.jpg | Plaza del Zócalo, Mexico City, Dec93 | 1993-12-01
+c069 | ISS034-E-29028 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 34. | 2013-01-13
+c070 | Plushies Mexico.jpg | A plush toys shop in Mexico City. | 2018-10-24
+c071 | Fires in Northern Mexico (MODIS 2025-05-21).jpg | On May 18, 2025, the Moderate Resolution Imaging Spectroradiometer (MODIS) on NASA’s Aqua satellite acquired this true-c | Taken on 1
+c072 | ISS035-E-8764 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 35. | 2013-03-24
+c073 | DHS Secretary Alejandro Mayorkas Departs Mexico City, Mexico (51940961586).jpg | Mexico City, Mexico (March 14, 2022) Homeland Security Secretary Alejandro Mayorkas greets Mexican staff and law enforce | Taken on 1
+c074 | Mexico (14400721095).jpg | Monterrey, Mexico In northeastern Mexico’s Nuevo Leon state, the Sierra Madre Oriental (Eastern Sierra Madres) cluster i | 2006-07-21
+c075 | Mexico City Centro Polanco.jpg | This map was created from OpenStreetMap project data, collected by the community. This map may be incomplete, and may co | (see file 
+c076 | ISS034-E-5093 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 34. | 2012-11-20
+c077 | DHS Secretary Alejandro Mayorkas Departs Mexico City, Mexico (51940961616).jpg | Mexico City, Mexico (March 14, 2022) Homeland Security Secretary Alejandro Mayorkas greets Mexican staff and law enforce | Taken on 1
+c078 | Ciudad.de.Mexico.City.- Paseo.Reforma.Skyline CDMX 2018.jpg | Skyline CDMX 2018 | 2018-03-31
+c079 | ISS034-E-5090 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 34. | 2012-11-20
+c080 | DHS Secretary Alejandro Mayorkas Departs Mexico City, Mexico (51940961661).jpg | Mexico City, Mexico (March 14, 2022) Homeland Security Secretary Alejandro Mayorkas greets Mexican staff and law enforce | Taken on 1
+c081 | Burn Scar in New Mexico (MODIS 2022-05-23).jpg | A fierce fire season has been scorching parts of the Southwestern United States since April 2022 and leaving behind larg | Taken on 1
+c082 | Mexico City urban area.png | This map was created from OpenStreetMap project data, collected by the community. This map may be incomplete, and may co | (see file 
+c083 | ISS034-E-5105 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 34. | 2012-11-20
+c084 | DHS Secretary Alejandro Mayorkas Departs Mexico City, Mexico (51941575160).jpg | Mexico City, Mexico (March 14, 2022) Homeland Security Secretary Alejandro Mayorkas greets Mexican staff and law enforce | Taken on 1
+c085 | Massive Burn Scars in New Mexico (MODIS 2022-05-03).jpg | Drought, low humidity, fierce wind, and tinder-dry vegetation has exploded into an intense fire season across the southw | Taken on 1
+c086 | ISS034-E-5110 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 34. | 2012-11-20
+c087 | DHS Secretary Alejandro Mayorkas Departs Mexico City, Mexico (51941042753).jpg | Mexico City, Mexico (March 14, 2022) Homeland Security Secretary Alejandro Mayorkas greets Mexican staff and law enforce | Taken on 1
+c088 | La Malinche Volcano, east of Mexico City (iss074e0319896).jpg | iss074e0319896 (Feb. 21, 2026) --- La Malinche Volcano, east of Mexico City, is a dormant, heavily eroded stratovolcano  | Taken on 2
+c089 | Mexico City 8.jpg | Mexico City skyline | 2008-04-09
+c090 | ISS034-E-5092 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 34. | 2012-11-20
+c091 | Palacio de Bellas Artes, Mexico City.jpg | Palacio de Bellas Artes, Mexico City | 2016-02-05
+c092 | DHS Secretary Alejandro Mayorkas Departs Mexico City, Mexico (51941042733).jpg | Mexico City, Mexico (March 14, 2022) Homeland Security Secretary Alejandro Mayorkas greets Mexican staff and law enforce | Taken on 1
+c093 | Tequila, Mexico (ASTER).jpg | Tequila, both the city and the drink, had their origins in western Mexico in the 16th century. The red volcanic soil sur | Taken on 1
+c094 | Mexico City layout at the Centro de Turismo Intramuros.jpg | A panoramic bird's-eye view of Mexico City, titled "Forma y Levantado de la Ciudad de Mexico," showing the city's island | 1628
+c095 | Polanco Skyline Mexico City DF.jpg | Polanco skyline from the roof. Distrito Federal DF - Ciudad de México - Mexico City - Cidade do México | 2012-07-27
+c096 | ISS034-E-5109 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 34. | 2012-11-20
+c097 | The Valley of Mexico from Chapultepec (Mexico City), 1850 Casimiro Castro.jpg | painting made by Casimiro Castro in 1850 showing the Valley of Mexico and part of the Chapultepec Castle. | 1850date Q
+c098 | Mexico's Sinaloan Coastal Plain (MODIS).jpg | On January 14, 2023, sunny weather and cloudless skies allowed the Moderate Resolution Imaging Spectroradiometer (MODIS) | Taken on 1
+c099 | TV UNAM headquarters in University City on Mario de la Cueva street, Mexico City | TV UNAM headquarters in University City, Mexico City | 2026-06-08
+c100 | ISS034-E-5112 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 34. | 2012-11-20
+c101 | Mitikah tower from north Mexico City 2020.jpg | Mitikah tower under construction in Mexico City | 2020-03-15
+c102 | Mexico City Reforma skyline.jpg | A view of Reforma avenue skyline and Chapultepec park. | 2016-09-15
+c103 | Torre mayor mexico city 1.jpg |  | 
+c104 | ISS034-E-5104 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 34. | 2012-11-20
+c105 | Choir - Metropolitan Cathedral of Mexico City - Mexico 2024.jpg | Metropolitan Cathedral of Mexico City - Mexico | 2024-04-13
+c106 | Roswell, New Mexico.jpg | Aerial view of downtown Roswell, New Mexico, a city of 48,422 residents. | 2026-12-01
+c107 | Hotel InterContinental Presidente Mexico City 2025 06.jpg | InterContinental Presidente Mexico City hotel building, Polanco, Mexico City, Mexico. | 2025-01-08
+c108 | Ciudad.de.Mexico.City.Distrito.Federal.DF.Paseo.Reforma.Skyline.jpg | Buildings on Paseo de la Reforma in Colonia Cuauhtémoc and Colonia Juarez in Mexico City, Mexico. | 2013-03-21
+c109 | Lake Texcoco and Valley of Mexico (9755095616).jpg | Aztec (Mexica) Gallery, INAH, National Museum of Anthropology, Mexico City. Complete indexed photo collection at WorldHi | 2012-07-04
+c110 | ISS034-E-5103 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 34. | 2012-11-20
+c111 | Mexico City Angel of Independence.jpg | Mexico City Angel of Independence | 2013-07-23
+c112 | DHS Secretary Alejandro Mayorkas Departs Mexico City, Mexico (53239097770).jpg | MEXICO CITY (October 5, 2023) Homeland Security Secretary Alejandro Mayorkas departs Mexico City, Mexico at the Felipe Á | Taken on 5
+c113 | HHBHM V5 D519 Mexico City and vicinity.jpg | Mexico City and vicinity | 1885-06-12
+c114 | ISS034-E-5114 - View of Mexico.jpg | View of Mexico taken during ISS Expedition 34. | 2012-11-20
+c115 | Vocho Mexico.jpg | Volkswagen Beetle in Mexico City. | 2018-10-25
+c116 | Wildfires in New Mexico (MODIS 2022-04-27).jpg | The 2022 New Mexico fire season roared to an early and destructive start, thanks to extremely low humidity, an exception | Taken on 2
+c117 | Paseo de la Reforma Skyline Mexico City.jpg | Paseo de la Reforma Skyline México DF, Ciudad de México, México | 2014-04-26
+c118 | GT-12 - EARTH SKY - NORTHWESTERN MEXICO (s66-63440).jpg | S66-63440 (12 Nov. 1966) --- Area of northwestern Mexico as seen from the Gemini-12 spacecraft during its 16th revolutio | Taken on 1
+c119 | Monumental Flag, Zocalo, Mexico 20250907 p1.jpg | Mexican Flag at Zocalo, Mexico City | 2025-09-07
+c120 | Cancun, Mexico (ASTER).jpg | Cancun is a resort city on the east side of Mexico’s Yucatan Peninsula. In 1970, the population was 120 people. The city | Taken on 2
+c121 | Another view of the TV UNAM headquarters in University City on Mario de la Cueva | TV UNAM headquarters in University City, Mexico City | 2026-06-08
+c122 | Vista de la Ciudad de Mexico desde Zacatenco - panoramio.jpg | Vista de la Ciudad de Mexico desde Zacatenco | Taken on 1
+c123 | DHS Secretary Alejandro Mayorkas Arrives to Mexico City, Mexico (53238610956).jp | MEXICO CITY (October 4, 2023) Homeland Security Secretary Alejandro Mayorkas arrived in Mexico City, Mexico at the Felip | Taken on 4
+c124 | Palacio de Bellas Artes and Palacio Postal - Mexico 2024.jpg | Palacio de Bellas Artes - Mexico | 2024-04-06
+c125 | Biblioteca Vasconcelos, Ciudad de México, México, 2015-07-20, DD 16-18 HDR.JPG | Biblioteca Vasconcelos (Vasconcelos Library) is a library located in the north of Mexico City, Mexico. Inaugurated in 20 | 2015-08-05
+c126 | HHBHM V2 D575 Central Mexico and the City.jpg | Hubert Howe Bancroft, History of Mexico Volume 2 map of Central Mexico and the City | 1852-06-12
+c127 | Palacio de Bellas Artes - Mexico 2024.jpg | Palacio de Bellas Artes - Mexico | 2024-04-06
+c128 | DHS Secretary Alejandro Mayorkas Departs Mexico City, Mexico (53237743597).jpg | MEXICO CITY (October 5, 2023) Homeland Security Secretary Alejandro Mayorkas departs Mexico City, Mexico at the Felipe Á | Taken on 5
+c129 | Monumento a la Revolución de México desde el aire - 2023 - 2.jpg | Aerial shots obtained with a drone of the Monument to the Revolution of Mexico, Cuauhtemoc, Mexico City, Mexico. | 2023-11-26
+c130 | Petroleum Infrastructure, Denver City, Texas (2767).jpg | Agriculture and the petroleum industry compete for land use near Denver City, Texas, southwest of Lubbock near the New M | Taken on 1
+c131 | Palacio de Bellas Artes, México D.F., México, 2013-10-13, DD 40.jpg | Interior view of the dome of the Palacio de Bellas Artes (Palace of Fine Arts) of Mexico City. The building, located in  | 2013-10-13
+c132 | DHS Secretary Alejandro Mayorkas Arrives to Mexico City, Mexico (53238909643).jp | MEXICO CITY (October 4, 2023) Homeland Security Secretary Alejandro Mayorkas arrived in Mexico City, Mexico at the Felip | Taken on 4
+c133 | Monumento a la Revolución de México desde el aire - 2023 - 5.jpg | Aerial shots obtained with a drone of the Monument to the Revolution of Mexico, Cuauhtemoc, Mexico City, Mexico. | 2023-11-26
+c134 | HHBHM V1 D316 Central and eastern Mexico map.jpg | Central and eastern Mexico map | 1882-06-12
+c135 | 120 inch HDPE pipe installation.jpg | 120" HDPE pipe installation in Mexico City. The pipe is manufactured by Krah Mexico using virgin high density polyethyle | 2016-08-22
+c136 | DHS Secretary Alejandro Mayorkas Arrives to Mexico City, Mexico (53237743082).jp | MEXICO CITY (October 4, 2023) Homeland Security Secretary Alejandro Mayorkas arrived in Mexico City, Mexico at the Felip | Taken on 4
+c137 | Monumento a la Revolución de México desde el aire - 2023 - 3.jpg | Aerial shots obtained with a drone of the Monument to the Revolution of Mexico, Cuauhtemoc, Mexico City, Mexico. | 2023-11-26
+c138 | El Paso, Texas.jpg | NASA image created by Jesse Allen, using data provided courtesy of NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Sci | 2008-10-15
+c139 | Hyatt Regency Mexico City 2025 07.jpg | Hyatt Regency Mexico City Hotel, Polanco, Mexico City, Mexico. | 2025-01-08
+c140 | Monumento a la Revolución de México desde el aire - 2023 - 4.jpg | Aerial shots obtained with a drone of the Monument to the Revolution of Mexico, Cuauhtemoc, Mexico City, Mexico. | 2023-11-26
+c141 | Mexico City traffic (2603189414).jpg | View from the Torre Latinoamericana | 2007-06-19
+c142 | DHS Secretary Alejandro Mayorkas Arrives in Mexico City (52619742947).jpg | MEXICO CITY (January 8, 2023) Homeland Security Secretary Alejandro Mayorkas arrives in Mexico City where he will partic | Taken on 8
+c143 | Monumento a la Revolución de México desde el aire - 2023 - 8.jpg | People in the restaurant of the monument's dembulatory. Aerial shots obtained with a drone of the Monument to the Revolu | 2023-11-26
+c144 | Estadio Olímpico Universitario - aerial view.jpg | Aerial view taken with drone of the Estadio Olímpico Universitario, Ciudad Universitaria, Coyoacán, Mexico City, Mexico. | 2023-11-21
+c145 | Flag Lowering Ceremony zocalo 20250907 p2.jpg | Flag Lowering Ceremony at Zocalo, Mexico City, Sep 7 2025 | 2025-09-07
+c146 | Lago de Texcoco e arredores à época da conquista espanhola, Leipzig, 1755, vol.  | Eighteenth-century reconstruction of the lake region at the time of the conquest. The title calls the lake “See von Mexi | 1755date Q
+c147 | Conquista-de-México-por-Cortés-Tenochtitlan-Painting.png | From the Conquest of México series. Depicts the 1521 Fall of Tenochtitlan by Spanish Conquistador Hernán Cortés, in the  | second hal
+c148 | Parque Ecológico Cuitláhuac y Col. Renovación, Iztapalapa.jpg | Parque Ecológico Cuitláhuac y Colonia Renovación, Dirección Territorial Santa Catarina, Iztapalapa. Se aprecia el Tiangu | 2019-12-07
+c149 | NASA Investigates How People Respond to Air Taxi Noise (aam-vangardtestsubject-2 | This artist’s concept shows several advanced air mobility aircraft concepts staged for a medical transport. NASA’s recen | 19 Februar
+c150 | Monumento a la revolución2017.jpg | Monument to the Mexican Revolution, Mexico City, Image produced by combining 6 photographies | 2017-12-08
+c151 | DHS Secretary Alejandro Mayorkas Departs Mexico City, Mexico (53238611451).jpg | MEXICO CITY (October 5, 2023) Homeland Security Secretary Alejandro Mayorkas departs Mexico City, Mexico at the Felipe Á | Taken on 5
+c152 | Monumento a la Revolución de México desde el aire - 2023 - 7.jpg | Visitors at the dome of the Monument to the Revolution. Aerial shots obtained with a drone of the Monument to the Revolu | 2023-11-26
+c153 | Estadio Olímpico Universitario - 2026 - 03.jpg | Aerial view obtained with a drone of the UNAM's Olympic University Stadium in 2026. University City, Mexico City. | 2026-05-14
+c154 | Oscar Piastri 2024 Mexico City Grand Prix.jpg | Oscar Piastri (#81) at the Mexico City Grand Prix on 25 October 2024. | 2024-10-25
+c155 | Lago de Texcoco e arredores à época da conquista espanhola, Paris, 1754, XII, 9. | Lake Texcoco and its surroundings at the time of the Spanish conquest. Map 9, intended for p. 325. A reconstruction publ | 1754
+c156 | Ernteschäden.jpg | Durch Zuckerrübenernte im Spätherbst bei sehr feuchtem Bodenzustand verursachte Fahrspuren auf einem zur Verdichtung nei | 
+c157 | Vista del Cablebús en la colonia San Miguel Teotongo.jpg | View of Line 2 of the Cablebus in the San Miguel Teotongo neighborhood, Iztapalapa, Mexico City. | 2023-08-11
+c158 | Celebraciones por la victoria de Colombia ante Uzbekistán - 05.jpg | Celebrations for Colombia's victory over Uzbekistan at the Angel of Independence in Mexico City. 2026 FIFA World Cup. | 2026-06-18
+c159 | La Catedral de México al atardecer.jpg | The Cathedral of Mexico at sunset by Pedro Gualdi | 1850
+c160 | Palacio Postal, México D.F., México, 2013-10-16, DD 59.JPG | Interior view of the glass ceiling of the courtyard of the Postal Palace, Mexico City (Mexico). The building was built a | 2013-10-16
+c161 | DHS Secretary Alejandro Mayorkas Departs Mexico City, Mexico (53238979404).jpg | MEXICO CITY (October 5, 2023) Homeland Security Secretary Alejandro Mayorkas departs Mexico City, Mexico at the Felipe Á | Taken on 5
+c162 | Monumento a la Revolución de México desde el aire - 2023 - 1.jpg | Zenithal view of the Monument to the Revolution. Aerial shots obtained with a drone of the Monument to the Revolution of | 2023-11-26
+c163 | Estadio Olímpico Universitario - 2026 - 07.jpg | Aerial view obtained with a drone of the UNAM's Olympic University Stadium in 2026. University City, Mexico City. | 2026-05-14
+c164 | MEH - SPVDF - Legajo 37 Caja 12 Expediente 5 - 12.jpg | Documents from the Secretariat of Protection and Traffic of Mexico City (Mexico City Police), obtained in the investigat | 1986
+c165 | Mexico City Torre de las Américas.jpg | Mexico City Torre de las Américas | Taken on 1
+c166 | San Miguel Teotongo 2.jpg | Aerial view of the San Miguel Teotongo neighborhood, Iztapalapa, Mexico City. | 2023-08-11
+c167 | Celebraciones por la victoria de Colombia ante Uzbekistán - 02.jpg | Celebrations for Colombia's victory over Uzbekistan at the Angel of Independence in Mexico City. 2026 FIFA World Cup. | 2026-06-18
+c168 | Iglesia de Santiago Tlatelolco, México D.F., México, 2013-10-16, DD 38.JPG | Church of Santiago Tlatelolco, host of the Colegio de Santa Cruz de Tlatelolco (first European school of higher learning | 2013-10-16
+c169 | DHS Secretary Alejandro Mayorkas Arrives in Mexico City (52619742757).jpg | MEXICO CITY (January 8, 2023) Homeland Security Secretary Alejandro Mayorkas arrives in Mexico City where he will partic | Taken on 8
+c170 | Wildfires Rage Along the Western Gulf of Mexico (NESDIS 2019-05-15).jpg | Mexico’s Megalópolis Environmental Commission (CAME) is urging residents to stay indoors as thick smoke stemming from wi | 15 May 201
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Mexico City to Nairobi is over 9000 miles - Why did it take ten year | 10 years ago Roger and Rosie made a short hybrid presentation at Wikimania in Mexico. The profile of women on Wikipedia  | 
+v05 | VIDEO CLIP 6.87s, real | VIDEO CLIP: Flash Flooding Impacts Roswell, New Mexico (CIRA 2024-10-21 - nolabe | Immense rainfall from storms lead to flooding in parts of New Mexico, including in the city of Roswell. | 
+v06 | VIDEO CLIP 10s, real | VIDEO CLIP: Recorrido por el mezzanine del Metro Zócalo Tenochtitlan.webm | Video tour of the mezzanine of the Zócalo Tenochtitlan subway of Line 2 of the Mexico City Metro. | 
+v07 | VIDEO CLIP 10s, real | VIDEO CLIP: Timelapse Calle Francisco I. Madero (Ciudad de México).webm | Timelapse video of the street Calle Francisco I. Madero in the Historic Center of Mexico City at the intersection of Pla | 
+v08 | VIDEO CLIP 10s, real | VIDEO CLIP: Hurricane Otis Causes Catastrophic Damage in Acapulco, Mexico (NESDI | On Wednesday, Oct. 25, Hurricane Otis made landfall near Acapulco, on Mexico’s southern Pacific coast, at 1:25 a.m. CDT  | 
+v09 | VIDEO CLIP 10s, real | VIDEO CLIP: Hurricane Otis Causes Catastrophic Damage in Acapulco, Mexico (NESDI | On Wednesday, Oct. 25, Hurricane Otis made landfall near Acapulco, on Mexico’s southern Pacific coast, at 1:25 a.m. CDT  | 
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Baroque church interior Video | Ornate baroque church interior illuminated by sunlight. church, cathedral, baroque, architecture, interior, nave, altar, | 
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Venice Grand Canal at sunset Video | Gondolas and a waterbus glide along Venice’s Grand Canal at sunset. Venice, Italy, Grand Canal, gondola, gondolier, wate | 
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Gondola on Venice's Grand Canal Video | A gondola glides along Venice's Grand Canal past historic palaces in bright daylight. Venice, Italy, canal, Grand Canal, | 
+v13 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Angel of Independence and Mexico City skyline at night Video | Aerial night view of the Angel of Independence and traffic along Reforma Avenue in Mexico City. angel, mexico, architect | 
+v14 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Historic cathedral in Chiapas from above Video | Aerial view of the historic cathedral and busy plaza in San Cristóbal de las Casas, Mexico. cathedral, church, aerial-vi | 
+v15 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Nighttime pedestrian street in Mexico City Video | Pedestrians walk along a lively downtown Mexico City street at night near the Latin American Tower. street, pedestrian,  | 
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 74.3s)
+  0.40  In certain parts of Mexico City, the ground is dropping by as much as twenty inches (fifty centimeters) every single year.
+  8.58  This is not a subtle geological shift occurring over eons; it is a rapid, visible collapse of the most populous city in North America.
+  16.95  Since the beginning of the twentieth century, some neighborhoods have sunk by a total of thirty feet (nine meters), leaving historic monuments tilted and sidewalks buckled.
+  26.98  The city sits at an altitude of 7,350 feet (2,240 meters) on a high plateau, but it is effectively falling into itself.
+  37.72  This phenomenon, known as groundwater-related subsidence, is a vicious cycle driven by the city’s desperate need for water.
+  45.49  As the metropolis grows, it drills deeper into the earth, weakening the very foundation upon which its residents stand.
+  52.79  Scientists warn that this is a long-term, largely non-reversible process that continues to accelerate.
+  59.39  While stopping extraction is the only way to prevent further damage, the window to halt the sinking is rapidly closing.
+  66.71  It is a slow-motion disaster that threatens the survival of one of the world's leading cultural and financial centers.
+SCENE 02 (length 66.3s)
+  0.40  How can a city home to twenty-one million people simply vanish into the ground?
+  5.57  Mexico City is an Alpha world city, a massive urban agglomeration that accounts for nearly sixteen percent of the entire nation's gross domestic product.
+  15.04  It is the oldest capital city in the Americas, yet its future is dictated by a geological instability that few other places on Earth experience.
+  23.98  The sheer scale of the movement is difficult to comprehend.
+  27.84  If you stood in the city center today, you would be thirty feet lower than your ancestors were just one hundred and twenty years ago.
+  35.39  This downward vertical movement involves almost no horizontal shift, which distinguishes it from typical landslides or slope movements.
+  43.52  Instead, the entire valley floor is compacting.
+  47.34  This creates a massive engineering nightmare for a city that is already struggling to maintain its infrastructure.
+  54.04  The question is no longer whether the city is sinking, but how much longer it can remain functional as the earth beneath it continues to compress under the weight of millions of lives and thousands of years of history.
+SCENE 03 (length 68.7s)
+  0.40  The valley’s human history stretches back much further than the city itself.
+  5.08  While the exact timeline remains a subject of scientific debate, some of the oldest human remains discovered in the Americas, the Peñón woman, date back 12,700 years.
+  16.41  By 1325, the Mexica people established Tenochtitlan.
+  21.32  According to legend, their god Huitzilopochtli guided them to build where they saw a golden eagle perched on a prickly pear devouring a rattlesnake.
+  29.56  This site was an island within Lake Texcoco, a vast, interconnected system of salt and freshwater lakes.
+  36.54  As master hydraulic engineers, the Mexica managed the water levels using dikes, canals, and sluices, while creating chinampas—artificial islands of layered mud and vegetation.
+  47.97  At its zenith, this thriving metropolis supported over 150,000 residents.
+  54.02  Accessible only by canoe or wide causeways, the city sat within a closed basin where mountain snowmelt and rain drained directly into the lake system, setting the stage for the complex relationship between the metropolis and its water.
+SCENE 04 (length 66.3s)
+  0.40  Following this complex relationship with the water, the Spanish conquest in 1521 transformed the landscape.
+  7.60  Hernán Cortés razed Tenochtitlan, rebuilding the city on a grid pattern to erase the old order.
+  13.92  While later generations would know this capital as the "City of Palaces"—a nickname attributed to Baron Alexander von Humboldt during his nineteenth-century visit—the Spanish conquerors viewed the surrounding lake system primarily as an enemy to be conquered.
+  28.87  Ignoring indigenous hydraulic wisdom, they destroyed the Aztec dikes and initiated the desagüe, a centuries-long drainage project intended to prevent the periodic floods that plagued the new city.
+  40.40  Thousands of indigenous laborers were forced to dig massive canals and tunnels to divert water out of the valley toward the Pánuco River.
+  48.40  By the twentieth century, Lake Texcoco had largely vanished, replaced by a dry lake bed.
+  54.54  In their effort to control the water, the Spanish had unknowingly set the stage for a geological catastrophe by exposing the soft, water-saturated clay sediments beneath the valley floor.
+SCENE 05 (length 61s)
+  0.40  Following that drainage, the city turned to the ground beneath its feet.
+  4.86  In the mid-1850s, potable groundwater was discovered, leading to large-scale well drilling.
+  11.19  Today, seventy percent of the city’s water is drawn from five principal aquifers within the valley.
+  17.49  These aquifers are essentially porous rock and sediment saturated with water.
+  22.46  However, the metropolis is extracting this vital resource at a rate far beyond what natural precipitation can replenish.
+  30.09  The main aquifer is being pumped at 880,000 gallons per minute, yet it is only being replaced at half that rate.
+  37.67  This over-extraction creates a "tragedy of the commons," where anyone with the financial means to drill a well can extract water largely at will.
+  46.05  As this water is removed, the pressure that once helped support the soil layers above drops.
+  51.86  The weight of the city then presses down on the empty pores of the clay and silt, causing the layers to permanently compact and the surface to sink.
+SCENE 06 (length 64s)
+  0.40  The consequences of this sinking were felt almost immediately by the city's most ambitious engineering projects.
+  7.28  At the end of the 1800s, the Grand Canal was completed as a symbol of civic pride.
+  13.28  It was twenty-nine miles (forty-seven kilometers) long and designed to move tens of thousands of gallons of wastewater per second out of the basin using only the force of gravity.
+  23.72  But as the ground collapsed, the slope of the pipe changed.
+  27.79  Within years, the gravity-based system failed because the urban center had dropped lower than the canal's exit point.
+  34.75  As the new century began, the government had to install massive pumps just to keep the sewage moving uphill.
+  41.37  Today, the ongoing subsidence continues to weaken the system of water collectors.
+  46.97  Because the valley floor has warped so significantly, the Grand Canal can now carry significantly less than it could in 1975.
+  55.16  On bad days, the stench of stagnant waste can be smelled from a mile away, drifting over the sprawl of highways and office parks.
+SCENE 07 (length 63.7s)
+  0.40  The physical mechanism behind this sinking is a process of permanent consolidation.
+  5.65  As groundwater is pumped out of the ancient lake bed, the "effective stress" on the underlying soil changes.
+  12.81  The aquifers are surrounded by compressible layers of silt and clay that were deposited over thousands of years.
+  19.45  When the water that once filled the pores between these particles is removed, the weight of the city above crushes the sediment.
+  26.58  This consolidation is often non-reversible; unlike a sponge that might expand when re-wetted, these clay layers are being permanently flattened.
+  35.17  Scientists have found that even if all groundwater pumping stopped immediately, the land would likely continue to sink for decades.
+  43.09  This is due to the continued dewatering of aquitards, which are fine-grained layers that slow the movement of water.
+  49.62  By 2020, the groundwater levels had dropped so low that the water began flowing downward into the aquifer from the polluted surface, further complicating a crisis that researchers say has already passed the point of no return.
+SCENE 08 (length 66.3s)
+  0.40  In neighborhoods like Iztapalapa, this sinking is a daily reality.
+  4.92  This area has recorded some of the highest subsidence rates, with the ground sinking at a rate of nine inches (twenty-three centimeters) per year between October 2014 and May 2015.
+  16.89  Residents walk past houses that are literally splitting in half, with deep fractures running through walls and foundations.
+  24.36  Sidewalks resemble obstacle courses of broken pavement, and stairs that once led to front doors now hang several feet in the air.
+  32.20  Earth fissures, which are linear fractures in the land, can extend for miles and reach several feet in depth.
+  38.71  These fissures form when the uneven compaction of the sediment creates intense tensile stress.
+  44.43  For the people of Iztapalapa, the irony is cruel: they live in a neighborhood that is sinking because of water extraction, yet they often face the most severe water shortages in the city.
+  55.08  They must rely on expensive water trucks to deliver their basic needs while the ground beneath their homes continues to crumble and fail, threatening to swallow their community entirely.
+SCENE 09 (length 65.5s)
+  0.40  The struggle to manage this crisis is complicated by the city's fragmented water governance.
+  6.17  Groundwater is often treated as a "tragedy of the commons," where anyone with the means to drill a well can extract water largely at will.
+  14.21  This makes enforcement incredibly difficult, especially in densely populated areas like Iztapalapa, where residents are already battling severe shortages.
+  23.82  Local authorities face a daunting social and legal dilemma: how to restrict pumping when the city’s infrastructure is failing and the population is desperate for water.
+  33.71  While some propose artificial recharge projects to stabilize the aquifers, these efforts remain preliminary and expensive.
+  41.41  Furthermore, the economic burden is mounting; as the water table drops, the energy required to pump water from greater depths increases, driving up operational costs for the city and its residents.
+  53.45  This leaves the metropolis trapped between the immediate, life-sustaining needs of its citizens and the long-term, existential necessity of halting the extraction that is pulling the ground out from under them.
+SCENE 10 (length 60.9s)
+  0.40  This sinking ground creates a phenomenon known as differential settlement, where different parts of a single building sink at different rates.
+  8.16  This interaction between the buildings and the collapsing soil causes severe cracking, tilting, and structural failure.
+  15.46  Land subsidence leads to angular distortions; when these distortions exceed certain limits, the integrity of the structure is compromised.
+  24.09  In many places, large sinkholes and surface cavities open up without warning, posing a constant threat to urban infrastructure.
+  32.15  This structural instability makes the city even more vulnerable to seismic activity, as the soft lake sediments that underlie most of the metropolis can undergo soil liquefaction during earthquakes.
+  43.72  The very foundation of the city's history is being torn apart by the same geological forces that are pulling the modern metropolis into the earth, creating a precarious landscape of leaning towers and fractured streets that continues to challenge those responsible for maintaining the city's functionality.
+SCENE 11 (length 68.3s)
+  0.40  This ongoing structural instability forces the city into a perpetual and costly battle against the water it once sought to banish.
+  8.11  Because the metropolis is effectively trapped in a sinking basin, removing wastewater has become an immense, unending financial burden.
+  16.17  The city must rely on constant, energy-intensive pumping to force sewage uphill and out of the valley, an operation that drains public coffers as much as it drains the city.
+  26.24  To combat failing infrastructure and prevent catastrophic flooding in the historic center and airport, authorities have turned to massive, capital-intensive engineering.
+  36.05  This includes the Eastern Discharge Tunnel, inaugurated in 2019, which serves as a critical component of the deep drainage system.
+  44.48  Furthermore, the city faces the daunting task of maintaining its 7,400-mile (11,900-kilometer) network of pipes and tunnels, which are frequently riddled with blockages and leaks.
+  57.29  It is a desperate, high-stakes investment to keep the city functional, yet it remains only a temporary fix against the relentless geological forces pulling the capital downward.
+SCENE 12 (length 72.9s)
+  0.40  The scale of this subsidence is so vast that it is now clearly visible from space, with satellite data documenting the city’s rapid descent.
+  8.78  This sinking is not uniform; it varies by neighborhood based on the thickness of the underlying clay, creating the differential settlement that fractures buildings and warps infrastructure.
+  19.31  Mexico City has become a grim laboratory for the rest of the world, serving as a cautionary tale for other sinking metropolises.
+  27.07  Cities like Bangkok and Jakarta face similar, long-standing struggles with land subsidence, driven by the same unchecked groundwater extraction that plagues the Mexican capital.
+  37.51  In these urban hubs, the lack of adequate pumping regulation and enforcement has turned the ground beneath millions of people into a crumbling foundation.
+  46.63  These global cases underscore a shared, perilous reality: when massive populations outgrow their natural environment and ignore the geological consequences of their water usage, they initiate a cycle of collapse that is difficult to reverse.
+  60.88  Once celebrated as the "City of Palaces" for its architectural grandeur, the capital now stands as a stark warning of what happens when a society fails to respect the land it occupies.
+SCENE 13 (length 31.2s)
+  0.40  Mexico City remains a vibrant, Alpha world city, but it is a city living on borrowed time.
+  6.63  The "City of Palaces" that once rivaled the capitals of Europe is now a testament to the unintended consequences of human engineering.
+  14.82  As the clay layers beneath the streets continue to compact, the people of this great metropolis face a future where the ground is literally disappearing.
+  23.45  It is a reminder that even the most powerful civilizations must eventually answer to the ancient geology of the earth.
