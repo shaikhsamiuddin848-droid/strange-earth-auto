@@ -66,10 +66,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T17:23:59.362Z",
+   "at": "2026-12-29T17:58:54.089Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-places-that-kill/draft-preview.mp4",
+    "realPct": 82,
+    "aiPct": 0,
+    "warnings": 4,
+    "summary": "real place 82% (photos 670s + maps 39s) · context 56s · own graphics 97s · AI 0% · 63 photos used · 8 video clips · 23 mood shots"
+   },
+   "seconds": 2095
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-29T17:58:54.090Z"
   },
   "delivery": {
    "status": "todo"
@@ -153,5 +165,5 @@
    "note": "free Claude: real place 82% (photos 670s + maps 39s) · context 56s · own graphics 97s · AI 0% · 63 photos used · 8 video clips · 23 mood shots · 4 warnings"
   }
  ],
- "updated": "2026-12-29T17:03:54.768Z"
+ "updated": "2026-12-29T17:58:54.090Z"
 }
