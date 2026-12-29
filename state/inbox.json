@@ -481,5 +481,15 @@
   "url": "",
   "at": "2026-12-29T14:00:44.467Z",
   "from": "network-hq"
+ },
+ {
+  "id": "9724cd0b-7dc4-48c4-b835-d892a6d4f281",
+  "type": "approve",
+  "slug": "mexico-city-sinking",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-29T15:40:43.880Z",
+  "from": "network-hq"
  }
 ]
