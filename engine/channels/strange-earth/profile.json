@@ -21,15 +21,24 @@
     "note": "2026-12-09: discovery formula (cold open + impossible fact → expedition story or layer-by-layer descent → today's risk/race), 20–30 min target, 12 min floor. See rules.md."
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_pNInz6obpgDQGcFmaJgB",
-    "name": "Adam - Dominant, Firm (ElevenLabs via ai33.pro)",
+    "engine": "edge-tts",
+    "id": "en-GB-RyanNeural",
+    "rate": "-4%",
+    "pitch": "+0Hz",
+    "name": "Ryan (free Microsoft en-GB, -4%, +0Hz)",
     "speed": 1,
-    "note": "Chosen by the user 2026-11-27 for Berkeley Pit (video #2). Lake Kivu used the user's own recording. Fallback: edge-tts en-GB-RyanNeural -4%.",
-    "fallback": {
-      "engine": "edge-tts",
-      "id": "en-GB-RyanNeural",
-      "rate": "-4%"
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_pNInz6obpgDQGcFmaJgB",
+      "name": "Adam - Dominant, Firm (ElevenLabs via ai33.pro)",
+      "speed": 1,
+      "note": "Chosen by the user 2026-11-27 for Berkeley Pit (video #2). Lake Kivu used the user's own recording. Fallback: edge-tts en-GB-RyanNeural -4%.",
+      "fallback": {
+        "engine": "edge-tts",
+        "id": "en-GB-RyanNeural",
+        "rate": "-4%"
+      }
     }
   },
   "music": {
