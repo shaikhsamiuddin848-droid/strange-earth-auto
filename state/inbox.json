@@ -462,5 +462,15 @@
   "url": "https://youtu.be/ltaHmxImpN8",
   "at": "2026-12-29T10:23:30.904Z",
   "from": "network-hq"
+ },
+ {
+  "id": "7689f973-18e8-4bad-8c5b-efa02a11fde6",
+  "type": "approve",
+  "slug": "places-that-kill",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-29T13:50:46.715Z",
+  "from": "network-hq"
  }
 ]
