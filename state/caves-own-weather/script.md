@@ -63,7 +63,7 @@ Format: one place, deep · draft by the free LLM, fact-checked + rewritten by Cl
 ## Scene 12: Conclusion
 **VISUAL:** cave exit silhouette · underground river flow · distant cave light
 
-**VO:** These subterranean realms are ancient, with the Phong Nha–Kẻ Bàng karst dating back 400 million years, while the Mulu system formed during the Upper Eocene-Lower Miocene period, roughly five to fifty million years ago. Shaped by tectonic forces and water, they represent a complex geological history. From Vietnam’s massive chambers to the vast networks in Borneo, these sites are more than just rock; they are living laboratories. As we study these intricate environments, we realize how much remains hidden. Each passage mapped and ecosystem documented is a testament to nature's power, proving that the earth holds countless wonders waiting to be discovered.
+**VO:** These subterranean realms are ancient, with the Phong Nha–Kẻ Bàng karst dating back 400 million years, while the caves of Mulu are far younger, opened by tectonic uplift between two and five million years ago. Shaped by tectonic forces and water, they represent a complex geological history. From Vietnam’s massive chambers to the vast networks in Borneo, these sites are more than just rock; they are living laboratories. As we study these intricate environments, we realize how much remains hidden. Each passage mapped and ecosystem documented is a testament to nature's power, proving that the earth holds countless wonders waiting to be discovered.
 
 ## Sources
 - Hang Sơn Đoòng: https://en.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng

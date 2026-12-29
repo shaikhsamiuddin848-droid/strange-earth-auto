@@ -1,7 +1,6 @@
 🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude
 
-## ⚠ 1 points are NOT confirmed by the sources: check them before you approve
-- Scene 12: the Mulu system formed during the Upper Eocene-Lower Miocene period, roughly five to fifty million years ago — Source S2 states that the mountains were formed during the Upper Eocene-Lower Miocene period, but the cave system itself was formed by tectonic uplift 2 to 5 million years ago.
+Scene 12 corrected by Claude 2026-12-29: the caves are 2 to 5 million years old (S2).
 
 # Fact check: caves-own-weather (free AI, free claude.ai, 2026-12-29)
 
