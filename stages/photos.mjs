@@ -36,6 +36,11 @@ export default async function photos(slug) {
   const keys = (t.photoKeywords || [...words, ...((t.topic.match(/\(([^)]+)\)/) || [, ""])[1].toLowerCase().split(/\W+/).filter((w) => w.length > 3))]).map((w) => w.toLowerCase());
   const exclude = new RegExp([...(t.photoExclude || []), "corona", "covid", "コロナ", "休館", "休園", "anaglyph"].join("|"), "i");
   const aboutPlace = (txt) => keys.some((k) => txt.toLowerCase().includes(k)) && !exclude.test(txt);
+  // a video about several places: a photo found for a scene may be about that scene's own place (its pin, else the names in its searches)
+  const several = /\bcompilation\b/i.test(t.topic || "") || /^\s*\d+\s+\D*\bplaces\b/i.test(outline.title || "") || outline.scenes.some((s) => s.pin?.name);
+  const COMMON = /^(aerial|view|satellite|lake|island|mount|north|south|east|west|cave|crater|lava|salt|snake|navy|patrol|rocky|natural|national|park|river|desert|volcano|museum|photo|great|nasa)$/i;
+  const own = Object.fromEntries(outline.scenes.map((s) => [s.n, [...new Set((s.pin?.name ? s.pin.name.split(/\W+/) : (s.photoQueries || []).join(" ").match(/\b\p{Lu}[\p{L}']+/gu) || []).filter((w) => w.length > 3 && !COMMON.test(w)).map((w) => w.toLowerCase()))]]));
+  const fits = (txt, scene) => aboutPlace(txt) || (several && scene > 0 && !exclude.test(txt) && (own[scene] || []).some((w) => txt.toLowerCase().includes(w)));
   const score = (title, m) => (words.some((w) => title.toLowerCase().includes(w)) ? 0 : 30) + m.rank + (m.scene ? 5 : 0);
   const list = [...seen].sort((a, b) => score(a[0], a[1]) - score(b[0], b[1])).slice(0, Math.round(MAX * 1.4));
   // download (fetch-commons logic), skipping non-free licences
@@ -54,7 +59,7 @@ export default async function photos(slug) {
       const m = ii.extmetadata || {}, lic = strip(m.LicenseShortName?.value);
       if (!/CC|public domain|PD|no restrictions|CC0/i.test(lic) || /NC|ND/.test(lic)) continue;
       if ((ii.width || 0) < 900 || (ii.height || 0) < 500) continue; // too small for 1080p
-      if (!aboutPlace(`${pg.title} ${strip(m.ImageDescription?.value)} ${strip(m.Categories?.value)}`)) continue; // another place with the same name, notices, …
+      if (!fits(`${pg.title} ${strip(m.ImageDescription?.value)} ${strip(m.Categories?.value)}`, meta.scene)) continue; // another place with the same name, notices, …
       const id = `c${String(n + 1).padStart(3, "0")}`;
       const file = `${id}-${pg.title.replace(/^File:/, "").replace(/\.[^.]+$/, "").replace(/[^\w]+/g, "-").slice(0, 30).toLowerCase()}.jpg`;
       let src = ii.thumburl || ii.url;

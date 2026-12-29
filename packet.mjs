@@ -127,7 +127,7 @@ I am attaching ${sheets.length} CONTACT SHEETS (images, 20 numbered photos each:
 
 YOUR JOB: choose the picture for every sentence and return an edit plan.
 Rules (the channel's view count depends on them):
-- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. If the video visits SEVERAL places, "this place" is the place that scene talks about: match every photo to the scene's own place, and give "pins" (see the answer shape) for every scene about another place than the one above, else the globe shows the wrong country. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
 - One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
 ${clipRule(index, "ph:")}- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
 - 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\\"num\\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
@@ -144,11 +144,12 @@ ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
   "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
   "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
  },
+ "pins": { "07": { "name": "MOUNT SINABUNG", "country": "NORTH SUMATRA · INDONESIA", "lat": 3.17, "lon": 98.392 } },
  "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
  "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
 }
 \`\`\`
-kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (${Object.keys(plan).sort().join(", ")}).
+pins: only when the video visits several places; leave it out for one place. kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (${Object.keys(plan).sort().join(", ")}).
 
 ========== PHOTOS (id | title | description | date) ==========
 ${photos}
@@ -257,7 +258,14 @@ async function applyPlan(slug, ans) {
   const outline = readJson(path.join(d, "research/outline.json"), {}), old = readJson(path.join(d, "edit.json"), {}), p = outline.pin || {};
   const fmt = (v, pos, neg) => `${Math.abs(v).toFixed(2)}° ${v >= 0 ? pos : neg}`;
   const pin = old.pin && !old.auto ? old.pin : { name: (p.name || slug).toUpperCase(), sub: (p.country || "").toUpperCase(), coords: p.lat != null ? `${fmt(p.lat, "N", "S")} · ${fmt(p.lon, "E", "W")}` : "", lat: p.lat || 0, lon: p.lon || 0 };
-  writeJson(path.join(d, "edit.json"), { pin, scenes: j.scenes, music: j.music || [], thumbs: (j.thumbs || []).filter((t) => ids.has(t.img)).slice(0, 3), by: "free claude.ai" });
+  // own place per scene: from the plan, else from the script outline
+  const mk = (q) => ({ name: String(q.name).toUpperCase(), sub: String(q.country || q.sub || "").toUpperCase(), coords: `${fmt(+q.lat, "N", "S")} · ${fmt(+q.lon, "E", "W")}`, lat: +q.lat, lon: +q.lon });
+  const good = (q) => q && q.name && q.lat != null && q.lon != null && Math.abs(+q.lat) <= 90 && Math.abs(+q.lon) <= 180, pins = {};
+  for (const n of Object.keys(plan)) { const q = [j.pins?.[n], (outline.scenes || []).find((s) => +s.n === +n)?.pin].find(good); if (q) pins[n] = mk(q); }
+  const several = /\bcompilation\b/i.test((topicOf(slug) || {}).topic || "") || /^\s*\d+\s+\D*\bplaces\b/i.test(outline.title || "");
+  const usesMap = Object.keys(plan).filter((n) => !pins[n] && (j.scenes[n] || []).some((b) => b.s === "g:globe" || b.pin));
+  if (several && !Object.keys(pins).length && usesMap.length > 1) throw new Error(`Claude's plan was not used: this video visits several places, but the plan has no "pins"; the globe would show ${pin.name} in scenes ${usesMap.join(", ")}. Give "pins" (name, country, lat, lon) for every scene about another place.`);
+  writeJson(path.join(d, "edit.json"), { pin, ...(Object.keys(pins).length ? { pins } : {}), scenes: j.scenes, music: j.music || [], thumbs: (j.thumbs || []).filter((t) => ids.has(t.img)).slice(0, 3), by: "free claude.ai" });
   const { buildScenes } = await import("./build-scenes.mjs");
   const b = buildScenes(slug);
   if (b.realPct < 50) throw new Error(`plan saved, but the real place is only ${b.realPct}% (rule: 50%+). Ask Claude to use more photos of the place instead of context/graphics.`);

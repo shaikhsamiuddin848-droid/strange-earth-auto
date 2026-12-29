@@ -44,7 +44,7 @@ export function buildScenes(slug, only = []) {
   };
   const q = JSON.stringify;
   const I = (js, x, y, w, at = 0.3, anim = "pop", extra = {}) => ({ js, x, y, w, at, anim, ...extra });
-  const pin = edit.pin || {};
+  const mainPin = edit.pin || {}, pins = edit.pins || {}; // pins["07"]: the place of that scene when the video visits several places
   const CAMS = [[{ scale: 1.03 }, { scale: 1.13 }], [{ scale: 1.12, x: 40 }, { scale: 1.12, x: -40 }], [{ scale: 1.14 }, { scale: 1.04 }], [{ scale: 1.12, x: -40 }, { scale: 1.12, x: 40 }], [{ scale: 1.05, y: 20 }, { scale: 1.13, y: -20 }]];
   const clampCam = (cam) => cam.map((c) => { const s = c.scale || 1, mx = 960 * (s - 1) - 4, my = 540 * (s - 1) - 4; return { ...c, x: Math.max(-mx, Math.min(mx, c.x || 0)), y: Math.max(-my, Math.min(my, c.y || 0)) }; });
   const SHADE = '<div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,17,12,.55),rgba(20,17,12,0) 38%),linear-gradient(180deg,rgba(20,17,12,.35),rgba(20,17,12,0) 25%)"></div>';
@@ -52,7 +52,7 @@ export function buildScenes(slug, only = []) {
   let camI = 0;
 
   function build(n) {
-    const beats = edit.scenes[n] || [], total = plan[n].sceneSeconds, shots = [];
+    const pin = pins[n] || mainPin, beats = edit.scenes[n] || [], total = plan[n].sceneSeconds, shots = [];
     if (!beats.length) { stats.warn.push(`${n}: no beats`); return { total, shots: [{ d: total, fill: "#14110c", items: [] }] }; }
     beats.forEach((b, i) => {
       const end = i < beats.length - 1 ? beats[i + 1].t : total, d = +(end - b.t).toFixed(2);
