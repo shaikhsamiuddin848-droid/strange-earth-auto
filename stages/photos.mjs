@@ -1,7 +1,7 @@
 // Stage "photos": Wikimedia Commons search (api.wikimedia.org; commons.wikimedia.org's API is blocked on this PC) for the topic + each scene's
 // photoQueries → licence check + 1920 px download via the en.wikipedia imageinfo API (curl) → footage/cNNN-*.jpg, credits.json, index.json
 // (title, description, query, scene) + numbered contact sheets in work/photos/ for the Claude photo pick.
-import { writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { dirOf, topicOf, readJson, writeJson, curl, wikiApi, logTo, sleep } from "../lib.mjs";
@@ -12,6 +12,19 @@ const SKIP = /logo|flag of|coat of arms|\bicon\b|signature|seal of|stamp|banknot
 const strip = (h) => String(h || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 const font = process.platform === "win32" ? "fontfile='C\\:/Windows/Fonts/arialbd.ttf':" : "";
 
+const plain = (x) => String(x || "").normalize("NFD").replace(/\p{M}/gu, "").replace(/[đĐ]/g, "d").replace(/[-–—_]/g, " ").toLowerCase();
+// The real places a script talks about ("Deer Cave", "Gunung Mulu National Park"), searched by name: a scene's own search words are often only a mood
+// ("cave mist rising") and never find them (caves-own-weather 2026-12-29: the Borneo half was shown with photos of the Vietnam cave).
+// From the narration (names with a geographic word) and the Wikipedia articles in its sources → [[name, scene], …]
+const GEO = "Cave|Caves|Cavern|Chamber|Park|Reserve|Lake|Mount|Mountains?|Volcano|Crater|River|Island|Islands|Valley|Canyon|Desert|Bay|Falls|Glacier|Spring|Springs|Basin|Plateau|Beach|Forest|Mine|Temple|Castle|Fort|Bridge|Dam|Catacombs|Cemetery|Trench|Reef|Rock";
+export function placeNames(md) {
+  const out = new Map(), add = (n, scene) => { n = n.replace(/^(The|While|From|In|At|Beyond|Near) /, "").trim(); if (n.includes(" ") && ![...out.keys()].some((k) => plain(k) === plain(n))) out.set(n, scene); };
+  const W = "\\p{Lu}[\\p{L}'’]+(?:[-–]\\p{Lu}[\\p{L}'’]+)*", re = new RegExp(`\\b(?:${W} ){1,4}(?:${GEO})\\b(?! \\p{Lu})|\\bMount ${W}`, "gu");
+  for (const part of md.split(/^## Scene /m).slice(1)) { const vo = (part.split("**VO:**")[1] || "").split(/^## /m)[0]; for (const m of vo.match(re) || []) add(m, parseInt(part) || 0); }
+  for (const m of md.matchAll(/^- ([^:|\n]{4,50}): https?:\/\/en\.wikipedia\.org\//gm)) add(m[1], 0);
+  return [...out].slice(0, 14);
+}
+
 export default async function photos(slug) {
   const t = topicOf(slug), dir = dirOf(slug), log = logTo(slug, "photos");
   const foot = path.join(dir, "footage"); mkdirSync(foot, { recursive: true });
@@ -20,12 +33,15 @@ export default async function photos(slug) {
   // queries: topic-level first (they are the real place), then per scene
   const Q = [...(t.photoQueries || [name]), `${name} aerial`, `${name} satellite`, `${name} map`].map((q) => [q, 0]);
   for (const s of outline.scenes) for (const q of s.photoQueries || []) Q.push([q, s.n]);
-  const seen = new Map(); // title → { query, scene }
-  for (const [q, scene] of Q) {
+  let names = []; try { names = placeNames(readFileSync(path.join(dir, "script.md"), "utf8")); } catch { }
+  for (const q of names) Q.push([...q, true]);
+  if (names.length) log("· places in the script: " + names.map((x) => x[0]).join(", "));
+  const seen = new Map(); // title → { query, scene, named }
+  for (const [q, scene, named] of Q) {
     let j = {};
     try { j = JSON.parse(curl(`https://api.wikimedia.org/core/v1/commons/search/page?q=${encodeURIComponent(q)}&limit=60`)); } catch (e) { log("· search failed:", q); continue; }
     let k = 0;
-    for (const p of j.pages || []) if (/^File:.*\.(jpe?g|png|tiff?)$/i.test(p.title) && !SKIP.test(p.title) && !seen.has(p.title)) { seen.set(p.title, { query: q, scene, rank: k++ }); }
+    for (const p of j.pages || []) if (/^File:.*\.(jpe?g|png|tiff?)$/i.test(p.title) && !SKIP.test(p.title) && !seen.has(p.title)) { seen.set(p.title, { query: q, scene, rank: k++, named }); if (named && k >= 20) break; }
     log(`· "${q}" → ${k} new`);
     await sleep(400);
   }
@@ -40,8 +56,9 @@ export default async function photos(slug) {
   const several = /\bcompilation\b/i.test(t.topic || "") || /^\s*\d+\s+\D*\bplaces\b/i.test(outline.title || "") || outline.scenes.some((s) => s.pin?.name);
   const COMMON = /^(aerial|view|satellite|lake|island|mount|north|south|east|west|cave|crater|lava|salt|snake|navy|patrol|rocky|natural|national|park|river|desert|volcano|museum|photo|great|nasa)$/i;
   const own = Object.fromEntries(outline.scenes.map((s) => [s.n, [...new Set((s.pin?.name ? s.pin.name.split(/\W+/) : (s.photoQueries || []).join(" ").match(/\b\p{Lu}[\p{L}']+/gu) || []).filter((w) => w.length > 3 && !COMMON.test(w)).map((w) => w.toLowerCase()))]]));
-  const fits = (txt, scene) => aboutPlace(txt) || (several && scene > 0 && !exclude.test(txt) && (own[scene] || []).some((w) => txt.toLowerCase().includes(w)));
-  const score = (title, m) => (words.some((w) => title.toLowerCase().includes(w)) ? 0 : 30) + m.rank + (m.scene ? 5 : 0);
+  const british = /United Kingdom|England|Scotland|Wales|Ireland/.test(JSON.stringify(outline.pin || ""));
+  const fits = (txt, scene, name) => aboutPlace(txt) || (name && (british || !/geograph\.org\.uk/i.test(txt)) && !exclude.test(txt) && plain(txt).includes(plain(name))) || (several && scene > 0 && !exclude.test(txt) && (own[scene] || []).some((w) => txt.toLowerCase().includes(w)));
+  const score = (title, m) => (m.named || words.some((w) => title.toLowerCase().includes(w)) ? 0 : 30) + m.rank + (m.scene ? 5 : 0);
   const list = [...seen].sort((a, b) => score(a[0], a[1]) - score(b[0], b[1])).slice(0, Math.round(MAX * 1.4));
   // download (fetch-commons logic), skipping non-free licences
   const credits = readJson(path.join(foot, "credits.json"), []), index = readJson(path.join(foot, "index.json"), []);
@@ -59,7 +76,7 @@ export default async function photos(slug) {
       const m = ii.extmetadata || {}, lic = strip(m.LicenseShortName?.value);
       if (!/CC|public domain|PD|no restrictions|CC0/i.test(lic) || /NC|ND/.test(lic)) continue;
       if ((ii.width || 0) < 900 || (ii.height || 0) < 500) continue; // too small for 1080p
-      if (!fits(`${pg.title} ${strip(m.ImageDescription?.value)} ${strip(m.Categories?.value)}`, meta.scene)) continue; // another place with the same name, notices, …
+      if (!fits(`${pg.title} ${strip(m.ImageDescription?.value)} ${strip(m.Categories?.value)}`, meta.scene, meta.named && meta.query)) continue; // another place with the same name, notices, …
       const id = `c${String(n + 1).padStart(3, "0")}`;
       const file = `${id}-${pg.title.replace(/^File:/, "").replace(/\.[^.]+$/, "").replace(/[^\w]+/g, "-").slice(0, 30).toLowerCase()}.jpg`;
       let src = ii.thumburl || ii.url;
