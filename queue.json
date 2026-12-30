@@ -255,8 +255,9 @@
   {
    "slug": "caves-own-weather",
    "topic": "Caves so big they have their own weather (compilation: Son Doong, Hang En, Mulu, Xe Bang Fai)",
-   "status": "active",
-   "format": "compilation"
+   "status": "done",
+   "format": "compilation",
+   "doneAt": "2026-12-30"
   },
   {
    "slug": "paris-catacombs",

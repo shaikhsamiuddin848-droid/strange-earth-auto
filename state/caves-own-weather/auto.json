@@ -80,17 +80,40 @@
    "seconds": 3679
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-29T23:42:08.368Z"
+   "status": "done",
+   "at": "2026-12-29T23:46:33.354Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T23:46:33.412Z",
+   "at": "2026-12-30T00:02:19.011Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/52639841093"
+   },
+   "seconds": 946
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/caves-own-weather.mp4"
+   },
+   "at": "2026-12-30T00:02:18.959Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T00:02:19.011Z",
+   "at": "2026-12-30T00:02:28.275Z",
+   "result": {
+    "descriptionChars": 3054,
+    "thumbs": 1,
+    "newsThumbs": 1
+   },
+   "seconds": 9
   }
  },
  "log": [
@@ -163,7 +186,17 @@
    "at": "2026-12-29T20:31:24.699Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 70% (photos 592s + maps 8s) · context 179s · own graphics 76s · AI 0% · 21 photos used · 10 video clips"
+  },
+  {
+   "at": "2026-12-29T23:46:33.354Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-30T00:02:18.959Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-29T23:42:08.368Z"
+ "updated": "2026-12-30T00:02:28.275Z"
 }
