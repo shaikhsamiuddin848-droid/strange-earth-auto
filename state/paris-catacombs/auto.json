@@ -66,14 +66,23 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T13:50:21.296Z"
+   "at": "2026-12-30T14:57:21.708Z",
+   "started": "2026-12-30T14:18:06.815Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-paris-catacombs/draft-preview.mp4",
+    "realPct": 57,
+    "aiPct": 0,
+    "warnings": 1,
+    "summary": "real place 57% (photos 405s + maps 0s) · context 297s · own graphics 15s · AI 0% · 117 photos used · 1 video clips"
+   },
+   "seconds": 2355
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
-   "at": "2026-12-30T13:50:21.297Z"
+   "at": "2026-12-30T14:57:21.709Z"
   },
   "delivery": {
    "status": "todo",
@@ -143,5 +152,5 @@
    "note": "script rewritten + checked by Claude, new voice and picture plan"
   }
  ],
- "updated": "2026-12-30T13:50:21.301Z"
+ "updated": "2026-12-30T14:57:21.709Z"
 }
