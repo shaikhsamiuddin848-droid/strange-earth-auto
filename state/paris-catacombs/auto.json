@@ -60,37 +60,35 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-30T10:54:10.347Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 83% (photos 694s + maps 16s) · context 138s · own graphics 12s · AI 0% · 70 photos used · 5 video clips",
+   "at": "2026-12-30T13:50:21.293Z",
+   "note": "script rewritten + checked by Claude, new voice and picture plan",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-30T11:44:20.057Z",
-   "at": "2026-12-30T12:34:57.165Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-paris-catacombs/draft-preview.mp4",
-    "realPct": 83,
-    "aiPct": 0,
-    "warnings": 63,
-    "summary": "real place 83% (photos 694s + maps 16s) · context 138s · own graphics 12s · AI 0% · 70 photos used · 5 video clips · 12 mood shots"
-   },
-   "seconds": 3037
+   "at": "2026-12-30T13:50:21.296Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T12:34:57.166Z"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T13:50:21.297Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T13:50:21.299Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T13:50:21.300Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "at": "2026-12-30T13:50:21.301Z"
   }
  },
  "log": [
@@ -138,7 +136,12 @@
    "at": "2026-12-30T10:54:10.347Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 83% (photos 694s + maps 16s) · context 138s · own graphics 12s · AI 0% · 70 photos used · 5 video clips"
+  },
+  {
+   "at": "2026-12-30T13:50:21.293Z",
+   "stage": "plan",
+   "note": "script rewritten + checked by Claude, new voice and picture plan"
   }
  ],
- "updated": "2026-12-30T12:34:57.166Z"
+ "updated": "2026-12-30T13:50:21.301Z"
 }

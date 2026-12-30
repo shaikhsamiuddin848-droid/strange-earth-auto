@@ -23,3 +23,7 @@
 - Left out: S3, S4, S6, S7 duplicate information already covered by primary sources S1, S2, S5, S8
 
 Result: 2264 words, 13 scenes. Title: "Six Million Skeletons Under Paris: What's Down There Now"
+
+
+## Rewritten by Claude, 2026-12-30
+Whole script rewritten from S1-S8. Corrected: the first sentence made no sense; the dead of the Revolution (1792-94) were not moved in 1786-88 but later; 'conducted in secrecy to avoid panic' and 'largest urban project' had no source. Clips of Chernobyl, a helicopter and a ceiling fan removed.
