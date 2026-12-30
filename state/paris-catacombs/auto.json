@@ -66,12 +66,12 @@
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "at": "2026-12-30T15:29:39.316Z"
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "todo",
    "error": null,
    "at": "2026-12-30T15:29:39.318Z"
   },
