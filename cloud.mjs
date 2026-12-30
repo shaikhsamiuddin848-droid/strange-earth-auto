@@ -138,10 +138,10 @@ export async function sync() {
   if (!existsSync(path.join(repoDir, ".git"))) throw new Error("projects/strange-earth-auto is not a git repo yet (cloud.mjs setup)");
   git("pull", "--rebase", "--autostash", "origin", "main");
   if (cfg.runIn === "cloud") { // the videos run in GitHub Actions (pipeline.yml); the PC only keeps the render engine copy up to date
-    await pcVoice();
     engine(); git("add", "-A", "engine");
     if (git("status", "--porcelain", "engine").trim()) { git("commit", "-q", "-m", "engine update from the PC"); pushRetry(); console.log("pushed engine"); }
   if (git("rev-list", "--count", "origin/main..HEAD").trim() !== "0") { pushRetry(); console.log("pushed code changes"); } else console.log("cloud mode: nothing to do on the PC");
+    if (!process.argv.includes("code")) await pcVoice(); // after the push: a failed voice must not hold back code · "sync code" = only publish code
     return;
   }
   const go = await applyInbox();
