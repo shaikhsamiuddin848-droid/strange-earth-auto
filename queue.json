@@ -264,7 +264,8 @@
   {
    "slug": "paris-catacombs",
    "topic": "6 million skeletons under Paris: what's down there now (remake)",
-   "status": "active"
+   "status": "done",
+   "doneAt": "2026-12-30"
   },
   {
    "slug": "mariana-trench",

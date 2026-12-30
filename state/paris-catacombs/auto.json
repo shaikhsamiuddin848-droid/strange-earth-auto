@@ -80,24 +80,42 @@
    "seconds": 2339
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T16:37:13.050Z"
+   "at": "2026-12-30T16:49:55.042Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T15:29:39.319Z"
+   "at": "2026-12-30T17:11:03.304Z",
+   "started": "2026-12-30T16:49:55.082Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/52795753745"
+   },
+   "seconds": 1268
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T15:29:39.320Z"
+   "at": "2026-12-30T17:11:03.304Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/paris-catacombs.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
-   "at": "2026-12-30T15:29:39.321Z"
+   "at": "2026-12-30T17:11:17.294Z",
+   "started": "2026-12-30T17:11:03.305Z",
+   "result": {
+    "descriptionChars": 4432,
+    "thumbs": 3,
+    "newsThumbs": 3
+   },
+   "seconds": 14
   }
  },
  "log": [
@@ -155,7 +173,17 @@
    "at": "2026-12-30T15:29:39.313Z",
    "stage": "plan",
    "note": "portrait crops and one clip corrected by Claude"
+  },
+  {
+   "at": "2026-12-30T16:49:55.042Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-30T17:11:03.304Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-30T16:37:13.050Z"
+ "updated": "2026-12-30T17:11:17.294Z"
 }
