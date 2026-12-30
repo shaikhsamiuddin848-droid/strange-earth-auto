@@ -597,5 +597,14 @@
   "url": "",
   "at": "2026-12-30T09:45:46.380Z",
   "from": "network-hq"
+ },
+ {
+  "id": "59c49cfa-62ae-4b3e-a9e4-50088c884794",
+  "type": "start",
+  "slug": "thwaites-glacier",
+  "note": "",
+  "url": "",
+  "at": "2026-12-30T12:40:43.938Z",
+  "from": "network-hq"
  }
 ]
