@@ -31,11 +31,15 @@
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-29T20:42:06.381Z"
+   "status": "done",
+   "at": "2026-12-30T09:49:34.566Z",
+   "note": "approved online: automatic approval"
   },
   "voice": {
-   "status": "todo"
+   "status": "failed",
+   "error": "this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it",
+   "started": "2026-12-30T09:49:34.630Z",
+   "at": "2026-12-30T09:49:34.632Z"
   },
   "photos": {
    "status": "todo"
@@ -79,7 +83,12 @@
    "at": "2026-12-29T20:38:51.652Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2264 words"
+  },
+  {
+   "at": "2026-12-30T09:49:34.566Z",
+   "stage": "approve_script",
+   "note": "approved online: automatic approval"
   }
  ],
- "updated": "2026-12-29T20:42:06.381Z"
+ "updated": "2026-12-30T09:49:34.632Z"
 }
