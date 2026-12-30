@@ -606,5 +606,15 @@
   "url": "",
   "at": "2026-12-30T12:40:43.938Z",
   "from": "network-hq"
+ },
+ {
+  "id": "04e5c178-d4a2-4ca9-ba00-19be79942820",
+  "type": "approve",
+  "slug": "paris-catacombs",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-30T16:39:34.742Z",
+  "from": "network-hq"
  }
 ]
