@@ -60,44 +60,35 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-30T13:50:21.293Z",
-   "note": "script rewritten + checked by Claude, new voice and picture plan",
+   "at": "2026-12-30T15:29:39.313Z",
+   "note": "portrait crops and one clip corrected by Claude",
    "request": null,
    "error": null
   },
   "draft": {
    "status": "done",
    "error": null,
-   "at": "2026-12-30T14:57:21.708Z",
-   "started": "2026-12-30T14:18:06.815Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-paris-catacombs/draft-preview.mp4",
-    "realPct": 57,
-    "aiPct": 0,
-    "warnings": 1,
-    "summary": "real place 57% (photos 405s + maps 0s) · context 297s · own graphics 15s · AI 0% · 117 photos used · 1 video clips"
-   },
-   "seconds": 2355
+   "at": "2026-12-30T15:29:39.316Z"
   },
   "approve_draft": {
    "status": "waiting",
    "error": null,
-   "at": "2026-12-30T14:57:21.709Z"
+   "at": "2026-12-30T15:29:39.318Z"
   },
   "delivery": {
    "status": "todo",
    "error": null,
-   "at": "2026-12-30T13:50:21.299Z"
+   "at": "2026-12-30T15:29:39.319Z"
   },
   "mix": {
    "status": "todo",
    "error": null,
-   "at": "2026-12-30T13:50:21.300Z"
+   "at": "2026-12-30T15:29:39.320Z"
   },
   "finish": {
    "status": "todo",
    "error": null,
-   "at": "2026-12-30T13:50:21.301Z"
+   "at": "2026-12-30T15:29:39.321Z"
   }
  },
  "log": [
@@ -150,7 +141,12 @@
    "at": "2026-12-30T13:50:21.293Z",
    "stage": "plan",
    "note": "script rewritten + checked by Claude, new voice and picture plan"
+  },
+  {
+   "at": "2026-12-30T15:29:39.313Z",
+   "stage": "plan",
+   "note": "portrait crops and one clip corrected by Claude"
   }
  ],
- "updated": "2026-12-30T14:57:21.709Z"
+ "updated": "2026-12-30T15:29:39.321Z"
 }
