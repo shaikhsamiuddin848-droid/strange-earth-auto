@@ -1,1 +1,86 @@
-[]
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Lake Vostok",
+  "url": "https://en.wikipedia.org/wiki/Lake_Vostok",
+  "file": "more-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Subglacial lake",
+  "url": "https://en.wikipedia.org/wiki/Subglacial_lake",
+  "file": "more-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Lake Whillans",
+  "url": "https://en.wikipedia.org/wiki/Lake_Whillans",
+  "file": "more-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Subglacial lakes on Mars",
+  "url": "https://en.wikipedia.org/wiki/Subglacial_lakes_on_Mars",
+  "file": "more-10.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "wikipedia",
+  "title": "Trista Vick-Majors",
+  "url": "https://en.wikipedia.org/wiki/Trista_Vick-Majors",
+  "file": "more-12.txt"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "nature.com/news/lake-drilling-team-discovers-life-under-the-ice-1.12405",
+  "url": "http://www.nature.com/news/lake-drilling-team-discovers-life-under-the-ice-1.12405",
+  "file": "more-17.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "nbcnews.com/science/antarcticas-hidden-lake-vostok-found-teem-life-6C10561955",
+  "url": "http://www.nbcnews.com/science/antarcticas-hidden-lake-vostok-found-teem-life-6C10561955",
+  "file": "more-18.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "washingtonpost.com/national/health-science/russians-drill-into-previously-untouched-lake-vostok-below-antarctica/2012/02",
+  "url": "https://www.washingtonpost.com/national/health-science/russians-drill-into-previously-untouched-lake-vostok-below-antarctica/2012/02/06/gIQAGziNuQ_story.html",
+  "file": "more-19.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "telegraph.co.uk/news/worldnews/antarctica/9915788/New-life-form-found-in-Lake-Vostok.html",
+  "url": "https://www.telegraph.co.uk/news/worldnews/antarctica/9915788/New-life-form-found-in-Lake-Vostok.html",
+  "file": "more-20.md"
+ },
+ {
+  "id": "S10",
+  "kind": "web",
+  "title": "science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok",
+  "url": "https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok",
+  "file": "more-21.md"
+ },
+ {
+  "id": "S11",
+  "kind": "web",
+  "title": "nature.com/news/too-soon-to-confirm-success-of-antarctic-lake-drilling-1.9986",
+  "url": "https://www.nature.com/news/too-soon-to-confirm-success-of-antarctic-lake-drilling-1.9986",
+  "file": "more-22.md"
+ },
+ {
+  "id": "S12",
+  "kind": "web",
+  "title": "sciencealert.com/nasa-mission-uncovers-hidden-meltwater-lakes-lying-under-antarctica-s-ice",
+  "url": "https://www.sciencealert.com/nasa-mission-uncovers-hidden-meltwater-lakes-lying-under-antarctica-s-ice",
+  "file": "more-23.md"
+ }
+]
