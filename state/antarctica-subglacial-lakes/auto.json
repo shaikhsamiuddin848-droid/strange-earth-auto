@@ -1,0 +1,59 @@
+{
+ "slug": "antarctica-subglacial-lakes",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T00:06:28.519Z",
+   "at": "2026-12-30T00:06:28.879Z",
+   "result": {
+    "sources": 0,
+    "facts": false
+   },
+   "seconds": 0
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T00:06:28.881Z",
+   "at": "2026-12-30T00:06:28.883Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-30T00:06:28.883Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-30T00:06:28.883Z"
+}
