@@ -9,50 +9,64 @@
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Challenger expedition",
-  "url": "https://en.wikipedia.org/wiki/Challenger_expedition",
-  "file": "more-2.txt"
- },
- {
-  "id": "S3",
-  "kind": "wikipedia",
   "title": "Trieste (bathyscaphe)",
   "url": "https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)",
   "file": "more-3.txt"
  },
  {
-  "id": "S4",
-  "kind": "wikipedia",
-  "title": "Deepsea Challenger",
-  "url": "https://en.wikipedia.org/wiki/Deepsea_Challenger",
-  "file": "more-4.txt"
- },
- {
-  "id": "S5",
+  "id": "S3",
   "kind": "wikipedia",
   "title": "Deep sea mining",
   "url": "https://en.wikipedia.org/wiki/Deep_sea_mining",
-  "file": "more-7.txt"
+  "file": "more-5.txt"
  },
  {
-  "id": "S6",
+  "id": "S4",
   "kind": "wikipedia",
   "title": "Challenger Deep",
   "url": "https://en.wikipedia.org/wiki/Challenger_Deep",
   "file": "more-8.txt"
  },
  {
+  "id": "S5",
+  "kind": "wikipedia",
+  "title": "DSV Limiting Factor",
+  "url": "https://en.wikipedia.org/wiki/DSV_Limiting_Factor",
+  "file": "more-11.txt"
+ },
+ {
+  "id": "S6",
+  "kind": "wikipedia",
+  "title": "Deepsea Challenger",
+  "url": "https://en.wikipedia.org/wiki/Deepsea_Challenger",
+  "file": "more-12.txt"
+ },
+ {
   "id": "S7",
   "kind": "wikipedia",
-  "title": "Kaikō ROV",
-  "url": "https://en.wikipedia.org/wiki/Kaik%C5%8D_ROV",
-  "file": "more-9.txt"
+  "title": "List of people who descended to Challenger Deep",
+  "url": "https://en.wikipedia.org/wiki/List_of_people_who_descended_to_Challenger_Deep",
+  "file": "more-13.txt"
  },
  {
   "id": "S8",
+  "kind": "wikipedia",
+  "title": "Marine plastic pollution",
+  "url": "https://en.wikipedia.org/wiki/Marine_plastic_pollution",
+  "file": "more-14.txt"
+ },
+ {
+  "id": "S9",
   "kind": "web",
-  "title": "astrobiology.com/2025/03/life-thrives-in-the-deepest-ocean-new-discoveries-from-the-mariana-trench.html",
-  "url": "https://astrobiology.com/2025/03/life-thrives-in-the-deepest-ocean-new-discoveries-from-the-mariana-trench.html",
-  "file": "more-18.md"
+  "title": "Mariana Trench Exploration History - From HMS Challenger to Modern ROVs",
+  "url": "https://www.marianatrench.com/exploration",
+  "file": "more-20.md"
+ },
+ {
+  "id": "S10",
+  "kind": "web",
+  "title": "The 1875 Expedition That Found the Deepest Part of the Ocean - HISTORY",
+  "url": "https://www.history.com/articles/mariana-trench-hms-challenger",
+  "file": "more-21.md"
  }
 ]
