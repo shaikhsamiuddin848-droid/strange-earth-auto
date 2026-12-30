@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Thwaites Glacier",
+  "url": "https://en.wikipedia.org/wiki/Thwaites_Glacier",
+  "file": "more-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Britney Schmidt",
+  "url": "https://en.wikipedia.org/wiki/Britney_Schmidt",
+  "file": "more-6.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html",
+  "url": "https://www.cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html",
+  "file": "more-11.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years",
+  "url": "https://www.sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years",
+  "file": "more-12.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/",
+  "url": "https://www.technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/",
+  "file": "more-13.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/",
+  "url": "https://news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/",
+  "file": "more-14.md"
+ }
+]
