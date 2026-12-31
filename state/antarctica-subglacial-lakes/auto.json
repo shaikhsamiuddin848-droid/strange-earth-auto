@@ -25,73 +25,85 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T01:09:07.052Z",
+   "at": "2026-12-31T09:58:38.314Z",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2011 words",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T01:09:07.054Z",
+   "at": "2026-12-31T09:58:38.317Z",
    "note": "approved by Claude after corrections",
-   "error": null
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T01:18:07.797Z",
-   "at": "2026-12-31T01:21:24.592Z",
+   "at": "2026-12-31T09:58:38.319Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 12.9
    },
-   "seconds": 197
+   "seconds": 197,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T01:21:24.594Z",
-   "at": "2026-12-31T01:32:47.666Z",
+   "at": "2026-12-31T09:58:38.320Z",
    "result": {
     "photos": 44,
     "sheets": 3
    },
-   "seconds": 683
+   "seconds": 683,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-31T08:16:37.272Z",
+   "at": "2026-12-31T09:58:38.323Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 51% (photos 389s + maps 2s) · context 363s · own graphics 19s · AI 0% · 21 photos used · 65 video clips",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-31T08:41:40.558Z",
-   "at": "2026-12-31T09:30:12.924Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-antarctica-subglacial-lakes/draft-preview.mp4",
-    "realPct": 52,
-    "aiPct": 0,
-    "warnings": 10,
-    "summary": "real place 52% (photos 403s + maps 2s) · context 354s · own graphics 15s · AI 0% · 21 photos used · 59 video clips · 18 mood shots"
-   },
-   "seconds": 2912
+   "request": null,
+   "at": "2026-12-31T09:58:38.324Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-31T09:30:12.925Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T09:58:38.325Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T09:58:38.326Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T09:58:38.328Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T09:58:38.329Z"
+  },
+  "renders": {
+   "status": "done",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T09:58:38.321Z"
   }
  },
  "log": [
@@ -176,5 +188,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 51% (photos 389s + maps 2s) · context 363s · own graphics 19s · AI 0% · 21 photos used · 65 video clips"
   }
  ],
- "updated": "2026-12-31T09:30:12.925Z"
+ "updated": "2026-12-31T09:58:38.329Z"
 }
