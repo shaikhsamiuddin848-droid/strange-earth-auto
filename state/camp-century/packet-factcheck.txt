@@ -1,0 +1,670 @@
+You are the writer and fact checker for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+TOPIC: The Secret City Under Greenland's Ice (Camp Century, nuclear reactor, waste melting out)
+Below are the channel rules and the RAW SOURCES (Wikipedia articles and the news/science pages they cite).
+
+YOUR JOB: write the full narration of a 12–15 minute documentary, using ONLY facts from the RAW SOURCES.
+- 12 or 13 scenes. Each scene is ONE paragraph of spoken narration, about 160–190 words; the last scene about 80 words. Total 2,000–2,300 words.
+- Format "one place, deep": the strangest concrete fact as the hook (first 15 seconds) + a question → how it formed / works → the people it affected (deaths, accidents, rescues, human stories) → the science → what it is like today → what happens next.
+- Every number, date and name must be in the sources. Say "scientists think" / "by some estimates" where it is not settled. Attribute disputed claims. No invented quotes, people or details.
+- No "This Is Real", "Welcome to Strange Earth", "in this video", no hype words; American spelling; miles/feet/°F first, metric after; numbers written so they read well aloud; no lists, headings or stage directions inside the narration.
+- Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<PIN>>>
+PLACE NAME | REGION · COUNTRY | latitude (decimal, e.g. 44.4280) | longitude (decimal, e.g. -110.5885)
+<<<TAGS>>>
+10–14 YouTube search tags, comma separated
+<<<PHOTOS>>>
+1: 3 short Wikimedia Commons search phrases for REAL photos of what scene 1 shows, separated by ;
+2: …
+(one line per scene)
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports the key numbers (e.g. "S1: 1,000 hot springs"), and anything you left out because the sources disagree
+
+========== CHANNEL RULES ==========
+# Strange Earth: channel rules
+
+The user's own existing channel (@StrangeEarth99, 50 videos before it joined this system on 2026-11-24). Keep its name, badge and topic family; fix what kept views at 1–30 per video.
+
+## What went wrong before (don't repeat)
+- **Footage didn't show the real place.** The Devil's Kettle video ran a random dark stock waterfall and a forest stream. The thumbnail promises a spectacular place, the video shows something generic → viewers leave.
+- **Videos got shorter** (8–10 min → 4–6 min) while the two best ones were 8+ min.
+- **"Pretty place" topics** (pink lake, chocolate hills, salt mirror) got 1–3 views. Danger / human story / insane scale got the views (jungle cave 231, catacombs 127).
+- **Titles**: "This Is Real" on half of them, some read like keyword lists ("The Chocolate Hills Hundreds of Matching Hills").
+- **Thumbnails**: all one formula, text repeats the title, fantasy AI picture.
+- **No chapters, no sources** in descriptions; 50 videos in 2 months (quantity over quality).
+
+## Look (what makes it a Strange Earth video)
+- 1920×1080, natural rich colour. Feel: an explorer's field journal — wonder first, then the danger.
+- **At least half of every video is the real place**: archive photos (`npm run archive`), NASA/Landsat/Sentinel satellite views, maps, licensed footage of that exact place. Every still gets a slow push/pan.
+- AI stills (`npm run kaggle`) only for what no camera can show: under the ground, cut-aways, the past, the "what would happen" moments. Never present an AI image as a photo of the place.
+- Never stock footage of a *different* place pretending to be this one. If a generic clip is used (e.g. lava, fog), the narration must be general at that moment.
+- First 30 s: globe/map zoom down to the place + a **location pin tag** (name, country, coordinates, Bebas Neue + DM Mono, sulphur yellow on dark soil).
+- **Big numbers** on 5–8 key facts (sulphur yellow Bebas count-up + parchment unit).
+- **Cut-away diagrams** when the mystery is about how it works (where the water goes, why the lake explodes): simple field-journal style drawings on parchment.
+- Cut every 4–6 s; vary shot types (map, photo, satellite, diagram, number, AI cut-away) — no two alike in a row.
+- Look must stay distinct from Decoded Planet (dark news cards), Last Light (cold teal film), Mega Machines (warm gold), Impact Desk (paper case file). See `channels/STYLES.md`.
+
+## Script
+- **Length: aim for 20–30 min (~3,000–4,500 words)**; the hard floor stays 12 min (~2,000 words). Top Earth-discovery channels (New Nature, Astrum Earth, Mr. Science: ~1M+ median views, research in `channels/_research/discovery-niche.md`) run 18–40 min. Only go long when the topic really has the story; never pad.
+- **Discovery structure (default for one-place videos):**
+  1. **Cold open (0:00–0:30)**: straight onto the real place (globe zoom + pin tag) and ONE "impossible" fact that makes the viewer ask how ("a lake under 2 miles of ice that never froze", "a hole so deep the rock flowed like plastic"). End on the question the video answers. No "Welcome to Strange Earth".
+  2. **The story of how we found out**: the history/expedition thread in order, with real people and dates (e.g. HMS Challenger 1875 → Trieste 1960 → Cameron 2012) — **or a layer-by-layer descent** (surface → 1 mile → the bottom), each layer a new strange fact and a new danger.
+  3. **Today's risk / race**: what is happening there now — who is drilling, mining, racing, what could go wrong, what the newest evidence says. End with one last strange thought, not a subscribe request.
+- Other format options still fine: **One place, deep** (mystery → people it affected → theories → answer → what next) and **Compilation** "N places where …" (5–7 places, each with its own pin tag) — good for pretty-place topics that would be thin alone.
+- Keep the danger / human-story angle in every video: someone died, nearly died, risked everything, or lives there now.
+- Every claim true and sourced; list sources in the description. Say "scientists think" where it's not settled. A discovery must be a real published finding, never "NASA confirmed" hype.
+- Narration: ai33 ElevenLabs **Adam** voice (profile.json; since video #2), calm documentary tone, second person sometimes ("If you stood here…"). Fallback edge-tts `en-GB-RyanNeural` -4%.
+
+## Titles
+- A concrete claim, number or contradiction + tension. Under ~60 characters.
+- **Discovery formats that win (use when they fit, rotate them):**
+  - "What They Found Under ___" / "What They Found at the Bottom of ___"
+  - "The ___ That Shouldn't Exist"
+  - "We Were Wrong About ___"
+  - "Why Scientists Are Drilling Into ___"
+  - plus the existing claim/number style ("This Lake Killed 1,746 People in One Night").
+- **Honest-title rule:** the title and thumbnail must be true to what the video shows. Never "NASA CONFIRMED", "SHOCKING", "BREAKING", "UNREAL", "WATCH NOW", ALL-CAPS hype, fake news bars, fake LIVE tags or other organisations' logos (NASA, CNN…). Channels doing that sit at 1–3K views; the honest-curiosity ones get millions.
+- Never "This Is Real", "Mystery No One Agrees", or the place name dumped at the end.
+- Good: "Scientists Threw Dye Into This Waterfall. Nothing Came Out." · "This Lake Killed 1,746 People in One Night" · "A Cave So Big It Makes Its Own Clouds" · "The Lakes Under Antarctica That Shouldn't Exist".
+
+## Thumbnails
+- Keep the gold STRANGE EARTH badge top-right.
+- 2–4 heavy words in yellow/white that add to the title, never repeat it ("WHERE DOES IT GO?" is OK, "THE CHOCOLATE HILLS" is not).
+- One focal object, big. Prefer a real photo pushed in colour + red circle/arrow; AI scene allowed only if it shows something that really exists there.
+- Premium look: one big cinematic visual of the real place (or a true cut-away of it). No fake news bars, LIVE tags or other organisations' logos.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Publishing
+- Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
+- 1–2 videos a week, better ones, instead of one a day.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Kola Peninsula
+https://en.wikipedia.org/wiki/Kola_Peninsula
+
+Kola Peninsula
+https://en.wikipedia.org/wiki/Kola_Peninsula
+
+The Kola Peninsula (Russian: Ко́льский полуо́стров, romanized: Kolsky poluostrov; Kildin Sami: Куэлнэгк нёа̄ррк) is a peninsula in the extreme northwest of Russia, and one of the largest peninsulas of Europe. Constituting the bulk of the territory of Murmansk Oblast, it lies almost completely inside the Arctic Circle and is bordered by the Barents Sea to the north and by the White Sea to the east and southeast. The city of Murmansk, the most populous settlement on the peninsula, has a population of roughly 270,000 residents.
+While humans had already settled in the north of the peninsula in the 7th–5th millennium BC, the rest of its territory remained uninhabited until the 3rd millennium BC, when various peoples started to arrive from the south. By the 1st millennium CE only the Sámi people remained. This changed in the 12th century, when Russian Pomors discovered the peninsula's rich resources of game and fish. Soon after, the Pomors were followed by the tribute collectors from the Novgorod Republic, and the peninsula gradually became a part of the Novgorodian lands. However, the Novgorodians established no permanent settlements until the 15th century, and Russian migration continued in the following centuries.
+The Soviet period (1917–1991) saw a rapid population increase, although most of the new arrivals remained confined to urbanized territories along the sea coast and the railroads. The Sámi people were subjected to forced collectivization, including forced relocation to Lovozero and other centralized settlements, and overall the peninsula became heavily industrialized and militarized, largely due to its strategic position (as the pre-eminent Soviet ice-free Atlantic coast) and to the discovery of the vast apatite deposits in the 1920s. As a result, the peninsula suffered major ecological damage. After the 1991 dissolution of the Soviet Union, the economy went into decline. Its population fell from 1,150,000 in 1989 to 795,000 in 2010. The peninsula recovered somewhat in the early 21st century, and is the most industrially developed and urbanized region in northern Russia.
+Despite the peninsula's northerly location, its proximity to the North Atlantic Current (an extension of the Gulf Stream) leads to unusually high temperatures in winter, but also results in high winds due to the temperature variations between land and the Barents Sea. Summers are rather chilly, with the average July temperature of only 11 °C (52 °F). The peninsula is covered by taiga in the south and by tundra in the north, where permafrost limits the growth of trees, resulting in landscape dominated by shrubs and grasses. The peninsula supports a small variety of mammals, and its rivers are an important habitat for the Atlantic salmon. The Kandalaksha Nature Reserve, established to protect the population of common eider, is located in the Kandalaksha Gulf. The peninsula is also the site of the Kola Superdeep Borehole, the deepest hole drilled into the Earth.
+
+
+== Geography ==
+
+
+=== Location and overview ===
+The peninsula is located in the far northwest of Russia, almost completely inside the Arctic Circle, and is bordered by the Barents Sea in the north and the White Sea in the east and southeast. Geologically, the peninsula occupies the northeastern edge of the Baltic Shield. The western border of the peninsula stretches along the meridian from the Kola Bay through the valley of the Kola River, Lake Imandra, and the Niva River to the Kandalaksha Gulf, although some sources push it all the way west to Russia's border with Finland.
+Under a more restrictive definition, the peninsula covers an area of about 100,000 square kilometers (39,000 sq mi). The northern coast is steep and high, while the southern coast is flat. The western part of the peninsula is covered by two mountain ranges: the Khibiny Mountains and the Lovozero Massif; the former contains the highest point of the peninsula—Yudychvumchorr. Mount Chasnachorr, the height of which is 1,191 meters (3,907 ft), had been formerly considered the highest point of the Khibiny. The Keyvy drainage divide lies in the central part. The mountainous reliefs of the Murman and Kandalaksha Coasts stretch from southeast to northwest, mirroring the peninsula's main orographic features.
+Administratively, the territory of the peninsula consists of Lovozersky and Tersky Districts, parts of Kandalakshsky and Kolsky Districts, as well as the territories subordinated to the cities and towns of Murmansk, Ostrovnoy, Severomorsk, Kirovsk, and parts of the territories subordinated to Apatity, Olenegorsk, and Polyarnye Zori.
+
+
+=== Natural resources ===
+Because the last ice age removed the top sediment layer of the soil, the surface of Kola Peninsula is extremely rich in various ores and minerals, including apatites and nephelines; copper, nickel, and iron ores; mica; kyanites; ceramic materials, as well as rare-earth elements and non-ferrous ores. Deposits of construction materials such as granite, quartzite, and limestone are also abundant. Diatomaceous earth deposits are common near lakes and are used to produce insulation.
+
+
+=== Climate ===
+
+Proximity of the peninsula to the Gulf Stream leads to unusually high temperatures in winter for the region, resulting in significant temperature variations between land and the Barents Sea and in fluctuating temperatures during high winds. Cyclones are typical during the cold seasons, while the warm seasons are characterized by anticyclones. Monsoon winds are common in most areas, with south and southwesterly winds prevailing in winter months and with somewhat more pronounced easterly winds in summer. Strong storm winds blow for 80–120 days a year. The waters of the Murman Coast remain warm enough to remain ice-free even in winter.
+Precipitation levels on the peninsula are rather high: 1,000 millimeters (39 in) in the mountains, 600–700 millimeters (24–28 in) on the Murman Coast, and 500–600 millimeters (20–24 in) in other areas. The wettest months are August through October, while March and April are the driest.
+The average temperature in January is about −10 °C (14 °F), with lower temperatures typical in the central parts of the peninsula. The average temperature in July is about +11 °C (52 °F). Record lows reach −50 °C (−58 °F) in the central parts and −35 to −40 °C (−31 to −40 °F) on the coasts. Record highs exceed +30 °C (86 °F) almost on all the territory of the peninsula. First frosts occur as early as August and may last through May and even June.
+Most areas of the Kola Peninsula are subarctic climate (Köppen climate classification: Dfc). The nearby islands usually belong to tundra (Köppen climate classification: ET).
+
+
+=== Flora and fauna ===
+
+The peninsula is covered by taiga in the south and tundra in the north. In the tundra, cold and windy conditions and permafrost limit the growth of the trees, resulting in a landscape dominated by grasses, wildflowers, and shrubs such as dwarf birch and cloudberry. In northern coastal areas, stony and shrub lichens are common. The taiga in the southern areas is composed mostly of pine trees and spruces.
+Reindeer herds visit the grasslands in summer. Other animals include red and Arctic foxes, wolverines, moose, otters, and lynx in the southern areas. American minks, which were released near the Olenitsa River in 1935–1936, are now common throughout the peninsula and are commercially hunted. Beavers, which became endangered by 1880, were re-introduced in 1934–1957. All in all, thirty-two species of mammals and up to two hundred bird species inhabit the peninsula.
+Beluga whales are the only cetacean being common around the peninsula. Other dolphins, including Atlantic white-sided dolphins, white-beaked dolphins, and harbor porpoises, as well as large whales, such as bowhead, humpback, blue, and finback, also visit the area.
+The coasts of the Kandalaksha Gulf and the Barents Sea are important breeding grounds for bearded seals and ringed seals. The Barents Sea is one of the only places the rare Gray seals can be found. Greenland seals, or harp seals, also can be seen from time to time.
+Twenty-nine species of fresh water fish are recognized on the territory of peninsula, including trout, stickleback, northern pike, and European perch. The rivers are an important habitat for the Atlantic salmon, which return from Greenland and the Faroe Islands to spawn in fresh water. As a result of this, a recreational fishery has been developed, with a number of remote lodges and camps available to host sport-fishermen. The Kandalaksha Nature Reserve, established in 1932 to protect the population of common eider, is organized in thirteen clusters located in the Kandalaksha Gulf of the Kola Peninsula and along the coasts of the Barents Sea.
+
+
+=== Hydrology ===
+
+The Kola Peninsula has many small but fast-moving rivers with rapids. The most important of them are the Ponoy, the Varzuga, the Umba, the Teriberka, the Voronya, and the Yokanga. Most rivers originate from lakes and swamps and collect their waters from melting snow. The rivers become icebound during the winter, although the areas with strong rapids freeze later or not at all.
+Major lakes include Imandra, Umbozero, and Lovozero. There are no lakes with an area smaller than 0.01 square kilometers (0.0039 sq mi). Recreational fishery is developed in the region.
+
+
+=== Ecology ===
+The Kola Peninsula as a whole suffered major ecological damage, mostly as a result of pollution from the military (particularly naval) production, industrial mining of apatite, and military nuclear waste. As of the early 2000s, about 137 active and 140 decommissioned or idle naval nuclear reactors produced by the Soviet military remained on the peninsula, and nuclear waste had been dumped into the sea by the Northern Fleet and Murmansk Shipping Company for the previous 30 years. There is also evidence of contamination from the 1986 Chernobyl disaster, with contaminants being found in the flesh of reindeer and other animals, and from the 1972 and 1984 controlled nuclear explosions 21 kilometers (13 mi) northwest of Kirovsk. Additionally, several nuclear weapons test ranges and radioactive waste storage facilities exist on the peninsula.
+The main industrial pollution source is Norilsk Nickel in Monchegorsk—the large smelters responsible for over 80% of the sulfur dioxide emissions and for nearly all nickel and copper emissions. Since 1998, SO2 emissions in the area have dropped by almost 60%, from 88.3 thousand tonnes to 37.3 thousand tonnes in 2016, according to Norilsk Nickel. Based on its new 'Sulphur programme 2.0', Norilsk Nickel has set itself staged targets in cutting down sulphur dioxide emissions, which can have negative health and environmental effects. The ultimate aim is a 95% reduction (compared to 2015) in SO2 by 2030 for its Polar Division on the Taimyr peninsula, which includes its Nadezhda smelter and Copper plant, partly through a SO2 capture solution. Other polluters of note include the thermal power stations in Apatity and Murmansk.
+
+
+== History ==
+
+
+=== Early history ===
+The Rybachy Peninsula in the north of the Kola Peninsula was already settled in the 7th–5th millennium BCE. In the 3rd–2nd millennium BCE, the peninsula was settled by the peoples who arrived there from the south (the territory of modern Karelia). Bolshoy Oleny Island in the Kola Bay of the Barents Sea is the location of an important Bronze Age archaeological site where ancient DNA has been recovered.
+By the end of the 1st millennium CE, the peninsula was settled only by the Sámi people, who did not have their own state, lived in clans ruled by elders, and were engaged mostly in reindeer herding and fishing. In the 12th century, Russian Pomors from the shores of the Onega Bay and in the lower reaches of the Northern Dvina discovered the peninsula and its game and fish riches. The Pomors organized regular hunting and fishing visits and started barter trade with the Sámi. They also called the White Sea coast of the peninsula Tersky Coast (Те́рский бе́рег) or Terskaya Land (Те́рская земля́).
+By the end of the 12th century, the Pomors had explored all of the northern coast of the peninsula and reached Finnmark (an area in the north of Norway), obliging the Norwegians to support a naval guard in that area. The name given by the Pomors to the northern coast was Murman—a distorted form of Norman meaning "Norwegian".
+
+
+=== Novgorod Republic ===
+Pomors were soon followed by tribute collectors from the Russian city-state of Novgorod, and the Kola Peninsula gradually became a part of the Novgorodian lands. A 1265 treaty of Yaroslav Yaroslavich with Novgorod mentions Tre Volost (волость Тре), which is later also mentioned in other documents dated as late as 1471. In addition to Tre, Novgorodian documents of the 13th–15th centuries also mention Kolo Volost, which bordered Tre approximately along the line between Kildin Island and Turiy Headland of the Turiy Peninsula. Kolo Volost lay to the west of that line, while Tre was situated to the east of it.
+By the 13th century, a need to formalize the border between the Novgorod Republic and the Scandinavian countries became evident. The Novgorodians, along with the Karelians who came from the south, reached the coast of what now is Pechengsky District and the portion of the coast of Varangerfjord near the Jacob's River, which now is a part of Norway. The Sámi population was forced to pay tribute. The Norwegians were also attempting to take control of these lands, resulting in armed conflicts. In 1251, a conflict between the Karelians, Novgorodians and the servants of the king of Norway led to the establishment of a Novgorodian mission in Norway. Also in 1251, the first treaty with Norway was signed in Novgorod regarding the Sámi lands and the system of tribute collections, making the Sámi people pay tribute to both Novgorod and Norway. By the terms of the treaty, Novgorodians could collect tribute from the Sámi as far as the Lyngen fjord in the west, while Norwegians could collect tribute on the territory of the whole Kola Peninsula except in the eastern part of Tersky Coast. No state borders were established by the 1251 treaty.
+
+The treaty led to a short period of peace, but the armed conflicts resumed soon thereafter. Chronicles document attacks by the Novgorodians and the Karelians on Finnmark and northern Norway as early as 1271, and continuing well into the 14th century. The official border between the Novgorod lands and the lands of Sweden and Norway was established by the Treaty of Nöteborg on August 12, 1323. The treaty primarily focused on the Karelian Isthmus border and the border north of Lake Ladoga.
+Another treaty dealing the matters of the northern borders was the Treaty of Novgorod signed with Norway in 1326, which ended the decades of the Norwegian-Novgorodian border skirmishes in Finnmark. Per the terms of this treaty, Norway relinquished all claims to the Kola Peninsula. The treaty did not address the situation with the Sámi people paying tribute to both Norway and Novgorod, and the practice continued until 1602. While the 1326 treaty did not define the border in detail, it confirmed the 1323 border demarcation, which remained more or less unchanged for the next six hundred years, until 1920.
+In the 15th century, the Novgorodians started to establish permanent settlements on the peninsula. Umba and Varzuga, the first documented permanent settlements of the Novgorodians, date back to 1466. Over time, all coastal areas to the west of the Pyalitsa River had been settled, creating a territory where the population was mostly Novgorodian. Administratively, this territory was divided into Varzuzhskaya and Umbskaya Volosts, which were governed by a posadnik (mayor) from the area of the Northern Dvina. The Novgorod Republic lost control of both of these volosts to the Grand Principality of Moscow after the Battle of Shelon in 1471, and the republic itself was formally annexed in 1478 when Ivan III established direct control of the city of Novgorod. All Novgorod territories, including those on the Kola Peninsula, became a part of the Grand Principality of Moscow.
+The Novgorod Republic lost control of the peninsula to Moscow, but the Russian migration did not stop. Several new settlements were established during the 16th century, and the Sámi and Pomor people were forced into serfdom. In the second half of the 16th century, the peninsula became a subject of dispute between the Tsardom of Russia and the Kingdom of Denmark–Norway, which resulted in the strengthening of the Russian position. By the end of the 19th century, the indigenous Sámi population had been mostly forced north by the Russians as well as by newly arriving Izhma Komi and Kominized Nenets (so-called Yaran people), who migrated here to escape a reindeer disease epidemic in their home lands in the southeast of the White Sea. The original administrative and economic center of the area was Kola, situated at the estuary of the Kola River into the Kola Bay. In 1916, Romanov-na-Murmane (now Murmansk) was founded and quickly became the largest city and port on the peninsula.
+
+
+=== Russian settlement ===
+
+Russian migration to the peninsula continued into the 16th century, when new settlements such as Kandalaksha and Porya-Guba were established. Kola was first mentioned in 1565. In the end of the 15th century, the Pomors and the Sámi people were forced into serfdom, mostly by the monasteries. Monastery votchiny greatly expanded during the 17th century, but were abolished in 1764, when all of the Kola Peninsula peasants became state peasants.
+In the second half of the 16th century, King Frederick II of Denmark–Norway demanded that the Tsardom of Russia cede the peninsula. Russia declined, and in order to organize adequate defenses established the position of a  voyevoda. The voyevoda sat in Kola, which became the administrative center of the region. Prior to that, the administrative duties were performed by the tax collectors from Kandalaksha. Newly established Kolsky Uyezd covered most of the territory of the peninsula (with the exception of Varzuzhskaya and Umbskaya Volosts, which were a part of Dvinsky Uyezd), as well as the northern part of Karelia all the way to Lendery.
+Despite the economic activity, permanent settlement of the peninsula did not intensify until the 1860s, and even then it remained sporadic until 1917. The population of Kola in 1880, for example, was only around 500 inhabitants living in 80 households, compared to 1,900 inhabitants in 300 households living there in 1582. Transportation facilities were virtually non-existent and communication with the rest of Russia was irregular. 1887 saw an influx of Izhma Komi and Nenets people who were migrating to the peninsula to escape a reindeer-disease epidemic in their homelands and brought their large deer herds with them, resulting in increased competition for the grazing lands, a conflict between the Komi and the Sámi, and in marginalization of the local Sámi population. By the end of the 19th century, the Sámi population had mostly been forced north, with ethnic Russians settling in the south of the peninsula.
+In 1894, the peninsula was visited by the Russian minister of finance, Sergei Witte, who became convinced of the region's economic potential. Consequently, in 1896 telephone and a telegraph communications were extended to Kola, improving links with the mainland. The possibility of building a railway was also considered, but no action was taken at the time. Also in 1896, Alexandrovsk (now Polyarny) was founded, and grew in size so rapidly that it was granted town status in 1899; Kolsky Uyezd was renamed Alexandrovsky on that occasion.
+During World War I (1914-1918), the still poorly developed peninsula suddenly found itself in a strategic position, as  communication between Russia and the  Allies via the Baltic and Black Sea was cut. Britain helped in the development of the ice-free harbors of the Murman Coast as the only practical means of sending Allied war supplies to the  Eastern Front.
+In March 1915, the construction of the railroad was rushed, and the railroad was quickly opened in 1916, even though it was only partially completed and poorly built. In 1916, Romanov-na-Murmane (Romanov on the Murman: modern Murmansk) was founded as the terminal point of the new railroad; the town quickly grew to become the largest one on the peninsula.
+
+
+=== Soviet and modern periods ===
+
+Soviet power was established on the territory of the peninsula on November 9 [O.S. October 26], 1917, but the territory was occupied by the forces of Russia's pre-war allies in March 1918–March 1920. Alexandrovsky Uyezd was transformed into Murmansk Governorate by the Soviet government in June 1921. On August 1, 1927, the All-Russian Central Executive Committee (VTsIK) issued two Resolutions: "On the Establishment of Leningrad Oblast" and "On the Borders and Composition of the Okrugs of Leningrad Oblast", according to which Murmansk Governorate was transformed into Murmansk Okrug (which was divided into six districts) and included into Leningrad Oblast. This arrangement existed until May 28, 1938, when the okrug was separated from Leningrad Oblast, merged with Kandalakshsky District of the Karelian ASSR, and transformed into modern Murmansk Oblast.
+All in all, the Soviet period saw a significant increase in population (from 15,000 in 1913 to 1,150,000 in 1989), although most of the population remained concentrated in the urban localities along the railroads and the sea coast. Most of the sparsely populated territories outside the urbanized areas were used for deer herding. This region is also home to the Kola Superdeep Borehole. In 1920–1940, the town of Kirovsk and several work settlements were established on the peninsula.
+The Sámi peoples were subject to forced collectivization, with more than half of their reindeer herds collectivized in 1928–1930. In addition, the traditional Sámi herding practices were phased out in favor of the more economically profitable Komi approach, which emphasized permanent settlements over free herding. Since the Sámi culture is strongly tied to the herding practices, this resulted in the Sámi people gradually losing their language and traditional herding knowledge. Most Sámi were forced to settle in the village of Lovozero, which became the cultural center of the Sámi people in Russia. Those Sámi resisting the collectivization were subject to forced labor or death. Various forms of repression against the Sámi continued until Stalin's death in 1953. In the 1990s, 40% of the Sámi lived in urbanized areas, although some herd reindeer across much of the region.
+The Sámi were not the only people subject to repressions. Thousands of people were sent to Kola between the 1930s and 1950s; in 2007, over 2,000 people (descendants of those forcibly sent there) still live on the peninsula. A significant portion of the people deported to Kola were peasants from southern Russia subjected to dekulakization. Prisoner labor was often used when building new factories and for manning those which were operational: in 1940, for example, the whole Severonikel Metallurgy Mining Complex was turned over to the NKVD system.
+
+
+== Demography ==
+
+Until the 1800s, the Kola Peninsula was extremely sparsely populated, with only 5,200 inhabitants in 1858. In 1868 the Russian government created incentives for settlement and not only Russians but also Finns, Norwegians and Karelians moved to the peninsula. By the 1897 census 9,291 people were counted in the Kola uyezd; 63% Russian, 19% Sámi, 11% Finnish and 3% Karelian.
+By 1913 about 13,000–15,000 people lived in the peninsula, mostly along the shores. However, the discovery of the vast natural resource deposits and industrialization efforts led to an explosive population growth during the Soviet times. By 1970, the population of the peninsula was around 799,000. The trend reverted in the 1990s, after the dissolution of the Soviet Union. The population of the whole Murmansk Oblast went down from 1,150,000 in 1989 to 890,000 in 2002 to 795,000 in 2010.
+As of the 2010 Census, the population consisted mostly of Russians (89.0%), Ukrainians (4.8%), and Belarusians (1.7%). Other groups of note include Komi (~1,600 inhabitants), Sámi (~1,600), and Karelians (~1,400). The indigenous Sámi people are mostly concentrated in Lovozersky District.
+
+
+== Economy ==
+
+
+=== Historical background ===
+During the 15th–16th centuries, the main occupations of the Tersky Coast population were Atlantic salmon fishing, seal hunting, and the extraction of salt from the sea water. The salt extraction in Kandalaksha and Kola was mostly carried out by the monasteries in Pechenga and Solovki, and for a long time remained the only "industry" on the peninsula.
+By the mid-16th century, Atlantic cod fishing developed 
+
+### SOURCE S2: 2023 in science
+https://en.wikipedia.org/wiki/2023_in_science
+
+2023 in science
+https://en.wikipedia.org/wiki/2023_in_science
+
+The following scientific events occurred in 2023.
+
+
+== Events ==
+
+
+=== January ===
+
+
+=== February ===
+
+
+=== March ===
+
+
+=== April ===
+
+3 April
+Five employees at the National Hurricane Center publish a tropical cyclone report (TCR) on Hurricane Ian, which officially upgrades the hurricane from a Category 4 to a Category 5 on the Saffir–Simpson scale. The TCR also stated that Hurricane Ian caused, with 90% confidence, $112.9 billion worth of damage to the United States, which made Ian the third-costliest United States hurricane on record as well as the costliest hurricane to strike Florida on record.
+An unexplained rise of emissions of five chlorofluorocarbons (CFCs), successfully banned by the Montreal Protocol of 1989, is reported. Their climate impact in 2020 is roughly equivalent to that of the CO2e from Denmark in 2018.
+A study affirms and explains why a moderate decrease in body temperature extends lifespan.
+5 April
+The NOAA reports that greenhouse gases continued to increase rapidly in 2022 and that CO2 levels in the atmosphere are now the highest in 4.3 million years.
+An umbrella review summarizes scientific results on the extensive health effects of added-sugar foods and makes recommendations such as limiting sugar-sweetened beverages which are "the largest source of added sugars" and developing of policy such as advertising restrictions.
+6 April – A study shows neurons take up glucose (from food) and metabolize it by glycolysis. There was only limited research on how neurons get their energy in the context of links between glucose metabolism and cognition (brain health and performance).
+10 April – A study expands upon the role of elites' unsustainable consumption in urban water crises. In Cape Town, for example, the wealthiest 14% of the population use half of the city's water, while the poorest 62% use just a quarter.
+11 April – A study reports that genomic surveillance (GS) shows that a clonal lineage of the wheat blast fungus has spread worldwide and that there is a need for GS to track and mitigate the potential pandemic threat to the global food supply as it may become fungicide-insensitive.
+13 April
+The direct imaging of HIP 99770 b, a new exoplanet found 133 light years away, is reported by astronomers.
+A global trend towards more rapid-onset "flash droughts" hindering forecasting is reported.
+14 April
+Jupiter Icy Moons Explorer (JUICE) is launched by the European Space Agency (ESA) to search for life in the Jovian system, with an expected arrival date of 2031.
+17 April
+A new technique for improving the resolution of post-mortem MRI brain scans "by 64 million times" is reported by researchers, who capture the sharpest ever images of an entire mouse brain.
+A study expands upon the international Earth heat inventory from 2020, which provides a measure of the Earth energy imbalance (EEI) and allows for quantifying how much and where heat has accumulated in the Earth system with comprehensive data. It suggests that the EEI is the "most fundamental global climate indicator" to gauge climate change mitigation efforts.
+18 April
+Astronomers conclude that "... planets in the habitable zones of stars with low metallicity are the best targets to search for complex life on land."
+A university reports a study (29 Mar) affirming the high level of economic losses from biological invasions, showing they have risen to the level of economic damage costs from floods or earthquakes, which are also rising.
+19 April
+A bolide is observed over Ukraine and Belarus for about five seconds. It is first observed at an altitude of 98 km above Velyka Dymerka, then passes directly above Kyiv at an altitude of 80 km and continues to the southwest with a speed of 29 km/s. A bright flare occurs at an altitude of 38 km, when the bolide's absolute magnitude reaches approximately −18.
+The likely cause of grey hair is shown to be pigment-making cells losing their ability to mature into melanocytes.
+Researchers show parrots can and enjoy to use a videocalling system.
+A study with mice shows that microplastics pass the blood–brain barrier (BBB), entering and accumulating in the brain, and identifies a key determinant for whether or not they pass the BBB.
+20 April
+A new 29-year record of ice sheet mass in Greenland and Antarctica is published as part of the IMBIE collaboration. It finds that the combined ice loss in these regions has more than tripled since the early 1990s, with 2019 seeing the greatest losses of any year on record. These findings have implications for future sea level rise.
+Paleoneurologists publish the first neuroevolutionary timeline about correlations of changes in the shape of the cerebral cortex and functions, showing "variability in surface geometry relates to species' ecology and behaviour" and cognition. It characterizes many of the neuromorphological events in the origin of distinct human intelligence over the past 77 million years.
+A UNICEF report indicates "public perception of the importance of vaccines for children declined during the COVID-19 pandemic in 52 out of 55 countries studied" with causal factors including "growing access to misleading information". On 26 April, news outlets report that Twitter is warned by EU digital policy-makers after a report indicated its recent policies "boost" Russian disinformation-based propaganda. On 17 April, Twitter introduces labels for rationales when tweets are made less visible which previously were semi-censored without any explanation. On 5 April, the first review of interventions against false conspiracy beliefs, with interventions "that fostered an analytical mindset or taught critical thinking skills" being most effective and preventive action being important.
+21 April – Researchers report the development of neuromorphic AI hardware using nanowires (see also 2020-04-20) physically mimicking the brain's activity in identifying and remembering an image from memory. On 26 April, a university reports on a demonstration (11 Mar) of multisensory motion cue integration by a neuromorphic nerve for robots.
+
+24 April
+Astronomers release close-up global images, for the first time, of the Martian moon Deimos that were taken by the Mars Hope orbiter.
+The first review of issues identified in meta-science of metascience is published, providing an overview of ten "questionable" practices (QMPs) in the field such as "overplaying the role of replication in science" and preregistration potential.
+A policy study identifies reduction of car travel activity as the most important transportation policy option in reducing GHG emissions to levels comparable to carbon budget levels, with a "decrease car distance driven and car ownership by over 80% as compared to current levels" by 2027 being effective in "edging close to the designated carbon budget" in their case-study of London and electrification being highly insufficient. On 20 April, an international study indicates that the contemporary domestic policy-proposal of a general speed limit on highways in Germany, the only large country in the world without such, for a quick GHG emissions reduction would also be economically beneficial. It points to a climate change mitigation law (KSG) that mandated emission reductions in this sector that was changed in 2023 so as to remove these obligations.
+25 April
+Scientists, based on new evidence, conclude that Rosalind Franklin was a contributor and "equal player" in the discovery process of DNA, rather than otherwise, as may have been presented subsequently after the time of the discovery.
+The first gene silencing approach to Alzheimer's disease is reported, with a drug called BIIB080 used on the microtubule-associated protein tau (MAPT) gene. Patients in a Phase 1 trial were found to have a greater than 50% reduction in levels of harmful tau protein after taking the drug.
+26 April
+Astronomers present an image, for the first time viewed together, of the shadow of the black hole in the center of the Messier 87 galaxy, and its related high-energy jet.
+The first global assessment of glacier mass loss from satellite radar altimetry is published. It shows that glaciers lost 2,720 gigatonnes of ice, about 2% of their volume, between 2010 and 2020.
+28 April – Progress in AI software:
+ChatGPT is shown to outperform human doctors in responding to online medical questions when measured on quality and empathy by "a team of licensed health care professionals", albeit the chatbot may have previously been trained with these reddit question and answers threads.
+Further LLM developments during what has been called an "AI boom" include: local or open source versions of LLaMA which was leaked in March, news outlets report on GPT4-based Auto-GPT that given natural language commands uses the Internet and other tools in attempts to understand and achieve its tasks with unclear or so-far little practicality, a systematic evaluation of answers from four "generative search engines" suggests their outputs "appear informative, but frequently contain unsupported statements and inaccurate citations", a multi-modal open source tool for understanding and generating speech, a data scientist argues that "researchers need to collaborate to develop open-source LLMs that are transparent" and independent, Stability AI launches an open source LLM.
+On 12 April, researchers demonstrate an 'AI scientist' that can create of models of natural phenomena from knowledge axioms and experimental data, showing the software can rediscover physical laws using logical reasoning and few data points.
+Promising results of therapeutic candidates are reported: a review suggests daily vitamin D3 may reduce cancer mortality by around 12% (31 Mar), review of experimental phototherapies against dementia cognitive decline (5 Apr), mice-tested L. reuteri-and-tryptophan-diet for checkpoint inhibitor potentiation (6 Apr), doxycycline post-exposure prophylaxis against STIs (6 Apr), an engineered probiotic against alcohol-induced damage (11 Apr), phase 2 trialed AXA1125 against long COVID fatigue (14 Apr), review finds cranberry products useful against UTIs in women (17 Apr) (but is not suggested for older people, those have trouble emptying their bladder, or people who are pregnant), and macaques-tested low-intensity focus ultrasound delivery of AAV into brain regions against brain diseases (19 Apr). Progress in screening: an α-synuclein SAA (assay) against Parkinson's disease (12 Apr), and exogenously administered bioengineered sensors that amplify urinary cancer biomarkers for detection (24 Apr).
+Promising innovations relating to global challenges are reported: a laser-using drone-based methane plume localization method, approval of the first yeast-based cow-free dairy (Remilk), a Tor browser-equivalent Web browser for privacy-protected browsing when using a VPN (Mullvad browser), a concentrated solar-to-hydrogen device approaching viability, a method for fat tissue cultured meat, flexible organic solar cells on balloons in the 35 km stratosphere.
+
+
+=== May ===
+
+1 May
+A new brain-reading method for "semantic decoding" is demonstrated. The non-invasive system, based on 16 hours of fMRI data per participant and a transformer, is able to translate a person's neural activity into a continuous stream of text.
+News outlets report the first study (6 Feb) modelling contemporary detectability of human civilization from afar which suggests overall radio-leakage from mobile towers would still be too weak to be detectable with humanity's next-generation radio telescopes from three of Earth's current closest nearby star-systems. Radar systems are not yet included in their model, while radar emissions during – and possibly since – the Cold War are thought to be the first most detectable cue by which hypothetical extraterrestrials could detect humanity.
+The second study, after one from early 2022 with similar results, about EEG data of dying humans finds a surge of gamma waves and increased functional connectivities in two of four patients. It provides data and analysis about the brain process of dying (terminal loss of sentience and life) and near-death experiences.
+2 May
+A new AI algorithm developed by Baidu is shown to boost the antibody response of COVID-19 mRNA vaccines by 128 times.
+A single-molecule valve is demonstrated, a breakthrough in nanoscale control of fluids.
+Scientists report economic factors of neurology or mental health and cognition during child development: association of low income with brain structure and hippocampal volume, stronger associations in U.S. states with higher cost of living, and lower associations for stronger social safety nets for low-income-affected people.
+
+3 May
+Drug company Eli Lilly reports that donanemab can slow the pace of Alzheimer's disease by 35%, following a Phase 3 study in human patients.
+Astronomers using the Gemini South telescope report the first direct evidence of an exoplanet being swallowed by an ancient Sun-like star, a fate that likely awaits the Earth in five billion years.
+4 May – Westinghouse Electric's nuclear division announces the AP300, a miniature version of its signature AP1000 nuclear reactor.
+5 May – The World Health Organization announces that COVID-19 is no longer considered a global health emergency.
+8 May
+The first infrared image of an asteroid belt outside the Solar System is captured by the James Webb Space Telescope. Three distinct rings of debris are shown to exist around Fomalhaut, a young star 25 light years away.
+AI successfully identifies people at the highest risk for pancreatic cancer up to three years before diagnosis, using solely the patients' medical records.
+10 May
+A rough draft of the human "pan-genome" is presented, consisting of 47 genomes from a cohort of genetically diverse individuals. This aims to improve medical research by building on the earlier Human Genome Project.
+Scientists demonstrate with experimental evolution how macroscopic multicellularity could have emerged on Earth.
+11 May – The discovery of 62 new moons of Saturn is reported, taking its total confirmed number to 145 and overtaking Jupiter.
+15 May
+The National Institutes of Health begins a Phase 1 trial of an mRNA-based universal influenza vaccine, enrolling 50 volunteers.
+A study shows most extensively the neuro-molecular mechanics of how a fungal parasite affects behavior of insects.
+A study found that, of 70,000 monitored species, some 48% are experiencing population declines from human activity, whereas only 3% have increasing populations.
+By publishing virome-related results, researchers close a major gap in the accumulating research into centenarians' microbiome characteristics for life extension.
+16 May – A software tool called Allegro is reported to accurately simulate 44 million atoms, running on the Perlmutter supercomputer.
+17 May
+Astronomers confirm the existence of MACS1149-JD1 (JD1), one of the farthest known galaxies from Earth.
+Scientists report, based on genetic studies, a more complicated pathway of human evolution than previously understood. According to the studies, humans evolved from different places and times in Africa, instead of from a single location and period of time.
+The newly discovered exoplanet LP 791-18 d is theorised to be covered with volcanoes, due to the extreme gravitational pull of a super-Earth in the same system.
+A study proposes school curricula start including useful basic life support, noting that e.g. complemented video lessons could be effective.
+18 May
+Astronomers map the paths of potentially hazardous asteroids for the next 1,000 years. At least 28 asteroids of 1 km diameter or larger are found to have non-zero probabilities of a 'deep encounter' with Earth.
+A study reports that more than 50% of freshwater lakes and reservoirs lost volume since 1992 due to human and climatic drivers.
+19 May
+A policies study review, based on a systematic examination of existing methane policies across sectors, concludes that both only "about 13% of methane emissions are covered by methane mitigation policies" and that the effectiveness of these policies "is far from clear".
+Researchers propose a methodological approach and quantifications for reparations from fossil fuel producers. Cross-disciplinary researchers propose academics make universities implement, leadingly, the plant-based dietary transition that an increasingly large and confirmed corpus of studies, to which these contributed to, concludes is vital (7 May).
+Metascience-related events
+Nature reports China has "overtaken the United States as the number one ranked country or territory for contributions to research articles published in the Nature Index group of high-quality natural-science journals", remaining at second place overall. The Nature Index, since 2016, evaluates contribution by the number of articles published in a subgroup of their journals – other potential or less popular approaches and metrics for quantifications of success or impact can or could produce different rankings or annual tables and conclusions.
+34% of neuroscience papers and 23% of medical papers published in 2020 were probably fabricated or plagiarized, according to a preprint study, stemming from paper mills (9 May).
+A time-use research study (10 May) estimates the costs of manuscript (re)formatting to fit journal guidelines, ~$230 million or ~75 million hours of lost academics' time in 2021. As researchers, usually with little time, usually conduct these tasks themselves and manually and the, largely cosmetic, unstandardized changes are required before, not after, the paper is accepted for publication, the study proposes journals start allowing "free-format submissions".
+A study (25 May) highlights a list of problematic persuasive methods in academic articles, such as exaggerating the importance of the work or insufficient contextualization by "Not citing previous work that decreases the perceived novelty of the current work".
+
+21 May – IBM announces that it will begin development of a 100,000-qubit quantum computer, the world's largest and most powerful, to be completed by 2033.
+22 May – A study quantifies "the human cost of global warming", showing current policies "leading to around 2.7 °C global warming could by 2080–2100 leave one-third (22–39%)" of people outside their climate niche (see also 4 May 2020) – humans' long-time range of mean annual temperatures to which their physiology may have largely adapted to. It indicates meeting the 1.5 °C goal would decrease the population exposed to unprecedented heat ~5-fold and ties itself to earlier research by initially noting that quantifying the social cost of carbon in monetary terms, as related or economics studies tend to do, may be inadequate.
+23 May
+Using the Hubble Space Telescope and Gaia spacecraft, an analysis of proper motions of the closest known globular cluster, Messier 4, reveals an excess mass of roughly 800 solar masses in the center. This appears to not be extended, and could thus be the best kinematic evidence for an intermediate-mass black hole (even if an unusually compact cluster of compact objects, white dwarfs, neutron stars or stellar-mass black holes cannot be completely discounted).
+A study identifies plastic chopping boards as a substantial source of ingested microplastics. Researchers show plastic recycling facilities are a major source of microplastic water pollution (1 May).
+Computational neuroscientists show that people with higher intelligence scores in HCP cognitive tests took more time to solve difficult problems and that their higher synchrony between brain areas allowed for better integration of evidence (or progress) from preceding working memory sub-problem processing. Reducing synchrony in "avatar" simulations, that were adjusted and tuned towards personalization, "led decision-making circuits to quickly jump to conclusions". Their codified results may be useful for an understanding of cognition to replicate or imitate in bio-inspired computing.
+Researchers report trends in reasons for HPV vaccine hesitancy during 2010–20.
+24 May
+Scientists show how gene 'FAAH'-related disruption via genetic or epigenome editing can enable pain insensitivity (see also 10 March 2021). Their analyses, mainly about long non-coding RNA 'FAAH-OUT', following from decade-long study of a woman who can't feel pain or anxiety, could also enable novel therapeutic developments against other neurological problems.
+One of the first empirical studies on what real users are shown during their typical use of popular Web search engines interprets its results to show that choices for unreliable news sources for their queries are driven primarily by users' own choices and less by the engine's algorithms. The Web scientists link their findings to the concept of filter bubbles which emphasizes the role of design- and personalization algorithms. On 2 May, a report accompanied by an open letter concludes that Alphabet Inc, against its voluntary promises, still runs climate misinformation ads. Statements by Elon Musk in 2022 suggest YouTube may also show ethically disputed advertising other than science-related misinformation such as extensively showing "scam ads".
+25 May
+5,000 marine species new to science are discovered in the Clipperton fracture zone, a proposed deep sea mining hotspot in the Pacific Ocean.
+Explainable deep learning is used to develop an experimental antibiotic called abaucin, which is shown to be effective against A. baumannii.
+Evidence for the existence of a second Kuiper Belt is presented by NASA scientists, which the New Horizons spacecraft could potentially visit during the late 2020s or early 2030s.
+A study reports observational evidence for problematic fast slowdown of the Antarctic bottom water current.
+Neuroengineers demonstrate induction of a torpor-like state in mice via ultrasound stimulation.
+29 May
+A new record high efficiency of 19.3% for organic solar cells is reported.
+MBR Explorer is announced by the United Arab Emirates Space Agency, an uncrewed mission to explore seven asteroids, which includes an attempted surface landing on 269 Justitia in 2034.
+Scientists provide details of H5N1 bird flu's fast viral evolution of clade 2.3.4.4b including reassortment after "explosive geographic expansion in 2021 among wild birds", with relevance to measures such as existing candidate vaccines.
+31 May
+The first X-ray of a single atom is reported.
+An international study, using modelling and literature assessment, codifies, integrates into and quantifies "safe and just Earth system boundaries" (ESBs) with the context of Earth system stability and minimization of human harm. They expand upon earlier boundary frameworks by incorporating concepts such as intra- and intergenerational justice, propose that their framework may better enable a quantitative foundation for safeguarding the global commons, and report many of the ESBs are already exceeded.
+Healthcare systems related results are published: large increases in medication prices via sustained decrease in their use can cause poorer disease control (8 May), widespread implementation of the particular Alzheimer's disease therapeutic solution lecanemab may increase annual U.S. Medicare spending by $2.0 to $5.1 billion (11 May), mailed HPV self-collection kits with scheduling assistance can lead to greater uptake of cervical cancer screening (11 May), cost-related medication nonadherence occurs in approximately 1 in 5 older adults in the U.S. in 2022 (18 May), and a QALY-based health economics study evaluates the cost-effectiveness of U.S. population-wide screening for CKD (23 May).
+Research on potential current public risk sources is published: the common DBP and BPAF appear to have "substantial impact on the integrity of the sperm nucleus and DNA structure" in mice via oxidative stress (5 May), a preliminary study contextualizes "time spent on social media" as one of the "least influential factors in adolescent mental health" (8 May), ubiquitous environmental contaminant TCE appears to be a risk factor for Parkinson's disease (PD) (15 May), various pesticides are identified as potential risk factors for PD (16 May), researchers demonstrate a two zero-day vulnerabilities-based quick low-cost method – "BrutePrint" – for bypassing common smartphones' fingerprint authentication (18 May), and common sucralose impurity sucralose-6-acetate appears to be DNA damaging with sucralose-sweetened drinks potentially far exceeding the threshold of toxicological concern (29 May).
+Promising innovations relating to global challenges are demonstrated: an open source automated experimentation science platform (BacterAI) for predicting microbial metabolism with little data (4 May), a pesticide alternative against wheat seed loss (22 May), a low-cost smartphone-attachment (BPClip) for blood pressure measurement (29 May), an open source transfer learning-based system (Geneformer) for 
+
+### SOURCE S3: 2021 in science
+https://en.wikipedia.org/wiki/2021_in_science
+
+2021 in science
+https://en.wikipedia.org/wiki/2021_in_science
+
+This is a list of several significant scientific events that occurred or were scheduled to occur in 2021.
+
+
+== Events ==
+
+
+=== January ===
+
+
+=== February ===
+
+
+=== March ===
+
+
+=== April ===
+
+
+=== May ===
+
+
+=== June ===
+
+
+=== July ===
+
+1 July
+Construction begins on the Square Kilometre Array, with first light planned for 2027.
+In the debate about the cognitive impacts of smartphones and digital technology a group reports that, contrary to widespread belief, scientific evidence doesn't show that these technologies harm biological cognitive abilities and that they instead only change predominant ways of cognition – such as a reduced need to remember facts or conduct mathematical calculations by pen and paper outside contemporary schools. However, some activities – like reading novels – that require long attention spans and don't feature ongoing rewarding stimulation may become more challenging in general.
+A study finds that ~9.4% of global deaths between 2000 and 2019 – ~5 million annually – can be attributed to extreme temperature with cold-related ones making up the larger share and decreasing and heat-related ones making up ~0.91 % and increasing.
+2 July
+The first scientific review in the professional academic literature about global plastic pollution in general finds that the rational response to the "global threat" would be "reductions in consumption of virgin plastic materials, along with internationally coordinated strategies for waste management" – such as banning export of plastic waste unless it leads to better recycling – and describes the state of knowledge about "poorly reversible" impacts.
+Researchers report that a mix of microorganisms from cow stomachs could break down three types of plastics.
+Scientists identify GPR75 variants as alleles protective against obesity in ~640,000 sequenced exomes.
+5 July
+Scientists report the discovery of a bone carving, one of the world's oldest works of art, made by Neanderthals about 51,000 years ago.
+A scientific review summarizes evidence from nutrition research for diets for atherosclerosis prevention.
+7 July
+A preprint finds the SARS-CoV-2 Delta variant to cause a ~108 % increased – or more than twice as large – risk for hospitalization, a ~234 % increase for ICU admission and 132% for death compared to non-VOC variants.
+Researchers present a programmable quantum simulator that can operate with 256 qubits.
+8 July – Scientists report that in the past – with little relevance to future evolution – lower temperatures were associated with larger Homo body sizes and that long-term variability in precipitation was correlated with brain size.
+
+10 July – Scientists report in a preprint the discovery of long extrachromosomal DNA structures, they call borgs, which appear to incorporate genes from organisms they encounter. These structures, which could turn out to be an unknown form of giant viruses or "giant linear plasmids", co-occur with a species of archaeon which may host them, shares many of their genes, whose main chromosome is only three times larger and whose capacity for anaerobic oxidation of methane as well as other biological functions – such as production of proteins – the borgs may augment.
+12 July – Scientists report in a preprint that the viral load in the first positive test of infections with the SARS-CoV-2 Delta variant was on average ~1000 times higher than with compared infections during 2020.
+14 July
+Researchers report finding the earliest known fossil life on Earth, in the form of "putative filamentous microfossils", possibly of methanogens and/or methanotrophs, that lived about 3.42-billion-year-old in "a paleo-subseafloor hydrothermal vein system of the Barberton greenstone belt in South Africa."
+Astronomers report the detection, for the first time, of an isotope in the atmosphere of an exoplanet. In specific, the isotope Carbon-13 (13C) was found in the atmosphere of a gas giant exoplanet named TYC 8998-760-1 b.
+Researchers used a brain-computer interface to enable a man who was paralyzed since 2003 to produce comprehensible words and sentences by decoding signals from electrodes in the speech areas of his brain.
+Researchers describe effects of deforestation and climate change in a transformation of Amazonia from carbon sink to carbon source (see above).
+15 July – Scientists report that the Chicxulub impactor likely was an outer main-belt asteroid, a carbonaceous chondrite C-type asteroid.
+16 July
+Recently thought subglacial lakes under the Southern Polar cap of Mars based on a 2018 MARSIS measurement could also be clay minerals and frozen brine.
+Japan achieves a new world record Internet speed over ~3.000 km: 319 Tbit/s, beating a previous record of 178 Tbit/s.
+A study concludes only 1.5-7 % of "regions" of the modern human genome to be specific to modern humans. These regions have neither been altered by archaic hominin DNA due to admixture nor are shared with Neanderthals or Denisovans according to their used genomic datasets. They also found two bursts of changes specific to modern human genomes which involve genes related to brain development and function.
+A study using whole-genome resequencing indicates that Cannabis sativa was first domesticated about 12,000 years ago in the early Neolithic period in East Asia, with the results being consistent with a single domestication origin.
+18 July – Journalists and researchers report the discovery of spyware, called "Pegasus", developed and distributed by a private company which can and has widely been used to infect iOS and Android smartphones often – partly based on 0-day exploits – without the need for any user-interaction or significant clues to the user and then be used to exfiltrate data, track user locations, capture film through its camera, and activate the microphone at any time.
+
+19 July
+Researchers review 217 analyses of on-the-market products and services as well as existing alternatives to mainstream food, holidays, and furnishings, and conclude that total greenhouse gas emissions by Swedes could be lowered by to date up to 36–38 % if consumers – without a decrease in total estimated expenditure or considerations of self-interest rationale – instead were to obtain those they could assess to be more sustainable.
+Researchers report that higher exposure to woodland urban green spaces is associated with improved cognitive development and risks of mental problems for urban 15-16 years old adolescents.
+Scientists report that wild pigs are causing soil disturbance that, among other problems, globally results in annual carbon dioxide emissions equivalent to that of ~1.1 million passenger vehicles, implying that wild pig meat – unlike other meat products – has beneficial effects on the environment.
+
+20 July
+Researchers conclude that a previously rejected abiotic origin of phosphine concentrations on Venus reported in September 2020 – high rates of active plume volcanism – could be plausible.
+A scientific review concludes that, except for poultry, at 50 g/day unprocessed red (~9 % increase) and processed meat (~18 %) appear to be risk factors for ischemic heart disease.
+Scientists report that worldwide adolescent loneliness and depression increased substantially after 2012 and that loneliness in contemporary schools appears to be associated with smartphone access and Internet use.
+
+22 July
+Astronomers using the Atacama Large Millimetre/submillimeter Array (ALMA) report the first clear detection of a moon-forming disc around an exoplanet; in this case, the Jupiter-like planet PDS 70c.
+DeepMind announces that its AlphaFold AI has predicted the structures of over 350,000 proteins, including 98.5% of the ~20,000 proteins in the human body. The 3D data along with their degrees of confidence for accuracy is made freely available with a new database, doubling the previous number of protein structures in the public domain.
+26 July
+The Galileo Project, headed by Avi Loeb, is launched. The project seeks to gather and report scientific evidence of extraterrestrials or extraterrestrial technology – such as of UFOs/UAP with alien origins – on or near Earth via telescope technology.
+Scientists report to have created the first complete neuron-level-resolution 3D map of a monkey brain which they scanned within 100 hours.
+A study finds that the increasing probability of record week-long heat extremes occurrence depends on warming rate, rather than global warming level and provides projections.
+A scientific review summarizes studies about long COVID.
+28 July
+The first direct observation of light from behind a black hole is reported, further confirming Einstein's theory of general relativity.
+Metallic water is prepared for the first time in an ordinary Earth lab.
+In an update to the World Scientists' Warning to Humanity, scientists report that evidence of nearing or crossed tipping points of critical elements of the Earth system is accumulating, that 18 of 31 planetary vital signs have reached record values, that 1990 jurisdictions have formally recognized a state of climate emergency, that frequent and accessible updates on the emergency are needed, that COVID-19 "green recovery" has been insufficient and that root-cause system changes above politics are required.
+29 July – A study indicates gut microbiomes with large amounts of microbes capable of generating unique secondary bile acids are a key element of centenarians' longevity.
+31 July – A kitchen robot – one of the first of its kind – for autonomous preparation of school meal program or delivery-service level amounts of discrete meals is demonstrated.
+
+
+=== August ===
+
+2 August – Engineers report the development of a prototype wave energy converter that is twice as efficient as similar existing experimental technologies, which could be a major step towards practical viability of tapping into the sustainable energy source.
+4 August
+Scientists identify genetic determinants of ovarian ageing and possible effects of extending fertility in women.
+Scientists describe the molecular mechanisms by which insect olfactory systems are sensitive enough to recognize and discriminate a vast number of molecules with very few smell receptors.
+5 August
+New observations of the M-type star L 98-59 and its surrounding system reveal three new bodies: a planet in the habitable zone, an ocean world, and a planet with half the mass of Venus, making it the lightest exoplanet ever to be measured using the radial velocity method.
+A study introduces an early-warning indicator for critical transitions of the Atlantic Meridional Overturning Circulation (AMOC) and finds early-warning signals in eight independent AMOC indices. A, possibly abrupt, likely irreversible collapse from the current strong to a weak mode is thought to have severe impacts on Earth system components and global climate. The Sixth IPCC report assesses a 'medium confidence' that such a collapse won't happen by 2100.
+8 August – The National Ignition Facility achieves a 70% yield, compared to the laser energy required to sustain fusion, from inertial confinement fusion energy, an 8X improvement over previous experiments in spring 2021 and a 25X increase over the yields achieved in 2018.
+9 August
+The Intergovernmental Panel on Climate Change (IPCC) releases the first part of its Sixth Assessment Report, which summarizes the state of physical science on climate change based on over 14,000 papers and concludes that effects of human-caused climate change are now "widespread, rapid, and intensifying".
+Neuroscientists show that transplantation of fecal microbiota from young donor mice into aged recipient mice substantially rejuvenates the brains of the latter, complementing similar results of a 2020 study.
+A scientific review assesses the long-term effects of COVID-19, including in prevalent cases of long COVID.
+A researcher reports that solar superstorms would cause global months-long Internet outages. She describes potential mitigation measures and exceptions – such as user-powered mesh networks, related peer-to-peer applications and new protocols – and the robustness of the current Internet infrastructure.
+10 August
+A study based on OSIRIS-REx data concludes there to be a 1:1750 chance of an impact of asteroid (101955) Bennu by 2300, with the highest chance of impact being in 2182.
+A small-scale study suggests that persistent blood clotting is a cause of long COVID.
+11 August – Researchers report promising results of ongoing testing and development of an engineered monoclonal antibodies based female contraception.
+12 August – Scientists report that the Ayta Magbukun people in the Philippines have the highest level of Denisovan ancestry in the world and describe the related genetic history in the region.
+13 August – Researchers demonstrate that probiotics can help coral reefs mitigate heat stress, indicating that such could make them more resilient to climate change and mitigate coral bleaching.
+16 August
+Scientists conclude that personal carbon allowances could be a component of climate change mitigation. They find that the economic recovery from COVID-19 and novel digital technology capacities open a window of opportunity for first implementations of such monetary/credit feedback and decreasing default levels of emissions concessions.
+Researchers assess regionally-differentiated drivers and risks associated with worldwide pollinator decline, informing globally-relevant policy responses.
+17 August – Scientists report of human brain organoids that could intrinsically develop eye-type sensory structures.
+18 August – A study suggests that the global policy Montreal Protocol intended to control the production of ozone-depleting substances has also substantially mitigated climate change.
+20 August – Medical scientists confirm that hormone irisin confers neurobiological effects of physical exercise and, when its circulating levels are increased, can be an exercise mimetic in mice which may be useful for interventions to improve cognitive function or alleviate Alzheimer's disease.
+22 August – Astronomers conclude in a preprint that – controversially due to there being only few data points – there is high confidence "Planet 9" exists, that it likely has a mass of ~6.2 Earths and is closer than thought previously and report its likely orbit.
+
+24 August
+Cerebras announces a new hardware and software platform that can support AI models of 120 trillion parameters, enabling neural networks greater than the equivalent number of human brain synapses.
+Researchers present a bioprinting method to produce steak-like cultured meat, composed of three types of bovine cell fibers.
+26 August – Astronomers report a new class of habitable exoplanets, named hycean planets (from hydrogen and ocean), which are described as hot, water-covered planets with a hydrogen-rich atmosphere that are possibly capable of harboring life.
+27 August – Scientists report about vaccine effectiveness, pandemic severity impacts and regional prevalence of SARS-CoV-2 Delta variant overall and its newly subdivided subvariants named from AY.1 onwards, the first two of which were differentiated like so – also termed "Delta Plus" – in June. On 10 August a preprint reports a case of asymptomatic transmissions associated with high viral load among vaccinated patients infected by AY.3.
+28 August – The world's northernmost island, a small patch of land measuring 60 x 30 metres, is reported by scientists off the coast of Greenland. The name Qeqertaq Avannarleq is proposed, which means "the northernmost island" in Greenlandic.
+30 August
+The comprehensive 2021 ESC Guidelines on cardiovascular disease prevention is published. On 27 August the 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure is published.
+A preprint study of nationwide data of Israel's vaccination programme finds a strong effect of waning immunity from the Pfizer-BioNTech COVID-19 vaccine after 6 months.
+31 August – Scientists report that the Paleocene–Eocene Thermal Maximum ~56 million years ago was directly preceded by volcanism and that data about the event supports the existence of substantial climate-shifting tipping points in the Earth system.
+
+
+=== September ===
+1 September
+NASA reports the successful sampling of a rock on Mars, named "Rochette", after a less successful first attempt.
+Scientists report the development of a new solar-energy passive off-grid chemically stored on-demand cooling system for houses and/or refrigeration without electrical components which may be useful for climate change mitigation and adaptation.
+
+2 September
+Observation of a new class of supernova triggered by a black hole or neutron star crashing into the core of a companion star is reported by astronomers, based on studies of an extremely luminous source of radio waves called VT 1210+4956.
+Astronomers report the detection of peculiar radio waves from near the galactic center whose unidentified source could represent a new class of astronomical objects.
+A study finds that outdoor air pollution is associated with substantially increased mortality "even at low pollution levels below the current European and North American standards and WHO guideline values". On 22 September, for the first time since 2005, the World Health Organization (WHO), after a systematic review of the accumulated evidence, adjusted their air quality guidelines whose adherence could save millions of lives, protect against future diseases and help meet climate goals.
+3 September
+Bioengineers report the development of a viable CRISPR-Cas gene-editing system, "CasMINI", that is about twice as compact as the commonly used Cas9 and Cas12a.
+Researchers report that autoantibodies against one's own ACE2 enzymes (the major entry point receptors for COVID-19), autoimmune disease, may be a (main) cause of long COVID. Earlier studies suggested this may explain unusual pattern of organ damage by COVID-19.
+Scientists report that the accelerated, higher-variability warming of the Arctic can cause (more frequent) extremely cold winter weather across parts of Asia and North America – including the February 2021 North American cold wave – via a, observed and modeled, stratospheric polar vortex disruption.
+6 September – Experts report that one-third of all chondrichthyes fish species are threatened with extinction, mainly caused by overfishing.
+8 September
+Cysteamine, an antioxidant drug already approved for human use, is shown to reverse atherosclerosis, the process responsible for heart attacks and strokes, in mice.
+Scientists provide the first scientific assessment of the minimum amount of fossil fuels that would need to be secured from extraction per region as well as globally, to allow for a 50% probability of limiting global warming by 2050 to 1.5 °C.
+Scientists report that Earth is reflecting less light – a dimming of ~0.5% in reflectance over two decades may have both been co-caused by climate change as well as substantially increase global warming.
+10 September
+Scientists report what could be the discovery of the oldest rock art, likely dating back to ~169–226,000 years ago, much older than what was previously thought to be the earliest known drawing, made ~73,000 years ago. Children likely intentionally placed a series of hands and feet in mud. The findings could also be the earliest evidence of Hominins on the above 4000 m a.s.l. high Tibetan Plateau.
+43 expert scientists publish the first scientific framework version that – via integration, review, clarifications and standardization – enables the evaluation of levels of protection of marine protected areas and can serve as a guide for improving, planning and monitoring marine protection-quality and -extents such as in efforts towards the 30%-protection-goal of the "Global Deal For Nature" and the UN's SDG 14.
+The CDC reports that despite prevalence of the Delta variant people vaccinated against COVID-19 are ~11 times less likely to die from COVID-19 (age-standardized rates of 1.6 versus 0.1 and 1.1 versus 0.1 weekly deaths per 100,000 U.S. citizens), showing vaccines' effectiveness at preventing severe disease.
+
+13 September – A scientific review concludes that accumulating data suggests dietary restriction (DR) – mainly intermittent fasting and caloric restriction – results in many of the same beneficial changes in adult humans as in studied organisms, potentially increasing health- and lifespan. A review published on 22 September provides an overview of DR as an intervention and develops a framework for a proposed field of "precision nutrigeroscience". A study published on 29 September identifies circadian-regulated autophagy as a critical contributor to intermittent time-restricted fasting-mediated lifespan extension in Drosophila and suggests that only certain forms of and/or combinations with intermittent fasting – intervals during which no food but only e.g. water and tea/coffee are ingested – may be effective beyond the benefits of healthy body weight.
+15 September
+Physicists report candidate dark energy particles, Sun-produced local environment-adjusted "chameleon particles", at the dark matter detector XENON1T experiment.
+Scientists confirm that widespread phytoplankton blooms can be a feedback effect of wildfires. The climate change-exacerbated 2019–2020 Australian wildfires caused oceanic deposition of wildfire aerosols, enhancing marine productivity and thereby increased oceanic carbon dioxide uptake. A study using satellite data complements these findings, constraining the amount of CO2 emissions of the fires from November 2019 to January 2020 to around 715 million tons.
+Media outlets report that the world's first cultured coffee products have been created by two biotechnology companies, still awaiting regulatory approval for near-term commercialization. Such products, for which multiple companies' R&D have acquired substantial funding, may have equal or highly similar effects, composition and taste as natural products but use less water, generate less carbon emissions, require less labor and cause no deforestation.
+16 September – Scientists report evidence of clothes being made 120,000 years ago based on findings in deposits in Morocco, a country in the northwestern part of Africa.
+17 September
+Scientists report that harmful algal blooms, which have been linked to deforestation, global warming and soil erosion, are proliferating in lakes and rivers around the globe. They add that such toxic algal blooms were a prominent feature of previous mass extinction events, in particular of the End-Permian Extinction.
+Researchers report in a preprint the discovery of i.a. the so far closest known relative virus, with a 96.8% similarity, to SARS-CoV-2 in samples from wild horseshoe bats in northern Laos – 0.7% more similar than the virus RaTG13 discovered in China in 2013. Their findings indicate that, as of 2021, SARS-CoV-2-like viruses potentially infectious for humans circulate in bats in the Indochinese peninsula and that the pandemic virus may not originate from Wuhan. Other scientists complement these findings, reporting in a preprint published on 20 September, that they could not find any SARS-CoV-2 related viruses in any samples collected in China, including from the only two domestic caves where RaTG13 and RmYN02 were detected, indicating such viruses may currently not circulate in bats in the country.
+22 September – Astronomers report the discovery of a nearby spherical structure, a 'superbubble', on the edges of which giant molecular clouds (Perseus and Taurus) with regions of star formation are being formed, the Per-Tau Shell.
+23 September
+Scientists report the discovery of human footprints in the state of New Mexico that are understood to be ~23,000 years old, around the time of the last Ice Age.
+Researchers report the world's first artificial synthesis of starch. The material essential for many products and the most common carbohydrate in human diets was made from CO2 in a cell-free process and could reduce land, pesticide and water use as well as greenhouse gas emissions while increasing food security.
+After commissioning two impact assessment studies and a technology analysis study, the European Commission proposes the implementation of a standardization – for versions of USB-C – of phone charger products, which may increase device-interoperability, convergence and convenience for consumers while decreasing resource-needs, redundancy and electronic waste.
+
+24 September
+Researchers conclude that projecting effects – such as regional inhabitability, human migration and food insecurity – of greenhouse gas emissions only for up to 2100, as widely practiced in research and policy-making, is short-sighted and model climate change scenarios for up to 2500.
+Media outlets report that in Japan the first CRISPR-edited food has gone on public sale. Tomatoes were genetically modified for around five times the normal amoun
+
+### SOURCE S4: WWF - Endangered Species Conservation | World Wildlife Fund
+http://www.nationalgeographic.com/wildworld/profiles/terrestrial/pa/pa1106.html
+
+WWF - Endangered Species Conservation | World Wildlife Fund
+http://www.nationalgeographic.com/wildworld/profiles/terrestrial/pa/pa1106.html
+
+Title: WWF - Endangered Species Conservation | World Wildlife Fund
+
+URL Source: http://www.nationalgeographic.com/wildworld/profiles/terrestrial/pa/pa1106.html
+
+Final URL: https://www.worldwildlife.org/
+
+Markdown Content:
+[Skip to main content](https://www.worldwildlife.org/#main-content)[Skip to Main Content](https://www.worldwildlife.org/#content)
+
+![Image 1: African elephant newborn calf walking alongside its mother in the Masai Mara National Reserve, Kenya.](https://assets.worldwildlife.org/www-prd/images/Medium_WW1508005.width-800.format-webp.webp)
+
+© Klein & Hubert/www.naturepl.com
+
+## Protect nature before 2026 ends
+
+Act now to save vulnerable wildlife and protect our beautiful planet. You'll make the future brighter for nature with your year-end tax-deductible gift to WWF.
+
+Choose your donation amount:
+
+*   $25 
+*   $50 
+*   $100 
+*   $250 
+*   $1,000 
+*   Other 
+*   Other 2 
+
+[WWF](https://www.worldwildlife.org/)
+
+*    Our work  
+
+ Our work  
+
+    *   [About WWF](https://www.worldwildlife.org/about/)
+    *   [Locally led conservation](https://www.worldwildlife.org/our-work/locally-led-conservation/)
+    *   [Conservation areas](https://www.worldwildlife.org/our-work/conservation-areas/)
+    *   [Sustainability](https://www.worldwildlife.org/our-work/sustainability/)
+    *   [Success stories](https://www.worldwildlife.org/about/wwf-success-stories/)
+    *   [Experts](https://www.worldwildlife.org/about/experts/)
+
+    *   [Science](https://www.worldwildlife.org/our-work/science/)
+    *   [Climate](https://www.worldwildlife.org/our-work/climate/)
+    *   [Public policy](https://www.worldwildlife.org/our-work/policy/)
+    *   [Business](https://www.worldwildlife.org/our-work/sustainability/business/)
+    *   [Nature finance](https://www.worldwildlife.org/our-work/nature-finance/)
+    *   [High-impact philanthropy](https://www.worldwildlife.org/our-work/high-impact-philanthropy/)
+
+[![Image 2: Looking toward the sky in a canopy of green trees in a forest.](https://assets.worldwildlife.org/www-prd/images/_WW1298193.2e16d0ba.fill-435x250.format-webp.webp) Nature doesn’t just surround us—it sustains us. Every day, it protects and provides for us. Why nature needs us now](https://www.worldwildlife.org/support/campaigns/nature-needs-us-now/)
+
+[What we do](https://www.worldwildlife.org/our-work/)
+
+*    Places  
+
+ Places  
+
+    *   [Africa](https://www.worldwildlife.org/places/where-wwf-works-africa/)
+    *   [Asia](https://www.worldwildlife.org/places/where-wwf-works-in-asia/)
+    *   [North America](https://www.worldwildlife.org/places/where-wwf-works-north-america/)
+    *   [South America](https://www.worldwildlife.org/places/where-wwf-works_south-america/)
+    *   [Oceans](https://www.worldwildlife.org/our-work/oceans/seascapes/)
+
+[![Image 3: View of the tops of trees in a forest in the Amazon with sunlight dappling on a portion of the treetops.](https://assets.worldwildlife.org/www-prd/images/wwfcmsprodimagesFores.2e16d0ba.fill-435x250.format-webp.webp) TAKE ACTION: Nature needs us now to protect the tropical forests that make our lives possible. Protect tropical forests](https://protect.worldwildlife.org/page/90373/petition/1?en_og_source=Web_ActivismAction&ea.tracking.id=Web_Topnav)
+
+[Where we work](https://www.worldwildlife.org/our-work/conservation-areas/)
+
+*    Species  
+
+ Species  
+
+    *   [Bison](https://www.worldwildlife.org/species/plains-bison/)
+    *   [Elephants](https://www.worldwildlife.org/species/elephant/)
+    *   [Gorillas](https://www.worldwildlife.org/species/gorilla/)
+    *   [Jaguars](https://www.worldwildlife.org/species/jaguar/)
+    *   [Rhinos](https://www.worldwildlife.org/species/rhino/)
+
+    *   [Sea turtles](https://www.worldwildlife.org/species/sea-turtle/)
+    *   [Tigers](https://www.worldwildlife.org/species/tiger/)
+    *   [Snow leopard](https://www.worldwildlife.org/species/snow-leopard/)
+    *   [Whales](https://www.worldwildlife.org/species/whale/)
+    *   [All species A-Z](https://www.worldwildlife.org/species/)
+
+[![Image 4: Composite image of a leaf sheep plush, WWF species reusable bag, and adoption certificate from the Online Gift Center.](https://assets.worldwildlife.org/www-prd/images/leafsheep-fullkit-75-.2e16d0ba.fill-435x250.format-webp.webp) Support WWF's global efforts to protect wild animals and their habitats and choose from kits with plush and more. Adopt a species](https://gifts.worldwildlife.org/gift-center/gifts/Species-Adoptions?sort=2&sc=AWY2702OQ20918A10110RX&s_subsrc=topnav)
+
+[Wildlife conservation](https://www.worldwildlife.org/our-work/wildlife/)
+
+*    Get involved  
+
+ Get involved  
+
+    *   [Take action](https://www.worldwildlife.org/support/advocacy/)
+    *   [Fundraise](https://www.worldwildlife.org/support/fundraise/)
+    *   [Educational resources](https://www.worldwildlife.org/resources/teaching-resources/)
+    *   [Become a Panda Ambassador](https://www.worldwildlife.org/support/advocacy/panda-ambassadors/)
+    *   [Give at work](https://tsc.worldwildlife.org/page/supportwwf)
+    *   [Travel with us](https://www.worldwildlife.org/support/travel/)
+
+Explore
+
+    *   [Get email and text updates](https://protect.worldwildlife.org/page/50225/subscribe/1?en_og_source=Web_EmailSignup&ea.tracking.id=Web_Topnav)
+    *   [Send ecards](https://www.worldwildlife.org/support/ecards/)
+    *   [Download wallpaper](https://protect.worldwildlife.org/page/50287/data/1?en_og_source=Web_EmailSignup&ea.tracking.id=Web_Topnav)
+    *   [Green tips](https://www.worldwildlife.org/resources/tips/green-tips/)
+    *   [Well-being](https://www.worldwildlife.org/resources/mental-health-and-nature/)
+
+## Connect with us
+
+[Facebook profile](https://www.facebook.com/worldwildlifefund)[X.com profile](https://twitter.com/World_Wildlife)[Instagram profile](https://www.instagram.com/world_wildlife)[Linkedin profile](https://www.linkedin.com/company/166973)
+
+[See all ways to get involved](https://www.worldwildlife.org/support/)
+
+*   [Gifts](https://gifts.worldwildlife.org/gift-center/?sc=AWY2604OQ20474A09177RX&s_subsrc=topnav) Gifts      
+*   [Donate](https://protect.worldwildlife.org/page/73525/action/1?en_og_source=Web_Donation&ea.tracking.id=Web_Topnav&supporter.appealCode=AWE2705OQ18299A10370RX) 
+
+ Donate  
+
+Popular ways to give
+
+    *   [Make a donation](https://protect.worldwildlife.org/page/52716/action/1?en_og_source=Web_Donation&ea.tracking.id=Web_Topnav&supporter.appealCode=AWE2604OQ18336A07147RX)
+    *   [Donate in someone’s name](https://protect.worldwildlife.org/page/52883/donate/1?en_og_source=Web_Donation&ea.tracking.id=Web_Topnav&supporter.appealCode=AWE2604OQ18336A06078RX)
+    *   [Respond to our TV ad with a monthly gift](https://protect.worldwildlife.org/page/87661/donate/1?en_og_source=Web_DRTV&ea.tracking.id=Web_Topnav&supporter.appealCode=AWS2604OQ18336A09179RX)
+    *   [Renew your membership](https://protect.worldwildlife.org/page/81448/action/1?en_og_source=Web_Donation&ea.tracking.id=Web_Topnav&supporter.appealCode=AWE2604OQ18336A01571RX)
+    *   [Join as a Partner in Conservation](https://www.worldwildlife.org/support/philanthropy/partners-in-conservation/)
+
+More giving options
+
+    *   [Donor-Advised Funds](https://wwf.planmylegacy.org/donor-advised-funds)
+    *   [Charitable IRA distributions](https://www.worldwildlife.org/support/philanthropy/tax-smart-ways-to-support-wwf/individual-retirement-accounts-iras/)
+    *   [Charitable Gift Annuities](https://wwf.planmylegacy.org/charitable-gift-annuities)
+    *   [Gifts of stock](https://www.worldwildlife.org/support/philanthropy/tax-smart-ways-to-support-wwf/stocks-mutual-funds-or-bonds/)
+    *   [Legacy giving](https://wwf.planmylegacy.org/)
+
+[![Image 5: A herd of African elephants walk towards the camera. The adults protectively surround the calves.](https://assets.worldwildlife.org/www-prd/images/_WW1508070.2e16d0ba.fill-435x250.format-webp.webp) Before 2026 ends, can you help save endangered species and protect the future of nature? Donate today](https://protect.worldwildlife.org/page/73525/action/1?en_og_source=Web_Donation&ea.tracking.id=Web_Button&supporter.appealCode=AWE2706OQ20794A10603RX)
+
+[See all ways to support](https://www.worldwildlife.org/support/give/)
+
+Open Navigation
+
+ Search  Search
+
+[WWF](https://www.worldwildlife.org/)Open Navigation
+
+*    Our work 
+
+Back to Our work  
+    *           *   [About WWF](https://www.worldwildlife.org/about/)
+        *   [Locally led conservation](https://www.worldwildlife.org/our-work/locally-led-conservation/)
+        *   [Conservation areas](https://www.worldwildlife.org/our-work/conservation-areas/)
+        *   [Sustainability](https://www.worldwildlife.org/our-work/sustainability/)
+        *   [Success stories](https://www.worldwildlife.org/about/wwf-success-stories/)
+        *   [Experts](https://www.worldwildlife.org/about/expert

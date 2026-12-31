@@ -1,0 +1,30 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Kola Peninsula",
+  "url": "https://en.wikipedia.org/wiki/Kola_Peninsula",
+  "file": "wiki-Kola_Peninsula.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "2023 in science",
+  "url": "https://en.wikipedia.org/wiki/2023_in_science",
+  "file": "wiki-2023_in_science.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "2021 in science",
+  "url": "https://en.wikipedia.org/wiki/2021_in_science",
+  "file": "wiki-2021_in_science.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "WWF - Endangered Species Conservation | World Wildlife Fund",
+  "url": "http://www.nationalgeographic.com/wildworld/profiles/terrestrial/pa/pa1106.html",
+  "file": "web-4.md"
+ }
+]
