@@ -626,5 +626,15 @@
   "url": "",
   "at": "2026-12-31T00:49:51.462Z",
   "from": "network-hq"
+ },
+ {
+  "id": "6ff3aeb2-547f-4d79-966c-3d6ce1cb2703",
+  "type": "reject",
+  "slug": "antarctica-subglacial-lakes",
+  "gate": "approve_script",
+  "note": "Rewrite for the ear: a person telling a gripping story, short sentences, at most two numbers per scene, one unit system, rounded. No serial data (coordinates, prices, sphere weights, exact dates of every step). Each scene: a question, what happened, why it matters. Open on the drill stopping just above a lake nobody has seen.",
+  "url": "",
+  "at": "2026-12-31T00:49:58.682Z",
+  "from": "network-hq"
  }
 ]
