@@ -694,5 +694,14 @@
   "url": "",
   "at": "2026-12-31T16:35:41.819Z",
   "from": "network-hq"
+ },
+ {
+  "id": "13351fea-0c37-4688-ad75-253b176cd033",
+  "type": "start",
+  "slug": "krafla-magma",
+  "note": "",
+  "url": "",
+  "at": "2026-12-31T20:30:41.390Z",
+  "from": "network-hq"
  }
 ]
