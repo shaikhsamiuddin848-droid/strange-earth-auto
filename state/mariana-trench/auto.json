@@ -25,73 +25,85 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T06:33:20.201Z",
+   "at": "2026-12-31T09:27:43.562Z",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2313 words · ⚠ 1 unconfirmed points, see the fact check",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T06:33:20.204Z",
+   "at": "2026-12-31T09:27:43.568Z",
    "note": "approved by Claude after rewriting 8 scenes",
-   "error": null
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T06:38:07.224Z",
-   "at": "2026-12-31T06:40:33.970Z",
+   "at": "2026-12-31T09:27:43.571Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 13
    },
-   "seconds": 147
+   "seconds": 147,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2026-12-31T06:40:33.972Z",
-   "at": "2026-12-31T06:59:28.602Z",
+   "at": "2026-12-31T09:27:43.574Z",
    "result": {
     "photos": 102,
     "sheets": 6
    },
-   "seconds": 1135
+   "seconds": 1135,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-31T08:06:23.190Z",
+   "at": "2026-12-31T09:27:43.581Z",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: real place 70% (photos 543s + maps 6s) · context 158s · own graphics 73s · AI 0% · 43 photos used · 17 video clips",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-31T08:34:17.300Z",
-   "at": "2026-12-31T09:11:52.682Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-mariana-trench/draft-preview.mp4",
-    "realPct": 67,
-    "aiPct": 0,
-    "warnings": 35,
-    "summary": "real place 67% (photos 520s + maps 6s) · context 204s · own graphics 50s · AI 0% · 38 photos used · 7 video clips · 14 mood shots"
-   },
-   "seconds": 2255
+   "request": null,
+   "at": "2026-12-31T09:27:43.584Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-31T09:11:52.683Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T09:27:43.587Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T09:27:43.591Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T09:27:43.594Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T09:27:43.597Z"
+  },
+  "renders": {
+   "status": "done",
+   "error": null,
+   "request": null,
+   "at": "2026-12-31T09:27:43.578Z"
   }
  },
  "log": [
@@ -181,5 +193,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: real place 70% (photos 543s + maps 6s) · context 158s · own graphics 73s · AI 0% · 43 photos used · 17 video clips"
   }
  ],
- "updated": "2026-12-31T09:11:52.683Z"
+ "updated": "2026-12-31T09:27:43.597Z"
 }
