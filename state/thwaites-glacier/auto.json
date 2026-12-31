@@ -25,15 +25,16 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T08:23:34.005Z",
+   "at": "2026-12-31T08:25:50.646Z",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1977 words · ⚠ 2 unconfirmed points, see the fact check",
    "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-31T08:24:39.094Z",
-   "note": "Rewrite for the ear: a person telling a story, short sentences. Say each measure ONCE, in one unit system, rounded, max two numbers per scene. Lead with people on the ice and under it (the robot, the camp, the ship), then what they found. Calm and honest about sea level, no doom."
+   "status": "done",
+   "at": "2026-12-31T08:25:50.649Z",
+   "note": "approved by Claude after corrections",
+   "error": null
   },
   "voice": {
    "status": "todo"
@@ -125,7 +126,12 @@
    "at": "2026-12-31T08:23:34.005Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1977 words · ⚠ 2 unconfirmed points, see the fact check"
+  },
+  {
+   "at": "2026-12-31T08:25:50.649Z",
+   "stage": "approve_script",
+   "note": "approved by Claude after corrections"
   }
  ],
- "updated": "2026-12-31T08:24:39.094Z"
+ "updated": "2026-12-31T08:25:50.649Z"
 }
