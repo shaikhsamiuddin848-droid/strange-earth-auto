@@ -636,5 +636,15 @@
   "url": "",
   "at": "2026-12-31T00:49:58.682Z",
   "from": "network-hq"
+ },
+ {
+  "id": "36934011-41c1-453c-a920-78193810bba3",
+  "type": "reject",
+  "slug": "thwaites-glacier",
+  "gate": "approve_script",
+  "note": "Rewrite for the ear: a person telling a story, short sentences. Say each measure ONCE, in one unit system, rounded, max two numbers per scene. Lead with people on the ice and under it (the robot, the camp, the ship), then what they found. Calm and honest about sea level, no doom.",
+  "url": "",
+  "at": "2026-12-31T00:50:23.087Z",
+  "from": "network-hq"
  }
 ]
