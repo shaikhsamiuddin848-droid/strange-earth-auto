@@ -32,7 +32,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-31T03:03:08.402Z",
+   "at": "2026-12-31T03:28:32.400Z",
    "note": "Rewrite for the ear: a person telling a gripping story, short sentences, at most two numbers per scene, one unit system, rounded. No serial data (coordinates, prices, sphere weights, exact dates of every step). Each scene: a question, what happened, why it matters. Open on the bottle in the dark, then ask how it got there."
   },
   "voice": {
@@ -117,5 +117,5 @@
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2313 words · ⚠ 1 unconfirmed points, see the fact check"
   }
  ],
- "updated": "2026-12-31T03:27:55.161Z"
+ "updated": "2026-12-31T03:28:32.400Z"
 }
