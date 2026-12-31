@@ -49,13 +49,19 @@
    "seconds": 125
   },
   "photos": {
-   "status": "running",
+   "status": "done",
    "error": null,
    "started": "2026-12-31T08:30:27.577Z",
-   "at": "2026-12-31T08:30:27.578Z"
+   "at": "2026-12-31T08:43:48.487Z",
+   "result": {
+    "photos": 58,
+    "sheets": 3
+   },
+   "seconds": 801
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-31T08:43:48.491Z"
   },
   "draft": {
    "status": "todo"
@@ -150,5 +156,5 @@
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2026-12-31T08:30:27.578Z"
+ "updated": "2026-12-31T08:43:48.491Z"
 }
