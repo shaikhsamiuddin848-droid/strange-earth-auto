@@ -1,0 +1,274 @@
+You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Video: "What They Found Under 2 Miles of Antarctic Ice" about LAKE VOSTOK (EAST ANTARCTICA · ANTARCTICA; lat -78.4644, lon 106.8361).
+I am attaching 3 CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …; vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return an edit plan.
+Rules (the channel's view count depends on them):
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. If the video visits SEVERAL places, "this place" is the place that scene talks about: match every photo to the scene's own place, and give "pins" (see the answer shape) for every scene about another place than the one above, else the globe shows the wrong country. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
+- VIDEO CLIPS (vNN, written "ph:v01") bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+- 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\"num\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
+- "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
+- "pos": "50% 10%" on portrait photos so heads/tops are not cut.
+- music: 5–8 sections, each [track, first scene] with tracks: night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
+- thumbs: 3 options {"img": "cNNN", "l1": "2-4 HEAVY", "l2": "WORDS", "pos": "50% 50%", "zoom": "130%", "size": "170", "tag": "REAL PHOTO · PLACE", "news": {"tag": "RED LABEL, 2-4 WORDS", "head": "2-3 BIG WORDS!", "glow": "x,y,r", "arrow": "x,y,rot"}}; the words must NOT repeat the title; one big focal object; sharp photo. "news" is the second, news-style set (red label + white headline bar on the same photo, 1280x720 frame): glow = red hot-spot on the focal object, arrow points at it (optional ring "x,y,r" = green circle, optional "b": "cNNN" for a split second photo); the headline must still be true to the video (no "BREAKING", no "LIVE", no NASA/CNN or other logos).
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
+```json
+{
+ "kinds": { "c001": "place", "c002": "context", "c003": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
+  "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
+ },
+ "pins": { "07": { "name": "MOUNT SINABUNG", "country": "NORTH SUMATRA · INDONESIA", "lat": 3.17, "lon": 98.392 } },
+ "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
+ "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
+}
+```
+pins: only when the video visits several places; leave it out for one place. kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PHOTOS (id | title | description | date) ==========
+c001 | Leaving Lake Baikal behind (15211757487).jpg | Between Ulan-Ude and Irkutsk the trains go around the south end of Lake Baikal and then clim a mountain pass before drop | 2014-07-15
+c002 | Hypotheses for bright radar observation.png | This is Figure 2 from Schroeder &amp; Steinbrugge 2021. Three hypotheses to explain the bright basal radar reflections a | 2021-09-15
+c003 | Trista.Vick.Majors.jpg | Photo of Trista Vick-Majors | 2016-08-28
+c004 | Schematic of bright radar reflections suggesting a subglacial lake on Mars.png | This is Figure 1 from Schroeder &amp; Steinbrugge 2021. It demonstrates the bright basal reflection under the South Pola | 2021-09-15
+c005 | Sovetskaya lake modis 2004 lrg.jpg | Across the rippling, crevassed whitescape of the East Antarctic Ice Sheet, two unusual shapes appear in this grayscale s | November 2
+c006 | Mt Redoubt 2009-03-21 1237756418 ak231.JPG | Fumarole on Mount Redoubt, Alaska, USA. One day before the eruption of 2009-03-22 the volcano shows steam venting and th | 2009-03-21
+c007 | Kasei Vallis ESA202381.jpg | This vertical view shows the mouth of Kasei Vallis, one of the largest outflow channels on Mars. The image was taken by  | 2004-02-18
+c008 | Lake Vostok NASA.jpg | Using the RADARSAT dataset of Antarctica, the abandoned Russian station on top of frozen Lake Vostok is visible. It is i | 1997/09/26
+c009 | First view of the bottom of Antarctic subglacial Lake Whillans.jpg | First view of the bottom of Antarctic subglacial Lake Whillans, captured by the high-resolution imaging system aboard th | 2013-02-28
+c010 | Lake Vostok drill 2011.jpg | An artist's cross-section of Lake Vostok, the largest known subglacial lake in Antarctica. Liquid water is thought to ta | 2007
+c011 | A student tests the Micro-Submersible Lake Exploration Device used to access Ant | A student tests the Micro-Submersible Lake Exploration Device used to access Antarctic subglacial Lake Whillans. About t | 2011-12-04
+c012 | Phalacrocorax carbo, Egretta garzetta and Mareca strepera in Taudha Lake.jpg | Great Cormorant (Phalacrocorax carbo), Little Egret (Egretta garzetta) and Gadwall (Mareca strepera) in Taudaha Lake, ne | 2019-12-01
+c013 | Great cormorant landing.jpg | Great cormorant (Phalacrocorax carbo) landing in Taudaha lake, Nepal. | 2024-11-27
+c014 | Baikal, Cape Burhan, Olkhon Island, Lake Baikal, Russia.jpg | Cape Burhan with Shaman Rock, Shamanka Rock. The rock formation is made of white marble, dolomite, limestone, with inclu | 2015-09-10
+c015 | Antarctic Lakes - Sub-glacial aquatic system.jpg | An artist's representation of the Antarctic aquatic system scientists believe is buried beneath the Antarctic ice sheet. | 2007
+c016 | Spouthead Gill Waterfall Wasdale Lake District 2025 01.jpg | Waterfall and natural pool near Wasdale Head, along Spouthead Gill, with Great End in the background (Lake District Nati | 2025-08-12
+c017 | Mars-SubglacialWater-SouthPoleRegion-20180725.jpg | A Watery Lake Is Detected on Mars, Raising the Potential for Alien Life - The discovery suggests that watery conditions  | 2018-07-25
+c018 | Wasdale Tree under Kirk Fell Lake District 2025 01.jpg | Sycamore tree (Acer pseudoplatanus) in Wasdale, surrounded by dry stone walls, with the waterfall between Kirk Fell and  | 2025-08-13
+c019 | LakeVostok-Location.jpg | Location of Lake Vostok in Antarctica. The original is a composite satellite photo from NASA. | Uploaded 1
+c020 | Mountains in snow, Mountain lake, Chola Valley, Nepal, Himalayas.jpg | Mountains in snow. Mountain lake. View to the east on descending from Cho La Pass into Chola Valley, 5,200 metres (17,10 | 2009-10-18
+c021 | Nundkol and Gangabal Lakes of Kashmir.jpg | From a high ridge, twin alpine lakes emerge in quiet symmetry, their still surfaces reflecting the stark geometry of the | 2023-08-17
+c022 | 2024-11-19-Central Park-0669.jpg | View over The Lake (Central Park) to Building San Remo in autumn. | 2024-11-19
+c023 | Lake Pedder From Mt Eliza.jpg | Lake Pedder from Mt Eliza, Southwest National Park, Tasmanian Wilderness World Heritage Area, Tasmania, Australia. | 
+c024 | Lake MacKay Australia.jpg | Lake Mackay, Australia, by Copernicus Sentinel-2B satellite. Brown hills speckle the eastern part of Australia’s Lake Ma | 2017-03-15
+c025 | Grot pavilion in Tsarskoe Selo.jpg | Grotto pavillion in Catherine park of Tsarskoe Selo, Saint Petersburg, Russia. | Taken on 3
+c026 | Fountain Of The Great Lakes.jpg | Fountain of the Great Lakes at the Art Institute of Chicago in USA. | 2010-05-14
+c027 | Lake effect snow bands over the Great Lakes region (2268-643).jpg | Lake effect snow bands over the Great Lakes region. Cold air moving over theGreat Lakes and some upper-level energy aide | 7 January 
+c028 | The Great Salt Lake of Utah.jpg | The Great Salt Lake of Utah | 1875-01-01
+c029 | Great Slave Lake.jpg | Great Slave Lake, Northern Bay, NWT, Canada | 2009-07
+c030 | Озеро Восток.png | Lake Vostok drill 2011 | 2018-12-04
+c031 | Mackenzie Bay, Antarctica (6923372947).jpg | Off the northeastern edge of Antarctica’s Amery Ice Shelf lies Mackenzie Bay, which was painted with a ghostly blue-gree | 2012-02-23
+c032 | Озеро Лебединое, Карасье, Тапауза.jpg | Находкинский городской округ Приморского края. | 2021-07-21
+c033 | Озеро Лебединое. Тапауза.jpg | П-ов Трудный, Приморский край. | 2021-07-21
+c034 | Вид на озеро Лебединое, залив Восток с хребта Восток.jpg | П-ов Трудный, Приморский край. | 2021-07-06
+c035 | Habitability solar system.png | Chart presenting a brief overview of considerations on the habitability of some relevant planets, moons, and dwarf plane | 2022-08-09
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Ross Ice Shelf, Antarctica 2.webm | The Ross Ice Shelf is the largest ice shelf of Antarctica (as of 2013, an area of roughly 500,809 square kilometres (193 | 
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Moraine Lake and Rocky Mountains Video | Turquoise Moraine Lake and majestic Rocky Mountains in Canada's Banff National Park. moraine lake, banff national park,  | 
+v04 | VIDEO CLIP 9s, STOCK | VIDEO CLIP: Emperor penguin colony on Antarctic ice Video | A colony of emperor penguins and chicks on the snowy ice of Antarctica. penguin, emperor penguin, penguin chick, bird, s | 
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sailboats on Lake Traunsee by Schloss Ort Video | Sailboats glide across Lake Traunsee with Schloss Ort and the Austrian Alps in the background. sailboats, lake, castle,  | 
+v06 | VIDEO CLIP 9.67s, STOCK | VIDEO CLIP: Floating virus and bacterium particles video | 3D animation of green virus particles and a bacterium floating in a microscopic environment. virus, health, medical, flu | 
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Antique Antarctica Map Video | Close-up of an antique map showing Antarctica and the South Pole. Antarctica, map, antique, vintage, atlas, cartography, | 
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Geothermal sulfur fumarole Video | A yellow sulfur fumarole bubbles and releases steam in a geothermal area. volcano, sulfur, fumarole, geothermal, hot-spr | 
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Saturn’s rings and moons video | Animated view of Saturn, its rings, moons, and a nebula in deep space. planet, Saturn, ring, planetary-ring, asteroid, r | 
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Wind turbine rotating against blue sky Video | A wind turbine rotates against a blue sky, generating clean, renewable energy. wind turbine, blue sky, renewable energy, | 
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 62.8s)
+  0.40  The drill bit hangs in the ice.
+  3.05  Hundreds of feet down, water no human has ever touched.
+  7.21  It is 1998.
+  9.66  The team has just pulled the longest ice core in history — nearly two and a half miles of frozen time.
+  16.22  But they stop.
+  17.94  On purpose.
+  19.68  They halt the drill a football field's length short of the lake.
+  23.62  Below them lies a freshwater sea the size of Lake Ontario, buried under two and a half miles of ice.
+  30.34  The hole stays open only because sixty tons of toxic drilling fluid weigh it down.
+  35.85  If they break through, that column drops straight into the cleanest water on the planet.
+  41.07  So they pull back.
+  42.99  They wait.
+  44.52  The question is simple: how do you sample a lake without poisoning it?
+  49.10  The answer will take twenty years.
+  52.00  It will spark a race between nations.
+  55.08  And what they find will change how we look for life on other worlds — ice moons like Europa and Enceladus.
+SCENE 02 (length 63.5s)
+  0.40  The ice sheet presses down with miles of thickness, and that crushing weight lowers the freezing point.
+  6.18  At the same time, heat from the bedrock below warms the lake bottom.
+  10.69  The result is a freshwater sea that never freezes, stretching vast—about the size of Connecticut—and sitting deep below sea level.
+  19.06  The water is strange, holding fifty times more dissolved gas than any surface lake.
+  24.73  Nitrogen and oxygen get trapped in icy cages called clathrates, structures that only form under extreme pressure.
+  31.98  If you brought them up, they would fall apart.
+  35.10  Even the lake breathes: the pull of the sun and moon lifts the surface a fraction of an inch, and a magnetic anomaly on the eastern shore hints that the crust is thinning there.
+  44.47  The water is not stagnant, as the entire volume replaces itself every thirteen thousand years as melting and freezing balance out.
+  52.71  The darkness is total, and the pressure is immense.
+  56.25  Yet the question remains: could anything survive in that cold, high-pressure, nutrient-starved dark?
+SCENE 03 (length 59.8s)
+  0.40  A Russian revolutionary once argued that miles of ice could press down hard enough to melt its own bottom.
+  6.64  Peter Kropotkin wrote that over a century ago.
+  10.07  The math held up decades later when a glaciologist named Igor Zotikov ran the numbers.
+  15.94  But theory needs proof.
+  18.23  That proof came from a geographer, Andrey Kapitsa.
+  22.06  He had sent sound waves down through the ice at Vostok Station in the early sixties, just to measure thickness.
+  28.70  The records sat in a drawer for thirty years, forgotten.
+  32.93  Then, at a Cambridge symposium, Kapitsa pulled those old lines out again.
+  38.10  He stared at them and saw what he had missed: the reflections did not match rock.
+  43.15  They matched water, deep and flat.
+  46.11  It was the first hard evidence.
+  48.72  British radar flights in the 1970s had traced the same flat boundary, but nobody noticed.
+  55.25  No one linked the two until a satellite looked down.
+SCENE 04 (length 48.7s)
+  0.40  Then a satellite turned its radar eye toward the center of the ice cap.
+  4.83  It saw a flat patch the size of a Great Lake.
+  8.28  The ice above the water floats level, like a tabletop.
+  12.25  That flatness was the signature they needed.
+  15.46  It confirmed what airborne radar had hinted at decades earlier.
+  19.73  They had mapped a lake the size of Lake Ontario without a single boot on the ground.
+  24.91  The lake sits in many connected basins, each several miles wide.
+  29.73  Below them lies hundreds of feet of deep ancient sediment.
+  33.54  That sediment could hold a unique record of Antarctica before the ice, from a time when forests grew here.
+  40.29  The lake had been sealed under the ice for millions of years.
+  44.24  And now, everyone wanted to be the first to reach it.
+SCENE 05 (length 61s)
+  0.40  After two decades of drilling, the Russian team was fifty meters from the lake.
+  5.38  They switched to a heated drill tip and a clean fluid.
+  9.06  The plan was to stop when a sensor touched water, pull the drill up, and let lake water rise and freeze into a plug at the bottom of the hole.
+  17.27  But the long Antarctic winter came early.
+  20.38  They had to leave in early February, and the entire drilling team flew out on 6 February 2011.
+  26.97  When they returned the next January, drilling resumed toward the lake.
+  31.51  On 6 February 2012 the sensor finally triggered.
+  35.94  State media announced success.
+  38.78  But the project leader told a science journal two days later that the data still needed checking; he could not confirm they had actually reached the lake surface.
+  47.94  A few days later the institute made it official.
+  51.45  Two men stayed behind to monitor the borehole as the others departed.
+  55.90  Next summer they would drill down again to sample that frozen plug.
+SCENE 06 (length 58.3s)
+  0.40  They went back the next summer.
+  2.77  They drilled down to that frozen plug.
+  5.73  The first core of lake ice came up.
+  8.65  It was full of kerosene and Freon from the drilling fluid.
+  12.63  They found hundreds of contaminant species.
+  15.99  One bacterium had no match in any database.
+  19.68  The lab chief said it probably just eats kerosene.
+  23.35  Years later they tried a new clean probe.
+  26.68  It brought up a little water.
+  29.14  But the water shot up the hole five hundred meters — ten times higher than expected.
+  34.56  The method failed.
+  36.56  Money ran out.
+  38.44  They admitted the samples were too dirty for real science.
+  42.50  Meanwhile other teams studied old ice cores.
+  45.91  They found thousands of gene sequences.
+  49.11  But two microbiologists said it was almost certainly just dirt from the non-sterile drill.
+  54.97  The lake kept its secrets.
+SCENE 07 (length 64.7s)
+  0.40  So how do you touch a lake without leaving fingerprints?
+  4.12  A team from the United States had a different idea.
+  7.88  No kerosene.
+  9.71  No Freon.
+  11.43  Just hot water.
+  13.35  They filtered it, cleaned it, and used it to melt a hole through half a mile of ice.
+  18.80  The target was Lake Whillans, on the other side of the continent from Vostok.
+  23.36  It is nothing like that giant.
+  25.99  It is a small lake, and only about as deep as a swimming pool.
+  30.27  But small was good.
+  32.30  Small was reachable.
+  34.41  In January 2013, the hole broke through.
+  38.44  A camera went down first, to see if the way was open.
+  42.46  It was.
+  43.93  Then came the bottles, and the tubes for the mud.
+  47.38  For the first time, people held clean water from a lake under the Antarctic ice.
+  52.75  And under the microscope, that water was full of cells.
+  56.80  Thousands of kinds of microbes, living not on sunlight, but on chemical energy from the rock and the mud around them.
+SCENE 08 (length 61.9s)
+  0.40  They took the lake water back to the lab.
+  3.31  Put drops in Petri dishes.
+  5.91  The microbes woke up and multiplied fast.
+  9.43  That was the proof.
+  11.33  They were not just dead cells frozen in ancient mud.
+  15.05  They were alive.
+  16.90  Active.
+  18.33  Hungry.
+  19.75  Two years later, the team lowered a camera down a different hole.
+  24.10  Near where the glacier lifts off the bedrock and meets the sea.
+  28.10  They were looking for a link between the lake and the ocean.
+  31.56  Did not find that link.
+  33.78  But the camera caught something else.
+  36.47  Small fish darting in the dark water.
+  39.50  Crustaceans scuttling on the bottom.
+  42.36  Life in the ocean cavity, right under the ice shelf.
+  46.25  No sunlight reaches there.
+  48.58  Just chemistry and current.
+  50.95  The fish were about the length of a hand.
+  53.92  The crustaceans looked like pale shrimp.
+  57.00  They swam in seawater that had crept in from the open ocean.
+SCENE 09 (length 55.4s)
+  0.40  The microbes at Whillans were alive.
+  3.31  But that lake was not alone.
+  5.63  For a long time, scientists thought each lake was sealed off, isolated under the ice.
+  11.42  Then a satellite saw the ice surface rise and fall across West Antarctica.
+  16.41  The movement meant water was flowing between lakes through hidden channels.
+  21.02  They fill and drain like a slow heartbeat.
+  24.19  By the time the next satellite flew, over a hundred such lakes had been mapped.
+  29.17  The discovery changed everything.
+  31.86  Drill into one lake and you risk poisoning the whole network.
+  35.92  A newer, sharper satellite found two more lakes hiding near the Whillans and Mercer streams.
+  41.82  The whole system has now emptied and refilled three times since we started watching.
+  47.10  Even on the other side of the continent, a surface lake vanished in days.
+  51.89  The map is still being drawn.
+SCENE 10 (length 59.7s)
+  0.40  What holds a lake down when it is buried under miles of ice?
+  4.40  Mostly, weight.
+  6.44  The ice around the edges presses harder than the water can push back, and that works like a seal around the rim of a jar.
+  13.43  As long as the seal holds, the lake stays where it is.
+  17.54  But seals can fail.
+  19.70  If the water finds a weak spot, it starts to move.
+  23.69  Moving water melts the ice around it, and the channel gets wider.
+  28.27  A wider channel carries more water, and more water melts more ice.
+  32.99  In Iceland, where volcanoes sit under glaciers, people have watched this happen.
+  38.14  A quiet river turns into a flood that can tear out bridges.
+  42.24  They have their own word for it: jökulhlaup, a glacier run.
+  46.56  In Antarctica, nobody stands at the river to see it.
+  50.53  The water runs in the dark, from one lake to the next, and the only sign on top is a patch of snow that slowly sinks by a few feet.
+SCENE 11 (length 73.4s)
+  0.40  Why does any of this matter beyond Antarctica?
+  3.72  Because of Whillans.
+  5.69  A whole food web, alive in total darkness.
+  9.49  It runs on ancient carbon and chemical energy, not sunlight.
+  13.84  That is exactly what we might find on icy moons like Europa.
+  18.28  Mars is a different story.
+  20.68  The radar picture is messy.
+  23.11  One radar, MARSIS on a European orbiter, saw a bright patch twenty kilometers across, a mile and a half down under the south pole.
+  31.75  But another radar, SHARAD on a NASA orbiter, flying higher frequency, sees nothing there.
+  38.07  And these bright spots show up all over the place, in all sorts of conditions.
+  43.11  Scientists argue about what they are.
+  46.20  Could be lakes of perchlorate brine, that is very salty water that stays liquid in the cold.
+  52.15  Could be just salty ice.
+  54.47  Or smectite, a kind of clay.
+  57.41  Or volcanic rock.
+  59.45  If there is liquid water down there despite the cold and pressure, it might hold dormant microbes.
+  65.60  Our own subglacial microbes show how: they just endure on rock and chemistry, waiting patiently for energy.
+SCENE 12 (length 52.3s)
+  0.40  There is one more thing down there, and it is not alive.
+  4.21  It is carbon.
+  5.91  Long before the ice, parts of this land were sea floor.
+  9.96  Tiny sea creatures died and sank into the mud, and the mud is still there, under the glaciers.
+  15.77  The microbes are eating it, very slowly.
+  19.12  So what happens to that old carbon if the ice above it shrinks?
+  23.27  Some scientists worry that part of it could end up in the air as gas, and add to the warming.
+  28.91  How much, and how fast?
+  31.62  Nobody can say yet.
+  33.88  That is why the next clean hole matters.
+  36.99  And each one is hard.
+  39.14  You need tons of equipment, a short summer, and a hole that starts freezing shut the moment you stop heating it.
+  45.61  Most of what we know still comes from above, from satellites watching the ice rise and fall.
+SCENE 13 (length 51.7s)
+  0.40  John Priscu calls this Earth's largest wetland.
+  4.09  A vast hidden realm where thousands of microbial species cycle nutrients in total darkness, driven by ancient carbon and chemosynthesis.
+  12.87  And it all sits under a place that looks, from above, like nothing but white.
+  17.73  Antarctic subglacial lakes alone hold an estimated ten thousand cubic kilometers of water, roughly fifteen percent of the planet's liquid freshwater.
+  27.04  Every drill hole, every satellite pass, every clean sample adds a piece to a puzzle that began with a revolutionary's theory and a geographer's seismic lines in 1959.
+  37.73  The water is still down there.
+  40.22  Rising and falling with the tides.
+  43.15  Moving through channels we are only beginning to map.
+  46.73  Holding secrets of Earth's past and clues to life elsewhere.

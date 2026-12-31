@@ -24,15 +24,15 @@
    "note": "written by Claude (free claude.ai)"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-31T00:50:26.528Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 2622 words",
-   "request": "Rewrite for the ear: a person telling a gripping story, short sentences, at most two numbers per scene, one unit system, rounded. No serial data (coordinates, prices, sphere weights, exact dates of every step). Each scene: a question, what happened, why it matters. Open on the bottle in the dark, then ask how it got there.",
+   "status": "done",
+   "at": "2026-12-31T01:10:18.740Z",
+   "note": "free Claude: 2442 words",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2026-12-31T00:50:26.461Z",
+   "status": "waiting",
+   "at": "2026-12-31T01:10:18.742Z",
    "note": "Rewrite for the ear: a person telling a gripping story, short sentences, at most two numbers per scene, one unit system, rounded. No serial data (coordinates, prices, sphere weights, exact dates of every step). Each scene: a question, what happened, why it matters. Open on the bottle in the dark, then ask how it got there."
   },
   "voice": {
@@ -90,7 +90,12 @@
    "at": "2026-12-31T00:50:26.461Z",
    "stage": "approve_script",
    "note": "Rewrite for the ear: a person telling a gripping story, short sentences, at most two numbers per scene, one unit system, rounded. No serial data (coordinates, prices, sphere weights, exact dates of every step). Each scene: a question, what happened, why it matters. Open on the bottle in the dark, then ask how it got there."
+  },
+  {
+   "at": "2026-12-31T01:10:18.740Z",
+   "stage": "factcheck",
+   "note": "free Claude: 2442 words"
   }
  ],
- "updated": "2026-12-31T00:50:26.529Z"
+ "updated": "2026-12-31T01:10:18.742Z"
 }
