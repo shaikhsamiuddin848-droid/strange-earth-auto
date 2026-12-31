@@ -1,4 +1,9 @@
-# Fact check: mariana-trench (Claude, free claude.ai, 2026-12-31)
+🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude
+
+## ⚠ 1 points are NOT confirmed by the sources: check them before you approve
+- Scene 0: the second check could not run — unusable answer (0 characters, {"message":"All credentials for model z-ai/glm-5.3:free are cooling down","type":"rate_li
+
+# Fact check: mariana-trench (free AI, free claude.ai, 2026-12-31)
 
 - Scene 1: Corrected "100 percent of amphipods collected from depths between 25,725 and 33,629 feet" to "every single amphipod collected from these depths" (source says 100% but depth range converted to meters in source; kept rounded feet for ear). Changed "eight tons per square inch" to "eight tons on every square inch" for spoken flow. Removed exact coordinates and monument acreage (serial data).
 - Scene 2: Kept 26,850 feet and 4,475 fathoms as the two numbers. Removed station number 225 and exact coordinates. Rounded "76 years" from 1875-1951.
@@ -14,4 +19,4 @@
 - Scene 12: Kept two numbers: 37,000 ft (hydrophone rating), 23 days. Removed 35,580 ft, 35,840 ft ±49 ft, 35,876 ft ±20 ft, 6-10 km, 2 km. Rounded "over thirty-five thousand five hundred eighty feet deep."
 - Scene 13: Kept two numbers: 22 people, 19 in Limiting Factor. Removed ISA licenses, "moratoria," "decades or never come." Ended on strong open question per rules.
 
-Result: 2442 words, 13 scenes. Title: "What They Found at the Bottom of the Mariana Trench"
+Result: 2313 words, 13 scenes. Title: "What They Found at the Bottom of the Mariana Trench"

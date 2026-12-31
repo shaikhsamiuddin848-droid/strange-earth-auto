@@ -25,14 +25,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T01:10:18.740Z",
-   "note": "free Claude: 2442 words",
+   "at": "2026-12-31T03:27:55.161Z",
+   "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2313 words · ⚠ 1 unconfirmed points, see the fact check",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-31T01:10:18.742Z",
+   "at": "2026-12-31T03:03:08.402Z",
    "note": "Rewrite for the ear: a person telling a gripping story, short sentences, at most two numbers per scene, one unit system, rounded. No serial data (coordinates, prices, sphere weights, exact dates of every step). Each scene: a question, what happened, why it matters. Open on the bottle in the dark, then ask how it got there."
   },
   "voice": {
@@ -95,7 +95,27 @@
    "at": "2026-12-31T01:10:18.740Z",
    "stage": "factcheck",
    "note": "free Claude: 2442 words"
+  },
+  {
+   "at": "2026-12-31T02:13:25.643Z",
+   "stage": "factcheck",
+   "note": "free Claude: 2313 words"
+  },
+  {
+   "at": "2026-12-31T02:38:11.486Z",
+   "stage": "factcheck",
+   "note": "free Claude: 2313 words"
+  },
+  {
+   "at": "2026-12-31T03:03:08.401Z",
+   "stage": "factcheck",
+   "note": "free Claude: 2313 words"
+  },
+  {
+   "at": "2026-12-31T03:27:55.161Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2313 words · ⚠ 1 unconfirmed points, see the fact check"
   }
  ],
- "updated": "2026-12-31T01:10:18.742Z"
+ "updated": "2026-12-31T03:27:55.161Z"
 }
