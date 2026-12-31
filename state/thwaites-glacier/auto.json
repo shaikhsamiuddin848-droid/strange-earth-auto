@@ -24,15 +24,16 @@
    "note": "written by Claude (free claude.ai)"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2026-12-30T13:05:22.553Z",
+   "status": "waiting",
+   "at": "2026-12-31T00:50:51.495Z",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 2087 words · ⚠ 2 unconfirmed points, see the fact check",
-   "request": null,
+   "request": "Rewrite for the ear: a person telling a story, short sentences. Say each measure ONCE, in one unit system, rounded, max two numbers per scene. Lead with people on the ice and under it (the robot, the camp, the ship), then what they found. Calm and honest about sea level, no doom.",
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-30T13:06:12.921Z"
+   "status": "rejected",
+   "at": "2026-12-31T00:50:51.451Z",
+   "note": "Rewrite for the ear: a person telling a story, short sentences. Say each measure ONCE, in one unit system, rounded, max two numbers per scene. Lead with people on the ice and under it (the robot, the camp, the ship), then what they found. Calm and honest about sea level, no doom."
   },
   "voice": {
    "status": "todo"
@@ -89,7 +90,12 @@
    "at": "2026-12-30T13:05:22.553Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 2087 words · ⚠ 2 unconfirmed points, see the fact check"
+  },
+  {
+   "at": "2026-12-31T00:50:51.451Z",
+   "stage": "approve_script",
+   "note": "Rewrite for the ear: a person telling a story, short sentences. Say each measure ONCE, in one unit system, rounded, max two numbers per scene. Lead with people on the ice and under it (the robot, the camp, the ship), then what they found. Calm and honest about sea level, no doom."
   }
  ],
- "updated": "2026-12-30T13:06:12.921Z"
+ "updated": "2026-12-31T00:50:51.495Z"
 }

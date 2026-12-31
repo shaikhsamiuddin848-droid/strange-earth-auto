@@ -1,0 +1,784 @@
+You are the fact checker and editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Below are: the channel rules, a DRAFT narration written by a free AI model (it often invents dates and numbers), and the RAW SOURCES.
+
+YOUR JOB
+1. Check every number, date, name and claim in the narration against the RAW SOURCES only. Fix anything the sources do not support, soften what is unsettled ("by some estimates", "scientists think"), cut invented details. Attribute disputed claims ("South Korea says…").
+2. Fix rule breaks: hook in the first 15 seconds (strangest concrete fact + a question), no "This Is Real" / "Welcome to Strange Earth" / "in this video", no hype words, American spelling, miles/feet/°F first with metric after, no repeated content between scenes, a strong ending.
+3. Keep it about 2,000 words in total (12+ minutes): 13 scenes, each one paragraph of spoken narration (about 170 words; the last scene about 80). Write numbers so they read well aloud.
+4. Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
+5. THE CHANNEL OWNER ASKED FOR THESE CHANGES: Rewrite for the ear: a person telling a story, short sentences. Say each measure ONCE, in one unit system, rounded, max two numbers per scene. Lead with people on the ice and under it (the robot, the camp, the ship), then what they found. Calm and honest about sea level, no doom.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, no other text before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (all 13 scenes)
+<<<FACTCHECK>>>
+- short list of what you changed and why
+
+========== CHANNEL RULES ==========
+# Strange Earth: channel rules
+
+The user's own existing channel (@StrangeEarth99, 50 videos before it joined this system on 2026-11-24). Keep its name, badge and topic family; fix what kept views at 1–30 per video.
+
+## What went wrong before (don't repeat)
+- **Footage didn't show the real place.** The Devil's Kettle video ran a random dark stock waterfall and a forest stream. The thumbnail promises a spectacular place, the video shows something generic → viewers leave.
+- **Videos got shorter** (8–10 min → 4–6 min) while the two best ones were 8+ min.
+- **"Pretty place" topics** (pink lake, chocolate hills, salt mirror) got 1–3 views. Danger / human story / insane scale got the views (jungle cave 231, catacombs 127).
+- **Titles**: "This Is Real" on half of them, some read like keyword lists ("The Chocolate Hills Hundreds of Matching Hills").
+- **Thumbnails**: all one formula, text repeats the title, fantasy AI picture.
+- **No chapters, no sources** in descriptions; 50 videos in 2 months (quantity over quality).
+
+## Look (what makes it a Strange Earth video)
+- 1920×1080, natural rich colour. Feel: an explorer's field journal — wonder first, then the danger.
+- **At least half of every video is the real place**: archive photos (`npm run archive`), NASA/Landsat/Sentinel satellite views, maps, licensed footage of that exact place. Every still gets a slow push/pan.
+- AI stills (`npm run kaggle`) only for what no camera can show: under the ground, cut-aways, the past, the "what would happen" moments. Never present an AI image as a photo of the place.
+- Never stock footage of a *different* place pretending to be this one. If a generic clip is used (e.g. lava, fog), the narration must be general at that moment.
+- First 30 s: globe/map zoom down to the place + a **location pin tag** (name, country, coordinates, Bebas Neue + DM Mono, sulphur yellow on dark soil).
+- **Big numbers** on 5–8 key facts (sulphur yellow Bebas count-up + parchment unit).
+- **Cut-away diagrams** when the mystery is about how it works (where the water goes, why the lake explodes): simple field-journal style drawings on parchment.
+- Cut every 4–6 s; vary shot types (map, photo, satellite, diagram, number, AI cut-away) — no two alike in a row.
+- Look must stay distinct from Decoded Planet (dark news cards), Last Light (cold teal film), Mega Machines (warm gold), Impact Desk (paper case file). See `channels/STYLES.md`.
+
+## Script
+- **Length: aim for 20–30 min (~3,000–4,500 words)**; the hard floor stays 12 min (~2,000 words). Top Earth-discovery channels (New Nature, Astrum Earth, Mr. Science: ~1M+ median views, research in `channels/_research/discovery-niche.md`) run 18–40 min. Only go long when the topic really has the story; never pad.
+- **Discovery structure (default for one-place videos):**
+  1. **Cold open (0:00–0:30)**: straight onto the real place (globe zoom + pin tag) and ONE "impossible" fact that makes the viewer ask how ("a lake under 2 miles of ice that never froze", "a hole so deep the rock flowed like plastic"). End on the question the video answers. No "Welcome to Strange Earth".
+  2. **The story of how we found out**: the history/expedition thread in order, with real people and dates (e.g. HMS Challenger 1875 → Trieste 1960 → Cameron 2012) — **or a layer-by-layer descent** (surface → 1 mile → the bottom), each layer a new strange fact and a new danger.
+  3. **Today's risk / race**: what is happening there now — who is drilling, mining, racing, what could go wrong, what the newest evidence says. End with one last strange thought, not a subscribe request.
+- Other format options still fine: **One place, deep** (mystery → people it affected → theories → answer → what next) and **Compilation** "N places where …" (5–7 places, each with its own pin tag) — good for pretty-place topics that would be thin alone.
+- Keep the danger / human-story angle in every video: someone died, nearly died, risked everything, or lives there now.
+- Every claim true and sourced; list sources in the description. Say "scientists think" where it's not settled. A discovery must be a real published finding, never "NASA confirmed" hype.
+- Narration: ai33 ElevenLabs **Adam** voice (profile.json; since video #2), calm documentary tone, second person sometimes ("If you stood here…"). Fallback edge-tts `en-GB-RyanNeural` -4%.
+
+## Titles
+- A concrete claim, number or contradiction + tension. Under ~60 characters.
+- **Discovery formats that win (use when they fit, rotate them):**
+  - "What They Found Under ___" / "What They Found at the Bottom of ___"
+  - "The ___ That Shouldn't Exist"
+  - "We Were Wrong About ___"
+  - "Why Scientists Are Drilling Into ___"
+  - plus the existing claim/number style ("This Lake Killed 1,746 People in One Night").
+- **Honest-title rule:** the title and thumbnail must be true to what the video shows. Never "NASA CONFIRMED", "SHOCKING", "BREAKING", "UNREAL", "WATCH NOW", ALL-CAPS hype, fake news bars, fake LIVE tags or other organisations' logos (NASA, CNN…). Channels doing that sit at 1–3K views; the honest-curiosity ones get millions.
+- Never "This Is Real", "Mystery No One Agrees", or the place name dumped at the end.
+- Good: "Scientists Threw Dye Into This Waterfall. Nothing Came Out." · "This Lake Killed 1,746 People in One Night" · "A Cave So Big It Makes Its Own Clouds" · "The Lakes Under Antarctica That Shouldn't Exist".
+
+## Thumbnails
+- Keep the gold STRANGE EARTH badge top-right.
+- 2–4 heavy words in yellow/white that add to the title, never repeat it ("WHERE DOES IT GO?" is OK, "THE CHOCOLATE HILLS" is not).
+- One focal object, big. Prefer a real photo pushed in colour + red circle/arrow; AI scene allowed only if it shows something that really exists there.
+- Premium look: one big cinematic visual of the real place (or a true cut-away of it). No fake news bars, LIVE tags or other organisations' logos.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Publishing
+- Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
+- 1–2 videos a week, better ones, instead of one a day.
+
+
+========== DRAFT (title: Why Scientists Are Drilling Into the Doomsday Glacier) ==========
+<<<SCENE 1: The Widest Glacier>>>
+A single block of ice in Antarctica is seventy-five miles, or one hundred twenty kilometers wide, making it the broadest glacier on the planet. The Thwaites Glacier covers an area of seventy-four thousand square miles, which is roughly one hundred ninety-two thousand square kilometers. To put that in perspective, this one glacier is larger than the entire state of Florida and only slightly smaller than the island of Great Britain. It is not just wide, but incredibly thick, with ice measuring between two thousand six hundred and three thousand nine hundred feet from the bedrock to the surface. Because of its immense mass, when the glacier sheds ice into the sea, the events are so violent they are seismically detectable at ranges of up to one thousand miles. If you stood at its edge, you would be looking at the single most important piece of ice on Earth. But why are researchers so concerned about a place that was only first sighted by human eyes in nineteen forty? The answer lies in what happens if this massive wall of ice ever stops holding its ground.
+<<<SCENE 2: The Doomsday Nickname>>>
+While some media outlets have dubbed it the "Doomsday Glacier," many leading researchers criticize this label as alarmist and inaccurate. Regardless of the name, the numbers are sobering. The melting of Thwaites currently accounts for four percent of global sea level rise, a figure that has doubled since the mid-nineteen nineties. If the glacier were to melt entirely, it would raise global sea levels by twenty-five and a half inches, or sixty-five centimeters—more than twice the total rise observed since nineteen oh one. The greater concern is the glacier’s role as a potential stabilizer for the West Antarctic Ice Sheet. Scientists have advanced the hypothesis that Thwaites acts as a "cork in a bottle," holding back the rest of the ice sheet. If this hypothesis holds true and the glacier collapses, it could trigger the loss of the entire sheet, potentially raising global sea levels by an estimated ten feet, or three point three meters. Such a scenario, while not an inevitable certainty, would be catastrophic, permanently flooding coastal cities and low-lying islands home to tens of millions of people.
+<<<SCENE 3: Mapping the Unknown>>>
+The realization that this region holds the fate of the entire ice sheet did not happen overnight. It emerged from a fundamental shift in how researchers viewed the continent. During the nineteen sixties and seventies, early radar measurement flights began to reveal the hidden topography beneath the ice, showing that the bedrock slopes downward and sits well below sea level. By the nineteen eighties, this data allowed scientists to move beyond static mapping and develop a more dynamic understanding of ice flow. They advanced the theory that Thwaites and its neighbor, Pine Island Glacier, formed the "weak underbelly" of the West Antarctic Ice Sheet. This was a critical turning point in glaciology; it was no longer just about measuring the size of the ice, but modeling how the geometry of the bed—sloping inland without significant rock ridges to act as speed bumps—could lead to an irreversible, runaway retreat. This shift in perspective transformed the glacier from a remote, frozen feature into a central, active variable in global climate models, highlighting the extreme vulnerability of the entire West Antarctic system.
+<<<SCENE 4: The Sloping Bed>>>
+This vulnerability centers on the "grounding line," the critical junction where the glacier lifts off the seabed to become a floating ice shelf. As the ocean warms, these currents force their way into the subglacial cavity, attacking the ice from beneath. Because the bed deepens inland, each increment of retreat exposes a thicker section of ice to the encroaching water. This creates a vicious cycle: the further the grounding line recedes, the more warm water can penetrate, which in turn accelerates the melting and forces the line to retreat even further. It is a self-sustaining process of decay that bypasses surface conditions entirely. Because this mechanism is driven by the geometry of the interface between ice and ocean, researchers increasingly view the retreat as a phenomenon that may have already crossed a critical threshold. This suggests the glacier could continue its decline regardless of whether global temperatures stabilize in the future.
+<<<SCENE 5: The Manhattan Cavity>>>
+Ice-penetrating radar revealed a startling discovery that fundamentally changed our understanding of how fast the glacier is dying. Researchers found a massive underwater cavity hidden deep beneath the ice, measuring nearly one thousand one hundred fifty feet tall and two and a half miles wide. This single, cavernous hole in the ice is two-thirds the size of Manhattan island. Most concerning was the fact that this enormous void had formed in just the previous three years. When a hole this large opens up, it allows warm currents to circulate deep inside the glacier's structure, accelerating the melt from the inside out. This finding proved that the interaction between the ice and the ocean is far more complex than simple surface melting alone. These subglacial canals and streams are constantly expanding, creating a swamp-like environment beneath the ice that reduces friction and allows the glacier to slide toward the sea with less and less resistance every single year.
+<<<SCENE 6: Volcanoes Under the Ice>>>
+Adding to the complexity of the melt is a hidden heat source from deep within the Earth. Scientists have mapped one hundred thirty-eight volcanoes beneath the West Antarctic Ice Sheet, ninety-one of which were previously unknown until twenty-seventeen. Marie Byrd Land, where Thwaites is located, has a high density of these subglacial volcanoes. In some areas, the geothermal heat flow is nearly twice the global average, and in certain hotspots, it is three and a half times higher. While this volcanic activity is not the primary cause of the current retreat, the heat from magma flows can significantly affect how the ice melts and slides. There is also a strange feedback loop at play: as the massive weight of the ice is lost to the sea, the land undergoes what is called isostatic rebound. This reduction in pressure can actually increase the risk of volcanic eruptions. However, some of these volcanoes are over half a mile tall and currently act as massive roadblocks, potentially slowing down the ice flow in the later stages of the glacier's retreat.
+<<<SCENE 7: The Fifty Million Dollar Mission>>>
+This five-year mission, launched by the United Kingdom and the United States, is one of the most ambitious Antarctic efforts in over seventy years, involving more than one hundred scientists and costing fifty million dollars. The logistics are staggering. The nearest permanently occupied research station, McMurdo, is more than 994 miles away. Researchers must rely on specialized aircraft and massive icebreakers to reach the site. Some teams spend upwards of four months camping on the ice, enduring some of the harshest conditions on the planet to collect geophysical data. They use a dense grid of radar and satellite imagery to analyze how slippery the bed is and how the ice slides over rocks and sediments. The goal is to reduce the uncertainty in our climate models, as current estimates for the glacier's contribution to sea level rise over the next century range from half an inch to nearly two inches.
+<<<SCENE 8: Drilling Two Thousand Feet>>>
+One of the most critical moments of the collaboration occurred in twenty-twenty when a team led by scientist Britney Schmidt used a hot-water drill to pierce through the glacier. They bored a hole two thousand feet, or six hundred meters, deep to reach the point where the ice meets the ocean. This was the first time humans had ever seen the grounding line of the Thwaites Glacier from the inside. Drilling through such thick ice in the middle of a frozen wilderness requires incredible precision and massive amounts of energy. Once the hole was open, the team had a limited window to deploy their instruments before the freezing temperatures closed the passage. This borehole acted as a portal into a world that has been sealed away for thousands of years. By reaching the underside of the glacier, the researchers could finally measure the exact temperature and salinity of the water that is eating away at the ice. What they found was both surprising and deeply concerning for the future of our global coastlines.
+<<<SCENE 9: The Icefin Robot>>>
+Britney Schmidt and her team utilized the specialized robotic mini-submarine, Icefin, to investigate the dark waters beneath the ice. Originally developed to one day explore the icy moon of Jupiter, Europa, the slender, torpedo-shaped robot proved to be the perfect tool for this extreme environment. Over nine months, it navigated the treacherous space between the glacier and the seafloor, providing scientists with high-definition views of the underside of the ice for the first time. The robot’s sensors and cameras revealed numerous unexpected cracks, or crevasses, where melting proceeded much faster. While these crevassed areas make up only ten percent of the glacier's underside, they are responsible for twenty-seven percent of its total ice loss. Data also confirmed that the water temperature at the baseline was over thirty-six degrees Fahrenheit, or two degrees Celsius, above the freezing point. Without Icefin, these internal structures would have remained invisible to satellites, leaving a massive gap in our understanding of the glacier's health.
+<<<SCENE 10: Crevasses and Hidden Melt>>>
+The data Icefin sent back revealed a surprising contradiction. While the overall melting rate at the flat bottom of the glacier was actually slower than many computer models had predicted, the robot found that the ice was being destroyed in a much more surgical way. It discovered numerous cracks, or crevasses, where the melting was proceeding at an accelerated pace. These crevassed areas make up only ten percent of the glacier's underside, yet they are responsible for twenty-seven percent of its total ice loss. Warm water is funneled into these weak points, widening the cracks and causing the ice to fracture from within. This means the glacier is not just thinning; it is shattering. Additionally, researchers found that during strong spring tides, meltwater can flow up to nearly four miles, or six kilometers, further inland than previously thought. This increased exposure to salty, warm water could potentially double the rate of ice loss compared to previous projections, making the "weak underbelly" even more fragile than we imagined.
+<<<SCENE 11: Holding On By Its Fingernails>>>
+Today, the Thwaites Glacier is described by scientists as holding on "by its fingernails." A major calving event in twenty-oh-two saw an iceberg the size of Rhode Island, named B-twenty-two, break off from the glacier. While a large piece of it remained stuck on the seafloor for years, providing some stability, it began to drift away in twenty-twenty-two. The eastern ice shelf, which acts as a brace for the glacier, is now covered in massive cracks. While some models predict this shelf could collapse within a decade, the "marine ice cliff instability" hypothesis driving these projections remains a subject of scientific debate, with some researchers suggesting the loss of the ice shelf might have less impact than currently feared. Regardless, studies of the seabed have revealed "ribs" left behind by the glacier in the past, showing that it once retreated at a rate of one point three miles per year—twice as fast as what we see today. If the glacier is dislodged from the small ridges currently holding it back, it could return to that rapid retreat.
+<<<SCENE 12: Engineering a Solution>>>
+The desperation to save the glacier has led to proposals for radical geoengineering, but these ideas face immense hurdles. Beyond the sheer scale of building artificial berms or braces, there are profound ethical and legal questions about intervening in a global commons. Who has the authority to alter the Antarctic environment, and what happens if these projects fail or cause unforeseen damage to the delicate polar ecosystem? Technically, the challenges are equally daunting. Anchoring massive structures into the seafloor, miles deep in high-pressure, freezing subglacial environments, requires engineering capabilities that have never been tested at this scale. There is no guarantee these interventions would work, and critics warn they might simply delay the inevitable or create new, unpredictable risks. For now, these plans remain theoretical, while the ice continues to thin and the cracks spread across the giant, leaving scientists to weigh the risks of action against the catastrophic consequences of doing nothing.
+<<<SCENE 13: The Final Countdown>>>
+The future of our coastlines may depend on whether this ice can be physically reinforced or if the warm water has already won the race. While the full collapse of the West Antarctic Ice Sheet could take centuries or even millennia, the process has clearly begun. Scientists continue to watch the grounding line, knowing that the most important geological event of the twenty-first century is happening in total darkness, two thousand feet beneath the ice.
+
+========== RAW SOURCES ==========
+### SOURCE S1: Thwaites Glacier
+https://en.wikipedia.org/wiki/Thwaites_Glacier
+
+Thwaites Glacier
+https://en.wikipedia.org/wiki/Thwaites_Glacier
+
+Thwaites Glacier is an unusually broad and vast Antarctic glacier located east of Mount Murphy, on the Walgreen Coast of Marie Byrd Land. It was initially sighted by polar researchers in 1940, mapped in 1959–1966 and officially named in 1967, after the late American glaciologist Fredrik Turville Thwaites. The glacier flows into Pine Island Bay, part of the Amundsen Sea, at surface speeds which exceed 2 kilometres (1.2 mi) per year near its grounding line. Its fastest-flowing grounded ice is centered between 50 and 100 kilometres (31 and 62 mi) east of Mount Murphy. Like many other parts of the cryosphere, it has been adversely affected by climate change, and provides one of the more notable examples of the retreat of glaciers since 1850.
+Thwaites Glacier is closely monitored for its potential to elevate sea levels. Since the 1980s, Thwaites and Pine Island Glacier have been described as part of the "weak underbelly" of the West Antarctic Ice Sheet, in part because they seem vulnerable to irreversible retreat and collapse even under relatively little warming, but mainly because if they go, the entire ice sheet is likely to eventually follow. This hypothesis is based on both theoretical studies of the stability of marine ice sheets and observations of large changes on these two glaciers. In recent years, the flow of both of these glaciers has accelerated, their surfaces have lowered, and their grounding lines have retreated. They are believed very likely to eventually collapse without any further warming. The outsized danger Thwaites poses has led to some reporters nicknaming it the Doomsday Glacier, although this nickname is controversial among scientists.
+The Thwaites Ice Shelf, a floating ice shelf which braces and restrains the eastern portion of Thwaites Glacier, is likely to collapse within a decade from 2021. The glacier's outflow is likely to accelerate substantially after the shelf's disappearance; while the outflow currently accounts for 4% of global sea level rise, it would quickly reach 5%, before accelerating further. The amount of ice from Thwaites likely to be lost in this century will only amount to several centimetres of sea level rise, but its breakdown will rapidly accelerate in the 22nd and 23rd centuries, and the volume of ice contained in the entire glacier can ultimately contribute 65 cm (25+1⁄2 in) to global sea level rise, which is more than twice the total sea level rise to date. Some researchers have proposed engineering interventions to stabilize the glacier, but they are costly and their success remains uncertain.
+
+
+== Location and features ==
+
+Thwaites Glacier is located at the northern edge of the West Antarctic Ice Sheet, next to Pine Island Glacier. Both glaciers continually shed ice from their grounding line into Pine Island Bay, which is part of the Amundsen Sea. The fastest flows of ice occur between 50 and 100 kilometres (31 and 62 mi) east of Mount Murphy, where they can exceed 2 kilometres (1.2 mi) per year. At 120 km (75 mi) in width, Thwaites Glacier is the single widest glacier in the world, and it has an area of 192,000 km2 (74,000 sq mi). This makes it larger than the American state of Florida (170,000 km2 [66,000 sq mi]), and a little smaller than the entire island of Great Britain (209,000 km2 [81,000 sq mi]). It is also very tall, with ice thickness from bedrock to surface measuring between 800 metres (2,624+1⁄2 ft) and 1,200 metres (3,937 ft). Due to this immense size, enormous mass is shed when the repeated ice calving events occur at the glacier's marine terminus—the point where grounding line is in contact with water. The largest events, on the glacier's more vulnerable western side, are seismically detectable at ranges up to 1,600 km (990 mi).
+The third Antarctic expedition of Richard E. Byrd in 1940 is believed to be first official sighting of the coastline of Thwaites. Detailed mapping of the glacier's surface took place between 1959 and 1966. In 1967, it was officially named by the Advisory Committee on Antarctic Names after Fredrik T. Thwaites (1883–1961), who had never personally visited the glacier, but was a renowned glacial geologist, geomorphologist and professor emeritus at the University of Wisconsin–Madison. McMurdo Station is used by researchers studying the glacier, such as the International Thwaites Glacier Collaboration (ITGC).
+
+
+=== Thwaites Glacier Tongue and Thwaites Iceberg Tongue ===
+
+The Thwaites Glacier Tongue, or Western Glacier Tongue (75°0′S 106°50′W) was a narrow, floating part of the glacier, located about 30 mi (48 km) east of Mount Murphy. It was the first part of the glacier to be mapped, based on 65,000 aerial photographs collected during Operation Highjump in 1947. Back then, it was about 95 km (59 mi) long and 60 km (37 mi) wide. By the time updated mapping took place during Operation Deepfreeze in 1967, the glacier tongue had advanced up to 75 km (47 mi) further north, and had also experienced massive ice calving events which had produced Thwaites Iceberg Tongue (74°0′S 108°30′W), a loose collection of icebergs occupying an area as large as 150 kilometres (93 mi) long and 35–65 kilometres (22–40 mi) wide at the time. After breaking off from Thwaites Glacier Tongue, those icebergs ran aground in the Amundsen Sea, about 20 mi (32 km) northeast of Bear Peninsula. Initially, their southern extent was 3 mi (4.8 km) north of Thwaites Glacier Tongue, but as parts of the iceberg tongue continued to calve, it diminished in size (to 70 mi [110 km] long and 20 mi [32 km] wide). By 1986, the iceberg tongue had rotated to the side and started to drift away, travelling 140 km (87 mi) west between 1986 and 1992.
+
+
+==== Post-2010 break-up and current state ====
+Thwaites Glacier Tongue had also experienced destructive changes, eventually shortening to 40 mi (64 km) long and 20 mi (32 km) wide. By 2012, it went from an ice tongue firmly attached to the rest of the glacier to a series of icebergs floating next to each other, each no larger than 1–5 km (0.62–3.11 mi) in width and only held in place by sea ice. The final remainder of the old glacier tongue, with an area of 470 km2 (180 sq mi), disintegrated in 2016. This "melange" of icebergs is still referred to by its old name, as it continues to occupy a substantial amount of area and may retain a stabilizing effect on the glacier. However, future retreat of the surrounding sea ice is likely to trigger disintegration of ever-larger sections, like during the 2019 disintegration of icebergs on its western margin. In 2023, scientists found that ice tongue retreat rates are subject to wide fluctuations after its break-up: over six years of observations, annual retreat accelerated by as much as 40% (from around 4 km [2.5 mi] to 6 km [3.7 mi] per year) twice, before slowing back down. These researchers have also repurposed a machine learning algorithm normally used in microbiology to identify crevasses in the remains of the ice tongue and project how they may affect its stability.
+
+
+==== Iceberg B-22a ====
+
+On 15 March 2002, a notable calving event took place, when the National Ice Center reported that an iceberg named B-22 broke off. This iceberg was about 85 km (53 mi) long by 65 km (40 mi) wide, with a total area of some 5,490 km2 (2,120 sq mi), comparable to Rhode Island. While most of the iceberg broke up quickly, the largest piece, B-22A, with an area of around 3,000 km2 (1,200 sq mi) or "twice the size of Houston, Texas", drifted in the vicinity of the glacier even as the rest of the glacier tongue continued to break up. In 2012, it got stuck on seafloor, 53 km (33 mi) away from the ice tongue, where its presence had some stabilizing impact on the rest of the glacier. In October 2022, it started moving again, rapidly drifting to the northwest. It is likely to be one of the longest-lived icebergs in history.
+
+
+=== Thwaites Ice Shelf ===
+
+Glaciers in Antarctica commonly have ice shelves, which are large bodies of sea ice that are permanently floating just offshore, and whose presence helps to stabilize the glacier. Though the Thwaites Ice Shelf has a width of 45 km (28 mi) and a vertical thickness of at least 587 m [1,926 ft]), it is relatively light for its size, and is stabilized by partially resting on an underwater mountain 50 km (31 mi) offshore. While it only shields the eastern part of the glacier (with the western formerly covered by the Ice Tongue), its presence is sufficient to counter large calving events on that side of the glacier. Under the hypothesis of marine ice cliff instability, ice cliffs at the edge of the glacier would be unsustainably tall once this ice shelf fails and no longer buttresses them, leading to a chain reaction of collapse over centuries. However, the accuracy of this hypothesis has been disputed in multiple papers, and some research suggests that the loss of the ice shelf would result in almost no change to the glacier's trajectory.
+
+
+=== Subglacial features ===
+
+Swamp-like canal areas and streams underlie the glacier. The upstream swamp canals feed streams, while the dry areas between those streams slow the flow of the glacier. Due to this friction, the glacier is considered stable in the short term. As warming progresses, these streams expand and form larger structures underneath the glacier. The largest one to date was discovered by NASA researchers in 2019—an underwater cavity formed mostly in the previous three years, nearly 350 m (1,148+1⁄2 ft) tall and 4 km (2.5 mi) wide, with an area two-thirds the size of New York's Manhattan island.
+In 2014, heat flow from geothermal activity in the area underneath Thwaites Glacier was found to be nearly twice the global average, and about 3.5 times larger in hotspots. By 2017, scientists had mapped 138 volcanoes beneath the West Antarctic Ice Sheet, with 91 of them previously unknown. Marie Byrd Land, the location of Thwaites and Pine Island Glaciers, was found to harbor around one volcano per every 11,200 km2 (4,300 sq mi) of area. This density is relatively high, though not as high as in other global hotspots such as the East African Rift (one per 7,200 km2 [2,800 sq mi]) or Antarctica's own central rift (one per 7,800 km2 [3,000 sq mi]). The heat from magma flows beneath these volcanoes can affect melting, and as more ice is lost, isostatic rebound increases the risk of volcano eruptions. At the same time, both Marie Byrd Land and the central rift also contain the majority of West Antarctica's 29 volcanoes whose height exceeds 1 km (0.62 mi), which remain covered by ice. This massive size is likely to make them into significant roadblocks to ice flows, and thus gives them the potential to delay glacier retreat in its advanced stages.
+
+
+== Importance ==
+
+Between 1992 and 2017, Thwaites Glacier retreated at between 0.3 km (0.19 mi) and 0.8 km (0.50 mi) annually, depending on the sector, and experienced a resulting net loss of over 600 billion tons of ice. This loss had caused about 4% of the global sea level rise over that period. If all of the ice contained within Thwaites Glacier melted (which is expected to take place over multiple centuries), that would raise the global sea level by 65 cm (25+1⁄2 in). This is more than twice as large as all of the sea level rise which occurred between 1901 and 2018 (estimated at 15–25 cm [6–10 in]), though only a fraction of the total sea level rise which would be seen in the future, particularly under high warming.
+
+Fears of the entire West Antarctic Ice Sheet (WAIS) being prone to geologically rapid (centuries or even decades) collapse in response to accelerated warming from greenhouse gas emissions have been present since the seminal 1968 paper by glaciologist J. H. Mercer. These concerns were reiterated by Mercer's 1978 follow-up study and by another study in 1973. In 1981, scientists also advanced the theory that "the weak underbelly" of the WAIS lay in the Amundsen Sea region, with the collapse of Thwaites and Pine Island Glaciers serving as the trigger for the subsequent collapse of the entire ice sheet. This theory was informed by radar measurement data from research flights over West Antarctica in the 1960s and 1970s, which had revealed that in Pine Island Bay, the glacier bed slopes downwards at an angle, and lies well below the sea level. This topography, in addition to proximity to powerful ocean currents, makes both glaciers particularly vulnerable to increases in ocean heat content. Subsequent research reinforced the hypothesis that Thwaites is the single part of the cryosphere that would have the largest near-term impact on the sea levels, and that it is likely to disappear even in response to climate change which had already occurred. Similarly, there is now widespread agreement that its loss is likely to pave the way for the loss of the entire West Antarctic Ice Sheet, which would raise the sea levels by around 3.3 m (10 ft) over several centuries or millennia.
+Once the potential contribution of Thwaites to future sea level rise became better known, some stories have started to refer to it as the Doomsday Glacier. The first known usage of that nickname was in a May 2017 Rolling Stone magazine article by Jeff Goodell, and it has subsequently been used more widely. While some scientists have embraced the name, many others, including leading researchers like Ted Scambos, Eric Rignot, Helen Fricker and Robert Larter have criticized it as alarmist and inaccurate.
+
+
+== Observations and predictions ==
+
+
+=== Early observations ===
+
+In 2001, an analysis of radar interferometry data from the Earth Remote Sensing Satellites 1 and 2 by Eric Rignot revealed that the grounding line of Thwaites Glacier had retreated by 1.4 km (0.87 mi) between 1992 and 1996, while its strongly negative mass balance (annual loss of around 16 billion tonnes of ice, equivalent to 17 km3 of volume) meant that the retreat was going to continue. Further analysis of this data suggested that each 0.1 °C (0.18 °F) increase in ocean temperature would accelerate annual bottom-up melting by 1 m (3.3 ft). In 2002, a team of scientists from Chile and NASA on board a P-3 Orion from the Chilean Navy collected the first radar sounding and laser altimetry survey of the glacier, confirming the acceleration in thinning and retreat, and concluding that local seabed topography provides no obstacles to rapid retreat. These discoveries prompted an extensive airborne campaign in 2004–2005 by the University of Texas at Austin, followed by NASA's IceBridge Campaign in 2009–2018. Geophysical data collected from IceBridge campaign flights showed that the most vulnerable parts of Thwaites Glacier sit 1.5 mi (2.4 km) below the sea level.
+In 2011, an analysis of IceBridge data showed a rock ridge 700 m (2,300 ft) tall, which helps to anchor the glacier and slows its glacier's slide into the sea. In early 2013, a minor increase of ice flow was detected, which was later attributed to the activity of subglacial lakes upstream of the grounding line. Altogether, annual ice loss had increased substantially since Rignot's 2001 analysis: from around 16 billion tonnes of ice between 1992 and 1996 to about 50 billion tons between 2002 and 2016. Cumulative ice loss over those 14 years was equivalent to a global sea level rise of 2.07 mm.
+A 2014 paper noted that while the Thwaites Glacier was expected to add less than 0.25 mm of global sea level rise per year over the 21st century, this would eventually increase to over 1 mm per year during its expected "rapid collapse" phase. In 2018, a team of glaciologists, including Eric Rignot, had published projections of Thwaites Glacier contribution to sea level rise for the next 100 years. They estimated that the ice lost from Thwaites alone over the next 30 years would amount to 5 mm of sea level rise, but there was less certainty about 100-year ice loss, which could range between 14 and 42 mm depending on ice sheet dynamics. Further, their simulations could not represent the impact of the eastern ice shelf breaking up entirely.
+
+
+=== International Thwaites Glacier Collaboration ===
+In 2017, British and American research institutions founded a five-year research mission named International Thwaites Glacier Collaboration (ITGC). The mission involves over 100 scientists and support staff, with an estimated cost of $50 million across the entire research period.
+In 2020, ITGC researchers discovered that at the glacier's baseline, the temperature of the water was over 2 °C (36 °F) above freezing point. Follow-up ITGC research published in 2023, which observed the underside of the glacier over nine months through a 587-metre-deep (1,926 ft) borehole and a robotic mini-submarine, found numerous unexpected cracks, or crevasses, where melting proceeded much faster. Crevassed areas amount to 10% of the glacier's underside, yet 27% of its current ice loss. Their research had also found that stratification between the fresh meltwater from the glacier and the salty ocean water caused the overall melting rate to proceed "far less rapidly than predicted by models".
+
+In 2021, ITGC research suggested that the Thwaites Ice Shelf, which restrains the eastern portion of the Thwaites Glacier, could start to collapse within five years. This would lead to a greater outflow from the glacier, increasing its annual contribution to sea level rise from 4% to 5% in the near term. In December 2021, ITGC glaciologist Erin Pettit noted in an interview that Thwaites, along with the rest of the West Antarctic Ice Sheet, would start to see major losses "within decades" after the ice shelf's failure, and this would be especially pronounced if the anthropogenic emission trajectory does not decrease by then. In her own words: "We'll start to see some of that before I leave this Earth." Additionally, ITGC glaciologist, Indrani Das, works with the ITGC sub-group, PROcesses, Drivers, and Predictions: modeling the history and Evolution of Thwaites (PROPHET) and uses remote sensing to evaluate ice sheet models She notes in an interview how the rate at which the Thwaites Glacier retreats "has huge consequences for the West Antarctic ice sheet stability and sea level rise."
+
+
+=== Other recent research ===
+
+A 2022 study described the "rapid retreat" of the Thwaites Glacier, inferring its past movement in the pre-satellite era by analyzing "ribs" left behind after seabed gouging by ice. It found that at some point in the last two centuries, the glacier moved 2.1 km (1.3 mi) per year, twice the rate it did between 2011 and 2019. This rate of retreat could reoccur if the glacier recedes and is dislodged beyond a sea bed that is now keeping it somewhat stable. In 2023, researchers found that at the end of the Last Glacial Maximum, an ice sheet covering what is now Norway retreated at 50 to 600 metres per day over the course of several days to months, far faster than any rate observed today, because its bed, the ground it rested on, was flat. As Thwaites Glacier continues to retreat, the grounding line will eventually reach a similarly flat portion, and the researchers suggested that a part of the glacier could then disappear similarly quickly. This finding does not change the annual average melting rate for the rest of the glacier.
+A model created in 2023 suggested that as the outer ice at Thwaites melts due to warm water currents, it erodes in a way which strengthens the flow of those currents. While this climate change feedback was not a surprise, the model estimated that over the past 12 years, this feedback accelerated melting by 30%, or as much as what is expected from a century of a high-emission climate change scenario in the absence of this feedback. If confirmed, this means that the melting of Thwaites Glacier can be expected to accelerate at a similar rate for the next century, regardless of whether ocean temperature keeps increasing, or stops. Other 2023 research suggests that over the 21st century, water temperatures in the entire Amundsen Sea are likely to increase at triple the historical rate even with low or "medium" atmospheric warming and even faster with high warming, which further "worsens the outlook" for the glacier.
+In 2024, research indicated that instead of a relatively narrow grounding line which separates the parts of the glacier exposed to water and those safely behind them, there is a wider grounding zone of 2–6 km (1.2–3.7 mi) which is regularly exposed to water. Some areas of the glacier are additionally exposed to meltwater flowing another 6 km (3.7 mi) inwards during the strong spring tides. This increased exposure to meltwater would increase the rate of ice loss, potentially doubling the rate of the previous projections.
+
+
+=== Predicted timelines for glacier collapse ===
+
+A 2014 study, using satellite measurements and computer models, predicted that only the lowest possible warming offered any chance of preserving Thwaites Glacier: otherwise, it will inevitably reach the point of "rapid and irreversible collapse" in the next 200 to 900 years. Once that happens, its retreat would add over 1 mm to the global annual sea level rise until it disappears.
+A 2022 assessment of tipping points in the climate system did not consider Thwaites Glacier on its own, but it did note that the entire West Antarctic Ice Sheet would most likely take 2,000 years to disintegrate entirely once it crosses its tipping point, and the minimum plausible timescale is 500 years, and could be as long as 13,000 years. It also noted that this tipping point for the entire ice sheet is no more than 3 °C (5.4 °F) of global warming away, and is very likely to be triggered around the near-future levels of 1.5 °C (2.7 °F): at worst, it may have been triggered by now, after the warming passed 1 °C (1.8 °F) in the early 21st century.
+In May 2023, a modelling study considered the future of Thwaites Glacier over the course of 500 years. Due to computa
+
+### SOURCE S2: Britney Schmidt
+https://en.wikipedia.org/wiki/Britney_Schmidt
+
+Britney Schmidt
+https://en.wikipedia.org/wiki/Britney_Schmidt
+
+Britney Schmidt (born 1982/1983) is an American earth scientist and astrobiologist at Cornell University. She has conducted research on the melting of ice shelves in Antarctica and studied Jupiter's moon Europa.
+In 2023, she was included on the Time 100 list of the most influential people in the world for her research on the Thwaites Glacier. She previously worked at Georgia Tech, and has been involved in projects with NASA. Schmidt was educated at the University of Arizona and University of California, Los Angeles.
+
+
+== Biography ==
+Britney Schmidt was born in 1982 or 1983, and grew up in Tucson, Arizona. She entered the University of Arizona in 2000, where she intended to study agriculture and English. She told The New York Times in 2005 that arriving at Arizona, she felt her professors did not care much about the classes they were teaching, and felt relatively insignificant in the college's large student body. Similarly, Schmidt told NASA that she "didn't feel challenged by what I was learning". This led her to have a self-described "educational identity crisis", and change her major to physics. Schmidt spent a fifth year there and graduated from Arizona with a BA in physics in 2005. Five years later she earned a Ph.D. in geophysics and space physics from the University of California, Los Angeles. In 2011, Schmidt worked as a postdoctoral researcher at the University of Texas at Austin, in their Institute for Geophysics.
+From 2013 to 2021 she taught earth and atmospheric sciences at Georgia Tech, first as an assistant professor and from 2019 as an associate professor. In 2021 she was hired to work at Cornell University as an associate professor of astronomy, earth, and atmospheric sciences. As of 2023, she is an associate professor of astronomy in the Cornell University College of Arts and Sciences and earth and atmospheric sciences in the Cornell University College of Engineering. Since 2016 Schmidt has served on the board of directors of The Planetary Society.
+
+
+== Projects ==
+Schmidt's research centers on both terrestrial and planetary sciences. Her work on polar oceans and ice shelves provides incite into important climate change impacts, and also guides her work on icy worlds of the outer Solar System. 
+Political activism
+While in Atlanta, Schmidt helped the first Jon Ossoff campaign, worked the polls, and has stayed involved with his campaigns through donations.
+
+
+=== Space research ===
+Schmidt began studying Europa, a moon of Jupiter known for having vast oceans, while an undergrad at Arizona. There, she worked with a professor on studies of the moon's lithosphere. When she was a graduate student at UCLA, she worked with Christopher Russell on the Dawn spacecraft mission, and continued research on Europa. Schmidt worked on a team at the University of Texas as a postdoc that found evidence of a vast lake on the moon's surface.
+While at Georgia Tech, Schmidt continued to research Europa, particularly focusing on the possibility that there was life on the moon and studying the presence of "chaos terrain" there. As part of this research, she began developing "Icefin", a robot that could drive underwater and collect information, with the eventual intention of sending the robot to Europa.
+
+
+=== Research on ice shelves ===
+Schmidt also used Icefin in research in Antarctica, studying how ice shelves were responding to climate change.
+In 2020 Schmidt and a team of scientists used Icefin on Thwaites Glacier, drilling a 600 metres (2,000 ft) hole through ice to reach underneath the glacier. Schmidt continued her ice shelf research at Cornell, co-publishing a paper in early 2023 on data that Icefin had gathered about Thwaites Glacier. The robot found that warm water was permeating weak portions of the glacier, potentially exacerbating the threat of the glacier melting. They also found a lower rate of melting than was previously estimated.
+In 2023, she was included on the Time 100 list of the most influential people in the world with Peter Davis for their research on the Thwaites Glacier. In January 2024, Britney was named to the Explorers Club 50 (EC50) as a member of the 2024 class of "fifty people changing the world that the world needs to know about." In September 2024 she was named a laureate of the Blavatnik Awards for Young Scientists. 
+
+
+== References ==
+
+### SOURCE S3: cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html
+https://www.cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html
+
+cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html
+https://www.cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html
+
+Title: ‘Doomsday glacier,’ which could raise sea level by several feet, is holding on ‘by its fingernails,’ scientists say
+
+URL Source: https://www.cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html
+
+Published Time: 2022-09-05T15:00:18Z
+
+Markdown Content:
+Ad Feedback
+
+### CNN values your feedback
+
+ 1. How relevant is this ad to you? 
+
+ 2. Did you encounter any technical issues? 
+
+- [x]  No
+
+ Video player was slow to load content - [x]   Video content never loaded - [x]   Ad froze or did not finish loading - [x]   Video content did not start after ad - [x]   Audio on ad was too loud - [x]   Other issues - [x]  
+
+ Ad never loaded - [x]   Ad prevented/slowed the page from loading - [x]   Content moved around while ad loaded - [x]   Ad was repetitive to ads I've seen previously - [x]   Other issues - [x]  
+
+ Cancel  Submit 
+
+Thank You!
+
+ Your effort and contribution in providing this feedback is much appreciated. 
+
+ Close 
+
+[](https://cnn.com/ "CNN logo")[World](https://cnn.com/world)
+
+[Africa](https://www.cnn.com/world/africa)
+
+[Americas](https://www.cnn.com/world/americas)
+
+[Asia](https://www.cnn.com/world/asia)
+
+[Australia](https://www.cnn.com/world/australia)
+
+[China](https://www.cnn.com/world/china)
+
+[Europe](https://www.cnn.com/world/europe)
+
+[India](https://www.cnn.com/world/india)
+
+[Middle East](https://www.cnn.com/world/middle-east)
+
+[United Kingdom](https://www.cnn.com/world/united-kingdom)
+
+ More 
+
+[Africa](https://www.cnn.com/world/africa)[Americas](https://www.cnn.com/world/americas)[Asia](https://www.cnn.com/world/asia)[Australia](https://www.cnn.com/world/australia)[China](https://www.cnn.com/world/china)[Europe](https://www.cnn.com/world/europe)[India](https://www.cnn.com/world/india)[Middle East](https://www.cnn.com/world/middle-east)[United Kingdom](https://www.cnn.com/world/united-kingdom)
+
+[Watch](https://www.cnn.com/subscription/all-access?source=sub_web_wall-wat-nav)[Listen](https://www.cnn.com/audio)New Year's: 50% off[Download app Get app](https://cnn.onelink.me/PVpf/pf4ghgl3)
+
+ Sign in 
+
+ My Account 
+
+*   [Settings](https://www.cnn.com/account/settings)
+*   [Newsletters](https://www.cnn.com/newsletters)
+*   [Topics you follow](https://www.cnn.com/follow?iid=fw_var-nav)
+*   [Sign out](https://www.cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html#)
+
+Your CNN account Sign in to your CNN account
+
+[](https://www.cnn.com/account/log-in)
+
+ Sign in 
+
+ My Account 
+
+*   [Settings](https://www.cnn.com/account/settings)
+*   [Newsletters](https://www.cnn.com/newsletters)
+*   [Topics you follow](https://www.cnn.com/follow?iid=fw_var-nav)
+*   [Sign out](https://www.cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html#)
+
+Your CNN account Sign in to your CNN account
+
+[](https://www.cnn.com/account/log-in)
+
+* * *
+
+[Listen](https://www.cnn.com/audio)[Watch](https://www.cnn.com/subscription/all-access?source=sub_web_wall-wat-nav)
+
+* * *
+
+ Edition 
+
+[US](https://us.cnn.com/?hpt=header_edition-picker)
+
+[International](https://edition.cnn.com/?hpt=header_edition-picker)
+
+[Arabic](https://arabic.cnn.com/?hpt=header_edition-picker)
+
+[Español](https://cnnespanol.cnn.com/?hpt=header_edition-picker)
+
+ Edition
+
+*   [US](https://us.cnn.com/?hpt=header_edition-picker)
+*   [International](https://edition.cnn.com/?hpt=header_edition-picker)
+*   [Arabic](https://arabic.cnn.com/?hpt=header_edition-picker)
+*   [Español](https://cnnespanol.cnn.com/?hpt=header_edition-picker)
+
+* * *
+
+[Africa](https://www.cnn.com/world/africa)
+
+[Americas](https://www.cnn.com/world/americas)
+
+[Asia](https://www.cnn.com/world/asia)
+
+[Australia](https://www.cnn.com/world/australia)
+
+[China](https://www.cnn.com/world/china)
+
+[Europe](https://www.cnn.com/world/europe)
+
+[India](https://www.cnn.com/world/india)
+
+[Middle East](https://www.cnn.com/world/middle-east)
+
+[United Kingdom](https://www.cnn.com/world/united-kingdom)
+
+* * *
+
+Follow CNN
+*   [](https://facebook.com/CNN "Visit us on Facebook")
+*   [](https://twitter.com/CNN "Visit us on X")
+*   [](https://instagram.com/CNN "Visit us on Instagram")
+*   [](https://www.tiktok.com/@cnn?lang=en "Visit us on TikTok")
+*   [](https://www.linkedin.com/company/cnn "Visit us on LinkedIn")
+*   [](https://www.threads.com/@cnn "Visit us on Threads")
+
+Download the CNN App
+
+[](https://cnn.onelink.me/PVpf/q9j1odhf)[](https://cnn.onelink.me/PVpf/43qg6lsp)
+
+* * *
+
+*   [US](https://www.cnn.com/us)
+    *   [Crime & Justice](https://www.cnn.com/us/crime-and-justice)
+    *   [Immigration](https://www.cnn.com/us/immigration)
+    *   [Education](https://www.cnn.com/us/education)
+    *   [Transportation](https://www.cnn.com/us/transportation)
+    *   [Race & Identity](https://www.cnn.com/us/race-and-identity)
+
+*   [World](https://www.cnn.com/world)
+    *   [Africa](https://www.cnn.com/world/africa)
+    *   [Americas](https://www.cnn.com/world/americas)
+    *   [Asia](https://www.cnn.com/world/asia)
+    *   [Australia](https://www.cnn.com/world/australia)
+    *   [China](https://www.cnn.com/world/china)
+    *   [Europe](https://www.cnn.com/world/europe)
+    *   [India](https://www.cnn.com/world/india)
+    *   [Middle East](https://www.cnn.com/world/middle-east)
+    *   [United Kingdom](https://www.cnn.com/world/united-kingdom)
+
+*   [Politics](https://www.cnn.com/politics)
+    *   [Elections 2026](https://www.cnn.com/election/2026)
+    *   [Trump](https://www.cnn.com/politics/president-donald-trump-47)
+    *   [Facts First](https://www.cnn.com/politics/fact-check)
+    *   [CNN Polls](https://www.cnn.com/polling)
+    *   [2028 Candidate Tracker](https://www.cnn.com/interactive/politics/2028-presidential-candidates-vis/)
+    *   [Epstein Files](https://www.cnn.com/politics/epstein-files)
+
+*   [Business](https://www.cnn.com/business)
+    *   [Tech](https://www.cnn.com/business/tech)
+    *   [Media](https://www.cnn.com/business/media)
+    *   [Calculators](https://www.cnn.com/business/financial-calculators)
+    *   [Videos](https://www.cnn.com/business/videos)
+
+*   [Markets](https://www.cnn.com/markets)
+    *   [Pre-markets](https://www.cnn.com/markets/premarkets)
+    *   [After-Hours](https://www.cnn.com/markets/after-hours)
+    *   [Fear & Greed](https://www.cnn.com/markets/fear-and-greed)
+    *   [Investing](https://www.cnn.com/business/investing)
+
+*   [Health](https://www.cnn.com/health)
+    *   [Life, But Better](https://www.cnn.com/interactive/life-but-better/)
+    *   [Fitness](https://www.cnn.com/health/life-but-better/fitness)
+    *   [Food](https://www.cnn.com/health/life-but-better/food)
+    *   [Sleep](https://www.cnn.com/health/life-but-better/sleep)
+    *   [Mindfulness](https://www.cnn.com/health/life-but-better/mindfulness)
+    *   [Relationships](https://www.cnn.com/health/life-but-better/relationships)
+
+*   [CNN Underscored](https://www.cnn.com/cnn-underscored)
+    *   [Electronics](https://www.cnn.com/cnn-underscored/electronics)
+    *   [Fashion](https://www.cnn.com/cnn-underscored/fashion)
+    *   [Beauty](https://www.cnn.com/cnn-underscored/beauty)
+    *   [Health & Fitness](https://www.cnn.com/cnn-underscored/health-fitness)
+    *   [Home](https://www.cnn.com/cnn-underscored/home)
+    *   [Reviews](https://www.cnn.com/cnn-underscored/reviews)
+    *   [Deals](https://www.cnn.com/cnn-underscored/deals)
+    *   [Money](https://www.cnn.com/cnn-underscored/money)
+    *   [Gifts](https://www.cnn.com/cnn-underscored/gifts)
+    *   [Travel](https://www.cnn.com/cnn-underscored/travel)
+    *   [Outdoors](https://www.cnn.com/cnn-underscored/outdoors)
+    *   [Pets](https://www.cnn.com/cnn-underscored/pets)
+
+*   [Weather](https://www.cnn.com/weather)
+    *   [Video](https://www.cnn.com/weather/video)
+    *   [Climate](https://www.cnn.com/climate)
+
+*   [Entertainment](https://www.cnn.com/entertainment)
+ 
+
+### SOURCE S4: sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years
+https://www.sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years
+
+sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years
+https://www.sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years
+
+Title: The ‘Doomsday’ glacier may soon trigger a dramatic sea-level rise
+
+URL Source: https://www.sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years
+
+Final URL: https://www.snexplores.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years
+
+Published Time: 2022-01-24T11:30:00Z
+
+Markdown Content:
+[Skip to content](https://www.snexplores.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years#content)
+
+[![Image 1](https://sspcdn.blob.core.windows.net/files/Images/Ads/2026/Gen%20Museum_728x90.jpg)](https://g.adspeed.net/ad.php?do=clk&tokid=eNotzUESwiAMheG7ZO8MIUAgnIa2VNnU0bYudLy7wXb7zZ-8XCJBPquQQGkT5CaIHK3z-W_v0xjtKfdDrGNUQIHtCFIM5INlRae_9u0G_cAKhJE84ZxGzzSlFEuZSx009hyrMal3qDdrfb7acr3sS3v0EVXdC1oaE4Ya2RPk7w80dC-M)
+
+![Image 2: i](https://g.adspeed.net/ad.php?do=imp&aid=1178245&zid=17125&t=1798635627&auth=6c3531f9c573d998aafaeb356578e009&oid=2471&wd=-1&ht=-1)
+
+### It’s a wonderful world — and universe — out there.
+
+**Come explore with us!**
+
+[Subscribe / Renew Now](https://www.snexplores.org/subscription-info)
+
+Menu
+
+*   [All Topics](https://www.snexplores.org/topics/)
+    *   [Life](https://www.snexplores.org/topic/life)
+        *   [Animals](https://www.snexplores.org/topic/animals)
+        *   [Brain](https://www.snexplores.org/topic/brain)
+        *   [Plants](https://www.snexplores.org/topic/plants)
+        *   [Fossils](https://www.snexplores.org/topic/fossils)
+        *   [Ecosystems](https://www.snexplores.org/topic/ecosystems)
+        *   [Microbes](https://www.snexplores.org/topic/microbes)
+        *   [Genetics](https://www.snexplores.org/topic/genetics)
+        *   [View All](https://www.snexplores.org/topic/life)
+
+    *   [Humans](https://www.snexplores.org/topic/humans)
+        *   [Health & Medicine](https://www.snexplores.org/topic/health-medicine)
+        *   [Psychology](https://www.snexplores.org/topic/psychology)
+        *   [Archaeology](https://www.snexplores.org/topic/archaeology)
+        *   [View All](https://www.snexplores.org/topic/humans)
+
+    *   [Earth](https://www.snexplores.org/topic/earth)
+        *   [Environment](https://www.snexplores.org/topic/environment)
+        *   [Climate](https://www.snexplores.org/topic/climate)
+        *   [Oceans](https://www.snexplores.org/topic/oceans)
+        *   [Agriculture](https://www.snexplores.org/topic/agriculture)
+        *   [View All](https://www.snexplores.org/topic/earth)
+
+    *   [Space](https://www.snexplores.org/topic/space)
+        *   [Planets](https://www.snexplores.org/topic/planets)
+        *   [View All](https://www.snexplores.org/topic/space)
+
+    *   [Tech](https://www.snexplores.org/topic/tech)
+        *   [Computing](https://www.snexplores.org/topic/computing)
+        *   [Artificial Intelligence](https://www.snexplores.org/topic/artificial-intelligence)
+        *   [View All](https://www.snexplores.org/topic/tech)
+
+*   [Science News](https://www.sciencenews.org/)
+*   [Menu](https://www.snexplores.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years#)
+    *   [All Stories](https://www.snexplores.org/all-stories)
+    *   [Collections](https://www.snexplores.org/collections)
+    *   [Explainers](https://www.snexplores.org/collections/explainers)
+    *   [Word of the Week](https://www.snexplores.org/article-type/scientists-say)
+    *   [Experiments](https://www.snexplores.org/collections/experiments)
+    *   [Comics](https://www.snexplores.org/collections/comics)
+    *   [Analyze This](https://www.snexplores.org/article-type/analyze-this)
+    *   [Technically Fiction](https://www.snexplores.org/article-type/technically-fiction)
+    *   [Action for Earth](https://www.snexplores.org/collections/action-for-earth-climate)
+    *   [Cool Jobs](https://www.snexplores.org/collections/cool-jobs)
+    *   [Invention & Innovation](https://www.snexplores.org/collections/invention-innovation)
+    *   [Classroom Questions](https://www.snexplores.org/classroom-question)
+
+*   [About Us](https://www.snexplores.org/about-us)
+*   [Education Resources](https://www.snexplores.org/how-to-use)
+
+ Search  
+
+Open search Close search
+
+[Donate](https://www.snexplores.org/give)
+
+## [Science News Explores](https://www.snexplores.org/)
+
+## [Science News Explores](https://www.snexplores.org/)
+*   [All Topics](https://www.snexplores.org/topics/)
+    *   [Earth](https://www.snexplores.org/topic/earth)
+        *   [Environment](https://www.snexplores.org/topic/environment)
+        *   [Climate](https://www.snexplores.org/topic/climate)
+        *   [Oceans](https://www.snexplores.org/topic/oceans)
+        *   [Agriculture](https://www.snexplores.org/topic/agriculture)
+
+    *   [Humans](https://www.snexplores.org/topic/humans)
+        *   [Health & Medicine](https://www.snexplores.org/topic/health-medicine)
+        *   [Psychology](https://www.snexplores.org/topic/psychology)
+        *   [Archaeology](https://www.snexplores.org/topic/archaeology)
+
+    *   [Life](https://www.snexplores.org/topic/life)
+        *   [Animals](https://www.snexplores.org/topic/animals)
+        *   [Brain](https://www.snexplores.org/topic/brain)
+        *   [Plants](https://www.snexplores.org/topic/plants)
+        *   [Fossils](https://www.snexplores.org/topic/fossils)
+        *   [Ecosystems](https://www.snexplores.org/topic/ecosystems)
+        *   [Microbes](https://www.snexplores.org/topic/microbes)
+        *   [Genetics](https://www.snexplores.org/topic/genetics)
+
+    *   [Physics](https://www.snexplores.org/topic/physics)
+        *   [Materials Science](https://www.snexplores.org/topic/materials-science)
+
+    *   [Space](https://www.snexplores.org/topic/space)
+        *   [Planets](https://www.snexplores.org/topic/planets)
+
+    *   [Tech](https://www.snexplores.org/topic/tech)
+        *   [Computing](https://www.snexplores.org/topic/computing)
+        *   [Artificial Intelligence](https://www.snexplores.org/topic/artificial-intelligence)
+
+    *   [Chemistry](https://www.snexplores.org/topic/chemistry)
+    *   [Math](https://www.snexplores.org/topic/math)
+    *   [Science & Society](https://www.snexplores.org/topic/science-society)
+    [All Topics](https://www.snexplores.org/topics/)
+
+*   [Life](https://www.snexplores.org/topic/life)
+    *   [Life](https://www.snexplores.org/topic/life)
+        *   [Animals](https://www.snexplores.org/topic/animals)
+        *   [Brain](https://www.snexplores.org/topic/brain)
+        *   [Plants](https://www.snexplores.org/topic/plants)
+        *   [Fossils](https://www.snexplores.org/topic/fossils)
+        *   [Ecosystems](https://www.snexplores.org/topic/ecosystems)
+        *   [Microbes](https://www.snexplores.org/topic/microbes)
+        *   [Genetics](https://www.snexplores.org/topic/genetics)
+
+    *   ## Recent posts in Life
+
+        *   [Microbes](https://www.snexplores.org/topic/microbes)
+### [A newfound compound may fight a deadly brain-eating amoeba](https://www.snexplores.org/article/compound-fight-brain-eating-amoeba)
+
+ By [Allie Skalnik](https://www.snexplores.org/author/allie-skalnik "Posts by Allie Skalnik")December 15, 2026  
+        *   [Life](https://www.snexplores.org/topic/life)
+### [Scientists Say: Habitat](https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation)
+
+ By [Katie Grace Carpenter](https://www.snexplores.org/author/katie-grace-carpenter "Posts by Katie Grace Carpenter")December 14, 2026  
+        *   [Plants](https://www.snexplores.org/topic/plants)
+### [A true blue rose finally exists](https://www.snexplores.org/article/true-blue-rose-flower-genes)
+
+ By [Tina Hesman Saey](https://www.snexplores.org/author/tina-hesman-saey "Posts by Tina Hesman Saey")December 14, 2026  
+
+*   [Humans](https://www.snexplores.org/topic/humans)
+ 
+
+### SOURCE S5: technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/
+https://www.technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/
+
+technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/
+https://www.technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/
+
+Title: The radical intervention that might save the “doomsday” glacier
+
+URL Source: https://www.technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/
+
+Published Time: 2022-01-14T04:45:00-05:00
+
+Markdown Content:
+[Skip to Content](https://www.technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/#content)
+
+Menu[MIT Technology Review](https://www.technologyreview.com/)
+
+[MIT Technology Review](https://www.technologyreview.com/)
+
+[Sign in](https://www.technologyreview.com/login&redirectTo=/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/)
+
+[Subscribe & Save 25%](https://www.technologyreview.com/subscribe?itm_source=nav-button&itm_medium=onsite&itm_campaign=subscribe-BAU)
+
+*   [The Big Story](https://www.technologyreview.com/tag/the-big-story/)
+*   [Artificial intelligence](https://www.technologyreview.com/topic/artificial-intelligence/)
+*   [Biotech & health](https://www.technologyreview.com/topic/biotechnology/)
+*   [Climate & energy](https://www.technologyreview.com/topic/climate-change/)
+*   [10 Breakthrough Technologies](https://www.technologyreview.com/2026/01/12/1130697/10-breakthrough-technologies-2026/)
+*   [AI Hype Index](https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/)
+*   [The Impossible issue](https://www.technologyreview.com/magazines/the-impossible-issue/)
+
+Menu[MIT Technology Review](https://www.technologyreview.com/)
+
+[MIT Technology Review](https://www.technologyreview.com/)
+
+[Sign in](https://www.technologyreview.com/login&redirectTo=/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/)
+
+[Subscribe & Save 25%](https://www.technologyreview.com/subscribe?itm_source=nav-button&itm_medium=onsite&itm_campaign=subscribe-BAU)
+
+*   [The Big Story](https://www.technologyreview.com/tag/the-big-story/)
+*   [Artificial intelligence](https://www.technologyreview.com/topic/artificial-intelligence/)
+*   [Biotech & health](https://www.technologyreview.com/topic/biotechnology/)
+*   [Climate & energy](https://www.technologyreview.com/topic/climate-change/)
+*   [10 Breakthrough Technologies](https://www.technologyreview.com/2026/01/12/1130697/10-breakthrough-technologies-2026/)
+*   [AI Hype Index](https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/)
+*   [The Impossible issue](https://www.technologyreview.com/magazines/the-impossible-issue/)
+
+[Climate change and energy](https://www.technologyreview.com/topic/climate-change/)
+
+# The radical intervention that might save the “doomsday” glacier
+
+Researchers are exploring whether building massive berms or unfurling underwater curtains could hold back the warm waters degrading ice sheets.
+
+By 
+*   [James Temple archive page](https://www.technologyreview.com/author/james-temple/)
+
+January 14, 2022
+
+![Image 1: glacier near Brown Station](https://wp.technologyreview.com/wp-content/uploads/2022/01/50212101236_37cfee31d4_kariscambos.jpg)
+
+The Thwaites Glacier.Kari Scambos/NSIDC
+
+In December, researchers [reported](https://cires.colorado.edu/news/threat-thwaites-retreat-antarctica%E2%80%99s-riskiest-glacier) that huge and growing cracks have formed in the eastern ice shelf of the Thwaites Glacier, a Florida-size mass of ice that stretches 75 miles across western Antarctica.
+
+They warned that the floating tongue of the glacier—which acts as a brace to prop up the Thwaites—could snap off into the ocean in as little as five years. That could trigger a chain reaction as more and more towering cliffs of ice are exposed and then fracture and collapse.
+
+A complete loss of the so-called doomsday glacier could raise ocean levels by two feet—or as much as 10 feet if the collapse drags down surrounding glaciers with it, according to scientists with the International Thwaites Glacier Collaboration. Either way, it would flood coastal cities around the world, threatening tens of millions of people.
+
+All of which raises an urgent question: Is there anything we could do to stop it?
+
+Even if the world immediately halted the greenhouse-gas emissions driving climate change and warming the waters beneath the ice shelf, that wouldn’t do anything to thicken and restabilize the Thwaites’s critical buttress, says [John Moore](https://www.technologyreview.com/2017/08/02/4291/china-builds-one-of-the-worlds-largest-geoengineering-research-programs/), a glaciologist and professor at the Arctic Centre at the University of Lapland in Finland.
+
+“So the only way of preventing the collapse ... is to physically stabilize the ice sheets,” he says.
+
+That will require what is variously described as active conservation, [radical adaptation](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3992585), or glacier geoengineering.
+
+Moore and others have laid out several ways that people could intervene to preserve key glaciers. Some of the schemes involve building artificial braces through polar megaprojects, or installing other structures that would nudge nature to restore existing ones. The basic idea is that a handful of engineering efforts at the source of the problem could significantly reduce the property damage and flooding dangers that basically every coastal city and low-lying island nation will face, as well as the costs of the adaptation projects required to minimize them.
+
+If it works, it could potentially preserve crucial ice sheets for a few more centuries, buying time to cut emissions and stabilize the climate, the researchers say.
+
+But there would be massive logistical, engineering, legal, and financial challenges. And it’s not yet clear how effective the interventions would be, or whether they could be done before some of the largest glaciers are lost.
+
+### Redirecting warming waters
+
+In [articles](https://www.nature.com/articles/d41586-018-03036-4) and [papers](https://tc.copernicus.org/articles/12/2955/2018/) published in 2018, Moore, Michael Wolovick of Princeton, and others laid out the possibility of preserving critical glaciers, including the Thwaites, through massive earth-moving projects. These would involve shipping in or dredging up large amounts of material to build up berms or artificial islands around or beneath key glaciers. The structures would support glaciers and ice shelves, block the warm, dense water layers at the bottom of the ocean that are melting them from below, or both.
+
+More recently, they and [researchers](https://www.linkedin.com/in/bowie-keefer-8a4a4622/?originalSubdomain=ca) affiliated with the University of British Columbia have explored a more technical concept: constructing what they’ve dubbed “[seabed anchored curtains](https://meetingorganizer.copernicus.org/EGU2020/EGU2020-8750.html).” These would be buoyant flexible sheets, made from geotextile material, that could hold back and redirect warm water.
+
+The hope is that this proposal would be cheaper than the earlier ones, and that these curtains would stand up to iceberg collisions and could be removed if there were negative side effects. The researchers have modeled the use of these structures around three glaciers in Greenland, as well as the Thwaites and nearby Pine Island glaciers.
+
+![Image 2: Thwaites glacier in 2001](https://wp.technologyreview.com/wp-content/uploads/2022/01/thwaites_ls7_2001336_lrg.jpg?w=2618)
+
+The eastern ice shelf of the Thwaites Glacier in 2001.
+
+LAUREN DAUPHIN/NASA EARTH OBSERVATORY
+
+![Image 3: Thwaites' glacier in 2019](https://wp.technologyreview.com/wp-content/uploads/2022/01/thwaites_oli_2019362_lrg_01.jpg?w=2618)
+
+The eastern ice shelf of the Thwaites Glacier in 2019.
+
+LAUREN DAUPHIN/NASA EARTH OBSERVATORY
+
+If the curtains redirected enough warm water, the eastern ice shelf of the Thwaites could begin to thicken again and firmly reattach itself to the underwater formations that have supported it for 
+
+### SOURCE S6: news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/
+https://news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/
+
+news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/
+https://news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/
+
+Title: U.S., UK Scientists Join to Study Possible Collapse of Massive Antarctic Glacier
+
+URL Source: https://news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/
+
+Published Time: 2018-04-30T02:00:38-04:00
+
+Markdown Content:
+[Skip to content](https://news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/#wp--skip-link--target)
+
+[](https://www.climate.columbia.edu/)
+
+Search 
+*   [Home](https://news.climate.columbia.edu/ "Home")
+*   [About](https://news.climate.columbia.edu/about/ "About")
+*   [Browse Stories](https://news.climate.columbia.edu/posts/ "Browse Stories")
+*   [Browse Topics](https://news.climate.columbia.edu/browse-topics/)
+*   [Research](https://news.climate.columbia.edu/tag/research/ "Research")
+*   [Education & Community](https://news.climate.columbia.edu/tag/education-news/ "Education & Community")
+*   [Explainers](https://news.climate.columbia.edu/tag/explainers/ "Explainers")
+*   [Interactives](https://news.climate.columbia.edu/tag/interactives/ "Interactives")
+*   [Newsletter](https://www.climate.columbia.edu/join "Newsletter")
+*   [Contact](https://www.climate.columbia.edu/contact-us "Contact")
+*   [Media](https://www.climate.columbia.edu/news)
+
+[](https://news.climate.columbia.edu/)
+
+* * *
+
+News from the Columbia Climate School
+
+[Climate](https://news.climate.columbia.edu/category/climate/), [Earth Sciences](https://news.climate.columbia.edu/category/earth-sciences/)
+
+# U.S., UK Scientists Join to Study Possible Collapse of Massive Antarctic Glacier
+
+[Kevin Krajick](https://news.climate.columbia.edu/author/kevin-krajick/)
+
+April 30, 2018
+
+[No comments on U.S., UK Scientists Join to Study Possible Collapse of Massive Antarctic Glacier](https://news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/#respond)
+
+In a major new collaboration, the UK Natural Environment Research Council and the U.S. National Science Foundation plan to deploy more than 100 scientists from dozens of institutions to study the possibility that West Antarctica’s huge Thwaites Glacier [could collapse](https://news.climate.columbia.edu/2018/02/01/glacial-geoengineering-sea-level-rise/) within decades or centuries.Wasting of the glacier,which drains an area roughly the size of Britain or the U.S. state of Florida, already accounts for around 4 percent of current global sea-level rise, an amount that has doubled since the mid-1990s. If the glacier collapses completely, its contribution would be much greater.
+
+Under the International Thwaites Glacier Collaboration, nine large-scale projects will bring leading polar scientists into the largest joint Antarctic effort by the two nations for more than 70 years. The biggest previous one was a mapping project on the Antarctic Peninsula finished in the late 1940s.
+
+The collaboration involves scientists from both countries alongside researchers from South Korea, Germany, Sweden, New Zealand and Finland. The program will deploy the most up-to-date instruments, from drills that can penetrate 1,500 meters into the ice to autonomous submarines that will travel under the ice’s edge, where it meets the ocean.
+
+![Image 1: thwaites glacier](https://media.news.climate.columbia.edu/wp-content/uploads/2018/04/turrin-thwaites-1-637x425.jpg)
+
+Floating edge of the Thwaites Glacier. Scientists fear it will move rapidly into the ocean in coming years. (Margie Turrin)
+
+In addition to$25 million of awards to the research teams, the nations will provide nearly as much in logistical support. The nearest permanently occupied research station is more than 1,600 kilometers from the Thwaites, so researchers on the ice will rely on aircraft support from UK and U.S. research stations, while oceanographers and geophysicists will approach the glacier from the sea in UK and U.S. research icebreakers.
+
+Scientists at Columbia University’s [Lamont-Doherty Earth Observatory](http://www.ldeo.columbia.edu/) will serve on four of the teams.
+
+Assistant research professor Indrani Das will work with a team of ice sheet and ocean modelers to forecast future loss of ice. It has been suggested that the Thwaites has reached a critical stage due to the geometry of its bed.Das will use a dense grid of ice-penetrating radar data collected by NASA to analyze how slippery the bed is, and compare these observations to other Antarctic ice masses.
+
+![Image 2: traversing the thwaites glacier](https://media.news.climate.columbia.edu/wp-content/uploads/2018/04/kingslake-2-637x478.jpg)
+
+Part of a new collaboration will involve months-long traverses across the glacier to make geophysical measurements. (Jonathan Kingslake)
+
+Jonathan Kingslake, an assistant professor, will participate in two over-ice traverses to collect geophysical data on the properties of rocks and sediments beneath the glacier, and how ice slides over them. By targeting places where there are sharp changes in the rate at which the glacier is moving, his team will improve the way computer models simulate sliding. As part of a team of 18, he and a Lamont student will spend upwards of four months camping on the ice.
+
+Frank Nitsche, a research scientist, will participate in two ship expeditions to study the ocean bottom in front of and under the glacier’s ice shelf, using geophysical measurements and sediment samples. Together with colleagues, he will analyze data from this poorly mapped area to determine where warm water could be reaching the glacier, and to reconstruct past changes in the glacier in response to climate.
+
+Education coordinator Margie Turrin will head up the education arm of an office aimed at providing outreach and communication about the project and its results.
+
+![Image 3](https://media.news.climate.columbia.edu/wp-content/uploads/2018/04/nitsche-3-637x425.jpg)
+
+The scientists will also approach the glacier from the sea to study water and sediments underneath. (Frank Nitsche)
+
+“Rising sea levels are a globally important issue which cannot be tackled by one country alone,” said UK Science Minister Sam Gyimah. “The Thwaites Glacier already contributes to rising sea levels, and understanding its likely collapse in the coming century is vitally important.”
+
+Ted Scambos of the U.S. National Snow and Ice Data Center and lead U.S. scientific coordinator for the project, said, “For more than a decade, satellites have identified this area as a region of massive ice loss and rapid change. But there are still many aspects of the ice and ocean that cannot be determined from space. We need to go there, with a robust scientific plan of activity, and learn more about how this area is changing in detail, so we can reduce the uncertainty of what might happen in the future.”
+
+The field research will begin in October 2018 and continue to 2021, followed by two years of analysis. Among the other institutions involved are the British Antarctic Survey, the University of California Irvine,Northumbria University, the University of Colorado, Penn State University, and the University of Houston.
+
+[No comments on U.S., UK Scientists Join to Study Possible Collapse of Massive Antarctic Glacier](https://news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/#respond)
+
+* * *
+
+Tags:
+
+[Antarctica](https://news.climate.columbia.edu/tag/antarctica/), [climate](https://news.climate.columbia.edu/tag/climate/), [climate change](https://news.climate.columbia.edu/tag/climate-change/), [climate science](https://news.climate.columbia.edu/tag/climate-science/), [Environment](https://news.climate.columbia.edu/tag/environment/), [Global Warming](https://news.climate.columbia.edu/tag/global-warming/), [Lamont-Doherty Earth Observatory](https://news.climate.columbia.edu/tag/lamont-doherty/), [polar exploration](https://news.climate.columbia.edu/tag/polar-exploration/), [polar geophysics](https://news.climate.columbia.edu/tag/polar-geophys
