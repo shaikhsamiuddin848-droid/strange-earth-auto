@@ -675,5 +675,15 @@
   "url": "",
   "at": "2026-12-31T13:28:50.294Z",
   "from": "network-hq"
+ },
+ {
+  "id": "bec0167e-4132-4ce5-b838-610c8763a6a1",
+  "type": "approve",
+  "slug": "antarctica-subglacial-lakes",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-31T13:56:13.465Z",
+  "from": "network-hq"
  }
 ]
