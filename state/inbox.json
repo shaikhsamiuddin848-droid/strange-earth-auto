@@ -616,5 +616,15 @@
   "url": "",
   "at": "2026-12-30T16:39:34.742Z",
   "from": "network-hq"
+ },
+ {
+  "id": "45a7fd78-1289-4886-a2ba-85828bcb4675",
+  "type": "reject",
+  "slug": "mariana-trench",
+  "gate": "approve_script",
+  "note": "Rewrite for the ear: a person telling a gripping story, short sentences, at most two numbers per scene, one unit system, rounded. No serial data (coordinates, prices, sphere weights, exact dates of every step). Each scene: a question, what happened, why it matters. Open on the bottle in the dark, then ask how it got there.",
+  "url": "",
+  "at": "2026-12-31T00:49:51.462Z",
+  "from": "network-hq"
  }
 ]
