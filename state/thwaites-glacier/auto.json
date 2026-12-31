@@ -24,15 +24,15 @@
    "note": "written by Claude (free claude.ai)"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-31T00:50:51.495Z",
-   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 2087 words · ⚠ 2 unconfirmed points, see the fact check",
-   "request": "Rewrite for the ear: a person telling a story, short sentences. Say each measure ONCE, in one unit system, rounded, max two numbers per scene. Lead with people on the ice and under it (the robot, the camp, the ship), then what they found. Calm and honest about sea level, no doom.",
+   "status": "done",
+   "at": "2026-12-31T08:23:34.005Z",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1977 words · ⚠ 2 unconfirmed points, see the fact check",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2026-12-31T00:50:51.451Z",
+   "status": "waiting",
+   "at": "2026-12-31T08:23:34.007Z",
    "note": "Rewrite for the ear: a person telling a story, short sentences. Say each measure ONCE, in one unit system, rounded, max two numbers per scene. Lead with people on the ice and under it (the robot, the camp, the ship), then what they found. Calm and honest about sea level, no doom."
   },
   "voice": {
@@ -95,7 +95,37 @@
    "at": "2026-12-31T00:50:51.451Z",
    "stage": "approve_script",
    "note": "Rewrite for the ear: a person telling a story, short sentences. Say each measure ONCE, in one unit system, rounded, max two numbers per scene. Lead with people on the ice and under it (the robot, the camp, the ship), then what they found. Calm and honest about sea level, no doom."
+  },
+  {
+   "at": "2026-12-31T08:19:42.678Z",
+   "stage": "factcheck",
+   "note": "free Claude: 2045 words"
+  },
+  {
+   "at": "2026-12-31T08:20:11.623Z",
+   "stage": "factcheck",
+   "note": "free Claude: 2034 words"
+  },
+  {
+   "at": "2026-12-31T08:21:39.050Z",
+   "stage": "factcheck",
+   "note": "free Claude: 2007 words"
+  },
+  {
+   "at": "2026-12-31T08:22:51.136Z",
+   "stage": "factcheck",
+   "note": "free Claude: 1989 words"
+  },
+  {
+   "at": "2026-12-31T08:23:22.271Z",
+   "stage": "factcheck",
+   "note": "free Claude: 1977 words"
+  },
+  {
+   "at": "2026-12-31T08:23:34.005Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1977 words · ⚠ 2 unconfirmed points, see the fact check"
   }
  ],
- "updated": "2026-12-31T00:50:51.495Z"
+ "updated": "2026-12-31T08:23:34.007Z"
 }

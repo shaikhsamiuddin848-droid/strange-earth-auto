@@ -9,64 +9,36 @@
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "West Antarctic Ice Sheet",
-  "url": "https://en.wikipedia.org/wiki/West_Antarctic_Ice_Sheet",
-  "file": "more-7.txt"
+  "title": "Britney Schmidt",
+  "url": "https://en.wikipedia.org/wiki/Britney_Schmidt",
+  "file": "more-6.txt"
  },
  {
   "id": "S3",
-  "kind": "wikipedia",
-  "title": "Sea level rise",
-  "url": "https://en.wikipedia.org/wiki/Sea_level_rise",
-  "file": "more-8.txt"
- },
- {
-  "id": "S4",
-  "kind": "wikipedia",
-  "title": "Ice drilling",
-  "url": "https://en.wikipedia.org/wiki/Ice_drilling",
-  "file": "more-10.txt"
- },
- {
-  "id": "S5",
   "kind": "web",
   "title": "cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html",
   "url": "https://www.cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html",
   "file": "more-11.md"
  },
  {
-  "id": "S6",
+  "id": "S4",
   "kind": "web",
   "title": "sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years",
   "url": "https://www.sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years",
   "file": "more-12.md"
  },
  {
-  "id": "S7",
+  "id": "S5",
+  "kind": "web",
+  "title": "technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/",
+  "url": "https://www.technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/",
+  "file": "more-13.md"
+ },
+ {
+  "id": "S6",
   "kind": "web",
   "title": "news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/",
   "url": "https://news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/",
   "file": "more-14.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "Underwater robot helps explain Antarctic glacier's retreat",
-  "url": "https://news.cornell.edu/stories/2023/02/underwater-robot-helps-explain-antarctic-glaciers-retreat",
-  "file": "more-19.md"
- },
- {
-  "id": "S9",
-  "kind": "web",
-  "title": "Underwater robot reveals hidden base of Antarctica's 'doomsday' glacier",
-  "url": "https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier",
-  "file": "more-20.md"
- },
- {
-  "id": "S10",
-  "kind": "web",
-  "title": "Nature: Heterogeneous melting near the Thwaites Glacier grounding line",
-  "url": "https://schmidt.astro.cornell.edu/thwaites_publications/nature-heterogeneous-melting-near-the-thwaites-glacier-grounding-line/",
-  "file": "more-21.md"
  }
 ]
