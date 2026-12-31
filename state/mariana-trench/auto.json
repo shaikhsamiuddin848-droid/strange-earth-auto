@@ -70,16 +70,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T09:27:43.584Z"
+   "at": "2026-12-31T10:38:53.472Z",
+   "started": "2026-12-31T09:59:16.702Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-mariana-trench/draft-preview.mp4",
+    "realPct": 62,
+    "aiPct": 0,
+    "warnings": 13,
+    "summary": "real place 62% (photos 448s + maps 6s) · context 227s · own graphics 55s · AI 0% · 57 photos used · 8 video clips · 13 mood shots"
+   },
+   "seconds": 2377
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2026-12-31T09:27:43.587Z"
+   "at": "2026-12-31T10:38:53.473Z"
   },
   "delivery": {
    "status": "todo",
@@ -193,5 +202,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: real place 70% (photos 543s + maps 6s) · context 158s · own graphics 73s · AI 0% · 43 photos used · 17 video clips"
   }
  ],
- "updated": "2026-12-31T09:27:43.597Z"
+ "updated": "2026-12-31T10:38:53.473Z"
 }
