@@ -67,10 +67,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T08:41:40.558Z",
+   "at": "2026-12-31T09:30:12.924Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-antarctica-subglacial-lakes/draft-preview.mp4",
+    "realPct": 52,
+    "aiPct": 0,
+    "warnings": 10,
+    "summary": "real place 52% (photos 403s + maps 2s) · context 354s · own graphics 15s · AI 0% · 21 photos used · 59 video clips · 18 mood shots"
+   },
+   "seconds": 2912
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-31T09:30:12.925Z"
   },
   "delivery": {
    "status": "todo"
@@ -164,5 +176,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 51% (photos 389s + maps 2s) · context 363s · own graphics 19s · AI 0% · 21 photos used · 65 video clips"
   }
  ],
- "updated": "2026-12-31T08:16:37.272Z"
+ "updated": "2026-12-31T09:30:12.925Z"
 }
