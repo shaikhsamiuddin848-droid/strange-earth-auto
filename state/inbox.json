@@ -685,5 +685,14 @@
   "url": "",
   "at": "2026-12-31T13:56:13.465Z",
   "from": "network-hq"
+ },
+ {
+  "id": "e03ab5c9-c7bd-4bbc-acf2-d0ad9294f958",
+  "type": "start",
+  "slug": "camp-century",
+  "note": "",
+  "url": "",
+  "at": "2026-12-31T16:35:41.819Z",
+  "from": "network-hq"
  }
 ]
