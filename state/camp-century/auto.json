@@ -16,18 +16,23 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T16:36:16.521Z",
-   "at": "2026-12-31T16:36:16.523Z",
+   "at": "2026-12-31T19:50:10.039Z",
    "result": {
     "byClaude": true
    },
-   "seconds": 0
+   "seconds": 0,
+   "note": "written by Claude (free claude.ai)"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-31T16:36:16.523Z"
+   "status": "done",
+   "at": "2026-12-31T19:55:01.094Z",
+   "request": null,
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1475 words",
+   "error": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-31T19:55:01.095Z"
   },
   "voice": {
    "status": "todo"
@@ -54,6 +59,32 @@
    "status": "todo"
   }
  },
- "log": [],
- "updated": "2026-12-31T16:36:16.523Z"
+ "log": [
+  {
+   "at": "2026-12-31T19:50:10.039Z",
+   "stage": "script",
+   "note": "written by Claude (free claude.ai)"
+  },
+  {
+   "at": "2026-12-31T19:50:10.041Z",
+   "stage": "factcheck",
+   "note": "free Claude wrote + checked it: 1489 words, 11 scenes · ⚠ few photo searches given; the photo stage also searches the place name"
+  },
+  {
+   "at": "2026-12-31T19:50:19.607Z",
+   "stage": "factcheck",
+   "note": "free Claude: 1497 words"
+  },
+  {
+   "at": "2026-12-31T19:53:48.124Z",
+   "stage": "factcheck",
+   "note": "free Claude: 1475 words"
+  },
+  {
+   "at": "2026-12-31T19:55:01.094Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 1475 words"
+  }
+ ],
+ "updated": "2026-12-31T19:55:01.095Z"
 }
