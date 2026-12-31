@@ -74,6 +74,12 @@ v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Antique Antarctica Map Video | Close-u
 v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Geothermal sulfur fumarole Video | A yellow sulfur fumarole bubbles and releases steam in a geothermal area. volcano, sulfur, fumarole, geothermal, hot-spr | 
 v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Saturn’s rings and moons video | Animated view of Saturn, its rings, moons, and a nebula in deep space. planet, Saturn, ring, planetary-ring, asteroid, r | 
 v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Wind turbine rotating against blue sky Video | A wind turbine rotates against a blue sky, generating clean, renewable energy. wind turbine, blue sky, renewable energy, | 
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Icelandic glacier beneath storm clouds Video | Aerial view of a cracked Icelandic glacier beneath storm clouds. glacier, landscape, ice, iceland, climate, earth, arcti | 
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Retro CRT television Video | A retro CRT television flickers with a white screen and static in warm red light. television, broadcast, satellite, ante | 
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Traditional wooden Zille boat on Lake Hallstatt Video | A man travels in a traditional wooden Zille boat across Lake Hallstatt in the Austrian Alps. boat, wooden-boat, man, fis | 
+v14 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Hands typing on a vintage typewriter Video | Hands type on a vintage mechanical typewriter in a close-up shot. typewriter, typing, hand, writing, vintage, retro, key | 
+v13 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Iceberg in an Antarctic bay Video | A large iceberg floats before snow-covered mountains in an Antarctic bay. icebergs, antarctica, ice, arctic, cold, glaci | 
+v15 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Ice Floes on a Frozen Lake at Sunset Video | Ice floes and a frozen shoreline glow at sunset over a winter lake. ice, cold, winter, frozen, river, water, shore, lake | 
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 62.8s)

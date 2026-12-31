@@ -189,41 +189,251 @@ A 2014 study, using satellite measurements and computer models, predicted that o
 A 2022 assessment of tipping points in the climate system did not consider Thwaites Glacier on its own, but it did note that the entire West Antarctic Ice Sheet would most likely take 2,000 years to disintegrate entirely once it crosses its tipping point, and the minimum plausible timescale is 500 years, and could be as long as 13,000 years. It also noted that this tipping point for the entire ice sheet is no more than 3 °C (5.4 °F) of global warming away, and is very likely to be triggered around the near-future levels of 1.5 °C (2.7 °F): at worst, it may have been triggered by now, after the warming passed 1 °C (1.8 °F) in the early 21st century.
 In May 2023, a modelling study considered the future of Thwaites Glacier over the course of 500 years. Due to computa
 
-### SOURCE S2: Britney Schmidt
-https://en.wikipedia.org/wiki/Britney_Schmidt
+### SOURCE S2: West Antarctic Ice Sheet
+https://en.wikipedia.org/wiki/West_Antarctic_Ice_Sheet
 
-Britney Schmidt
-https://en.wikipedia.org/wiki/Britney_Schmidt
+West Antarctic Ice Sheet
+https://en.wikipedia.org/wiki/West_Antarctic_Ice_Sheet
 
-Britney Schmidt (born 1982/1983) is an American earth scientist and astrobiologist at Cornell University. She has conducted research on the melting of ice shelves in Antarctica and studied Jupiter's moon Europa.
-In 2023, she was included on the Time 100 list of the most influential people in the world for her research on the Thwaites Glacier. She previously worked at Georgia Tech, and has been involved in projects with NASA. Schmidt was educated at the University of Arizona and University of California, Los Angeles.
-
-
-== Biography ==
-Britney Schmidt was born in 1982 or 1983, and grew up in Tucson, Arizona. She entered the University of Arizona in 2000, where she intended to study agriculture and English. She told The New York Times in 2005 that arriving at Arizona, she felt her professors did not care much about the classes they were teaching, and felt relatively insignificant in the college's large student body. Similarly, Schmidt told NASA that she "didn't feel challenged by what I was learning". This led her to have a self-described "educational identity crisis", and change her major to physics. Schmidt spent a fifth year there and graduated from Arizona with a BA in physics in 2005. Five years later she earned a Ph.D. in geophysics and space physics from the University of California, Los Angeles. In 2011, Schmidt worked as a postdoctoral researcher at the University of Texas at Austin, in their Institute for Geophysics.
-From 2013 to 2021 she taught earth and atmospheric sciences at Georgia Tech, first as an assistant professor and from 2019 as an associate professor. In 2021 she was hired to work at Cornell University as an associate professor of astronomy, earth, and atmospheric sciences. As of 2023, she is an associate professor of astronomy in the Cornell University College of Arts and Sciences and earth and atmospheric sciences in the Cornell University College of Engineering. Since 2016 Schmidt has served on the board of directors of The Planetary Society.
+The West Antarctic Ice Sheet (WAIS) is the sector of the Antarctic Ice Sheet covering West Antarctica. The WAIS is a marine ice sheet, as the majority of its ice is grounded well below sea level, on rock and sediment that would be the ocean floor if the ice were to retreat. The ice sheet first formed about 27 million years ago, likely fed partially by advancing glaciers of the older East Antarctic Ice Sheet. The WAIS is bounded by the Ross Ice Shelf, the Ronne Ice Shelf, and outlet glaciers that drain into the Amundsen Sea.
+As a smaller part of Antarctica, WAIS is also more strongly affected by climate change. There has been warming over the ice sheet since the 1950s, and a substantial retreat of its coastal glaciers since at least the 1990s. Estimates suggest it added around 7.6 ± 3.9 mm (0.30 ± 0.15 in) to the global sea level rise between 1992 and 2017, and has been losing ice in the 2010s at a rate equivalent to 0.4 millimetres (0.016 inches) of annual sea level rise. While some of its losses are offset by the growth of the East Antarctic Ice Sheet, Antarctica as a whole will most likely lose enough ice by 2100 to add 11 cm (4.3 in) to sea levels. Further, marine ice sheet instability may increase this amount by tens of centimeters, particularly under high warming. Fresh meltwater from WAIS also contributes to ocean stratification and dilutes the formation of salty Antarctic bottom water, which destabilizes Southern Ocean overturning circulation.
+In the long term, the West Antarctic Ice Sheet is likely to disappear due to the warming which has already occurred. Paleoclimate evidence suggests that this has already happened during the Eemian period, when the global temperatures were similar to the early 21st century. It is believed that the loss of the ice sheet would take place between 2,000 and 13,000 years in the future, although several centuries of high emissions may shorten this to 500 years. 3.3 m (10 ft 10 in) of sea level rise would occur if the ice sheet collapses but leaves ice caps on the mountains behind. Total sea level rise from West Antarctica increases to 4.3 m (14 ft 1 in) if they melt as well, but this would require a higher level of warming. Isostatic rebound of ice-free land may also add around 1 m (3 ft 3 in) to the global sea levels over another 1,000 years.
+The preservation of WAIS may require a persistent reduction of global temperatures to 1 °C (1.8 °F) below the preindustrial level, or to 2 °C (3.6 °F) below the temperature of 2020. Because the collapse of the ice sheet would be preceded by the loss of Thwaites Glacier and Pine Island Glacier, some have instead proposed interventions to preserve them. In theory, adding thousands of gigatonnes of artificially created snow could stabilize them, but it would be extraordinarily difficult and may not account for the ongoing acceleration of ocean warming in the area. Others suggest that building obstacles to warm water flows beneath glaciers would be able to delay the disappearance of the ice sheet by many centuries, but it would still require one of the largest civil engineering interventions in history.
 
 
-== Projects ==
-Schmidt's research centers on both terrestrial and planetary sciences. Her work on polar oceans and ice shelves provides incite into important climate change impacts, and also guides her work on icy worlds of the outer Solar System. 
-Political activism
-While in Atlanta, Schmidt helped the first Jon Ossoff campaign, worked the polls, and has stayed involved with his campaigns through donations.
+== Description ==
+
+The total volume of the entire Antarctic ice sheet is estimated at 26.92 million km3 (6.46 million cu mi), while the WAIS contains about 2.1 million km3 (530,000 cu mi) in ice that is above the sea level, and ~1 million km3 (240,000 cu mi) in ice that is below it. The weight of the ice has caused the underlying rock to sink by between 0.5 and 1 kilometre (0.31 and 0.62 miles) in a process known as isostatic depression.
+Under the force of its own weight, the ice sheet deforms and flows slowly over rough bedrock. Ice ridges are the areas where ice sheet movement is slow because it is frozen to the bed, while ice streams flow much faster because there is liquid water in the sediments beneath them. Those are either the marine sediments which used to cover the ocean floor before the ice sheet froze above them, or they have been created due to erosion from the constant friction of ice against the bedrock. The water in these sediments stays liquid because the Earth's crust below the ice streams is thin and conducts heat from geothermal activity, and because the friction also generates heat, particularly at the margins between ice streams and ice ridges.
+When ice reaches the coast, it either calves or continues to flow outward onto the water. The result is a large, floating ice shelf affixed to the continent. These ice shelves restrain the flow of ice into the ocean for as long as they are present.
 
 
-=== Space research ===
-Schmidt began studying Europa, a moon of Jupiter known for having vast oceans, while an undergrad at Arizona. There, she worked with a professor on studies of the moon's lithosphere. When she was a graduate student at UCLA, she worked with Christopher Russell on the Dawn spacecraft mission, and continued research on Europa. Schmidt worked on a team at the University of Texas as a postdoc that found evidence of a vast lake on the moon's surface.
-While at Georgia Tech, Schmidt continued to research Europa, particularly focusing on the possibility that there was life on the moon and studying the presence of "chaos terrain" there. As part of this research, she began developing "Icefin", a robot that could drive underwater and collect information, with the eventual intention of sending the robot to Europa.
+=== West Antarctic Rift System ===
+
+The West Antarctic Rift System (WARS) is one of the major active continental rifts on Earth. It is believed to have a major influence on ice flows in West Antarctica. In western Marie Byrd Land, active glaciers flow through fault-bounded valleys (grabens) of the WARS. Sub-ice volcanism has been detected and is known to influence ice flows. In 2017, geologists from Edinburgh University discovered 91 volcanoes located two kilometres below the icy surface, making it the largest volcanic region on Earth.
+
+Fast-moving ice streams in the Siple Coast adjacent to the east edge of the Ross Ice Shelf are influenced by the lubrication provided by water-saturated till within fault-bounded grabens within the rift, which would act to accelerate ice-sheet disintegration at more intense levels of climate change.
 
 
-=== Research on ice shelves ===
-Schmidt also used Icefin in research in Antarctica, studying how ice shelves were responding to climate change.
-In 2020 Schmidt and a team of scientists used Icefin on Thwaites Glacier, drilling a 600 metres (2,000 ft) hole through ice to reach underneath the glacier. Schmidt continued her ice shelf research at Cornell, co-publishing a paper in early 2023 on data that Icefin had gathered about Thwaites Glacier. The robot found that warm water was permeating weak portions of the glacier, potentially exacerbating the threat of the glacier melting. They also found a lower rate of melting than was previously estimated.
-In 2023, she was included on the Time 100 list of the most influential people in the world with Peter Davis for their research on the Thwaites Glacier. In January 2024, Britney was named to the Explorers Club 50 (EC50) as a member of the 2024 class of "fifty people changing the world that the world needs to know about." In September 2024 she was named a laureate of the Blavatnik Awards for Young Scientists. 
+== History ==
+Like the other ice sheets, West Antarctic Ice Sheet had undergone significant changes in size during its history. Until around 400,000 years ago, the state of WAIS was largely governed by the effects of solar variation on heat content of the Southern Ocean, and it waxed and waned in accordance with a 41,000-year-long cycle. Around 80,000 years ago, its size was comparable to now, but then it grew substantially larger, until its extent reached the margins of Antarctica's continental shelves during the Last Glacial Maximum ~30,000 years ago. It then shrunk to around its preindustrial state some 3,000 years ago. It also at times shrunk to a point where only minor and isolated ice caps remained, such as during the Marine isotope stage 31 ~1.07 million years ago, or the Eemian period ~130,000 years ago.
 
 
-== References ==
+== Climate change ==
 
-### SOURCE S3: cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html
+
+=== Observations ===
+
+West Antarctica has experienced statistically significant warming in recent decades, although there is some uncertainty about its magnitude. In 2015, the warming of the WAIS between 1976 and 2012 was calculated as a range between 0.08 °C (0.14 °F) per decade and 0.96 °C (1.73 °F) per decade. In 2009, the warming of the region since 1957 was estimated as exceeding 0.1 °C (0.18 °F) per decade. This warming is strongest in the Antarctic Peninsula. In 2012, research found that the West Antarctic ice sheet had warmed by 2.4 °C (4.3 °F) since 1958 – around 0.46 °C (0.83 °F) per decade, which was almost double the 2009 estimate. In 2022, Central WAIS warming between 1959 and 2000 was estimated at 0.31 °C (0.56 °F) per decade, with this change conclusively attributed to increases in greenhouse gas concentrations.
+
+The continually increasing ocean heat content forces the melting and retreat of ice sheet's coastal glaciers. Normally, glacier mass balance offsets coastal losses through gains from snowfall at the surface, but between 1996 and 2006, Antarctic ice mass loss had already increased by 75%. Between 2005 and 2010, WAIS melting was thought to have added 0.28 millimetres (0.011 inches) to global sea levels every year. Around 2012, the total mass loss from the West Antarctic Ice Sheet was estimated at 118 ± 9 gigatonnes per year. Subsequent satellite observations revealed that the West Antarctic ice loss increased from 53 ± 29 gigatonnes per year in 1992 to 159 ± 26 gigatonnes per year in 2017, resulting in 7.6 ± 3.9 mm (19⁄64 ± 5⁄32 in) of Antarctica sea level rise. By 2023, ~150 gigatonnes per year became the average annual rate of mass loss since 2002, equivalent to 0.4 millimetres (0.016 inches) of annual sea level rise.
+Coastal glaciers are typically buttressed by ice shelves, which are massive blocks of floating ice next to a glacier. Yet, the ice shelves melt relatively quickly, as they are constantly in contact with the warming ocean water. Glacier retreat accelerates substantially once they collapse and stop providing structural support to the glacier, and once warm water can flow to the glacier unimpeded. Most ice losses occur at the Amundsen Sea Embayment and its three most vulnerable glaciers – Thwaites Glacier, Pine Island Glacier and Smith Glacier. Around 2005, they were thought to lose 60% more mass than what they have gained, and to contribute about 0.24 millimetres (0.0094 inches) per year to global sea level rise. 
+
+Of the three, Thwaites Glacier is the best-known, to the point of being nicknamed the "Doomsday Glacier" by some in the press, although many scientists consider it alarmist and inaccurate. The reason for concern about Thwaites is because it had been experiencing substantial mass loss since at least the early 1990s, while its local seabed topography provides no obstacles to rapid retreat, with its most vulnerable parts located 1.5 mi (2.4 km) below the sea level. Further, it had been shown in 2021 that the Thwaites Ice Shelf, which restrains the eastern portion of the Thwaites Glacier, could start to collapse within five years. The glacier would start to see major losses "within decades" after the ice shelf's failure, and its annual contribution to sea level rise would increase from the current 4% to 5%, although it would still take centuries to disappear entirely.
+
+
+=== Projected 21st century ice loss ===
+
+As the West Antarctic Ice Sheet loses ice due to the warming ocean water melting its coastal glaciers, it inevitably contributes to sea level rise. However, projections are complicated by additional processes that are difficult to model, such as meltwater from the ice sheet itself changing local circulation due to being warmer and fresher than the ocean water. Another complicated process is hydrofracturing, where meltwater collecting atop the ice sheet may pool into fractures and force them open, further damaging its integrity. Climate change alters winds above Antarctica, which can also affect surface current circulation, but the importance of this process has been disputed.
+
+Most importantly, the WAIS has a complex topography which magnifies its vulnerability. The grounding lines of its glaciers are below the sea level by several hundred metres or more, and the bed only deepens upstream. This means that as the ice sheet loses mass to melting, an increasing fraction of its height becomes exposed to warm water flows that are no longer displaced by its mass. This hypothesis is known as marine ice sheet instability (MISI) and it has the potential to greatly accelerate ice losses. The lack of knowledge about its specifics introduces substantial uncertainty into projections of 21st century sea level rise. WAIS could be even more vulnerable under the so-called marine ice cliff instability hypothesis (MICI). It suggests that when a glacier's ice shelf melts, it would not just retreat faster, but rapidly collapse under its own weight if the height of its cliffs was greater than 100 m (330 ft). This particular process has never been observed and was even ruled out by some of the more detailed modelling, but it still adds to the uncertainty in sea level projections.
+The Intergovernmental Panel on Climate Change has wrestled with the limited information about MISI for a long time. In 2001, IPCC Third Assessment Report mentioned the possibility of such disintegration and provided a vague long-term estimate for what it then described as a hypothetical. In 2007, the IPCC Fourth Assessment Report omitted any mention of it due to increased uncertainty, and a number of scientists criticized that decision as excessively conservative. The 2013/2014 IPCC Fifth Assessment Report (AR5) was again unable to describe the risk, but it stated with medium confidence that MISI could add up to several tens of centimeters to 21st century sea level rise. The report projected that in the absence of instability, WAIS would cause around 6 cm (2.4 in) of sea level rise under the low-emission scenario RCP2.6. High emission scenario RCP8.5 would have slightly lower retreat of WAIS at 4 cm (1.6 in), due to calculations that the surface would be gaining mass. This is possible because effects of climate change on the water cycle would add more snow to the surface of the ice sheet, which is soon compressed into more ice, and this could offset some of the losses from the coasts.
+
+Afterwards, several major publications in the late 2010s (including the Fourth United States National Climate Assessment in 2017) suggested that if instability was triggered, then the overall sea level rise (combining the melting of West Antarctica with that of the Greenland ice sheet and mountain glaciers, as well as the thermal expansion of seawater) from the high-emission climate change scenario could double, potentially exceeding 2 m (5 ft) by 2100 in the worst case. A 2016 study led by Jim Hansen presented a hypothesis of vulnerable ice sheet collapse leading to near-term exponential sea level rise acceleration, with a doubling time of 10, 20 or 40 years, which would then lead to multi-meter sea level rise in 50, 100 or 200 years. However, it remains a minority view amongst the scientific community. For comparison, a 2020 survey of 106 experts found that their 5%–95% confidence interval of 2100 sea level rise for the high-emission scenario RCP8.5 was 45–165 cm (17+1⁄2–65 in). Their high-level projections also included both ice sheet and ice cliff instability: the experts found ice cliff instability research to be just as, or even more influential, as the IPCC Fifth Assessment report.
+
+Consequently, when the IPCC Sixth Assessment Report (AR6) was published in 2021–2022, it estimated that while the median increase in sea level rise from the West Antarctic ice sheet melt by 2100 would be ~11 cm (5 in) under all emission scenarios (since the increased warming would intensify the water cycle and increase snowfall accumulation over the ice sheet at about the same rate as it would increase ice loss), it can conceivably contribute up to 41 cm (16 in) by 2100 under the low-emission scenario and up to 57 cm (22 in) under the highest-emission one, due to the aforementioned uncertainties. It had also been suggested that by the year 2300, Antarctica's role in sea level rise would only slightly increase from 2100 if the low-emission RCP2.6 scenario was followed, only contributing a median of 16 cm (5 in). On the other hand, even the minimum estimate of West Antarctica melting under the high-emission scenario would be no less than 60 cm (0 ft), while the median would amount to 1.46 m (5 ft) and the maximum to 2.89 m (10 ft).
+
+
+=== Impacts of melting on ocean currents ===
+
+Ice loss from the West Antarctic Ice Sheet (along with much smaller losses from the East Antarctic Ice Sheet adds meltwater to the Southern Ocean, at a total rate of 1100–1500 billion tons (GT) per year. This meltwater is fresh, and when it mixes with ocean water, the ocean becomes fresher (less salty) as well. This results in the increased stratification and stabilization of the ocean layers, which has a significant impact on Southern Ocean overturning circulation. It is one half of the global thermohaline circulation, with the better-known Atlantic meridional overturning circulation being the other. Southern Ocean absorbs by far the most heat and is also the strongest carbon sink of any ocean. Both properties are affected by the strength of the overturning circulation.
+The overturning circulation consists of two parts – the smaller upper cell, which is most strongly affected by winds and precipitation, and the larger lower cell, which is defined by the temperature and salinity of Antarctic bottom water. Since the 1970s, the upper cell has strengthened by 50–60%, while the lower cell has weakened by 10–20%. Some of this was as the result of the natural cycle of Interdecadal Pacific Oscillation, but large flows of meltwater also had a clear effect, The circulation may lose half of its strength by 2050 under the worst climate change scenario, and decline even more afterwards. In the long run, the circulation could collapse entirely: potentially between 1.7 °C (3.1 °F) and 3 °C (5.4 °F), though this is much less certain than with the other tipping points in the climate system. This collapse would likely require multiple centuries to unfold: it is not expected to diminish Southern Ocean heat and carbon uptake during the 21st century, but is likely to weaken its carbon sink once it is complete, which would be closer to 2300. Other likely impacts include a decline in precipitation in the Southern Hemisphere countries like Australia (with a corresponding increase in the Northern Hemisphere), and an eventual decline of fisheries in the Southern Ocean, which could lead to a potential collapse of certain marine ecosystems. Due to limited research to date, few specifics are currently known.
+
+
+=== Long-term thinning and collapse ===
+
+The same ice sheet topography which makes marine ice sheet instability possible in the short term, also leaves it vulnerable to disappearing in response to even seemingly limited changes in temperature. This suggestion had first been presented in a 1968 paper by glaciologist J. H. Mercer. In the 1970s, radar measurements from research flights revealed that glacier beds in Pine Island Bay slope downwards at an angle, well below the sea level. Thus, even a limited warming of ocean currents ice would effectively undermine the ice. In 1981, the Amundsen Sea region had first been described by the researchers as "the weak underbelly" of the WAIS, with the hypothesis that the collapse of Thwaites Glacier and Pine Island Glacier would trigger the collapse of the entire ice sheet. This had been supported by subsequent research.
+Now, the potential for the West Antarctic Ice Sheet to disappear after a certain temperature is exceeded is considered one of the tipping points in the climate system. Earlier research suggested it may withstand up to 3 °C (5.4 °F) before it would melt irreversibly, but 1.5 °C (2.7 °F) was eventually considered a more likely threshold. By 2023, multiple lines of evidence suggested that the real tipping point was around 1 °C (1.8 °F), which has already been reached in the early 21st century. This includes paleoclimate evidence from the Eemian period, such as analysis of silt isotopes in the Bellingshausen Sea, or the genomic history of Antarctica's Turquet's octopus. The former shows specific patterns in silt deposition and the latter genetic connections between currently separate subpopulations; both are impossible unless there was no ice outside of mountain caps in the West Antarctica around 125,000 years ago, during Marine Isotope Stage 5. Since that period was only 0.5 °C (0.90 °F) to 1.5 °C (2.7 °F) warmer than the preindustrial period, the current levels of warming are also likely to be sufficient to eventually melt the ice sheet. Further, oceanographic research explains how this irreversible melting would occur, by indicating that water temperatures in the entire Amundsen Sea are already committed to increase at triple the historical rate throughout the 21st century.  
+
+However, while the West Antarctic Ice Sheet is likely to be committed to disappearance, it would take a long time. Its most vulnerable parts like Thwaites Glacier, which holds about 65 cm (25+1⁄2 in) of sea level rise equivalent, are believed to require "centuries" to collapse entirely. Thwaites' ice loss over the next 30 years would likely be around 5 mm of sea level rise between 2018 and 2050, and between 14 and 42 mm over 100 years. Other research also suggests that Thwaites Glacier would add less than 0.25 mm of global sea level rise per year over the 21st century, although it would increase to over 1 mm per year during its "rapid collapse" phase, which it expected to occur between 200 and 900 years in the future. 2023 research had also shown that much of the glacier may survive 500 years into the future.
+Consequently, the entire WAIS would most likely take around 2,000 years to disintegrate entirely once it crosses its tipping point. Under the highest warming scenario RCP8.5, this may be shortened to around 500 years, while the longest potential timescale for its disappearance is around 13,000 years. In 1978, it was believed that the loss of the ice sheet would cause around 5 m (16 ft 5 in) of sea level rise, Later improvements in modelling had shown that the collapse of the ice grounded below the sea level would cause ~3.3 m (10 ft 10 in) of sea level rise, The additional melting of all the ice caps in West Antarctica that are not in contact with water would increase it to 4.3 m (14 ft 1 in). However, those ice caps have been continuously present for at least the past 1.4 million years, and so their melting would require a larger level of warming.
+
+
+==== Isostatic rebound ====
+2021 research indicates that isostatic rebound, after the loss of the main portion of the ice sheet, would ultimately add another 1.02 m (3 ft 4 in) to global sea levels. While this effect would start to increase sea levels before 2100, it would take 1000 years for it to cause 83 cm (2 ft 9 in) of sea level rise – at which point, West Antarctica would be 610 m (2,001 ft 4 in) higher than now. Because the ice sheet is so reflective, its loss would also have some effect on the ice-albedo feedback. A total loss would increase the global temperatures by 0.05 °C (0.090 °F), while the local temperatures would increase by around 1 °C (1.8 °F).
+Estimates of isostatic rebound after the loss of East Antarctica's subglacial basins sugges
+
+### SOURCE S3: Sea level rise
+https://en.wikipedia.org/wiki/Sea_level_rise
+
+Sea level rise
+https://en.wikipedia.org/wiki/Sea_level_rise
+
+The sea level has generally been rising since the end of the Last Glacial Maximum, which was around late Pleistocene. Between 1901 and 2018, the global average sea level rose by 15–25 cm (6–10 in), with an increase of 2.3 mm (0.091 in) per year since the 1970s. This was faster than the sea level had ever risen over at least the past 3,000 years. The rate accelerated to 4.62 mm (0.182 in)/yr for the decade 2013–2022. Climate change due to human activities is the main cause of this persistent acceleration. Between 1993 and 2018, melting ice sheets and glaciers accounted for 44% of sea level rise, with another 42% resulting from thermal expansion of water.
+Sea level rise lags behind changes in the Earth's temperature by decades, and sea level rise will therefore continue to accelerate between now and 2050 in response to warming that has already occurred. What happens after that depends on future human greenhouse gas emissions. According to modelling in the early 2020s, if there are very deep cuts in emissions, sea level rise would slow down between 2050 and 2100. In that scenario, it would rise by between 30 cm (1 ft) and 1.0 m (3+1⁄3 ft) between the early 2020s and 2100, or by approximately 60 cm (2 ft) to 130 cm (4+1⁄2 ft) from the 19th century to 2100. With high emissions it would instead accelerate further, and could rise by 50 cm (1.6 ft) or even by  1.9 m (6.2 ft) by 2100. In the long run, sea level rise would amount to 2–3 m (7–10 ft) over the next 2000 years if warming stays to its current 1.5 °C (2.7 °F) over the pre-industrial past. It would be 19–22 metres (62–72 ft) if warming peaks at 5 °C (9.0 °F). The expected increase in flood hazard potential is often exceedingly large even for modest sea-level rise scenarios, ranging from 10 to 1000 for rises of 0.5 m or less. 
+Rising seas affect every coastal population on Earth. This can be through flooding, higher storm surges, king tides, and increased vulnerability to tsunamis. There are many knock-on effects. They lead to loss of coastal ecosystems such as mangrove swamps. There may be a reduction in crop yields because of increasing salt levels in irrigation water. Damage to ports disrupts sea trade. The sea level rise projected by 2050 will expose places currently inhabited by tens of millions of people to annual flooding. Without a sharp reduction in greenhouse gas emissions, this may increase to hundreds of millions in the later decades of the century. 
+Local factors such as tidal range or land subsidence will greatly affect the severity of impacts. For instance, sea level rise in the United States is likely to be two to three times greater than the global average by the end of the century. Yet, of the twenty countries with the greatest exposure to sea level rise, twelve are in Asia, including Indonesia, Bangladesh and the Philippines. The resilience and adaptive capacity of ecosystems and countries also varies, which will result in more or less pronounced impacts. The greatest impact on human populations in the near term will occur in low-lying Caribbean and Pacific islands including atolls. Sea level rise will make many of them uninhabitable later this century. 
+Societies can adapt to sea level rise in multiple ways. Managed retreat, accommodating coastal change, or protecting against sea level rise through hard-construction practices such as seawalls are hard approaches. There are also soft approaches such as dune rehabilitation and beach nourishment. Sometimes these adaptation strategies go hand in hand. At other times choices must be made among different strategies. Poorer nations may also struggle to implement the same approaches to adapt to sea level rise as richer states.  
+Sea level rise has been studied through an environmental justice framework, as its impacts are not evenly distributed across populations. Research suggests that socially and economically vulnerable communities are often more at risk to coastal flooding and have fewer resources for adaptation or relocation.   
+Sea level rise can also contribute to the displacement or relocation of coastal and island populations, including some Indigenous communities whose cultural practices are closely connected to ancestral lands. Relocation efforts may involve challenges related to maintaining community organization and farming practices as well.  
+
+
+== Observations ==
+Between 1901 and 2018, the global mean sea level rose by about 20 cm (7.9 in). More precise data gathered from satellite radar measurements found an increase of 7.5 cm (3.0 in) from 1993 to 2017 (average of 2.9 mm (0.11 in)/yr). This accelerated to 4.62 mm (0.182 in)/yr for 2013–2022. Paleoclimate data shows that sea level had never risen as fast over at least the past 3,000 years. A research paper published in October 2025 updated the global sea level curve for the last 11,700 years, finding that global mean sea-level rise since 1900 is faster than in any century over at least the last 4,000 years.
+While global mean sea level is rising, the rate and magnitude of sea-level change vary considerably across the globe. For instance, some land masses are moving up or down as a consequence of subsidence (land sinking or settling) or post-glacial rebound (land rising as melting ice reduces weight). Therefore, local relative sea level rise may be higher or lower than the global average. Changing ice masses also affect the distribution of sea water around the globe through gravity.
+
+
+== Projections ==
+
+
+=== Approaches used for projections ===
+
+Several complementary approaches are used to project sea level rise (SLR) into the future. One is process-based modeling, where ice melting is computed through an ice-sheet model and rising sea temperature and expansion through a general circulation model, and then these contributions are added up. The so-called semi-empirical approach instead applies statistical techniques and basic physical modeling to the observed recent sea level rise and  reconstructions from the older historical geological data (known as paleoclimate modeling). It was developed because process-based model projections in the past IPCC reports (such as the Fourth Assessment Report from 2007) were found to underestimate the already observed sea level rise.
+By 2013, improvements in modeling had addressed this issue, and model and semi-empirical projections for the year 2100 are now very similar. Yet, semi-empirical estimates are reliant on the quality of available observations and struggle to represent non-linearities, while processes without enough available information about them cannot be modeled. Thus, another approach is to combine the opinions of a large number of scientists in what is known as a structured expert judgement (SEJ). Some analyses suggest that if fossil fuel use continues indefinitely and all polar and mountain ice melts, global sea level could rise by as much as 216 feet (66 m).
+Variations of these primary approaches exist. For instance, large climate models are computationally expensive, so less complex models are often used in their place for simpler tasks such as projecting flood risk in the specific regions. A structured expert judgement may be used in combination with modeling to determine which outcomes are more or less likely, which is known as "shifted SEJ". Semi-empirical techniques can be combined with the so-called "intermediate-complexity" models. After 2016, some ice sheet modeling exhibited the so-called ice cliff instability in Antarctica, which results in substantially faster disintegration and retreat than otherwise simulated. The differences are limited with low warming, but at higher warming levels, ice cliff instability predicts far greater sea level rise than any other approach. 
+The study reports that sea level also is expected to grow by another 6.6 inches (169 millimeters) globally over the next 30 years if it follows this trend, which will lead to 16.63 inches (42.25 centimeters) under a 1.75 °C warming by 2100.
+
+
+=== Projections for the 21st century ===
+
+The Intergovernmental Panel on Climate Change is the largest and most influential scientific organization on climate change, and since 1990, it provides several plausible scenarios of 21st century sea level rise in each of its major reports. The differences between scenarios are mainly due to uncertainty about future greenhouse gas emissions. These depend on future economic developments, and also future political action which is hard to predict. Each scenario provides an estimate for sea level rise as a range with a lower and upper limit to reflect the unknowns. The scenarios in the 2013–2014 Fifth Assessment Report (AR5) were called Representative Concentration Pathways, or RCPs and the scenarios in the IPCC Sixth Assessment Report (AR6) are known as Shared Socioeconomic Pathways, or SSPs. A large difference between the two was the addition of SSP1-1.9 to AR6, which represents meeting the best Paris climate agreement goal of 1.5 °C (2.7 °F). In that case, the likely range of sea level rise by 2100 is 28–55 cm (11–21+1⁄2 in).
+
+The lowest scenario in AR5, RCP2.6, would see greenhouse gas emissions low enough to meet the goal of limiting warming by 2100 to 2 °C (3.6 °F). It shows sea level rise in 2100 of about 44 cm (17 in) with a range of 28–61 cm (11–24 in). The "moderate" scenario, where CO2 emissions take a decade or two to peak and its atmospheric concentration does not plateau until the 2070s is called RCP 4.5. Its likely range of sea level rise is 36–71 cm (14–28 in). The highest scenario in RCP8.5 pathway sea level would rise between 52 and 98 cm (20+1⁄2 and 38+1⁄2 in). AR6 had equivalents for both scenarios, but it estimated larger sea level rise under both. In AR6, the SSP1-2.6 pathway results in a range of 32–62 cm (12+1⁄2–24+1⁄2 in) by 2100. The "moderate" SSP2-4.5 results in a 44–76 cm (17+1⁄2–30 in) range by 2100 and SSP5-8.5 led to 65–101 cm (25+1⁄2–40 in).
+This general increase of projections in AR6 came after the improvements in ice-sheet modeling and the incorporation of structured expert judgements. These decisions came as the observed ice-sheet erosion in Greenland and Antarctica had matched the upper-end range of the AR5 projections by 2020, and the finding that AR5 projections were likely too slow next to an extrapolation of observed sea level rise trends, while the subsequent reports had improved in this regard. Further, AR5 was criticized by multiple researchers for excluding detailed estimates of the impact of "low-confidence" processes such as marine ice sheet and marine ice cliff instability, which can substantially accelerate ice loss to potentially add "tens of centimeters" to sea level rise within this century. AR6 includes a version of SSP5-8.5 where these processes take place, and in that case, sea level rise of up to 1.6 m (5+1⁄3 ft) by 2100 could not be ruled out.
+
+
+==== Role of instability processes ====
+
+The greatest uncertainty with sea level rise projections is associated with the so-called marine ice sheet instability (MISI), and, even more so, Marine Ice Cliff Instability (MICI). These processes are mainly associated with West Antarctic Ice Sheet, but may also apply to some of Greenland's glaciers. The former suggests that when glaciers are mostly underwater on retrograde (backwards-sloping) bedrock, the water melts more and more of their height as their retreat continues, thus accelerating their breakdown on its own. This is widely accepted, but is difficult to model.
+The latter posits that coastal ice cliffs which exceed ~90 m (295+1⁄2 ft) in above-ground height and are ~800 m (2,624+1⁄2 ft) in basal (underground) height are likely to rapidly collapse under their own weight once the ice shelves propping them up are gone. The collapse then exposes the ice masses following them to the same instability, potentially resulting in a self-sustaining cycle of cliff collapse and rapid ice sheet retreat. This theory had been highly influential – in a 2020 survey of 106 experts, the 2016 paper which suggested 1 m (3+1⁄2 ft) or more of sea level rise by 2100 from Antarctica alone, was considered even more important than the 2014 IPCC Fifth Assessment Report. Even more rapid sea level rise was proposed in a 2016 study led by Jim Hansen, which hypothesized multi-meter sea level rise in 50–100 years as a plausible outcome of high emissions, but it remains a minority view amongst the scientific community.
+
+Marine ice cliff instability had also been very controversial, since it was proposed as a modelling exercise, and the observational evidence from both the past and the present is very limited and ambiguous. So far, only one episode of seabed gouging by ice from the Younger Dryas period appears truly consistent with this theory, but it had lasted for an estimated 900 years, so it is unclear if it supports rapid sea level rise in the present. Modelling which investigated the hypothesis after 2016 often suggested that the ice shelves in the real world may collapse too slowly to make this scenario relevant, or that ice mélange – debris produced as the glacier breaks down – would quickly build up in front of the glacier and significantly slow or even outright stop the instability soon after it began.
+Due to these uncertainties, some scientists – including the originators of the hypothesis, Robert DeConto and David Pollard – have suggested that the best way to resolve the question would be to precisely determine sea level rise during the Last Interglacial. MICI can be effectively ruled out if SLR at the time was less than 4 m (13 ft), while it is very likely if the SLR was above 6 m (19+1⁄2 ft). As of 2023, the most recent analysis indicates that the Last Interglacial SLR is unlikely to have been higher than 2.7 m (9 ft), as higher values in other research, such as 5.7 m (18+1⁄2 ft), appear inconsistent with the new paleoclimate data from The Bahamas and the known history of the Greenland Ice Sheet.
+
+
+=== Post-2100 sea level rise ===
+
+Even if the temperature stabilizes, significant sea-level rise (SLR) will continue for centuries, consistent with paleo records of sea level rise. This is due to the high level of inertia in the carbon cycle and the climate system, owing to factors such as the slow diffusion of heat into the deep ocean, leading to a longer climate response time. A 2018 paper estimated that sea level rise in 2300 would increase by a median of 20 cm (8 in) for every five years CO2 emissions increase before peaking. It shows a 5% likelihood of a 1 m (3+1⁄2 ft) increase due to the same. The same estimate found that if the temperature stabilized below 2 °C (3.6 °F), 2300 sea level rise would still exceed 1.5 m (5 ft). Early net zero and slowly falling temperatures could limit it to 70–120 cm (27+1⁄2–47 in).
+By 2021, the IPCC Sixth Assessment Report was able to provide estimates for sea level rise in 2150. Keeping warming to 1.5 °C under the SSP1-1.9 scenario would result in sea level rise in the 17–83% range of 37–86 cm (14+1⁄2–34 in). In the SSP1-2.6 pathway the range would be 46–99 cm (18–39 in), for SSP2-4.5 a 66–133 cm (26–52+1⁄2 in) range by 2100 and for SSP5-8.5 a rise of 98–188 cm (38+1⁄2–74 in). It stated that the "low-confidence, high impact" projected 0.63–1.60 m (2–5 ft) mean sea level rise by 2100, and that by 2150, the total sea level rise in his scenario would be in the range of 0.98–4.82 m (3–16 ft) by 2150. AR6 also provided lower-confidence estimates for year 2300 sea level rise under SSP1-2.6 and SSP5-8.5 with various impact assumptions. In the best case scenario, under SSP1-2.6 with no ice sheet acceleration after 2100, the estimate was only 0.8–2.0 metres (2.6–6.6 ft). In the worst estimated scenario, SSP-8.5 with ice cliff instability, the projected range for total sea level rise was 9.5–16.2 metres (31–53 ft) by the year 2300.
+Projections for subsequent years are more difficult. In 2019, when 22 experts on ice sheets were asked to estimate 2200 and 2300 SLR under the 5 °C warming scenario, there were 90% confidence intervals of −10 cm (4 in) to 740 cm (24+1⁄2 ft) and −9 cm (3+1⁄2 in) to 970 cm (32 ft), respectively. (Negative values represent the extremely low probability of large climate change-induced increases in precipitation greatly elevating ice sheet surface mass balance.) In 2020, 106 experts who contributed to 6 or more papers on sea level estimated median 118 cm (46+1⁄2 in) SLR in the year 2300 for the low-warming RCP2.6 scenario and the median of 329 cm (129+1⁄2 in) for the high-warming RCP8.5. The former scenario had the 5%–95% confidence range of 24–311 cm (9+1⁄2–122+1⁄2 in), and the latter of 88–783 cm (34+1⁄2–308+1⁄2 in).
+
+After 500 years, sea level rise from thermal expansion alone may have reached only half of its eventual level - likely within ranges of 0.5–2 m (1+1⁄2–6+1⁄2 ft). Additionally, tipping points of Greenland and Antarctica ice sheets are likely to play a larger role over such timescales. Ice loss from Antarctica is likely to dominate very long-term SLR, especially if the warming exceeds 2 °C (3.6 °F). Continued carbon dioxide emissions from fossil fuel sources could cause additional tens of metres of sea level rise, over the next millennia. Burning of all fossil fuels on Earth is sufficient to melt the entire Antarctic ice sheet, causing about 58 m (190 ft) of sea level rise.
+Year 2021 IPCC estimates for the amount of sea level rise over the next 2,000 years project that:   
+
+At a warming peak of 1.5 °C (2.7 °F), global sea levels would rise 2–3 m (6+1⁄2–10 ft)
+At a warming peak of 2 °C (3.6 °F), sea levels would rise 2–6 m (6+1⁄2–19+1⁄2 ft)
+At a warming peak of 5 °C (9.0 °F), sea levels would rise 19–22 m (62+1⁄2–72 ft)
+Sea levels would continue to rise for several thousand years after the ceasing of emissions, due to the slow nature of climate response to heat. The same estimates on a timescale of 10,000 years project that:
+
+At a warming peak of 1.5 °C (2.7 °F), global sea levels would rise 6–7 m (19+1⁄2–23 ft)
+At a warming peak of 2 °C (3.6 °F), sea levels would rise 8–13 m (26–42+1⁄2 ft)
+At a warming peak of 5 °C (9.0 °F), sea levels would rise 28–37 m (92–121+1⁄2 ft)
+
+
+== Measurements ==
+Variations in the amount of water in the oceans, changes in its volume, or varying land elevation compared to the sea surface can drive sea level changes. Over a consistent time period, assessments can attribute contributions to sea level rise and provide early indications of change in trajectory. This helps to inform adaptation plans. The different techniques used to measure changes in sea level do not measure exactly the same level. Tide gauges can only measure relative sea level. Satellites, however, can also measure absolute sea level changes. To get precise measurements for sea level, researchers studying the ice and oceans factor in ongoing deformations of the solid Earth. They look in particular at landmasses still rising from past ice masses retreating, and the Earth's gravity and rotation.
+
+
+=== Satellites ===
+
+Since the launch of TOPEX/Poseidon in 1992, an overlapping series of altimetric satellites has been continuously recording the sea level and its changes. These satellites can measure the hills and valleys in the sea caused by currents and detect trends in their height. To measure the distance to the sea surface, the satellites send a microwave pulse towards Earth and record the time it takes to return after reflecting off the ocean's surface. Microwave radiometers correct the additional delay caused by water vapor in the atmosphere. Combining these data with the location of the spacecraft determines the sea-surface height to within a few centimetres. These satellite measurements have estimated the global rate of sea level rise for 1993–2017 at 3.0 ± 0.4 millimetres (1⁄8 ± 1⁄64 in) per year.
+Satellites are also useful for measuring regional variations in sea level. An example is the substantial rise between 1993 and 2012 in the western tropical Pacific. This sharp rise has been linked to increasing trade winds. These occur when the Pacific Decadal Oscillation (PDO) and the El Niño–Southern Oscillation (ENSO) change from one state to the other. The PDO is a basin-wide climate pattern consisting of two phases, each commonly lasting 10 to 30 years. The ENSO has a shorter period of 2 to 7 years.
+
+
+=== Tide gauges ===
+
+The global network of tide gauges is the other important source of sea-level observations. Compared to the satellite record, this record has major spatial gaps but covers a much longer period. Coverage of tide gauges started mainly in the Northern Hemisphere. Data for the Southern Hemisphere remained scarce up to the 1970s. The longest running sea-level measurements, NAP or Amsterdam Ordnance Datum were established in 1675, in Amsterdam. Record collection is also extensive in Australia. They include measurements by Thomas Lempriere, an amateur meteorologist, beginning in 1837. Lempriere established a sea-level benchmark on a small cliff on the Isle of the Dead near the Port Arthur convict settlement in 1841.
+Together with satellite data for the period after 1992, this network established that global mean sea level rose 19.5 cm (7.7 in) between 1870 and 2004 at an average rate of about 1.44 mm/yr. (For the 20th century the average is 1.7 mm/yr.) By 2018, data collected by Australia's Commonwealth Scientific and Industrial Research Organisation (CSIRO) had shown that the global mean sea level was rising by 3.2 mm (1⁄8 in) per year. This was double the average 20th century rate. The 2023 World Meteorological Organization report found further acceleration to 4.62 mm/yr over the 2013–2022 period. These observations help to check and verify predictions from climate change simulations.
+Regional differences are also visible in the tide gauge data. Some are caused by local sea level differences. Others are due to vertical land movements. In Europe, o
+
+### SOURCE S4: Ice drilling
+https://en.wikipedia.org/wiki/Ice_drilling
+
+Ice drilling
+https://en.wikipedia.org/wiki/Ice_drilling
+
+Ice drilling allows scientists studying glaciers and ice sheets to gain access to what is beneath the ice, to take measurements along the interior of the ice, and to retrieve samples.  Instruments can be placed in the drilled holes to record temperature, pressure, speed, direction of movement, and for other scientific research, such as neutrino detection.
+Many different methods have been used since 1840, when the first scientific ice drilling expedition attempted to drill through the Unteraargletscher in the Alps.  Two early methods were percussion, in which the ice is fractured and pulverized, and rotary drilling, a method often used in mineral exploration for rock drilling.  In the 1940s, thermal drills began to be used; these drills melt the ice by heating the drill.  Drills that use jets of hot water or steam to bore through ice soon followed.  A growing interest in ice cores, used for palaeoclimatological research, led to ice coring drills being developed in the 1950s and 1960s, and there are now many different coring drills in use.  For obtaining ice cores from deep holes, most investigators use cable-suspended electromechanical drills, which use an armoured cable to carry electrical power to a mechanical drill at the bottom of the borehole.
+In 1966, a US team successfully drilled through the Greenland ice sheet at Camp Century, at a depth of 1,387 metres (4,551 ft).  Since then many other groups have succeeded in reaching bedrock through the two largest ice sheets, in Greenland and Antarctica.  Recent projects have focused on finding drilling locations that will give scientists access to very old undisturbed ice at the bottom of the borehole, since an undisturbed stratigraphic sequence is required to accurately date the information obtained from the ice.
+
+
+== Goals of ice drilling ==
+The first scientific ice drilling expeditions, led by Louis Agassiz from 1840 to 1842, had three goals: to prove that glaciers flowed, to measure the internal temperature of a glacier at different depths, and to measure the thickness of a glacier.  Proof of glacier motion was achieved by placing stakes in holes drilled in a glacier and tracking their motion from the surrounding mountain. Drilling through glaciers to determine their thickness, and to test theories of glacier motion and structure, continued to be of interest for some time, but glacier thickness has been measured by seismographic techniques since the 1920s.  Although it is no longer necessary to drill through a glacier to determine its thickness, scientists still drill shot holes in ice for these seismic studies.  Temperature measurements continue to this day: modelling the behaviour of glaciers requires an understanding of their internal temperature, and in ice sheets, the borehole temperature at different depths can provide information about past climates.  Other instruments may be lowered into the borehole, such as piezometers, to measure pressure within the ice, or cameras, to allow a visual review of the stratigraphy.  IceCube, a large astrophysical project, required numerous optical sensors to be placed in holes 2.5 km deep, drilled at the South Pole.
+Borehole inclination, and the change in inclination over time, can be measured in a cased hole, a hole in which a hollow pipe has been placed as a "liner" to keep the hole open. This allows the three-dimensional position of the borehole to be mapped periodically, revealing the movement of the glacier, not only at the surface, but throughout its thickness.  To understand whether a glacier is shrinking or growing, its mass balance must be measured: this is the net effect of gains from fresh snow, minus losses from melting and sublimation.  A straightforward way to determine these effects across the surface of a glacier is to plant stakes (known as ablation stakes) in holes drilled in the glacier's surface, and monitor them over time to see if more snow is accumulating, burying the stake, or if more and more of the stake is visible as the snow around it disappears.  The discovery of layers of aqueous water and of several hundred mapped subglacial lakes, beneath the Antarctic ice sheet, led to speculation about the existence of unique microbial environments that had been isolated from the rest of the biosphere, potentially for millions of years.  These environments can be investigated by drilling.
+
+Ice cores are one of the most important motivations for drilling in ice.  Since ice cores retain environmental information about the time the ice in them fell as snow, they are useful in reconstructing past climates, and ice core analysis includes studies of isotopic composition, mechanical properties, dissolved impurities  and dust, trapped atmospheric samples, and trace radionuclides.  Data from ice cores can be used to determine past variations in solar activity, and is important in the construction of marine isotope stages, one of the key palaeoclimatic dating tools.  Ice cores can also provide information about glacier flow and accumulation rates.  IPICS (International Partnership in Ice Core Sciences) maintains a list of key goals for ice core research.  Currently these are to obtain a 1.5 million year old core;  obtain a complete record of the last interglacial period; use ice cores to assist with the understanding of  climate changes over long time scales; obtain a detailed spatial array of ice core climate data for the last 2,000 years; and continue the development of advanced ice core drilling technology.
+
+
+== Drilling design considerations ==
+The constraints on ice drill designs can be divided into the following broad categories.
+
+
+=== Ice removal method and project logistics ===
+The ice must be cut through, broken up, or melted.  Tools can be directly pushed into snow and firn (snow that is compressed, but not yet turned to ice, which typically happens at a depth of 60 metres (200 ft) to 120 metres (390 ft)); this method is not effective in ice, but it is perfectly adequate for obtaining samples from the uppermost layers.  For ice, two options are percussion drilling and rotary drilling.  Percussion drilling uses a sharp tool such as a chisel, which strikes the ice to fracture and fragment it.  More common are rotary cutting tools, which have a rotating blade or set of blades at the bottom of the borehole to cut away the ice.  For small tools the rotation can be provided by hand, using a T-handle or a carpenter's brace.  Some tools can also be set up to make use of ordinary household power drills, or they may include a motor to drive the rotation.  If the torque is supplied from the surface, then the entire drill string must be rigid so that it can be rotated; but it is also possible to place a motor just above the bottom of the drill string, and have it supply power directly to the drill bit.
+If the ice is to be melted instead of cut, then heat must be generated.  An electrical heater built into the drill string can heat the ice directly, or it can heat the material it is embedded in, which in turn heats the ice.  Heat can also be sent down the drill string; hot water or steam pumped down from the surface can be used to heat a metal drillhead, or the water or steam can be allowed to emerge from the drillhead and melt the ice directly.  In at least one case a drilling project experimented with heating the drillhead on the surface, and then lowering it into the hole.
+Many ice drilling locations are very difficult to access, and drills must be designed so that they can be transported to the drill site.  The equipment should be as light and portable as possible.  It is helpful if the equipment can be broken down so that the individual components can be carried separately, thus reducing the burden for hand-carrying, if required.  Fuel, for steam or hot water drills, or for a generator to provide power, must also be transported, and this weight has to be taken into account as well.
+
+
+=== Cuttings and meltwater ===
+
+Mechanical drilling produces pieces of ice, either as cuttings, or as granular fragments, which must be removed from the bottom of the hole to prevent them from interfering with the cutting or percussing action of the drill.  An auger used as the cutting tool will naturally move ice cuttings up its helical flights. If the drill's action leaves the ice chips on top of the drill, they can be removed by simply raising the drill to the surface periodically.  If not, they can be brought to the surface by lowering a tool to scoop them up, or the hole can be kept full of water, in which case the cuttings will naturally float to the top of the hole.  If the chips are not removed, they must be compacted into the walls of the borehole, and into the core if a core is being retrieved.
+Cuttings can also be moved to the surface by circulating compressed air through the hole, either by pumping the air through the drillpipe and out at the drillhead, forcing the chips up in the space between the drill string and the borehole wall, or by reverse air circulation, in which the air flows up through the drill string.  Compressed air will be heated by the compression, and it must be cooled before being pumped downhole, or it will cause melting of the borehole walls and the core.  If the air is circulated by creating a vacuum, rather than pumping air in, ambient air carries the cuttings, so no cooling is needed.
+A fluid can be used to circulate the cuttings away from the bit, or the fluid may be able to dissolve the cuttings.  Rotary mineral drilling (through rock) typically circulates fluid through the entire hole, and separates solids from the fluid at the surface before pumping the fluid back down.  In deep ice drilling it is usual to circulate the fluid only at the bottom of the hole, collecting cuttings in a chamber that is part of the downhole assembly.  For a coring drill, the cuttings chamber can be emptied each time the drill is brought to the surface to retrieve a core.
+Thermal drills will produce water, so there are no cuttings to dispose of, but the drill must be capable of working while submerged in water, or else the drill must have a method of removing and storing the meltwater while drilling.
+
+
+=== Drill string logistics ===
+The drilling mechanism must be connected to the surface, and there must be a method of raising and lowering the drill.  If the drill string consists of pipes or rods that have to be screwed together, or otherwise assembled, as the hole gets deeper and the drill string lengthens, then there must be a way to hold the drill string in place as each length of rod or pipe is added or removed.  If the hole is only a few metres deep, no mechanical assistance may be necessary, but drill strings can get very heavy for deep holes, and a winch or other hoisting system must be in place that is capable of lifting and lowering it.
+A "trip" in drilling refers to the task of pulling a drill string completely out of the hole (tripping out) and then reinserting it back into the hole (tripping in).  Tripping time is the time taken to trip in and out of the hole; it is important for a drill design to minimize tripping time, particularly for coring drills, since they must complete a trip for each core.
+
+
+=== Borehole stability and permeability ===
+The overburden pressure in a deep hole from the weight of the ice above will cause a borehole to slowly close up, unless something is done to counteract it, so deep holes are filled with a drilling fluid that is about the same density as the surrounding ice, such as jet fuel or kerosene.  The fluid must have low viscosity to reduce tripping time. Since retrieval of each segment of core requires a trip, a slower speed of travel through the drilling fluid could add significant time to a project—a year or more for a deep hole. The fluid must contaminate the ice as little as possible; it must have low toxicity, for safety and to minimize the effect on the environment; it must be available at a reasonable cost; and it must be relatively easy to transport.  The depth at which borehole closure prevents dry drilling is strongly dependent on the temperature of the ice; in a temperate glacier, the maximum depth might be 100 metres (330 ft), but in a very cold environment such as parts of East Antarctica, dry drilling to 1,000 metres (3,300 ft) might be possible.
+Snow and firn are permeable to air, water, and drilling fluids, so any drilling method that requires liquid or compressed air in the hole needs to prevent them from escaping into the surface layers of snow and firn.  If the fluid is only used in the lower part of the hole, permeability is not an issue.  Alternatively the hole can be cased down past the point where the firn turns to ice.  If water is used as a drilling fluid, in cold enough temperatures, it will turn to ice in the surrounding snow and firn and seal the hole.
+
+
+=== Power, torque, antitorque, and heat ===
+Tools can be designed to be rotated by hand, via a brace or T-handle, or a hand crank gearing, or attached to a hand drill.  Drills with powered rotation require an electrical motor at the rig site, which generally must have fuel, though in at least one case a drilling project was set up near enough to a permanent research station to run a cable to the research building for power.  The rotation can be applied at the surface, by a rotary table, using a kelly, or by a motor in the drillhead, for cable-suspended drills; in the latter case the cable must carry power to the drillhead as well as support its weight. For rotary drills, gearing is required to reduce the engine's rotation to a suitable speed for drilling.
+If torque is supplied at the bottom of the hole, the motor supplying it to the drillbit beneath it will have a tendency to rotate around its own axis, rather than imparting the rotation to the drillbit.  This is because the drillbit will have a strong resistance to rotation since it is cutting ice.  To prevent this, an anti-torque mechanism of some kind must be provided, typically by giving the motor some grip against the walls of the borehole.
+A thermal drill that uses electricity to heat the drill head so that it melts the ice must bring power down the hole, just as with rotary drills.  If the drillhead is heated by pumping water or steam down to the bottom of the hole, then no downhole power is needed, but a pump at the surface is required for hot water.  The water or steam can be heated at the surface by a fuel-powered boiler.  Solar power can also be used.
+
+
+=== Directional control ===
+Some drills which are designed to rest on their tip as they drill will lean to one side in the borehole, and the hole they drill will gradually drift towards the horizontal unless some method of counteracting this tendency is provided.  For other drills, directional control can be useful in starting additional holes at depth, for example to retrieve additional ice cores.
+
+
+=== Temperature ===
+Many glaciers are temperate, meaning that they contain "warm ice": ice that is at melting temperature (0 °C) throughout.  Meltwater in boreholes in warm ice will not refreeze, but for colder ice, meltwater is likely to cause a problem, and may freeze the drill in place, so thermal drills that operate submerged in the meltwater they produce, and any drilling method that results in water in the borehole, are difficult to use in such conditions.  Drilling fluids, or antifreeze additives to meltwater, must be chosen to keep the fluid liquid at the temperatures found in the borehole.  In warm ice, ice tends to form on cutters and the drillhead, and to pack into spaces at the bottom of the hole, slowing down drilling.
+
+
+=== Core retrieval ===
+To retrieve a core, an annulus of ice must be removed from around the cylindrical core.  The core should be unbroken, which means that vibrations and mechanical shocks must be kept to a minimum, and changes in temperature which could cause thermal shock to the core must also be avoided.  The core must be kept from melting caused by heat generated either mechanically from the drilling process, from the heat of compressed air if air is used as the drilling fluid, or from a thermal drill, and must not be contaminated by the drilling fluid.  When the core is about to be retrieved, it is still connected to the ice beneath it, so some method of breaking it at the lower end must be provided, and of gripping it so it does not fall from the core barrel as it is brought to the surface, which must be done as quickly and safely as possible.
+Most coring drills are designed to retrieve cores that are no longer than 6 metres (20 ft), so drilling must stop each time the hole depth is extended by that amount, so that the core can be retrieved.  A drill string that must be assembled and disassembled in segments, such as pipe sections that must be screwed together, takes a long time to trip in and out; a cable which can be continuously winched up, or a drill string that is flexible enough to be coiled, significantly reduces tripping time.  Wireline drills have a mechanism that allows the core barrel to be detached from the drill head and winched directly to the surface without having to trip out the drill string.  Once the core is removed, the core barrel is lowered to the bottom of the hole and reattached to the drill.
+
+
+=== Brittle ice ===
+Over a depth range known as the brittle ice zone, bubbles of air are trapped in the ice under great pressure.  When a core is brought to the surface, the bubbles can exert a stress that exceeds the tensile strength of the ice, resulting in cracks and spall.  At greater depths, the ice crystal structure changes from hexagonal to cubic, and the air molecules move inside the crystals, in a structure called a clathrate.  The bubbles disappear, and the ice becomes stable again.
+The brittle ice zone typically returns poorer quality samples than for the rest of the core.  Some steps can be taken to alleviate the problem.  Liners can be placed inside the drill barrel to enclose the core before it is brought to the surface, but this makes it difficult to clean off the drilling fluid.  In mineral drilling, special machinery can bring core samples to the surface at bottom-hole pressure, but this is too expensive for the inaccessible locations of most drilling sites.  Keeping the processing facilities at very low temperatures limits thermal shocks.  Cores are most brittle at the surface, so another approach is to break them into 1 m lengths in the hole.  Extruding the core from the drill barrel into a net helps keep it together if it shatters. Brittle cores are also often allowed to rest in storage at the drill site for some time, up to a full year between drilling seasons, to let the ice gradually relax.  Core quality in the brittle ice zone is much improved when a drilling fluid is used, as opposed to dry hole drilling.
+
+
+== Percussion drills ==
+A percussion drill penetrates ice by repeatedly striking it to fracture and fragment it. The cutting tool is mounted at the bottom of the drill string (typically connected metal rods), and some means of giving it kinetic energy must be provided.  A tripod erected over the hole allows a pulley to be set up, and a cable can then be used to repeatedly raise and drop the tool.  This method is known as cable tool drilling.  A weight repeatedly dropped on to a rigid drill string can also be used to provide the necessary impetus.  The pulverized ice collects at the bottom of the borehole, and must be removed. It can be collected with a tool capable of scooping it from the bottom of the hole, or the hole can be kept full of water, so that the ice floats to the top of the hole, though this retards the momentum of the drill striking the ice, reducing its effectiveness.  A percussion drilling tool that is not mechanically driven requires some method of raising the drill so it can be released, to fall on the ice.  To do this efficiently with manual labour, it is usual to set up a tripod or other supporting scaffold, and a pulley to allow the drill string to be raised by a rope.  This arrangement, known as a cable-tool rig, can also be used for mechanical drilling, with a motor raising the drill string and allowing it to fall.  An alternative approach is to leave the drill string at the bottom of the borehole, and to raise and let fall a hammer weight onto the drill string.
+The earliest scientific ice drilling expedition used percussion drilling; Louis Agassiz used iron rods to drill holes in the Unteraargletscher, in the Alps, in the summer of 1840.  Cable-tool rigs have been used for ice drilling in more recent times; Soviet expeditions in the 1960s drilled with cable-tool rigs in the Caucasus and the Tien Shan range, and US projects have drilled on the Blue Glacier in Washington between 1969 and 1976, and on the Black Rapids Glacier in Alaska in 2002.
+Two other percussion methods have been tried.  Pneumatic drills have been used to drill shallow holes in ice in order to set blast charges, and rotary percussion drills, a type of drilling tool once in common use in the mining industry, have also been used for drilling blasting holes, but neither approach has been used for scientific investigations of ice.  Percussion drilling is now rarely used for scientific ice drilling, having been overtaken by more effective techniques for both ice and mineral drilling.
+
+
+== Hand-operated mechanical drills ==
+
+
+=== Spoon-borers ===
+A soil sampling auger contains a pair of blades at the bottom of an enclosed cylinder; it can be driven and rotated by hand to pick up soft soil.  A similar design, called a spoon-borer, has been used for ice drilling, though it is not effective in hard ice.  A version used by Erich von Drygalski in 1902 had two half-moon cutting blades set into the base of the cylinder in such a way as to allow the ice cuttings to accumulate in the cylinder, above the blades.
+
+
+=== Non-coring augers ===
+
+Aug
+
+### SOURCE S5: cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html
 https://www.cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html
 
 cnn.com/2022/09/05/world/thwaites-doomsday-glacier-sea-level-climate/index.html
@@ -436,7 +646,7 @@ Download the CNN App
 *   [Entertainment](https://www.cnn.com/entertainment)
  
 
-### SOURCE S4: sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years
+### SOURCE S6: sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years
 https://www.sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years
 
 sciencenewsforstudents.org/article/antarctica-thwaites-glacier-ice-shelf-collapse-climate-5-years
@@ -589,111 +799,7 @@ Open search Close search
 *   [Humans](https://www.snexplores.org/topic/humans)
  
 
-### SOURCE S5: technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/
-https://www.technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/
-
-technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/
-https://www.technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/
-
-Title: The radical intervention that might save the “doomsday” glacier
-
-URL Source: https://www.technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/
-
-Published Time: 2022-01-14T04:45:00-05:00
-
-Markdown Content:
-[Skip to Content](https://www.technologyreview.com/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/#content)
-
-Menu[MIT Technology Review](https://www.technologyreview.com/)
-
-[MIT Technology Review](https://www.technologyreview.com/)
-
-[Sign in](https://www.technologyreview.com/login&redirectTo=/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/)
-
-[Subscribe & Save 25%](https://www.technologyreview.com/subscribe?itm_source=nav-button&itm_medium=onsite&itm_campaign=subscribe-BAU)
-
-*   [The Big Story](https://www.technologyreview.com/tag/the-big-story/)
-*   [Artificial intelligence](https://www.technologyreview.com/topic/artificial-intelligence/)
-*   [Biotech & health](https://www.technologyreview.com/topic/biotechnology/)
-*   [Climate & energy](https://www.technologyreview.com/topic/climate-change/)
-*   [10 Breakthrough Technologies](https://www.technologyreview.com/2026/01/12/1130697/10-breakthrough-technologies-2026/)
-*   [AI Hype Index](https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/)
-*   [The Impossible issue](https://www.technologyreview.com/magazines/the-impossible-issue/)
-
-Menu[MIT Technology Review](https://www.technologyreview.com/)
-
-[MIT Technology Review](https://www.technologyreview.com/)
-
-[Sign in](https://www.technologyreview.com/login&redirectTo=/2022/01/14/1043523/save-doomsday-thwaites-glacier-antarctica/)
-
-[Subscribe & Save 25%](https://www.technologyreview.com/subscribe?itm_source=nav-button&itm_medium=onsite&itm_campaign=subscribe-BAU)
-
-*   [The Big Story](https://www.technologyreview.com/tag/the-big-story/)
-*   [Artificial intelligence](https://www.technologyreview.com/topic/artificial-intelligence/)
-*   [Biotech & health](https://www.technologyreview.com/topic/biotechnology/)
-*   [Climate & energy](https://www.technologyreview.com/topic/climate-change/)
-*   [10 Breakthrough Technologies](https://www.technologyreview.com/2026/01/12/1130697/10-breakthrough-technologies-2026/)
-*   [AI Hype Index](https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/)
-*   [The Impossible issue](https://www.technologyreview.com/magazines/the-impossible-issue/)
-
-[Climate change and energy](https://www.technologyreview.com/topic/climate-change/)
-
-# The radical intervention that might save the “doomsday” glacier
-
-Researchers are exploring whether building massive berms or unfurling underwater curtains could hold back the warm waters degrading ice sheets.
-
-By 
-*   [James Temple archive page](https://www.technologyreview.com/author/james-temple/)
-
-January 14, 2022
-
-![Image 1: glacier near Brown Station](https://wp.technologyreview.com/wp-content/uploads/2022/01/50212101236_37cfee31d4_kariscambos.jpg)
-
-The Thwaites Glacier.Kari Scambos/NSIDC
-
-In December, researchers [reported](https://cires.colorado.edu/news/threat-thwaites-retreat-antarctica%E2%80%99s-riskiest-glacier) that huge and growing cracks have formed in the eastern ice shelf of the Thwaites Glacier, a Florida-size mass of ice that stretches 75 miles across western Antarctica.
-
-They warned that the floating tongue of the glacier—which acts as a brace to prop up the Thwaites—could snap off into the ocean in as little as five years. That could trigger a chain reaction as more and more towering cliffs of ice are exposed and then fracture and collapse.
-
-A complete loss of the so-called doomsday glacier could raise ocean levels by two feet—or as much as 10 feet if the collapse drags down surrounding glaciers with it, according to scientists with the International Thwaites Glacier Collaboration. Either way, it would flood coastal cities around the world, threatening tens of millions of people.
-
-All of which raises an urgent question: Is there anything we could do to stop it?
-
-Even if the world immediately halted the greenhouse-gas emissions driving climate change and warming the waters beneath the ice shelf, that wouldn’t do anything to thicken and restabilize the Thwaites’s critical buttress, says [John Moore](https://www.technologyreview.com/2017/08/02/4291/china-builds-one-of-the-worlds-largest-geoengineering-research-programs/), a glaciologist and professor at the Arctic Centre at the University of Lapland in Finland.
-
-“So the only way of preventing the collapse ... is to physically stabilize the ice sheets,” he says.
-
-That will require what is variously described as active conservation, [radical adaptation](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3992585), or glacier geoengineering.
-
-Moore and others have laid out several ways that people could intervene to preserve key glaciers. Some of the schemes involve building artificial braces through polar megaprojects, or installing other structures that would nudge nature to restore existing ones. The basic idea is that a handful of engineering efforts at the source of the problem could significantly reduce the property damage and flooding dangers that basically every coastal city and low-lying island nation will face, as well as the costs of the adaptation projects required to minimize them.
-
-If it works, it could potentially preserve crucial ice sheets for a few more centuries, buying time to cut emissions and stabilize the climate, the researchers say.
-
-But there would be massive logistical, engineering, legal, and financial challenges. And it’s not yet clear how effective the interventions would be, or whether they could be done before some of the largest glaciers are lost.
-
-### Redirecting warming waters
-
-In [articles](https://www.nature.com/articles/d41586-018-03036-4) and [papers](https://tc.copernicus.org/articles/12/2955/2018/) published in 2018, Moore, Michael Wolovick of Princeton, and others laid out the possibility of preserving critical glaciers, including the Thwaites, through massive earth-moving projects. These would involve shipping in or dredging up large amounts of material to build up berms or artificial islands around or beneath key glaciers. The structures would support glaciers and ice shelves, block the warm, dense water layers at the bottom of the ocean that are melting them from below, or both.
-
-More recently, they and [researchers](https://www.linkedin.com/in/bowie-keefer-8a4a4622/?originalSubdomain=ca) affiliated with the University of British Columbia have explored a more technical concept: constructing what they’ve dubbed “[seabed anchored curtains](https://meetingorganizer.copernicus.org/EGU2020/EGU2020-8750.html).” These would be buoyant flexible sheets, made from geotextile material, that could hold back and redirect warm water.
-
-The hope is that this proposal would be cheaper than the earlier ones, and that these curtains would stand up to iceberg collisions and could be removed if there were negative side effects. The researchers have modeled the use of these structures around three glaciers in Greenland, as well as the Thwaites and nearby Pine Island glaciers.
-
-![Image 2: Thwaites glacier in 2001](https://wp.technologyreview.com/wp-content/uploads/2022/01/thwaites_ls7_2001336_lrg.jpg?w=2618)
-
-The eastern ice shelf of the Thwaites Glacier in 2001.
-
-LAUREN DAUPHIN/NASA EARTH OBSERVATORY
-
-![Image 3: Thwaites' glacier in 2019](https://wp.technologyreview.com/wp-content/uploads/2022/01/thwaites_oli_2019362_lrg_01.jpg?w=2618)
-
-The eastern ice shelf of the Thwaites Glacier in 2019.
-
-LAUREN DAUPHIN/NASA EARTH OBSERVATORY
-
-If the curtains redirected enough warm water, the eastern ice shelf of the Thwaites could begin to thicken again and firmly reattach itself to the underwater formations that have supported it for 
-
-### SOURCE S6: news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/
+### SOURCE S7: news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/
 https://news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/
 
 news.climate.columbia.edu/2018/04/30/thwaites-glacier-collaboration/
@@ -782,3 +888,366 @@ The field research will begin in October 2018 and continue to 2021, followed by 
 Tags:
 
 [Antarctica](https://news.climate.columbia.edu/tag/antarctica/), [climate](https://news.climate.columbia.edu/tag/climate/), [climate change](https://news.climate.columbia.edu/tag/climate-change/), [climate science](https://news.climate.columbia.edu/tag/climate-science/), [Environment](https://news.climate.columbia.edu/tag/environment/), [Global Warming](https://news.climate.columbia.edu/tag/global-warming/), [Lamont-Doherty Earth Observatory](https://news.climate.columbia.edu/tag/lamont-doherty/), [polar exploration](https://news.climate.columbia.edu/tag/polar-exploration/), [polar geophysics](https://news.climate.columbia.edu/tag/polar-geophys
+
+### SOURCE S8: Underwater robot helps explain Antarctic glacier's retreat
+https://news.cornell.edu/stories/2023/02/underwater-robot-helps-explain-antarctic-glaciers-retreat
+
+Underwater robot helps explain Antarctic glacier's retreat
+https://news.cornell.edu/stories/2023/02/underwater-robot-helps-explain-antarctic-glaciers-retreat
+
+Title: Underwater robot helps explain Antarctic glacier’s retreat
+
+URL Source: https://news.cornell.edu/stories/2023/02/underwater-robot-helps-explain-antarctic-glaciers-retreat
+
+Published Time: 2023-02-15T11:00:00-05:00
+
+Markdown Content:
+[Skip to main content](https://news.cornell.edu/stories/2023/02/underwater-robot-helps-explain-antarctic-glaciers-retreat#main)
+
+Toggle navigation Search[Cornell University](http://cornell.edu/)
+
+*   [Topics](https://news.cornell.edu/stories/2023/02/underwater-robot-helps-explain-antarctic-glaciers-retreat)
+    *   
+        *   [Architecture & Design](https://news.cornell.edu/categories/architecture-design)
+        *   [Artificial Intelligence](https://news.cornell.edu/categories/artificial-intelligence)
+        *   [Arts & Humanities](https://news.cornell.edu/categories/arts-humanities)
+        *   [Business, Economics & Entrepreneurship](https://news.cornell.edu/categories/business-economics-entrepreneurship)
+        *   [Computing & Information Sciences](https://news.cornell.edu/categories/computing-information-sciences)
+
+        *   [Energy, Environment & Sustainability](https://news.cornell.edu/categories/energy-environment-sustainability)
+        *   [Food & Agriculture](https://news.cornell.edu/categories/food-agriculture)
+        *   [Global Reach](https://news.cornell.edu/categories/global-reach)
+        *   [Health, Nutrition & Medicine](https://news.cornell.edu/categories/health-nutrition-medicine)
+        *   [Law, Government & Public Policy](https://news.cornell.edu/categories/law-government-public-policy)
+
+        *   [Life Sciences & Veterinary Medicine](https://news.cornell.edu/categories/life-sciences-veterinary-medicine)
+        *   [Physical Sciences & Engineering](https://news.cornell.edu/categories/physical-sciences-engineering)
+        *   [Social & Behavioral Sciences](https://news.cornell.edu/categories/social-behavioral-sciences)
+        *   [Research Matters](https://news.cornell.edu/categories/researchmatters)
+
+*   [Campus & Community](https://news.cornell.edu/stories/2023/02/underwater-robot-helps-explain-antarctic-glaciers-retreat)
+    *   
+        *   [News & Events](https://news.cornell.edu/categories/news-events)
+        *   [Local Impact](https://news.cornell.edu/categories/local-impact)
+        *   [NYS Impact](https://news.cornell.edu/categories/nys-impact-0)
+        *   [New York City](https://news.cornell.edu/categories/new-york-city)
+        *   [Public Engagement](https://news.cornell.edu/categories/public-engagement)
+
+        *   [Features](https://news.cornell.edu/categories/features)
+        *   [Photos of the Week](https://news.cornell.edu/photos-of-the-week)
+        *   [Student Life](https://news.cornell.edu/categories/student-life)
+        *   [Staff News](https://news.cornell.edu/categories/staff-news)
+        *   [Big Red Sports](http://www.cornellbigred.com/)
+
+        *   [Inclusion and Belonging](https://news.cornell.edu/categories/inclusion-and-belonging)
+        *   [University Statements](https://statements.cornell.edu/)
+        *   [In Memory](https://news.cornell.edu/content/cornell-remembers)
+        *   [Around Cornell](https://news.cornell.edu/around-cornell)
+
+*   [All Stories](https://news.cornell.edu/archive)
+*   [Podcast](https://news.cornell.edu/podcast-research-matters)
+*   [Media Relations](https://news.cornell.edu/media-relations)
+*   [Cornellians](https://alumni.cornell.edu/cornellians/)
+
+*   [Cornell.edu](https://www.cornell.edu/)
+*   [Media Relations](https://news.cornell.edu/media-relations)
+*   Search
+
+[Cornell University](http://cornell.edu/)# [Cornell Chronicle](https://news.cornell.edu/)
+
+*   [Topics](https://news.cornell.edu/stories/2023/02/underwater-robot-helps-explain-antarctic-glaciers-retreat)
+    *   
+        *   [Architecture & Design](https://news.cornell.edu/categories/architecture-design)
+        *   [Artificial Intelligence](https://news.cornell.edu/categories/artificial-intelligence)
+        *   [Arts & Humanities](https://news.cornell.edu/categories/arts-humanities)
+        *   [Business, Economics & Entrepreneurship](https://news.cornell.edu/categories/business-economics-entrepreneurship)
+        *   [Computing & Information Sciences](https://news.cornell.edu/categories/computing-information-sciences)
+
+        *   [Energy, Environment & Sustainability](https://news.cornell.edu/categories/energy-environment-sustainability)
+        *   [Food & Agriculture](https://news.cornell.edu/categories/food-agriculture)
+        *   [Global Reach](https://news.cornell.edu/categories/global-reach)
+        *   [Health, Nutrition & Medicine](https://news.cornell.edu/categories/health-nutrition-medicine)
+        *   [Law, Government & Public Policy](https://news.cornell.edu/categories/law-government-public-policy)
+
+        *   [Life Sciences & Veterinary Medicine](https://news.cornell.edu/categories/life-sciences-veterinary-medicine)
+        *   [Physical Sciences & Engineering](https://news.cornell.edu/categories/physical-sciences-engineering)
+        *   [Social & Behavioral Sciences](https://news.cornell.edu/categories/social-behavioral-sciences)
+        *   [Research Matters](https://news.cornell.edu/categories/researchmatters)
+
+*   [Campus & Community](https://news.cornell.edu/stories/2023/02/underwater-robot-helps-explain-antarctic-glaciers-retreat)
+    *   
+        *   [News & Events](https://news.cornell.edu/categories/news-events)
+        *   [Local Impact](https://news.cornell.edu/categories/local-impact)
+        *   [NYS Impact](https://news.cornell.edu/categories/nys-impact-0)
+        *   [New York City](https://news.cornell.edu/categories/new-york-city)
+        *   [Public Engagement](https://news.cornell.edu/categories/public-engagement)
+
+        *   [Features](https://news.cornell.edu/categories/features)
+        *   [Photos of the Week](https://news.cornell.edu/photos-of-the-week)
+        *   [Student Life](https://news.cornell.edu/categories/student-life)
+        *   [Staff News](https://news.cornell.edu/categories/staff-news)
+        *   [Big Red Sports](http://www.cornellbigred.com/)
+
+        *   [Inclusion and Belonging](https://news.cornell.edu/categories/inclusion-and-belonging)
+        *   [University Statements](https://statements.cornell.edu/)
+        *   [In Memory](https://news.cornell.edu/content/cornell-remembers)
+        *   [Around Cornell](https://news.cornell.edu/around-cornell)
+
+*   [All Stories](https://news.cornell.edu/archive)
+*   [Podcast](https://news.cornell.edu/podcast-research-matters)
+*   [Media Relations](https://news.cornell.edu/media-relations)
+*   [Cornellians](https://alumni.cornell.edu/cornellians/)
+
+[Video 1](https://www.youtube.com/watch?v=1jCdAwRML7I)
+
+Credit: Noël Heaney/Cornell University
+
+Britney Schmidt and collaborators are publishing two papers in Nature on Feb. 15 related to melting rates, and how melting occurs, at Thwaites Glacier – the hottest glacier in Antarctica.
+
+# Underwater robot helps explain Antarctic glacier’s retreat
+
+## By [James Dean, Cornell Chronicle](mailto:jad534@cornell.edu "Email   James Dean, Cornell Chronicle
+")
+
+February 15, 2023[LinkedIn](https://news.cornell.edu/#linkedin)[Facebook](https://news.cornell.edu/#facebook)[Twitter](https://news.cornell.edu/#twitter)[Email](https://news.cornell.edu/#email)[Share](https://www.addtoany.com/share#url=https%3A%2F%2Fnews.cornell.edu%2Fstories%2F2023%2F02%2Funderwater-robot-helps-explain-antarctic-glaciers-retreat&title=Underwater%20robot%20helps%20explain%20Antarctic%20glacier%E2%80%99s%20retreat)
+
+First-of-their-kind observations beneath the floating shelf of a vulnerable Antarctic glacier reveal widespread cracks and crevasses where melting occurs more rapidly, contributing to the Florida-sized glacier’s retreat and potentially to sea-level rise, according to a Co
+
+### SOURCE S9: Underwater robot reveals hidden base of Antarctica's 'doomsday' glacier
+https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier
+
+Underwater robot reveals hidden base of Antarctica's 'doomsday' glacier
+https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier
+
+Title: Underwater robot reveals hidden base of Antarctica's ‘doomsday' glacier
+
+URL Source: https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier
+
+Published Time: 2021-03-29T16:00:00.000Z
+
+Markdown Content:
+Opens in a new window Opens an external website Opens an external website in a new window
+
+This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. To learn more, view the following link: [Privacy Policy](https://www.science.org/content/page/privacy-policy)
+
+Manage Preferences 
+
+Storage Preferences
+
+[Skip to main content](https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier#main-content-focus)
+
+Advertisement
+
+*   [news](https://www.science.org/news)
+*   [careers](https://www.science.org/careers)
+*   [commentary](https://www.science.org/commentary)
+*   [Journals](https://www.science.org/journals)
+
+[![Image 2](https://www.science.org/pb-assets/images/styleguide/logo-dark-1672180581427.svg)![Image 3: AAAS Science Logo](https://www.science.org/pb-assets/images/styleguide/logo-1672180580750.svg)](https://www.science.org/)
+
+*   [](https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier#header-quick-search-wrapper "Search")
+*   [Cart](https://www.science.org/action/showCart?FlowID=1 "Cart") [Log in](https://www.science.org/action/ssostart?redirectUri=%2Fcontent%2Farticle%2Funderwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier) 
+*   [Become A Member](https://promo.aaas.org/science/join/?CTC=SMHPJN)   
+
+[![Image 4: journal-menu-img](https://www.science.org/cms/asset/c7d28b2d-0450-40ad-8a62-1d2eaca4f85c/science.2026.394.issue-6831.cover.gif) science](https://www.science.org/journal/science "Science")
+
+[![Image 5: journal-menu-img](https://www.science.org/cms/asset/5424927e-2cce-4a47-bd40-80d52a325d9d/sciadv.2026.12.issue-51.cover.gif) science advances](https://www.science.org/journal/sciadv "Science")
+
+[![Image 6: journal-menu-img](https://www.science.org/cms/asset/88fa0175-5d7b-4393-9b14-afdfe8b8bd26/sciimmunol.2026.11.issue-126.cover.gif) science immunology](https://www.science.org/journal/sciimmunol "Science")
+
+[![Image 7: journal-menu-img](https://www.science.org/cms/asset/c428f2fc-ef50-44f1-bbae-e8ff4b9f3701/scirobotics.2026.11.issue-121.cover.gif) science robotics](https://www.science.org/journal/scirobotics "Science")
+
+[![Image 8: journal-menu-img](https://www.science.org/cms/asset/9efc37ab-1e17-4a1d-b0aa-963774cac988/signaling.2026.19.issue-969.cover.gif) science signaling](https://www.science.org/journal/signaling "Science")
+
+[![Image 9: journal-menu-img](https://www.science.org/cms/asset/a22c5cf0-bce5-406b-b865-40c3ce685280/stm.2026.18.issue-881.cover.gif) science translational medicine](https://www.science.org/journal/stm "Science")
+
+[![Image 10: journal-menu-img](https://www.science.org/pb-assets/images/styleguide/spj-cover-1695403298717.png) science partner journals](https://spj.science.org/ "Science Partner Journals")
+
+[](https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier#journal-menu)
+
+Quick Search anywhere
+
+Enter Search Term 
+
+Quick Search in Journals
+
+Enter Search Term 
+
+Quick Search in Journals
+
+Enter Search Term 
+
+Quick Search in Journals
+
+Enter Search Term 
+
+Quick Search in Journals
+
+Enter Search Term 
+
+Quick Search in Journals
+
+Enter Search Term 
+
+Quick Search in Journals
+
+Enter Search Term 
+
+Searching: 
+
+Anywhere
+
+[Anywhere](https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-0)[Science](https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-1)[Science Advances](https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-2)[Science Immunology](https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-3)[Science Robotics](https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-4)[Science Signaling](https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-5)[Science Translational Medicine](https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-6)
+
+[Advanced Search](https://www.science.org/search/advanced)Search
+
+###### Trending Terms:
+
+*   [quantum](https://www.science.org/action/doSearch?AllField=quantum)
+*   [ebola](https://www.science.org/action/doSearch?AllField=ebola)
+*   [aging](https://www.science.org/action/doSearch?AllField=aging)
+*   [cancer](https://www.science.org/action/doSearch?AllField=cancer)
+*   [artificial intelligence](https://www.science.org/action/doSearch?AllField=artificial%20intelligence)
+
+[](https://www.science.org/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier#)
+
+*   [Log In](https://www.science.org/action/ssostart?redirectUri=/content/article/underwater-robot-reveals-hidden-base-antarctica-s-doomsday-glacier)
+
+[My Cart](https://www.science.org/action/showCart?FlowID=1 "My Cart")
+
+*   [Become A Member](https://promo.aaas.org/science/join/?CTC=SMLDJN)   
+*   [Donate](https://www.science.org/news/donate?intcmp=sitemenu-donate&utm_id=recB0g01G48yiGSBD)
+
+Quick Search anywhere
+
+Enter Search Term 
+
+[science.org](https://www.science.org/)
+
+*   [news](https://www.science.org/news)
+    *   [News Home](https://www.science.org/news)
+    *   [All News](https://www.science.org/news/all-news)
+    *   [ScienceInsider](https://www.science.org/news/scienceinsider)
+    *   [News Features](https://www.science.org/news/features)
+
+*   [careers](https://www.science.org/careers)
+*   [commentary](https://www.science.org/commentary)
+*   [Journals](https://www.science.org/journals)
+*   [science](https://www.science.org/journal/science)
+*   [science advances](https://www.science.org/journal/sciadv)
+*   [science immunology](https://www.science.org/journal/sciimmunol)
+*   [science robotics](https://www.science.org/journal/scirobotics)
+*   [science signaling](https://www.science.org/journal/signaling)
+*   [science translational medicine](https://www.science.org/journal/stm)
+*   [science partner journals](https://spj.science.org/)
+
+*   [Custom publishing](https://www.science.org/custom-publishing)
+*   [prizes and awards](https://www.science.org/content/page/prizes-and-awards)
+*   [newsletters](https://www.science.org/topic/article-type/scienceadviser?intcmp=menu-adviserfeed&utm_id=recI11u4srAIiGNLZ)
+*   [collections](https://www.science.org/collections)
+*   [videos](https://www.science.org/videos)
+*   [podcasts](https://www.science.org/podcasts)
+*   [blogs](https://www.science.org/blogs)
+*   [visualizations](https://www.science.org/visualizations)
+
+*   [authors & reviewers](https://www.science.org/content/page/contributing-science-family-journals)
+*   [librarians](https://www.science.org/content/page/librarian-portal)
+*   [advertisers](https://advertising.sciencemag.org/)
+*   [about](https://www.science.org/content/page/aboutus)
+*   [help](https://www.science.org/content/page/help)
+
+*   [](https://www.facebook.com/ScienceMagazine)
+*   [](https://twitter.com/sciencemagazine)
+*   
+
+### SOURCE S10: Nature: Heterogeneous melting near the Thwaites Glacier grounding line
+https://schmidt.astro.cornell.edu/thwaites_publications/nature-heterogeneous-melting-near-the-thwaites-glacier-grounding-line/
+
+Nature: Heterogeneous melting near the Thwaites Glacier grounding line
+https://schmidt.astro.cornell.edu/thwaites_publications/nature-heterogeneous-melting-near-the-thwaites-glacier-grounding-line/
+
+Title: Nature: Heterogeneous melting near the Thwaites Glacier grounding line
+
+URL Source: https://schmidt.astro.cornell.edu/thwaites_publications/nature-heterogeneous-melting-near-the-thwaites-glacier-grounding-line/
+
+Published Time: 2023-02-15T16:00:17+00:00
+
+Markdown Content:
+[Facebook](https://www.facebook.com/icefinrobot/)[Instagram](https://www.instagram.com/icefinrobot/)
+
+*   [Home](https://schmidt.astro.cornell.edu/)
+*   [ICEFIN](https://schmidt.astro.cornell.edu/icefin/)
+*   [Projects](https://schmidt.astro.cornell.edu/projects/)
+    *   [SSHOW UP](https://schmidt.astro.cornell.edu/sshow-up/)
+    *   [OAST](https://schmidt.astro.cornell.edu/current-project-oast/)
+    *   [Past Projects](https://schmidt.astro.cornell.edu/past-projects/)
+        *   [THWAITES & MELT](https://schmidt.astro.cornell.edu/thwaites-melt/)
+        *   [PINGO STARR](https://schmidt.astro.cornell.edu/pingo-starr/)
+        *   [RISE UP](https://schmidt.astro.cornell.edu/project-rise-up/)
+        *   [Simple](https://schmidt.astro.cornell.edu/simple/)
+
+*   [About](https://schmidt.astro.cornell.edu/about/)
+    *   [Team](https://schmidt.astro.cornell.edu/team/)
+    *   [Media](https://schmidt.astro.cornell.edu/media/)
+    *   [Support for our Work](https://schmidt.astro.cornell.edu/support-for-our-work/)
+
+*   [BLOG](https://schmidt.astro.cornell.edu/blog/)
+
+*   [Home](https://schmidt.astro.cornell.edu/)
+*   [ICEFIN](https://schmidt.astro.cornell.edu/icefin/)
+*   [Projects](https://schmidt.astro.cornell.edu/projects/)
+    *   [SSHOW UP](https://schmidt.astro.cornell.edu/sshow-up/)
+    *   [OAST](https://schmidt.astro.cornell.edu/current-project-oast/)
+    *   [Past Projects](https://schmidt.astro.cornell.edu/past-projects/)
+        *   [THWAITES & MELT](https://schmidt.astro.cornell.edu/thwaites-melt/)
+        *   [PINGO STARR](https://schmidt.astro.cornell.edu/pingo-starr/)
+        *   [RISE UP](https://schmidt.astro.cornell.edu/project-rise-up/)
+        *   [Simple](https://schmidt.astro.cornell.edu/simple/)
+
+*   [About](https://schmidt.astro.cornell.edu/about/)
+    *   [Team](https://schmidt.astro.cornell.edu/team/)
+    *   [Media](https://schmidt.astro.cornell.edu/media/)
+    *   [Support for our Work](https://schmidt.astro.cornell.edu/support-for-our-work/)
+
+*   [BLOG](https://schmidt.astro.cornell.edu/blog/)
+
+![Image 1: This photo shows the Thwaites MELT team during field work with Icefin at the Doomsday Glacier. Credit: Andrew Mullen](https://schmidt.astro.cornell.edu/wp-content/uploads/elementor/thumbs/MELT_Camp_ADM01-1-scaled-rs7buha1i9igx6cmqrfo488xoji9wxkdopvyx1wxvs.jpg)
+
+![Image 2: Picture of Peter Washam](https://secure.gravatar.com/avatar/63c46690fc83147e7833681e1a06efcb7f60d6470573d7c538d78fbd214dc062?s=300&d=mm&r=g)
+
+#### Peter Washam
+
+# Nature: Heterogeneous melting near the Thwaites Glacier grounding line
+
+*   February 15, 2023
+*   [Thwaites Science](https://schmidt.astro.cornell.edu/category/thwaites_publications/)
+
+[View the full article in Nature](https://doi.org/10.1038/s41586-022-05691-0)
+
+In late 2019 and early 2020, the [MELT](https://schmidt.astro.cornell.edu/thwaites-melt/) team took [Icefin](https://schmidt.astro.cornell.edu/icefin/) beneath Thwaites Glacier (sometimes unfortunately referred to as the Doomsday Glacier). Thwaites is the size of the U.S. state of Florida (or about the size of Great Britain), and is one of the most rapidly changing glaciers on Antarctica. Using a 600 m borehole drilled through the ice by the British Antarctic Survey, members of the MELT team were able to deploy Icefin and other sensors beneath the glacier and maneuver it all the way up to the point where the underside of the ice first detaches from the seafloor, known as the grounding line – a point which was previously unseen, until Icefin. By doing this, the MELT team of scientists and engineers are uncovering critical information about the mechanisms that influence how fast this massive glacier is melting. The team chronicled their findings in two Nature papers, led by the Icefin team and the British Antarctic Survey ([Schmidt et al. 2023](https://doi.org/10.1038/s41586-022-05691-0) and [Davis et al., 2023](https://doi.org/10.1038/s41586-022-05586-0)), and here’s what they found.
+
+![Image 3](https://schmidt.astro.cornell.edu/wp-content/uploads/2023/02/Screenshot-2023-02-13-at-11.16.46-PM.png)
+
+Figure 1 from Schmidt et al., 2023, Nature 614:7948, https://doi.org/10.1038/s41586-022-05691-0 
+
+## The Grounding Line
+
+Figure 1 shows the ocean cavity beneath Thwaites Glacier, sampled with Icefin, leading up to the grounding line, which is the final contact point between the ice and seafloor before the ice goes afloat to form an ice shelf. All of the data in panels b & c come from Icefin sensors: the ice shape (gray) comes from Icefin’s altimeter, sea floor from sonar & DVL, temperature from our CTD.
+
+The team found that the ocean was warmest and saltiest deep, near the seafloor, but cooled and freshened near the ice base due to melting (here the temperatures are given in thermal driving, which is temperature above the water’s freezing point at that depth). Colder ocean conditions were found very close to the grounding line. However, the ocean remained well above freezing throughout most of the ocean cavity, and therefore contained ample heat to melt the ice. The presence of such a warm ocean beneath Thwaites means that it is capable of melting the ice rapidly.
+
+![Image 4](https://schmidt.astro.cornell.edu/wp-content/uploads/2023/02/Screenshot-2023-02-13-at-11.24.09-PM.png)
+
+Figure 2 from Schmidt et al., 2023, Nature 614:7948, https://doi.org/10.1038/s41586-022-05691-0 
+
+## Grounding Line history left in the seafloor
+
+Figure 2 shows features carved into the seafloor by the ice base of Thwaites Glacier as it flowed over it, when the ice was grounded further towards the ocean. The shape, size, and orientation of these features tells us the history of the region as the grounding line retreated across it. This data comes from our Norbit mapping sonar and Oculus Forward sonar.
+
+The team found that the seafloor in the survey region contained ridges and troughs that were oriented in the direction that Thwaites Glacier flows. These ridges and troughs extended all the way to the grounding line, where their shape is mirrored by the ice base. A single wedge of sediment cut across these streaking features, from a time when the grounding line stuck in place, called a “grounding line wedge”. Except for this one occasion, there were no other grounding line wedges, meaning that the grounding line retreated steadily backwards across this region over the whole visible period (about the last 10 years). A possible gully was also present in the seafloor near the grounding line, where the team thinks that meltwater may have flowed out like a river from beneath the glacier upstream into the ocean.
+
+## Up close and personal with the ice
+
+Figure 3 shows that the ocean conditions are highly variable right up to the underside of Thwaites Glacier. Various factors change depending on distance from the grounding line and whether below flat or steeply sloped ice. Here, data from the forward and upward cameras and the CTD and JFE Rinko Oxygen sensor show that melt water collects at the top of features in flat spaces, and very warm water melts steep slopes.
+
+The team found that the ocean conditions and the amount of meltwater near the ice base changed depending on the shape of the ice base. Beneath steeply sloping parts of the ice the water remained warm and the ice contained scallop features from strong melting. Beneath flat parts of the ice the water was considerably cooler and fresher. The ice surface was featureless here, because the cold and fresh meltwater inhibited the warm ocean from melting the i
