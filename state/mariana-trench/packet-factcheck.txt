@@ -1,0 +1,1227 @@
+You are the fact checker and editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Below are: the channel rules, a DRAFT narration written by a free AI model (it often invents dates and numbers), and the RAW SOURCES.
+
+YOUR JOB
+1. Check every number, date, name and claim in the narration against the RAW SOURCES only. Fix anything the sources do not support, soften what is unsettled ("by some estimates", "scientists think"), cut invented details. Attribute disputed claims ("South Korea says…").
+2. Fix rule breaks: hook in the first 15 seconds (strangest concrete fact + a question), no "This Is Real" / "Welcome to Strange Earth" / "in this video", no hype words, American spelling, miles/feet/°F first with metric after, no repeated content between scenes, a strong ending.
+3. Keep it about 2,000 words in total (12+ minutes): 13 scenes, each one paragraph of spoken narration (about 170 words; the last scene about 80). Write numbers so they read well aloud.
+4. Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
+5. THE CHANNEL OWNER ASKED FOR THESE CHANGES: Rewrite for the ear: a person telling a gripping story, short sentences, at most two numbers per scene, one unit system, rounded. No serial data (coordinates, prices, sphere weights, exact dates of every step). Each scene: a question, what happened, why it matters. Open on the bottle in the dark, then ask how it got there.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, no other text before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (all 13 scenes)
+<<<FACTCHECK>>>
+- short list of what you changed and why
+
+========== CHANNEL RULES ==========
+# Strange Earth: channel rules
+
+The user's own existing channel (@StrangeEarth99, 50 videos before it joined this system on 2026-11-24). Keep its name, badge and topic family; fix what kept views at 1–30 per video.
+
+## What went wrong before (don't repeat)
+- **Footage didn't show the real place.** The Devil's Kettle video ran a random dark stock waterfall and a forest stream. The thumbnail promises a spectacular place, the video shows something generic → viewers leave.
+- **Videos got shorter** (8–10 min → 4–6 min) while the two best ones were 8+ min.
+- **"Pretty place" topics** (pink lake, chocolate hills, salt mirror) got 1–3 views. Danger / human story / insane scale got the views (jungle cave 231, catacombs 127).
+- **Titles**: "This Is Real" on half of them, some read like keyword lists ("The Chocolate Hills Hundreds of Matching Hills").
+- **Thumbnails**: all one formula, text repeats the title, fantasy AI picture.
+- **No chapters, no sources** in descriptions; 50 videos in 2 months (quantity over quality).
+
+## Look (what makes it a Strange Earth video)
+- 1920×1080, natural rich colour. Feel: an explorer's field journal — wonder first, then the danger.
+- **At least half of every video is the real place**: archive photos (`npm run archive`), NASA/Landsat/Sentinel satellite views, maps, licensed footage of that exact place. Every still gets a slow push/pan.
+- AI stills (`npm run kaggle`) only for what no camera can show: under the ground, cut-aways, the past, the "what would happen" moments. Never present an AI image as a photo of the place.
+- Never stock footage of a *different* place pretending to be this one. If a generic clip is used (e.g. lava, fog), the narration must be general at that moment.
+- First 30 s: globe/map zoom down to the place + a **location pin tag** (name, country, coordinates, Bebas Neue + DM Mono, sulphur yellow on dark soil).
+- **Big numbers** on 5–8 key facts (sulphur yellow Bebas count-up + parchment unit).
+- **Cut-away diagrams** when the mystery is about how it works (where the water goes, why the lake explodes): simple field-journal style drawings on parchment.
+- Cut every 4–6 s; vary shot types (map, photo, satellite, diagram, number, AI cut-away) — no two alike in a row.
+- Look must stay distinct from Decoded Planet (dark news cards), Last Light (cold teal film), Mega Machines (warm gold), Impact Desk (paper case file). See `channels/STYLES.md`.
+
+## Script
+- **Length: aim for 20–30 min (~3,000–4,500 words)**; the hard floor stays 12 min (~2,000 words). Top Earth-discovery channels (New Nature, Astrum Earth, Mr. Science: ~1M+ median views, research in `channels/_research/discovery-niche.md`) run 18–40 min. Only go long when the topic really has the story; never pad.
+- **Discovery structure (default for one-place videos):**
+  1. **Cold open (0:00–0:30)**: straight onto the real place (globe zoom + pin tag) and ONE "impossible" fact that makes the viewer ask how ("a lake under 2 miles of ice that never froze", "a hole so deep the rock flowed like plastic"). End on the question the video answers. No "Welcome to Strange Earth".
+  2. **The story of how we found out**: the history/expedition thread in order, with real people and dates (e.g. HMS Challenger 1875 → Trieste 1960 → Cameron 2012) — **or a layer-by-layer descent** (surface → 1 mile → the bottom), each layer a new strange fact and a new danger.
+  3. **Today's risk / race**: what is happening there now — who is drilling, mining, racing, what could go wrong, what the newest evidence says. End with one last strange thought, not a subscribe request.
+- Other format options still fine: **One place, deep** (mystery → people it affected → theories → answer → what next) and **Compilation** "N places where …" (5–7 places, each with its own pin tag) — good for pretty-place topics that would be thin alone.
+- Keep the danger / human-story angle in every video: someone died, nearly died, risked everything, or lives there now.
+- Every claim true and sourced; list sources in the description. Say "scientists think" where it's not settled. A discovery must be a real published finding, never "NASA confirmed" hype.
+- Narration: ai33 ElevenLabs **Adam** voice (profile.json; since video #2), calm documentary tone, second person sometimes ("If you stood here…"). Fallback edge-tts `en-GB-RyanNeural` -4%.
+
+## Titles
+- A concrete claim, number or contradiction + tension. Under ~60 characters.
+- **Discovery formats that win (use when they fit, rotate them):**
+  - "What They Found Under ___" / "What They Found at the Bottom of ___"
+  - "The ___ That Shouldn't Exist"
+  - "We Were Wrong About ___"
+  - "Why Scientists Are Drilling Into ___"
+  - plus the existing claim/number style ("This Lake Killed 1,746 People in One Night").
+- **Honest-title rule:** the title and thumbnail must be true to what the video shows. Never "NASA CONFIRMED", "SHOCKING", "BREAKING", "UNREAL", "WATCH NOW", ALL-CAPS hype, fake news bars, fake LIVE tags or other organisations' logos (NASA, CNN…). Channels doing that sit at 1–3K views; the honest-curiosity ones get millions.
+- Never "This Is Real", "Mystery No One Agrees", or the place name dumped at the end.
+- Good: "Scientists Threw Dye Into This Waterfall. Nothing Came Out." · "This Lake Killed 1,746 People in One Night" · "A Cave So Big It Makes Its Own Clouds" · "The Lakes Under Antarctica That Shouldn't Exist".
+
+## Thumbnails
+- Keep the gold STRANGE EARTH badge top-right.
+- 2–4 heavy words in yellow/white that add to the title, never repeat it ("WHERE DOES IT GO?" is OK, "THE CHOCOLATE HILLS" is not).
+- One focal object, big. Prefer a real photo pushed in colour + red circle/arrow; AI scene allowed only if it shows something that really exists there.
+- Premium look: one big cinematic visual of the real place (or a true cut-away of it). No fake news bars, LIVE tags or other organisations' logos.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Publishing
+- Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
+- 1–2 videos a week, better ones, instead of one a day.
+
+
+========== DRAFT (title: What They Found at the Bottom of the Mariana Trench) ==========
+<<<SCENE 1: THE BOTTLE AT SEVEN MILES>>>
+A beer bottle rests in the Western Pool of the Challenger Deep at 35,876 feet, observed in July 2022 by the DSV Limiting Factor during a dive that carried Dawn Wright, the first Black woman to reach the trench floor. The bottle sat on a bed of diatomaceous ooze in a slot-shaped valley where the water column exerts 16,100 pounds per square inch, or roughly eight tons per square inch, and the temperature hovers between 34 and 39 degrees Fahrenheit. Victor Vescovo had already reported finding a plastic bag and candy wrappers at the bottom in 2019, and subsequent research confirmed that 100 percent of amphipods collected from depths between 25,725 and 33,629 feet contained at least one piece of synthetic material in their stomachs. The trench stretches 1,580 miles long and 43 miles wide in a crescent shape east of the Mariana Islands, formed where the Pacific Plate subducts beneath the smaller Mariana Plate, creating a boundary where the crust is up to 170 million years old. In 2009 the United States established the Mariana Trench Marine National Monument protecting 95,216 square miles, though the Challenger Deep itself lies just outside in the exclusive economic zone of the Federated States of Micronesia. The question that haunts every expedition is not just what lives down there, but what we have already left behind.
+<<<SCENE 2: THE ROPE THAT KEPT FALLING>>>
+On March 23, 1875, the three-masted corvette HMS Challenger stopped southwest of the Mariana Islands for a routine sounding and lowered a Baillie-weighted marked rope that fell for 26,850 feet before striking bottom, the deepest measurement of its three-year circumnavigation. The crew confirmed it with a second sounding at the same station, number 225, at 11 degrees 24 minutes north, 143 degrees 16 minutes east, using celestial navigation accurate to roughly two nautical miles. Baffling winds had pushed the ship off its intended course toward the Spanish Marianas, an accident that placed them over the undersea canyon that would later bear their name. The expedition, the first devoted entirely to oceanography, dredged up unicellular radiolarians — Nassellaria and Spumellaria — later described by Ernst Haeckel in 1887. At the time no one knew the trench plunged nearly seven miles, or that Mount Everest could fit inside with more than a mile to spare. The sounding of 4,475 fathoms, 8,184 meters, stood as the deepest known point on Earth for 76 years. It was an improbable stroke of luck that a sailing ship with hemp rope found the planet's deepest scar.
+<<<SCENE 3: ECHO SOUNDING CHANGES EVERYTHING>>>
+In 1951 the British survey vessel HMS Challenger II, carrying Senior Scientist Thomas Gaskell, returned to the region using echo sounding — sound waves timed to the seafloor and back — achieving accuracy within tens of meters instead of hundreds. On their southbound track from Japan to New Zealand they recorded 35,394 feet with a taut wire and 140 pounds of scrap iron, the weight taking an hour and a half to fall. After boosting their echo sounder at a New Zealand dockyard, they ran survey lines across the trench axis in October 1951 and found a considerable area deeper than 35,400 feet, later identified as the Challenger Deep's western basin, with a greatest depth of 35,640 feet at 11 degrees 19 minutes north, 142 degrees 15 minutes east. The term "Challenger Deep" entered use after this circumnavigation, honoring both British ships. In 1957 the Soviet vessel Vityaz reported 36,201 feet, a statistical outlier never replicated; corrected with modern methodology it would read roughly 36,033 feet. In 1959 Dr. R. L. Fisher aboard the research vessel Stranger used explosive soundings and LORAN-C navigation to verify 35,597 feet near 11 degrees 18 minutes north, 142 degrees 14 minutes east, establishing the site for the first crewed descent.
+<<<SCENE 4: THE SPHERE THAT HELD TWO MEN>>>
+The bathyscaphe Trieste, Swiss-designed by Auguste Piccard and Italian-built at Castellammare di Stabia, was purchased by the U.S. Office of Naval Research in 1958 for $267,000 — about $3 million today. Its pressure sphere, forged by Krupp Steel Works in three sections with walls 5 inches thick and 7.1 feet in diameter, weighed 14.25 metric tons in air and was calculated to withstand 1,250 kilograms per square centimeter plus a safety factor. Buoyancy came from 70 tons of gasoline, incompressible and lighter than water, held in tanks open to the sea at the bottom so pressure equalized automatically. Ballast was 18 metric tons of iron shot in two conical hoppers, released by electromagnets that would drop the shot automatically if power failed. On January 23, 1960, Jacques Piccard and U.S. Navy Lieutenant Don Walsh entered the sphere through a vertical shaft that flooded with seawater on descent, sealed themselves in with a closed-circuit rebreather scrubbing carbon dioxide through soda-lime canisters, and began a descent that took 4 hours 47 minutes at 2 miles per hour. At 30,000 feet an outer Plexiglas pane cracked, shaking the vessel. They touched down at 1:06 pm at a depth the onboard systems read as 37,800 feet, later revised to 35,814 feet.
+<<<SCENE 5: TWENTY MINUTES ON THE FLOOR>>>
+Piccard and Walsh spent twenty minutes on the bottom of the Challenger Deep in a cabin at 45 degrees Fahrenheit, illuminated by quartz arc-lights through a single tapered acrylic porthole. To their surprise they regained voice communication with the support ship USS Wandank using a sonar hydrophone system; at nearly a mile per second sound speed in water, a message took seven seconds each way. Piccard described the floor as "diatomaceous ooze," light and clear, and reported observing a flatfish about 12 inches long and 6 inches across, with two round eyes on top of its head, that slowly swam away. Many marine biologists now doubt the sighting, noting the theoretical maximum depth for fish is roughly 26,200 to 27,900 feet, beyond which they would become hyperosmotic; the creature may have been a sea cucumber, confirmed at 33,000 feet and easily mistaken for a sole. The ascent took 3 hours 15 minutes. Trieste was later used to find the wreck of USS Thresher in 1963 at 8,400 feet, earned a Navy Unit Commendation, and retired in 1966; it now sits in the National Museum of the U.S. Navy in Washington, D.C., alongside its Krupp sphere.
+<<<SCENE 6: ROBOTS REACH THE BOTTOM>>>
+Three decades passed before the Japanese remotely operated vehicle Kaiko reached 35,797 feet in March 1995, collecting mud samples that yielded bacteria and fungi while its video camera recorded a sea cucumber, a scale worm, and a shrimp on the bottom. The historic 1995 Kaiko dive marked the first successful uncrewed robotic exploration with sample collection at such extreme depth. In 2009 the hybrid ROV Nereus dove to 35,768 feet, conducting advanced scientific sampling and high-definition imaging before its loss in 2014 at the Kermadec Trench. Kaiko's sediment samples from 35,800 feet revealed 432 species of foraminifera; detailed analysis showed the vast majority were organic, soft-shelled allogromiids, a stark contrast to other deep-sea sediments where organic-walled forms range only from 5 to 20 percent. Scientists theorize the prevalence of soft-shelled organisms reflects the typical biosphere present when the Challenger Deep was shallower; over six to nine million years, as depth increased steadily, many species died out or could not adapt to rising pressure and calcium carbonate solubility. The Nereus probe also spotted a polychaete worm about an inch long at the bottom.
+<<<SCENE 7: THE SOLO DESCENT OF 2012>>>
+On March 26, 2012, Canadian film director James Cameron piloted the Deepsea Challenger, a 24-foot submersible built in Sydney by Acheron Project Pty Ltd with National Geographic and Rolex support, to the Challenger Deep in the second crewed dive and the first solo descent. The vehicle used a specialized syntactic foam called Isofloat, 70 percent of its volume, composed of hollow glass spheres in epoxy resin with a specific density of 0.7, replacing gasoline for buoyancy. Its pilot sphere, steel walls 2.5 inches thick, was tested to 16,500 psi at Penn State. Descent took two hours 37 minutes, nearly twice as fast as Trieste, reaching a maximum recorded depth of 35,787 feet, with Cameron measuring 35,756 feet at touchdown. He spent roughly three hours exploring the bottom, though bait-carrying landers were not deployed because the sonar to locate them failed, and hydraulic problems hampered sampling equipment. A Rolex watch on the robotic arm functioned normally throughout. Cameron found a wide plain of loose sediment, anemones, jellyfish, and varying habitats where the plain met canyon walls. The submersible was donated to Woods Hole Oceanographic Institution; in 2015 a transport truck fire on Interstate 95 damaged it, leading to an $8.3 million insurance claim and years of repairs.
+<<<SCENE 8: THE MAN WHO WENT BACK FIFTEEN TIMES>>>
+Victor Vescovo commissioned the DSV Limiting Factor, a Triton 36000/2 built by Florida-based Triton Submarines for $37 million, certified by DNV for 36,000 feet with a tested pressure margin to 46,000 feet. Its pressure hull is a grade-5 titanium sphere 59 inches inside diameter, 3.5 inches thick, machined to 99.933 percent spherical, with three wide-angle acrylic viewports and a Kraft Telerobotics manipulator arm. On April 28, 2019, Vescovo piloted it to 35,853 feet, a record by 52 feet, later corrected to 35,876 feet ±20 feet at 11 degrees 22.3 minutes north, 142 degrees 35.3 minutes east in the eastern basin, using acoustic altimeter profiles referenced to in-situ pressure measurements corrected for temperature, salinity, gravity gradients, water level, and atmospheric pressure. On May 1 he became the first person to dive the Challenger Deep twice, reporting at least three new species and "some sort of plastic waste." Between April 28 and May 7, 2019, Limiting Factor also reached the Sirena Deep, the third deepest point at 35,509 feet, retrieving a piece of mantle rock from the western slope of the Mariana Trench. By August 2022 Vescovo had made 15 dives to the Challenger Deep — 11 to the eastern pool, two to the western, two to the central — more than anyone in history. In 2022 the submersible and support ship DSSV Pressure Drop were sold to Gabe Newell's Inkfish organization and renamed Bakunawa and Dagon.
+<<<SCENE 9: LIFE THAT SHOULD NOT EXIST>>>
+In December 2014 a new species of snailfish was filmed at 26,722 feet, breaking the record for deepest living fish on video; in May 2017 the Mariana snailfish was filmed at 26,800 feet. During the 2014 expedition huge amphipods called supergiants were filmed, an example of deep-sea gigantism where species grow larger than shallow-water relatives. Monothalamea, including xenophyophores over 4 inches across, thrive at 35,000 feet, the largest known cells, hosting diverse organisms and tolerating heavy metals. At the bottom, microbes dominate: 2013 data suggested piezophilic microorganisms thrive in the Challenger Deep, and related studies found microbes inside rocks 1,900 feet below the seafloor under 8,500 feet of ocean off the northwestern United States. Three papers published in Cell in 2025 extensively describe life in the hadal zone, between 6,000 and 11,000 meters, with one study identifying more than 7,000 new microbial species, 89 percent of them new to science, revealing a biosphere that is far richer than scientists expected. Yet the flatfish reported in 1960 remains unverified; no camera since has captured a vertebrate at that depth, and the theoretical limit for fish stands near 27,000 feet. What survives here does so by rewriting the rules of biology.
+<<<SCENE 10: POISON AND PLASTIC AT THE BOTTOM>>>
+Researchers analyzed crustacean scavengers collected from depths ranging from 7,841 to 10,250 meters and found extremely elevated concentrations of PCBs, a chemical toxin banned in the 1970s for its environmental harm, concentrated at all depths within the sediment of the trench. Further research showed that 100 percent of amphipods had ingested microplastics, with at least one piece of synthetic material in their stomachs. Later, a plastic bag and candy wrappers were reported at the bottom, alongside high levels of carbon-14 from nuclear bomb testing in the bodies of trench animals. A beer bottle was also observed in the Western Pool. The 2017 United Nations Ocean Conference estimated oceans might contain more plastic than fish by weight by 2050. Across all oceans, an estimated 15 to 51 trillion pieces span from the surface to the seafloor. Each year, eight million tonnes of macroplastics enter, plus 1.5 million tonnes of primary microplastics. About half of marine plastic is buoyant, but fouling by organisms can drag debris down to the sea floor, and submarine canyons help funnel it to the deep sea. Australia's CSIRO estimated 14 million metric tons of microplastics on the ocean floor in 2020. The trench acts as a final sink for what the world discards.
+<<<SCENE 11: THE RACE TO MINE THE ABYSS>>>
+In April 2025, U.S. President Trump signed an executive order instructing NOAA to expedite permits for mining in international and U.S. territorial waters under the 1980 Deep Seabed Hard Minerals Resource Act, potentially allowing commercial deep-sea mining for the first time in the country. The Metals Company, sponsored by Nauru, invoked the two-year rule in 2021; the deadline lapsed July 9, 2023, allowing exploitation applications. In April 2025 TMC submitted a commercial recovery permit for 25,160 square kilometers and two exploration licenses covering a combined 199,895 square kilometers. Norway opened its exclusive economic zone to applications in 2024, though the World Wide Fund for Nature threatened legal action; the Cook Islands signed a five-year agreement with China in 2025 for seabed mineral exploration. Electric vehicle batteries drive demand for the critical metals in these nodules. MIT studies found mining plumes form low-lying turbidity currents hugging the seafloor; meta-analyses show severe immediate impacts on density and diversity, with few faunal groups returning to baseline after two decades.
+<<<SCENE 12: LISTENING TO THE DEEP>>>
+In July 2015 NOAA, Oregon State University, and the Coast Guard deployed a titanium-shelled hydrophone into the Challenger Deep, the first past a mile down, designed to withstand 37,000 feet of pressure. Although researchers could not retrieve it until November, its data capacity filled within 23 days. Analysis revealed natural sounds — earthquakes, typhoons, baleen whales — and machine-made sounds from boats, proving human noise penetrates seven miles. The hydrophone sat in a slot-shaped depression where the western, central, and eastern basins undulate with slopes and rock piles above pelagic ooze, each basin six to ten kilometers long, two kilometers wide, over 35,580 feet deep. Sonar mapping in 2019 by DSSV Pressure Drop placed the deepest point at 35,840 feet ±49 feet in the eastern basin at 11.369 north, 142.587 east; a 2021 pressure-based study revised the maximum to 35,876 feet ±20 feet at 11 degrees 22.3 minutes north, 142 degrees 35.3 minutes east. The disagreement between recent depth estimates exceeds their stated uncertainties, raising questions about measurements. Yet the hydrophone captured a truth no number can: the deep is not silent, and we are already there.
+<<<SCENE 13: WHAT COMES NEXT>>>
+Twenty-two people have reached the Challenger Deep; 19 of them in the Limiting Factor. The trench is a U.S. national monument, a Micronesian EEZ, a dumping ground for PCBs and plastic, and a target for mining companies holding ISA licenses. The same submersibles that found beer bottles and new microbes can now carry mineral collectors. Scientists think the hadal zone holds more unknown species than known ones; the 2025 Cell papers suggest we have barely sampled the microbial diversity. Meanwhile the ISA has yet to finalize a mining code, and environmental groups call for moratoria. If mining begins, sediment plumes could spread beyond lease areas, and recovery may take decades or never come. The next descent will carry not just cameras but perhaps the first commercial tools. What they find next — life, minerals, or more of our own waste — will depend on which expedition arrives first, and what rules the world agrees to enforce.
+
+========== RAW SOURCES ==========
+### SOURCE S1: Mariana Trench
+https://en.wikipedia.org/wiki/Mariana_Trench
+
+Mariana Trench
+https://en.wikipedia.org/wiki/Mariana_Trench
+
+The Mariana Trench is the deepest known oceanic trench on Earth, located in the western Pacific Ocean, about 200 kilometers (124 mi) east of the Mariana Islands. It is crescent-shaped and measures about 2,550 km (1,580 mi) in length and 69 km (43 mi) in width. The maximum known depth is 10,935 ± 6 meters (35,876 ± 20 ft; 5,979.3 ± 3.3 fathoms; 6.7947 ± 0.0037 mi) at the southern end of a small slot-shaped valley in its floor known as the Challenger Deep. This makes the deepest point of the trench more than 2 km (1.2 mi) farther from sea level than the peak of Mount Everest.
+At the bottom of the trench the water column above exerts a pressure of 111 MPa (16,100 psi), approximately 1,100 times the standard atmospheric pressure at sea level or eight tons per square inch. The temperature at the bottom is 1 to 4 °C (34 to 39 °F).
+In 2009, the United States established the Mariana Trench Marine National Monument as national monument from the parts of the Mariana Trench that are inside the exclusive economic zone (EEZ) of the United States. This does not include the Challenger Deep, which lies inside the EEZ of the Federated States of Micronesia.
+Single-celled organisms called monothalamea have been found in the trench at a record depth of 10.6 km (35,000 ft; 6.6 mi) below the sea surface by researchers from the Scripps Institution of Oceanography. Data has also suggested that microbial life forms thrive within the trench.
+
+
+== Etymology ==
+The Mariana Trench is named after the nearby Mariana Islands, which are named Las Marianas in honor of Spanish Queen Mariana of Austria. The islands are part of the island arc that is formed on an over-riding plate, called the Mariana plate (also named for the islands), on the western side of the trench.
+
+
+== Geology ==
+
+The Mariana Trench is part of the Izu–Bonin–Mariana subduction system that forms the boundary between two tectonic plates. In this system, the western edge of one plate, the Pacific plate, is subducted (i.e., thrust) beneath the smaller Mariana plate that lies to the west. Crustal material at the western edge of the Pacific plate is some of the oldest oceanic crust on Earth (up to 170 million years old), and is cooler and denser; hence its great height difference relative to the higher-riding (and younger) Mariana plate. The deepest area at the plate boundary is the Mariana Trench proper.
+The movement of the Pacific and Mariana plates is also indirectly responsible for the formation of the Mariana Islands. These volcanic islands are caused by flux melting of the upper mantle due to the release of water that is trapped in minerals of the subducted portion of the Pacific plate.
+
+
+== Research history ==
+
+The trench was first discovered during routine depth sounding of the region during the Challenger expedition in 1875 using a weighted rope, which recorded a depth of 4,475 fathoms (8,184 meters; 26,850 feet). In 1877, a map was published called Tiefenkarte des Grossen Ozeans ("Depth map of the Great Ocean") by Petermann, which showed a Challenger Tief ("Challenger deep") at the location of that sounding. In 1899, USS Nero, a converted collier, recorded a depth of 5,269 fathoms (9,636 meters; 31,614 feet).
+In 1951, under Chief Scientist Thomas Gaskell, Challenger II surveyed the trench using echo sounding, a much more precise and vastly easier way to measure depth than the sounding equipment and drag lines used in the original expedition. During this survey, the deepest part of the trench was recorded when the Challenger II measured a depth of 5,960 fathoms (10,900 meters; 35,760 feet) at 11°19′N 142°15′E, known as the Challenger Deep.
+In 1957, the Soviet vessel Vityaz reported a depth of 11,034 m (36,201 ft; 6,033 fathoms) at a location dubbed the Mariana Hollow.
+In 1984, the Japanese survey vessel Takuyō (拓洋) collected data from the Mariana Trench using a narrow, multi-beam echo sounder; it reported a maximum depth of 10,924 meters (35,840 ft), also reported as 10,920 ± 10 m (35,827 ± 33 ft; 5,971.1 ± 5.5 fathoms). Remotely Operated Vehicle KAIKO reached the deepest area of the Mariana Trench and made the deepest diving record of 10,911 m (35,797 ft; 5,966 fathoms) on 24 March 1995.
+During surveys carried out between 1997 and 2001, a spot was found along the Mariana Trench that had a depth similar to the Challenger Deep, possibly even deeper. It was discovered while scientists from the Hawaii Institute of Geophysics and Planetology were completing a survey around Guam; they used a sonar mapping system towed behind the research ship to conduct the survey. This new spot was named the HMRG (Hawaii Mapping Research Group) Deep, after the group of scientists who discovered it.
+On 1 June 2009, mapping aboard the RV Kilo Moana (mothership of the Nereus vehicle), indicated a spot with a depth of 10,971 m (35,994 ft; 5,999 fathoms). The sonar mapping of the Challenger Deep was possible by its Simrad EM120 sonar multibeam bathymetry system for deep water. The sonar system uses phase and amplitude bottom detection, with an accuracy of better than 0.2% of water depth across the entire swath (implying that the depth figure is accurate to ± 22 meters (72 ft; 12 fathoms)).
+In 2011, it was announced at the American Geophysical Union Fall Meeting that a US Navy hydrographic ship equipped with a multibeam echosounder conducted a survey which mapped the entire trench to 100 m (330 ft; 55 fathoms) resolution. The mapping revealed the existence of four rocky outcrops thought to be former seamounts.
+The Mariana Trench was a site chosen by researchers at Washington University in St. Louis and the Woods Hole Oceanographic Institution in 2012 for a seismic survey to investigate the subsurface water cycle. Using both ocean-bottom seismometers and hydrophones, the scientists were able to map structures as deep as 97 kilometers (318,000 ft; 53,000 fathoms; 60 miles) beneath the surface.
+
+
+=== Descents ===
+
+As of 2022, 22 crewed descents and seven uncrewed descents have been achieved. The first was the crewed descent by Swiss-designed, Italian-built, United States Navy-owned bathyscaphe Trieste, which reached the bottom at 1:06 pm on 23 January 1960, with Don Walsh and Jacques Piccard on board. Iron shot was used for ballast, with gasoline for buoyancy. The onboard systems indicated a depth of 37,800 feet (11,521 m; 6,300 fathoms), but this was later revised to 35,814 feet (10,916 m; 5,969 fathoms). The depth was estimated from a conversion of pressure measured and calculations based on the water density from sea surface to seabed.
+This was followed by the uncrewed ROVs Kaikō in 1996 and Nereus in 2009. The first three expeditions directly measured very similar depths of 10,902 to 10,916 m (35,768 to 35,814 ft; 5,961 to 5,969 fathoms). The fourth was made by Canadian film director James Cameron on 26 March 2012. He reached the bottom of the Mariana Trench in the submersible vessel Deepsea Challenger, diving to a depth of 10,908 m (35,787 ft; 5,965 fathoms).
+In July 2015, members of the National Oceanic and Atmospheric Administration, Oregon State University, and the Coast Guard submerged a hydrophone into the deepest part of the Mariana Trench, the Challenger Deep, never having previously deployed one past a mile. The titanium-shelled hydrophone was designed to withstand the immense pressure 7 miles (37,000 ft; 6,200 fathoms; 11,000 m) under. Although researchers were unable to retrieve the hydrophone until November, the data capacity was full within the first 23 days. After months of analyzing the sounds, the experts were surprised to pick up natural sounds like earthquakes, typhoons, baleen whales, and machine-made sounds such as boats. 
+Victor Vescovo achieved a new record descent to 10,928 m (35,853 ft; 5,976 fathoms) on 28 April 2019 using the DSV Limiting Factor, a Triton 36000/2 model manufactured by Florida-based Triton Submarines. He dived four times between 28 April and 5 May 2019, becoming the first person to dive into the Challenger Deep more than once. It was then reported on 13 May. In June 2020 he again descended to depths of around 10,935 meters (35,876 ft; 5,979 fathoms). In July 2022, Limiting Factor piloted by Victor Vesco brought Dawn Wright to become the first Black woman to explore the Mariana Trench. Wright acted as mission specialist and employed the side-scan sonar system to map the Western Pool. This endeavor was funded by Caladan Oceanic, a private undersea technology company. Notably, a beer bottle was observed in this area of Challenger Deep.
+On 8 May 2020, a joint project between the Russian shipbuilders, scientific teams of the Russian Academy of Sciences with the support of the Russian Foundation for Advanced Research Projects and the Pacific Fleet submerged the autonomous underwater vehicle Vityaz-D to near the bottom of the Mariana Trench at a depth of 10,028 m (32,900 ft; 5,483 fathoms). Vityaz-D is the first underwater vehicle to operate autonomously at the extreme depths of the Mariana Trench. The duration of the mission, excluding diving and surfacing, was more than 3 hours.
+On 10 November 2020, the Chinese submersible Fendouzhe reached the bottom of the Mariana Trench at a depth of 10,909 m (35,791 ft; 5,965 fathoms). It returned to the Mariana Trench in 2024, diving 23 times into the depths. Thousands of marine tubeworms and mollusks were reported at depths of 8,200 feet (2,500 m) to 31,000 feet (9,400 m).
+
+
+== Life ==
+The bathyscaphe Trieste expedition conducted in 1960 claimed to have observed, with great surprise because of the high pressure, large creatures living at the bottom, such as a flatfish about 30 cm (12 in) long, and shrimp. According to Piccard, "The bottom appeared light and clear, a waste of firm diatomaceous ooze". Many marine biologists are now skeptical of the supposed sighting of the flatfish, and it is suggested that the creature may instead have been a sea cucumber. During the second expedition in 1996, the uncrewed vehicle Kaikō collected mud samples from the seabed. Microbes including bacteria and fungi were found to be living in those samples.
+In July 2011, a research expedition deployed untethered landers, called drop cams, equipped with digital video cameras and lights to explore this deep-sea region. Among many other living organisms, some gigantic single-celled foraminiferans called xenophyophores with a size of more than 10 cm (4 in), belonging to the class of monothalamea, were observed. Xenophyophores, the largest known cells, can withstand high levels of heavy metals. Using these drop cams, jellyfish and other organisms were observed. Monothalamea are noteworthy for their size, their extreme abundance on the seafloor, and their role as hosts for a variety of organisms.
+In December 2014, a new species of snailfish was discovered at a depth of 8,145 m (26,722 ft; 4,454 fathoms), breaking the previous record for the deepest living fish seen on video.
+During the 2014 expedition, several new species were filmed, including huge amphipods known as supergiants. Deep-sea gigantism is the process where species grow larger than their shallow-water relatives.
+In May 2017, the newly named Mariana snailfish from 2014 was filmed at a depth of 8,178 meters (26,800 ft).
+Three papers published in Cell in 2025 extensively describe life in the hadal zone, between 6,000 and 11, 000 meters. One of these studies identified more than 7000 new microbial species in the Mariana Trench, 89% of them new to science.
+
+
+=== Pollution ===
+In 2016, a research expedition looked at the chemical makeup of crustacean scavengers collected from the range of 7,841–10,250 m (25,725–33,629 ft; 4,288–5,605 fathoms) within the trench. Within these organisms, the researchers found extremely elevated concentrations of PCBs, a chemical toxin banned in the 1970s for its environmental harm, concentrated at all depths within the sediment of the trench. Further research has found that amphipods also ingest microplastics, with 100% of amphipods having at least one piece of synthetic material in their stomachs.
+In 2019, Victor Vescovo reported finding a plastic bag and candy wrappers at the bottom of the trench. That year, Scientific American also reported that high levels of carbon-14 stemming from nuclear bomb testing has been found in the bodies of aquatic animals found in the trench. In 2024, a beer bottle was observed in the Western Pool.
+
+
+== Possible nuclear waste disposal site ==
+Like other oceanic trenches, the Mariana Trench has been proposed as a site for nuclear waste disposal in the hope that tectonic plate subduction occurring at the site might eventually push the nuclear waste deep into the Earth's mantle, the second layer of the Earth. In 1979 Japan planned to dump low-level nuclear wastes near Maug, in the Northern Marianas. However, ocean dumping of nuclear waste is prohibited by international law. Furthermore, plate subduction zones are associated with very large megathrust earthquakes, the effects of which are unpredictable for the safety of long-term disposal of nuclear wastes within the hadopelagic ecosystem.
+
+
+== See also ==
+
+Mariana Trench Marine National Monument, United States national monument at the trench. This National Monument protects 246,610 square kilometers (95,216 mi2) of submerged lands and waters of the Mariana Archipelago. It includes some of the Mariana Trench, but not the deepest part, the Challenger Deep, which lies just outside the monument area.
+List of people who descended to Challenger Deep
+Litke Deep, closest point to Earth's center
+
+
+== Notes ==
+
+
+== References ==
+
+
+== External links ==
+
+Mariana Trench Dive (25 March 2012) – Deepsea Challenger
+Mariana Trench Dive (23 January 1960) – Trieste (Newsreel)
+Mariana Trench Dive (50th Anniv) Archived 3 June 2013 at the Wayback Machine – Trieste – Capt Don Walsh
+Mariana Trench – Maps (Google)
+NOAA – Ocean Explorer (Ofc Ocean Exploration & Rsch)
+NOAA – Ocean Explorer – Multimedia – Mariana Arc (podcast)
+NOAA – Ocean Explorer – Video Playlist – Ring of Fire (2004–2006)
+
+### SOURCE S2: Trieste (bathyscaphe)
+https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)
+
+Trieste (bathyscaphe)
+https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)
+
+Trieste is a Swiss-designed, Italian-built deep-diving research bathyscaphe. In 1960, it became the first crewed vessel to reach the bottom of Challenger Deep in the Mariana Trench, the deepest point in Earth's seabed. The mission was the final goal for Project Nekton, a series of dives conducted by the United States Navy in the Pacific Ocean near Guam. The vessel was piloted by Swiss oceanographer Jacques Piccard and US Navy lieutenant Don Walsh. They reached a depth of about 10,916 metres (35,814 ft). The bathyscaphe was designed by Swiss scientist Auguste Piccard, the father of pilot Jacques Piccard. It was built at the Navalmeccanica in Castellammare di Stabia, Italy, and launched on 1 August 1953. The vessel was first owned and operated by Auguste Piccard until it was purchased by the Office of Naval Research in 1958 for US$267,000. This would be equivalent to $3.0 million in 2024. Subsequently the vehicle was turned over to the Bureau of Ships' Naval Electronics Laboratory at San Diego. It was taken out of service in 1966. Since the 1980s, it has been on exhibit in the National Museum of the United States Navy in Washington, D.C.
+
+
+== Design ==
+
+Trieste was designed by the Swiss scientist Auguste Piccard, based on his previous experience with the bathyscaphe FNRS-2. The term bathyscaphe refers to its capacity to dive and maneuver untethered to a ship in contrast to a bathysphere, bathys being ancient Greek meaning "deep" and scaphe being a light, bowl-shaped boat. The Trieste consisted of a heavy crew sphere suspended from a hull containing tanks filled with gasoline (petrol) for buoyancy, and ballast hoppers filled with iron shot and floodable water tanks to sink.  This general configuration remained the same but after modifications to the hull for Project Nekton, Trieste was fitted with a stronger observation gondola sphere, as well as a new bathyscaphe float. The hull was built by Cantieri Riuniti dell'Adriatico, in the Free Territory of Trieste on the border between Italy and Yugoslavia, now in Italy, hence the name. Recent historical research has highlighted the pivotal role of the Triestine collector and pacifist Diego de Henriquez in the inception of the project. According to historian Enrico Halupca (2019), de Henriquez was instrumental in convincing Auguste and Jacques Piccard to base the construction and initial operations of the bathyscaphe in Trieste between 1948 and 1955. Halupca describes the 'Trieste' as the convergence of the Piccards' scientific ambition and de Henriquez's vision of technology serving peace during the Cold War era. The pressure sphere was built separately and installed on the hull in the Cantiere navale di Castellammare di Stabia, near Naples.
+
+The pressure sphere was attached to the underside of the hull and accommodated two crew who accessed it via a vertical shaft through the hull; this access shaft was not pressurized and flooded with seawater on descent.  The sphere was completely self-contained, having a closed-circuit rebreather system with oxygen provided from cylinders while carbon dioxide was scrubbed from the air by being passed through canisters of soda-lime. Batteries provided electrical power. Piccard's original pressure sphere was built by Terni società per l'industria e l'elettricità spa of Terni/Italy, of steel forged in two hemispheres and joined to form a sphere 2.4 metres (7.9 ft) in diameter and 89 millimetres (3.5 in) thick. It was replaced in December 1958 with a sturdier sphere by the Krupp Steel Works of Essen, Germany, forged in three sections; an equatorial ring and two caps, which were finely machined and joined. The instrument rack for the sphere made by Krupp was separately manufactured by the Ateliers de Constructions Mécaniques de Vevey and subsequently brought to Germany to be integrated into the sphere. The new sphere was also steel, but smaller at 2.16 metres (7.1 ft) diameter and with thicker walls, at 127 millimetres (5.0 in), calculated to withstand the 1,250 kilograms per square centimetre (123 MPa) pressure at the bottom of Challenger Deep plus a substantial  factor of safety. The new sphere weighed 14.25 metric tons (31,400 pounds) in air and eight metric tons (18,000 pounds) in water giving it an average specific gravity 2.6 times (or 1.6 times greater than) that of seawater (13÷(13−8)). Outside observations by the crew were made through a porthole made from a single, tapered block of acrylic glass; the only transparent material available that could withstand the pressure. Outside illumination  was by quartz arc-light bulbs, which could withstand the pressure without modification.
+
+The buoyancy tanks were filled with gasoline, which floats in water and is similarly incompressible. Changes in the volume of the gasoline caused by any slight compression or temperature changes were accommodated by the free flow of seawater into and out of the bottom of the tanks during a dive via valves, equalising the pressure and allowing them to be lightly built. Ballast was held in two conical hoppers fore and aft of the crew sphere each containing 9 metric tons (20,000 pounds) of iron shot.  This shot ballast allowed the craft to sink, and its release caused it to ascend. The iron shot was locked in place at the throats of the hoppers by electromagnets thus was released either by switching the electromagnets off or automatically in the event of an electrical failure. Progressive release allowed buoyancy trim. Compressed-air–driven variable-buoyancy pressure vessels typically used in submarines are not feasible at extreme pressure. Water tanks at each end of the hull were pumped out for flotation, lifting, and towing on the surface and fully flooded to allow sinking.
+Following its acquisition by the United States Navy, Trieste was modified extensively by the Naval Electronics Laboratory, San Diego, California, tested in the Pacific Ocean over  the next few years, and culminated in a dive to the bottom of Challenger Deep 23 January 1960.
+
+
+== The Mariana Trench dives ==
+
+Trieste departed San Diego on 5 October 1959 for Guam aboard the freighter Santa Maria to participate in Project Nekton, a series of very deep dives in the Mariana Trench.
+On 23 January 1960, it reached the ocean floor in the Challenger Deep (the deepest southern part of the Mariana Trench), carrying Jacques Piccard and Don Walsh. This was the first time a vessel, crewed or uncrewed, had reached the deepest known point of the Earth's oceans. The onboard systems indicated a depth of 11,521 metres (37,799 ft), although this was revised later to 10,916 metres (35,814 ft); fairly recently, more accurate measurements have found Challenger Deep to be between 10,911 metres (35,797 ft) and 10,994 metres (36,070 ft) deep.
+The descent to the ocean floor took 4 hours 47 minutes at a descent rate of 0.9 metres per second (3.2 km/h; 2.0 mph). After passing 9,000 metres (30,000 ft), one of the outer Plexiglas window panes cracked, shaking the entire vessel. The two men spent twenty minutes on the ocean floor. The temperature in the cabin was 7 °C (45 °F) at the time. While at maximum depth, Piccard and Walsh unexpectedly regained the ability to communicate with the support ship, USS Wandank (ATA-204), using a sonar/hydrophone voice communications system. At a speed of almost 1.6 km/s (1 mi/s) – about five times the speed of sound in air – it took about seven seconds for a voice message to travel from the craft to the support ship and another seven seconds for answers to return.
+While at the bottom, Piccard and Walsh reported observing a number of sole and flounder (both flatfish). The accuracy of this observation has later been questioned and recent authorities do not recognize it as valid. The theoretical maximum depth for fish is at about 8,000–8,500 m (26,200–27,900 ft), beyond which they would become hyperosmotic. Invertebrates such as sea cucumbers, some of which potentially could be mistaken for flatfish, have been confirmed at depths of 10,000 m (33,000 ft) and more. Walsh later said that their original observation could be mistaken as their knowledge of biology was limited. Piccard and Walsh noted that the floor of the Challenger Deep consisted of "diatomaceous ooze". The ascent took 3 hours and 15 minutes. The National Museum of the Navy commemorated the 60th anniversary of the dive in January 2020.
+
+
+== Other deep dives and retirement ==
+
+The Trieste performed a number of deep dives in the Mediterranean prior to being purchased by the U.S. Navy in 1958. It conducted 48 dives exceeding 3,700 metres (12,100 ft) between 1953 and 1957 as the Batiscafo Trieste.
+Beginning in April 1963, Trieste was modified and used in the Atlantic Ocean to search for the missing nuclear submarine USS Thresher (SSN-593). Trieste was delivered to Boston Harbor by USS Point Defiance (LSD-31) under the command of Captain H. H. Haisten. In August 1963, Trieste found debris of the wreck off the coast of New England, 2,560 m (8,400 ft) below the surface after several dives. Trieste's participation in the search earned it the Navy Unit Commendation.
+Following the mission, Trieste was returned to San Diego and taken out of service in 1966. Between 1964 and 1966, Trieste was used to develop its replacement, the Trieste II, with the original Terni pressure sphere reincorporated in its successor. In early 1980, it was transported to the Washington Navy Yard where it remains on exhibit in the National Museum of the U.S. Navy, along with the Krupp pressure sphere.
+
+
+== Awards ==
+Secretary of the Navy Fred Korth awarded the Trieste for the 1963 Thresher search operation with the Navy Unit Commendation on 8 October 1963.
+
+
+== See also ==
+Deep-submergence rescue vehicle
+Deep-submergence vehicle
+Alvin (DSV-2)
+Project Mohole
+Mir (submersible)
+
+
+== Notes and references ==
+
+
+== Bibliography ==
+* Halupca, Enrico (2019). Il Trieste. Trieste: Italo Svevo Edizioni. ISBN 978-8894359435.
+
+
+== External links ==
+
+The Bathyscaph Trieste Celebrates the 50th Anniversary of the World's Deepest Dive[link removed]
+Dives of the Bathyscaph Trieste – dictabelt recordings (pdf, p. 38) Archived 4 March 2016 at the Wayback Machine
+50th anniversary recollection by retired Navy Captain Don Walsh.
+2008 obituary of diver Jaques Piccard
+Trieste Program Dive Log from the Collection of the Naval Undersea Museum
+The Bathyscaph Trieste Technical and Operational Aspects, 1958–1961 by LT Don Walsh, US Navy Electronics Laboratory
+Conservation of the Trieste submarine at the National Museum of the United States Navy
+
+### SOURCE S3: Deep sea mining
+https://en.wikipedia.org/wiki/Deep_sea_mining
+
+Deep sea mining
+https://en.wikipedia.org/wiki/Deep_sea_mining
+
+Deep sea mining is the extraction of minerals from the seabed of the deep sea. The main ores of commercial interest are polymetallic nodules, which are found at depths of 4–6 km (2.5–3.7 mi) primarily on the abyssal plain. The Clarion–Clipperton zone (CCZ) alone contains over 21 billion metric tons of these nodules, with minerals such as copper, nickel, cobalt and manganese making up roughly 30% of their weight. It is estimated that the global ocean floor holds more than 120 million tons of cobalt, five times the amount found in terrestrial reserves.
+Studies have shown that midwater mining techniques causing plumes can trigger bottom-up ecosystem impacts with severe consequences to marine life, extending beyond the initial mining area.
+As of July 2024, only exploratory licenses have been issued, with no commercial-scale deep sea mining operations yet. The International Seabed Authority (ISA) regulates all mineral-related activities in international waters and has granted 31 exploration licenses so far: 19 for polymetallic nodules, mostly in the CCZ; 7 for polymetallic sulphides in mid-ocean ridges; and 5 for cobalt-rich crusts in the Western Pacific Ocean. There was a push for deep sea mining to commence by 2025, when regulations by the ISA were expected to be completed.
+In April 2025, U.S. President Trump signed an Executive Order instructing the National Oceanic and Atmospheric Administration to expedite permits for companies to mine in both international and U.S. territorial waters, citing the Deep Seabed Hard Minerals Resource Act of 1980.
+Deep sea mining is being considered in the exclusive economic zone (EEZ) of countries, such as Norway, where in January 2024 the government announced its intention to allow companies to apply for exploration permits in 2025. In December 2024, Norway's plans to begin awarding exploration licenses were temporarily put on hold after the Socialist Left Party (SV) blocked the planned licensing round as part of negotiations over the government budget. In 2022, the Cook Islands Seabed Minerals Authority (SBMA) granted three exploration licenses for cobalt-rich polymetallic nodules within their EEZ. In 2025, it was announced that the Cook Islands had signed a deal with China focused on deep-sea mining. Papua New Guinea was the first country to approve a deep sea mining permit in state waters for the Solwara 1 project, despite three independent reviews highlighting significant gaps and flaws in the environmental impact statement.
+The most common commercial model of deep sea mining proposed involves a caterpillar-track hydraulic collector and a riser lift system bringing the harvested ore to a production support vessel with dynamic positioning, and then depositing extra discharge down the water column below 2,000 meters. Related technologies include robotic mining machines, as surface ships, and offshore and onshore metal refineries. Though largely composed of nickel and manganese which are most widely used as key inputs into the steel industry, wind  farms, solar energy, electric vehicles, and battery technologies use many of the deep-sea metals. Electric vehicle batteries are a key driver of the critical metals demand that incentivizes deep sea mining, as well as demands for the production of aerospace and defense technologies, and infrastructure.
+The environmental impact of deep sea mining is controversial. Environmental advocacy groups such as Greenpeace and the Deep Sea Mining Campaign claimed that seabed mining has the potential to damage deep sea ecosystems and spread pollution from heavy metal-laden plumes. Critics have called for moratoria or permanent bans. Opposition campaigns enlisted the support of some industry figures, including firms reliant on the target metals. Individual countries like Norway, Cook Islands, India, Brazil and others with significant deposits within their exclusive economic zones (EEZ's) are exploring the subject.
+As of 2021, the majority of marine mining used dredging operations in far shallower depths of less than 200 m, where sand, silt and mud for construction purposes is abundant, along with mineral rich sands containing ilmenite and diamonds.
+
+
+== Deposit types ==
+Deep sea ore deposits are classified into three main types: polymetallic nodules, polymetallic sulfide deposits, and cobalt-rich crusts.
+
+
+=== Polymetallic nodules ===
+
+Polymetallic nodules are found at depths of 4–6 km (2.5–3.7 mi) in all major oceans, though due to their metallic composition those in the Pacific Ocean are of greatest commercial interest. Nodules may also be found in shallow waters like the Baltic Sea and in freshwater lakes. They are the most readily minable type of deep sea ore. These nodules typically range in size from 4–14 cm (1.6–5.5 in) in diameter, though some can be as large as 15 cm (5.9 in).
+Manganese and related hydroxides precipitate from ocean water or sediment-pore water around a nucleus, which may be a shark's tooth or a quartz grain, forming potato-shaped nodules some 4–14 cm (1.6–5.5 in) in diameter. They accrete at rates of 1–15 mm per million years. These nodules are rich in metals including rare earth elements, cobalt, nickel, copper, molybdenum, and yttrium.
+The Clipperton fracture zone hosts the world's largest deposit nickel resource. These nodules sit on the seafloor and require no drilling or excavation. Nickel, cobalt, copper and manganese make up nearly 30% of the contents.
+
+
+=== Polymetallic sulfides ===
+Polymetallic or sulfide deposits form in active oceanic tectonic settings such as island arcs and back-arcs and mid ocean ridge environments. These deposits are associated with hydrothermal activity and hydrothermal vents at sea depths mostly between 1 and 4 km (0.62 and 2.5 mi) and therefore located in shallower waters to other marine mineral types like polymetallic nodules. These minerals are rich in copper, gold, lead, silver and others.
+Polymetallic sulphides appear on seafloor massive sulfide deposits. They appear on and within the seafloor when mineralized water discharges from a hydrothermal vent. The ionic metals and sulfides in the hot, mineral-rich water precipitate upon contact with cold seawater. The stock area of the chimney structures of hydrothermal vents can be highly mineralized.
+
+
+=== Cobalt-rich crusts ===
+Cobalt-rich crusts (CRCs) form on sediment-free rock surfaces around oceanic seamounts, ocean plateaus, and other elevated features. The deposits are found at depths of 600–7,000 m (2,000–23,000 ft) and form 'carpets' of metal-rich layers about 30 cm (12 in) thick at the feature surface. Crusts are rich in a range of metals including cobalt, tellurium, nickel, copper, platinum, zirconium, tungsten, and rare earth elements. Temperature, depth and seawater sources shape how the formations grow.
+Cobalt-rich formations exist in two categories depending on the depositional environment:
+
+hydrogenetic cobalt-rich ferromanganese crusts grow at 1–5 mm/Ma, but offer higher concentrations of critical metals.
+hydrothermal crusts and encrustations precipitate quickly, near 1600–1800 mm/Ma, and grow in hydrothermal fluids at approximately 200 °C (392 °F)
+Submarine seamount provinces are linked to hotspots and seafloor spreading and vary in depth. They show characteristic distributions. In the Western Pacific, a study conducted at <1500 m to 3500 m bsl reported that cobalt crusts concentrate on less than 20° slopes. The high-grade cobalt crust in the Western Pacific correlated with latitude and longitude, a region within 150°E–140°W and 30°S–30°N.
+
+Diamonds are mined from the seabed by De Beers and others.
+
+
+== Deposit sites ==
+Deep sea mining sites hold polymetallic nodules or surround active or extinct hydrothermal vents at about 3,000–6,500 meters (10,000–21,000 ft) depth. The vents create sulfide deposits, which collect metals such as silver, gold, copper, manganese, cobalt, and zinc. The deposits are mined using hydraulic pumps or bucket systems.
+The largest deposits occur in the Clarion–Clipperton zone in the Pacific Ocean. It stretches over 4.5 million square kilometers of the Northern Pacific Ocean between Hawaii and Mexico. Scattered across the abyssal plain are trillions of polymetallic nodules, potato-sized rocklike deposits containing minerals such as manganese, nickel, copper, zinc, and cobalt.
+The Cook Islands contains the world's fourth largest deposit in the South Penrhyn basin close to the Manihiki Plateau.
+Though the nodule fields of greatest commercial interest are located in the eastern Pacific, polymetallic nodules are also found within the Mid-Atlantic Ridge system, around Papua New Guinea, Solomon Islands, Vanuatu, and Tonga, and the Peru Basin.
+Cobalt-rich crusts are found on seamounts in the Atlantic and Indian Ocean, as well as countries such as the Pacific Federated States of Micronesia, Marshall Islands, and Kiribati.
+On November 10, 2020, the Chinese submersible Striver reached the bottom of the Mariana Trench 10,909 meters (35,790 feet). Chief designer Ye Cong said the seabed was abundant with resources and a "treasure map" can be made.
+Promising sulfide deposits (an average of 26 parts per million) were found in the Central and Eastern Manus Basin around Papua New Guinea and the crater of Conical Seamount to the east. It offers relatively shallow water depth of 1050 m, along with a nearby gold refinery.
+
+
+=== United States ===
+A 2023 study identified four regions in US territorial waters where deep sea mining would be possible: the Hawaiian Islands, the southeastern Blake Plateau, California, and the Gulf of Alaska. Hawaii has both nodules and CRCs, while the other sites hold CRCs. Each area features distinct risks. Mining Hawaii could generate plumes that could damage important fisheries and other marine life. California's waters host massive ship traffic and communication cables. Alaska waters are rich in bottom-dwelling commercially valuable sea life.
+In April 2025, U.S. President Trump signed an Executive Order instructing the National Oceanic and Atmospheric Administration to expedite permits for companies to mine in both international and U.S. territorial waters, citing the Deep Seabed Hard Minerals Resource Act of 1980. This would allow mining of the deep seabed for the first time in the country.
+
+
+== Deep sea mining projects ==
+
+
+=== Hakurei ===
+The world's first large-scale mining of hydrothermal vent mineral deposits was carried out by Japan Oil, Gas and Metals National Corporation (JOGMEC) from August to September 2017, using the research vessel Hakurei, at the 'Izena hole/cauldron' vent field within the hydrothermally active back-arc Okinawa Trough, which contains 15 confirmed vent fields according to the InterRidge Vents Database.
+
+
+=== Solwara 1 ===
+The Solwara 1 Project was the first time a legitimate legal contract and framework had been developed on deep sea mining. The project was based off the coast of Papua New Guinea (PNG), near New Ireland province. The project was a joint venture between Papua New Guinea and Nautilus Minerals Inc. Nautilus Minerals held a 70% stake and Papua New Guinea purchased a 30% stake in 2011. PNG's economy relies upon the mining industry, which produces around 30–35% of GDP. Nautilus Minerals is a Canadian deep-sea mining company. The project was approved in January 2011, by PNG's Minister for Mining, John Pundari. The company leased a portion of the seabed in the Bismarck Sea. The lease licensed access to 59 square kilometers. Nautilus was allowed to mine to a depth of 1,600 meters for a period of 20 years. The company then began the process of gathering the materials and raising money for the project. The intent was to mine a high grade copper-gold resource from a weakly active hydrothermal vent. The target was 1.3 tons of materials, consisting of 80,000 tons of high-grade copper and 150,000 to 200,000 ounces of gold sulfide ore, over 3 years. The project was to operate at 1600 mbsl using remotely operated underwater vehicles (ROV) technology developed by UK-based Soil Machine Dynamics.
+Community and environmental activists launched the Deep Sea Mining Campaign and Alliance of Solwara Warriors, comprising 20 communities in the Bismarck and Solomon Seas who attempted to ban seabed mining. Their campaign against the Solwara 1 project lasted for 9 years. Their efforts led the Australian government to ban seabed mining in the Northern Territory. In June 2019, the Alliance of Solwara Warriors wrote the PNG government calling for them to cancel all deep sea mining licenses and ban seabed mining in national waters. They claimed that PNG had no need for seabed mining due to its abundant fisheries, productive agricultural lands, and marine life. They claimed that seabed mining benefited only a small number of already wealthy people, but not local communities and Indigenous populations. Others chose to engage in more artistic forms, such as Joy Enomoto. She created a series of woodcut prints titled Nautilus the Protector. The activist community argued that authorities had not adequately addressed free, prior and informed consent for affected communities and violated the precautionary principle.
+In December 2017 the company had difficulties in raising money and eventually could no longer pay what it owed to the Chinese shipyard where the "production support vessel" was docked. Nautilus lost access to the ship and equipment. In August 2019, the company filed for bankruptcy, delisted from the Toronto Stock Exchange, and was liquidated. PNG lost over $120 million dollars. Nautilus was purchased by Deep Sea Mining Finance LTD. PNG has yet to cancel the extraction license contract.
+
+
+=== Shell ===
+In the 1970s Shell, Rio Tinto (Kennecott) and Sumitomo conducted pilot test work, recovering over ten thousand tons of nodules in the CCZ.
+
+
+=== Licenses ===
+Licences for mineral exploration in the area beyond national jurisdiction registered with the International Seabed Authority (ISA) are mostly located in the CCZ. As of June 2025, the ISA has entered into 17 contracts with private companies and national governments for polymetallic nodules in the CCZ, one contract with the Government of India in the Central Indian Ocean Basin (CIOB), and one contract with Chinese contractor Beijing Pioneer Hi-Tech Development Corporation in the Prime Crust Zone (PCZ) in the Western Pacific.
+
+
+=== Cook Islands ===
+In 2019, the Cook Islands passed two deep sea mining laws. The Sea Bed Minerals (SBM) Act of 2019 was to enable "the effective and responsible management of the seabed minerals of the Cook Islands in a way that also...seeks to maximize the benefits of seabed minerals for present and future generations of Cook Islanders." The Sea Bed Minerals (Exploration) Regulations Act and the Sea Bed Minerals Amendment Act were enacted in 2020 and 2021, respectively.
+In February 2022, the Cook Islands government Seabed Minerals Agency (SBMA) announced the award of three five-year licences exploration activities in Cook Islands EEZ to private companies Moana Minerals Limited, the Cook Islands Consortium (CIC), and Cook Islands Investment Corporation - Seabed Resources (CIIC-SR).
+Moana Minerals is a subsidiary of Ocean Minerals LLC (OML), a US-based private investment firm led by President and CEO Hans Smit. Hans Smit previously led Neptune Minerals, Inc a DSM company interested in SMS exploitation in Papua New-Guinean waters. He also served as managing director of Royal IHC MMP, focused on underwater mining activities, and worked on underwater mining systems used for subsea diamond mining.
+In 2023, the SBMA announced the results of a technical report on the polymetallic nodule deposit of the Cook Islands' exclusive economic zone, undertaken on its behalf by RSC Mining and Mineral Exploration. The study was based on the analysis of both historical samples from previous scientific cruises, as well as data from recent work undertaken by SBMA PMN exploration contractors CIIC-SR and Moana. RSC produced a JORC Code (2012)-compliant Mineral Resource Statement for parts of the EEZ totalling 6.7 billion tons of polymetallic nodules (wet), grading 0.44% Co, 0.21% Cu, 17.4% Fe, 15.8% Mn, and 0.37% Ni. Of this total resource, 304 million tons of nodules grading 0.5% Co, 0.15% Cu, 18.5% Fe, 15.4% Mn, and 0.25% Ni, are assessed at Indicated Resource, whereas Inferred Resources account for 6.4 billion tons grading 0.4% Co, 0.2% Cu, 17% Fe, 16% Mn, and 0.4% Ni. 
+
+In 2025, the Cook Islands announced that it had signed a five-year agreement with China focussed on exploration and research into seabed minerals.
+
+
+=== The Metals Company (TMC) ===
+In 2011, the Republic of Nauru sponsored an ISA exploration contract with exploration activities carried out by Nauruan company, Nauru Ocean Resources Inc (NORI). NORI is a wholly owned subsidiary of Canadian company, The Metals Company. Since then, The Metals Company has conducted 22 offshore research campaigns on the NORI exploration area as part of its Environmental and Social Impact Assessment. On 29 June 2021, the Republic of Nauru invoked the 'Two-Year Notice' provision of the 1994 Implementation Agreement requiring the ISA to finalize and adopt a Mining Code within two years. This two-year deadline elapsed on July 9, 2023, meaning that The Metals Company and other contractors can submit an application for commercial exploitation at any time.
+The Metals Company also controls two further ISA exploration licences in the CCZ through Kiribati-based Marawa Research and Exploration Ltd., and through its Tongan subsidiary Tonga Offshore Mining Limited (TOML), which it acquired from Deep Sea Mining Finance Limited in April 2020.
+In April 2025, following U.S. President Donald Trump's Executive Order on offshore mining, The Metals Company submitted applications for a commercial recovery permit and two exploration licenses under the Deep Seabed Hard Mineral Resources Act and regulations set by the National Oceanic and Atmospheric Administration. The commercial recovery permit covers 25,160 square kilometers while the two exploration licence applications cover a combined 199,895 square kilometers.
+
+
+=== Norway ===
+In January 2024 Norway's parliament allowed multiple companies to begin submitting applications to prospect for DSM resources, mainly Seafloor Massive Sulfides (SMS), but also potentially Cobalt-rich crusts in the Norwegian EEZ, as well as on its continental shelf extension, along Mohns and Knipovich ridges Jan Mayen and Svalbard in the North Atlantic.
+Norway's Institute of Marine Research recommended five to ten years of research before allowing mining. In late April 2024, the Norwegian Offshore Directorate invited interested parties to nominate blocks in this area for a first round of mineral exploration licences. First licence awards are expected for early 2025.
+Three Norwegian start-up companies, Loke Marine Minerals, Green Minerals, and Adepth Minerals were expected to apply for licenses. In March 2023 Loke acquired Lockheed Martin subsidiary UK Seabed Resources Limited (UKSRL). This saw UKSRL's two PMN exploration licences in the CCZ, as well as its 19.9% stake in Ocean Minerals Singapore (OMS), an ISA contractor for PMNs in the CCZ. OMS is majority-controlled by Singaporean state-owned Keppel Offshore & Marine, now part of also Singaporean state-owned Seatrium.
+Green Minerals is another Norwegian company which has expressed interested in mining seafloor massive sulfide (SMS) deposits in the Norwegian EEZ. In January 2023, Green Minerals signed a memorandum of understanding with the ISA to obtain an exploration licence for PMNs in the CCZ. In its May 2024 Capital Markets Day Presentation, it confirmed its ambitions to commence mining operations on SMS deposits on the Norwegian continental shelf and EEZ by 2028, as well as explore for PMNs in the CCZ in the future.
+After in April 2024, the Norwegian government opened up an exploration area in the Norwegian and Greenland Seas, the World Wide Fund for Nature (WWF) declared that it would take legal action against the decision. According to the government, the seabed contains many resources including copper, zinc and cobalt, which are necessary for producing mobile phones, wind turbines, computers and batteries but as for now supplies are controlled by China or "authoritarian countries". In June the energy ministry submitted "a proposal to announce the first licensing round on the Norwegian continental shelf for public consultation." According to the government, the aim is to understand if a sustainable deep sea mining there can occur. Otherwise, "deep-sea mining would not be permitted".
+
+
+== Extraction methods ==
+
+Robotics and AI technologies used to selectively harvest nodules while minimizing disturbances to the deep sea environment are under development.
+Remotely operated vehicles (ROVs) are used to collect mineral samples from prospective sites, using drills and other cutting tools. A mining ship or station collects the deposits for processing.
+The continuous-line bucket system (CLB) is an older approach. It operates like a conveyor-belt, running from the bottom to the surface where a ship or mining platform extracts the minerals, and returns the tailings to the ocean.
+Hydraulic suction mining instead lowers a pipe to the seafloor and pumps nodules up to the ship. Another pipe returns the tailings to the mining site.
+Borehole Mining is used for mining of natural resources from below the seafloor.
+
+
+== Process ==
+The three stages of deep-sea mining are prospecting, exploration and exploitation. Prospecting entails searching for minerals and estimating their size, shape and value. Exploration analyses the resources, testing potential recovery and potential economic/environmental extraction impacts. Exploitation is the recovery of these resources.
+Resource assessment and pilot mining are part of exploration. If succ
+
+### SOURCE S4: Challenger Deep
+https://en.wikipedia.org/wiki/Challenger_Deep
+
+Challenger Deep
+https://en.wikipedia.org/wiki/Challenger_Deep
+
+The Challenger Deep is the deepest known point of the seabed of Earth, located in the western Pacific Ocean at the southern end of the Mariana Trench, in the ocean territory of the Federated States of Micronesia.
+The GEBCO Gazetteer of Undersea Feature Names indicates that the feature is situated at 11°22.4′N 142°35.5′E and has an approximated maximum depth of 5,962 to 6,020 fathoms (10,903 to 11,009 m; 35,772 to 36,120 ft) below sea level. A 2011 study placed the depth at 5,971 ± 5 fathoms (10,920 ± 9 m; 35,826 ± 30 ft) with a 2021 study revising the value to 10,935 ± 6 m (35,876 ± 20 ft) at a 95% confidence level.
+The depression is named after the British Royal Navy survey ships HMS Challenger, whose expedition of 1872–1876 first located it, and HMS Challenger II, whose expedition of 1950–1952 established its record-setting depth. The first descent by any vehicle was conducted by the United States Navy using the bathyscaphe Trieste in January 1960. As of July 2022, there were 22 people who have descended to the Challenger Deep.
+
+
+== Topography ==
+
+The Challenger Deep is a relatively small slot-shaped depression in the bottom of a considerably larger crescent-shaped oceanic trench, which itself is an unusually deep feature in the ocean floor. The Challenger Deep consists of three basins, each six to ten kilometres (3.7 to 6.2 mi) long, 2 kilometres (1.2 mi) wide, and over 5,930 fathoms (10,840 m; 35,580 ft) in depth, oriented in echelon from west to east, separated by mounds between the basins 200 to 300 metres (660 to 980 ft) higher. The three basins feature extends about 48 kilometres (30 mi) west to east if measured at the 10,650-metre (34,940 ft) isobath. Both the western and eastern basins have recorded depths (by sonar bathymetry) in excess of 10,920 metres (35,827 ft), while the center basin is slightly less deep. The closest land to the Challenger Deep is Fais Island (one of the outer islands of Yap), 155 nautical miles (287 km; 178 mi) southwest, and Guam, 164 nautical miles (304 km; 189 mi) to the northeast.
+Detailed sonar mapping of the western, center and eastern basins in June 2020 by the DSSV Pressure Drop combined with manned descents revealed that they undulate with slopes and piles of rocks above a bed of pelagic ooze. This conforms with the description of Challenger Deep as consisting of an elongated seabed section with distinct sub-basins or sediment-filled pools.
+
+
+== Ecology ==
+The summary report of the HMS Challenger expedition lists unicellular life forms from two dredged samples, taken when the Challenger Deep was first discovered. These (Nassellaria and Spumellaria) were reported in the Report on Radiolaria (1887) written by Ernst Haeckel.
+On their 1960 descent, the crew of the Trieste noted that the floor consisted of diatomaceous ooze and reported observing "some type of flatfish" lying on the seabed.
+
+And as we were settling this final fathom, I saw a wonderful thing. Lying on the bottom just beneath us was some type of flatfish, resembling a sole, about 1 foot [30 cm] long and 6 inches [15 cm] across. Even as I saw him, his two round eyes on top of his head spied us – a monster of steel – invading his silent realm. Eyes? Why should he have eyes? Merely to see phosphorescence? The floodlight that bathed him was the first real light ever to enter this hadal realm. Here, in an instant, was the answer that biologists had asked for the decades. Could life exist in the greatest depths of the ocean? It could! And not only that, here apparently, was a true, bony teleost fish, not a primitive ray or elasmobranch. Yes, a highly evolved vertebrate, in time's arrow very close to man himself. Slowly, extremely slowly, this flatfish swam away. Moving along the bottom, partly in the ooze and partly in the water, he disappeared into his night. Slowly too – perhaps everything is slow at the bottom of the sea – Walsh and I shook hands.
+Many marine biologists are now skeptical of this supposed sighting, and it is suggested the sighted creature may instead have been a sea cucumber which is known to live at such depths and might be confused for a sole. The video camera on board the Kaiko probe spotted a sea cucumber, a scale worm and a shrimp at the bottom. At the bottom of the Challenger Deep, the Nereus probe spotted one polychaete worm (a multi-legged predator) about an inch long.
+An analysis of the sediment samples collected by Kaiko found large numbers of simple organisms at 10,900 m (35,800 ft). While similar lifeforms have been known to exist in shallower ocean trenches (> 7,000 m) and on the abyssal plain, the lifeforms discovered in the Challenger Deep possibly represent taxa distinct from those in shallower ecosystems.
+Most of the organisms collected were simple, soft-shelled foraminifera (432 species according to National Geographic), with four of the others representing species of the complex, multi-chambered genera Leptohalysis and Reophax. Eighty-five per cent of the specimens were organic, soft-shelled allogromiids, which is unusual compared to samples of sediment-dwelling organisms from other deep-sea environments, where the percentage of organic-walled foraminifera ranges from 5% to 20%. As small organisms with hard, calcareous shells have trouble growing at extreme depths because of the high solubility of calcium carbonate in the pressurized water, scientists theorize that the prevalence of soft-shelled organisms in the Challenger Deep may have resulted from the typical biosphere present when the Challenger Deep was shallower than it is now. Over the course of six to nine million years, as the Challenger Deep grew to its present depth, many of the species present in the sediment died out or were unable to adapt to the increasing water pressure and changing environment.
+On 17 March 2013, researchers reported data that suggested piezophilic microorganisms thrive in the Challenger Deep. Other researchers reported related studies that microbes thrive inside rocks up to 579 m (1,900 ft) below the sea floor under 2,591 m (8,500 ft) of ocean off the coast of the northwestern United States.
+
+
+== Study of the depth and location of the Challenger Deep ==
+Since May 2000, with the help of non-degraded signal satellite navigation, civilian surface vessels equipped with professional dual-frequency capable satellite navigation equipment can measure and establish their geodetic position with an accuracy in the order of meters to tens of meters whilst the western, central and eastern basins are kilometers apart.
+
+In 2014, a study was conducted regarding the determination of the depth and location of the Challenger Deep based on data collected previous to and during the 2010 sonar mapping of the Mariana Trench with a Kongsberg Maritime EM 122 multibeam echosounder system aboard USNS Sumner. This study by James. V. Gardner et al. of the Center for Coastal & Ocean Mapping-Joint Hydrographic Center (CCOM/JHC), Chase Ocean Engineering Laboratory of the University of New Hampshire splits the measurement attempt history into three main groups: early single-beam echo sounders (1950s–1970s), early multibeam echo sounders (1980s – 21st century), and modern (i.e., post-GPS, high-resolution) multibeam echo sounders. Taking uncertainties in depth measurements and position estimation into account, the raw data of the 2010 bathymetry of the Challenger Deep vicinity consisting of 2,051,371 soundings from eight survey lines was analyzed. The study concludes that with the best of 2010 multibeam echosounder technologies after the analysis a depth uncertainty of ±25 m (82 ft) (95% confidence level) on 9 degrees of freedom and a positional uncertainty of ±20 to 25 m (66 to 82 ft) (2drms) remain and the location of the deepest depth recorded in the 2010 mapping is 10,984 m (36,037 ft) at 11.329903°N 142.199305°E﻿ / 11.329903; 142.199305. The depth measurement uncertainty is a composite of measured uncertainties in the spatial variations in sound-speed through the water volume, the ray-tracing and bottom-detection algorithms of the multibeam system, the accuracies and calibration of the motion sensor and navigation systems, estimates of spherical spreading, attenuation throughout the water volume, and so forth.
+Both the RV Sonne expedition in 2016, and the RV Sally Ride expedition in 2019 expressed strong reservations concerning the depth corrections applied by the Gardner et al. study of 2014, and serious doubt concerning the accuracy of the deepest depth calculated by Gardner (in the western basin), of 10,984 m (36,037 ft) after analysis of their multibeam data on a 100 m (328 ft) grid. Dr. Hans van Haren, chief scientist on the RV Sally Ride cruise SR1916, indicated that Gardner's calculations were 69 m (226 ft) too deep due to the "sound velocity profiling by Gardner et al. (2014)."
+In 2018-2019, the deepest points of each ocean were mapped using a full-ocean depth Kongsberg EM 124 multibeam echosounder aboard DSSV Pressure Drop. In 2021, a data paper was published by Cassandra Bongiovanni, Heather A. Stewart and Alan J. Jamieson regarding the gathered data donated to GEBCO. The deepest depth recorded in the 2019 Challenger Deep sonar mapping was 10,924 m (35,840 ft) ±15 m (49 ft) at 11.369°N 142.587°E﻿ / 11.369; 142.587 in the eastern basin. This depth closely agrees with the deepest point (10,925 m (35,843 ft) ±12 m (39 ft)) determined by the Van Haren et al. sonar bathymetry. The geodetic position of the deepest depth according to the Van Haren et al. significantly differs (about 42 km (26 mi) to the west) with the 2021 paper. After post-processing the initial depth estimates by application of a full-ocean depth sound velocity profile Bongiovanni et al. report an (almost) as deep point at 11.331°N 142.205°E﻿ / 11.331; 142.205 in the western basin that geodetically differs about 350 m (1,150 ft) with the deepest point position determined by Van Haren et al. (11.332417°N 142.20205°E﻿ / 11.332417; 142.20205 in the western basin). After analysis of their multibeam data on a 75 m (246 ft) grid, the Bongiovanni et al. 2021 paper states the technological accuracy does not currently exist on low-frequency ship-mounted sonars required to determine which location was truly the deepest, nor does it currently exist on deep-sea pressure sensors.
+In 2021, a study by Samuel F. Greenaway, Kathryn D. Sullivan, Samuel H. Umfress, Alice B. Beittel and Karl D. Wagner was published presenting a revised estimate of the maximum depth of the Challenger Deep based on a series of submersible dives conducted in June 2020. These depth estimates are derived from acoustic echo sounding profiles referenced to in-situ direct pressure measurements and corrected for observed oceanographic properties of the water-column, atmospheric pressure, gravity and gravity-gradient anomalies, and water-level effects. The study concludes according to their calculations the deepest observed seafloor depth was 10,935 m (35,876 ft) ±6 m (20 ft) below mean sea level at a 95% confidence level at 11°22.3′N 142°35.3′E in the eastern basin. For this estimate, the error term is dominated by the uncertainty of the employed pressure sensor, but Greenaway et al. show that the gravity correction is also substantial. The Greenaway et al. study compares its results with other recent acoustic and pressure-based measurements for the Challenger Deep and concludes the deepest depth in the western basin is very nearly as deep as the eastern basin. The disagreement between the maximum depth estimates and their geodetic positions between post-2000 published depths however exceed the accompanying margins of uncertainty, raising questions regarding the measurements or the reported uncertainties.
+Another 2021 paper by Scott Loranger, David Barclay and Michael Buckingham, besides a December 2014 implosion shock wave based depth estimate of 10,983 m (36,033 ft), which is among the deepest estimated depths, also treatises the differences between various maximum depth estimates and their geodetic positions.
+
+
+=== Direct measurements ===
+The 2010 maximal sonar mapping depths reported by Gardner et al. in 2014 and Greenaway et al. study in 2021 have not been confirmed by direct descent (pressure gauge/manometer) measurements at full-ocean depth. Expeditions have reported direct measured maximal depths in a narrow range.
+
+For the western basin deepest depths were reported as 10,913 m (35,804 ft) by Trieste in 1960 and 10,923 m (35,837 ft) ±4 m (13 ft) by DSV Limiting Factor in June 2020.
+For the central basin the greatest reported depth is 10,915 m (35,810 ft) ±4 m (13 ft) by DSV Limiting Factor in June 2020.
+For the eastern basin deepest depths were reported as 10,911 m (35,797 ft) by Kaikō ROV in 1995, 10,902 m (35,768 ft) by ROV Nereus in 2009, 10,908 m (35,787 ft) by Deepsea Challenger in 2012, 10,929 m (35,856 ft) by benthic lander "Leggo" in May 2019, and 10,925 m (35,843 ft) ±4 m (13 ft) by DSV Limiting Factor in May 2019.
+
+
+== Surveys and bathymetry ==
+Over many years, the search for, and investigation of, the location of the maximum depth of the world's oceans has involved many different vessels, and continues into the twenty-first century.
+The accuracy of determining geographical location, and the beamwidth of (multibeam) echosounder systems, limits the horizontal and vertical bathymetric sensor resolution that hydrographers can obtain from onsite data. This is especially important when sounding in deep water, as the resulting footprint of an acoustic pulse gets large once it reaches a distant sea floor. Further, sonar operation is affected by variations in sound speed, particularly in the vertical plane. The speed is determined by the water's bulk modulus, mass, and density. The bulk modulus is affected by temperature, pressure, and dissolved impurities (usually salinity).
+
+
+=== 1875 – HMS Challenger ===
+In 1875, during her transit from the Admiralty Islands in the Bismarck Archipelago to Yokohama in Japan, the three-masted sailing corvette HMS Challenger attempted to make landfall at Spanish Marianas (now Guam), but was set to the west by "baffling winds" preventing her crew from "visiting either the Carolines or the Ladrones." Their altered path took them over the undersea canyon which later became known as the Challenger Deep. Depth soundings were taken by Baillie-weighted marked rope, and geographical locations were determined by celestial navigation (to an estimated accuracy of two nautical miles (3.7 km; 2.3 mi)). One of their samples was taken within fifteen miles of the deepest spot in all of Earth's oceans. On 23 March 1875, at sample station number #225, HMS Challenger recorded the bottom at 4,475 fathoms (26,850 ft; 8,184 m) deep, (the deepest sounding of her three-plus-year eastward circumnavigation of the Earth) at 11°24′N 143°16′E – and confirmed it with a second sounding at the same location. The Challenger expedition was the first major scientific expedition devoted entirely to the emerging science of oceanography, and the unlikely but serendipitous discovery of Earth's deepest depression was incredibly good fortune. For comparison, Earth's third deepest site (the Sirena Deep only 150 nautical miles east of the Challenger Deep), would remain undiscovered for another 122 years.
+
+
+=== 1951 – SV HMS Challenger II ===
+
+Seventy-five years later, the 1,140-ton British survey vessel HMS Challenger II, on her three-year westward circumnavigation of Earth, investigated the extreme depths southwest of Guam reported in 1875 by her predecessor, HMS Challenger. On her southbound track from Japan to New Zealand (May–July 1951), Challenger II conducted a survey of the Marianas Trench between Guam and Ulithi atoll, using seismic-sized bomb-soundings and recorded a maximum depth of 5,663 fathoms (33,978 ft; 10,356 m). The depth was beyond Challenger II's echo sounder capability to verify, so they resorted to using a taut wire with "140 lbs of scrap iron", and documented a depth of 5,899 fathoms (35,394 ft; 10,788 m). The Senior Scientist aboard Challenger II, Thomas Gaskell, recalled: [I]t took from ten past five in the evening until twenty to seven, that is an hour and a half, for the iron weight to fall to the sea-bottom. It was almost dark by the time the weight struck, but great excitement greeted the reading...In New Zealand, the Challenger II team gained the assistance of the Royal New Zealand Dockyard, "who managed to boost the echo sounder to record at the greatest depths". They returned to the "Marianas Deep" (sic) in October 1951. Using their newly improved echo sounder, they ran survey lines at right angles to the axis of the trench and discovered "a considerable area of a depth greater than 5,900 fathoms (35,400 ft; 10,790 m)" – later identified as the Challenger Deep's western basin. The greatest depth recorded was 5,940 fathoms (35,640 ft; 10,863 m), at 11°19′N 142°15′E. Navigational accuracy of several hundred meters was attained by celestial navigation and LORAN-A. As Gaskell explained, the measurement was not more than 50 miles from the spot where the nineteenth-century Challenger found her deepest depth [...] and it may be thought fitting that a ship with the name Challenger should put the seal on the work of that great pioneering expedition of oceanography.The term "Challenger Deep" came into use after this 1951–52 Challenger circumnavigation, and commemorates both British ships of that name involved with the discovery of the deepest basin of the world's oceans.
+
+
+=== 1957–1958 – RV Vityaz ===
+In August 1957, the Soviet 3,248-ton Vernadsky Institute of Geochemistry research vessel Vityaz recorded a maximum depth of 6,033 ± 27 fathoms (36,198 ± 162 ft; 11,033 ± 49 m) at 11°20.9′N 142°11.5′E in the western basin of the Challenger Deep during a brief transit of the area on Cruise #25. She returned in 1958, Cruise #27, to conduct a detailed single beam bathymetry survey involving over a dozen transects of the Deep, with an extensive examination of the western basin and a quick peek into the eastern basin. Fisher records a total of three Vityaz sounding locations on Figure 2 "Trenches" (1963), one within yards of the 142°11.5' E location, and a third at 11°20.0′N 142°07′E, all with a 6,033 ± 27-fathom (36,198 ± 162 ft; 11,033 ± 49 m) depth. The depths were considered statistical outliers, and a depth greater than 11,000 metres has never been proven. Taira reports that if Vityaz's depth was corrected with the same methodology used by the Japanese RV Hakuho Maru expedition of December 1992, it would be presented as 10,983 ± 50 metres (36,033 ± 164 ft), as opposed to modern depths from multibeam echosounder systems greater than 10,900 metres (35,800 ft) with the NOAA accepted maximum of 10,995 ± 10 metres (36,073 ± 33 ft) in the western basin.
+
+
+=== 1959 – RV Stranger ===
+The first definitive verification of both the depth and location of the Challenger Deep (western basin) was determined by Dr. R. L. Fisher from the Scripps Institution of Oceanography, aboard the 325-ton research vessel Stranger. Using explosive soundings, they recorded 10,850 ± 20 metres (35,597 ± 66 ft) at/near 11°18′N 142°14′E in July 1959. Stranger used celestial and LORAN-C for navigation. LORAN-C navigation provided geographical accuracy of 460 m (1,509 ft) or better. According to another source RV Stranger using bomb-sounding surveyed a maximum depth of 10,915 ± 10 metres (5,968.4 ± 5.5 fathoms; 35,810 ± 33 ft) at 11°20.0′N 142°11.8′E. Discrepancies between the geographical location (lat/long) of Stranger's deepest depths and those from earlier expeditions (Challenger II 1951; Vityaz 1957 and 1958) "are probably due to uncertainties in fixing the ships' positions". Stranger's north-south zig-zag survey passed well to the east of the eastern basin southbound, and well to the west of the eastern basin northbound, thus failed to discover the eastern basin of the Challenger Deep. The maximum depth measured near longitude 142°30'E was 10,760 ± 20 m (35,302 ± 66 ft), about 10 km west of the eastern basin's deepest point. This was an important gap in information, as the eastern basin was later reported as deeper than the other two basins.
+Stranger crossed the center basin twice, measuring a maximum depth of 10,830 ± 20 m (35,531 ± 66 ft) in the vicinity of 142°22'E. At the western end of the central basin (approximately 142°18'E), they recorded a depth of 10,805 ± 20 m (35,449 ± 66 ft).
+The western basin received four transects by Stranger, recording depths of 10,830 ± 20 m (35,531 ± 66 ft) toward the central basin, near where Trieste dived in 1960 (vicinity 11°18.5′N 142°15.5′E, and where Challenger II, in 1950, recorded 10,863 ± 35 m (35,640 ± 115 ft). At the far western end of the western basin (about 142°11'E), the Stranger recorded 10,850 ± 20 m (35,597 ± 66 ft), some 6 km south of the location where Vityaz recorded 11,034 ± 50 m (36,201 ± 164 ft) in 1957–1958. Fisher stated: "differences in the Vitiaz [sic] and Stranger–Challenger II depths can be attributed to the [sound] velocity correction function used". 
+After investigating the Challenger Deep, Stranger proceeded to the Philippine Trench and transected the trench over twenty times in August 1959, finding a maximum depth of 10,030 ± 10 m (32,907 ± 33 ft), and thus established that the Challenger Deep was about 800 metres (2,600 ft) deeper than the Philippine Trench. The 1959 Stranger surveys of the Challenger Deep and of the Philippine Trench informed the U.S. Navy as to the appropriate site for Trieste's record dive in 1960.
+
+
+=== 1962 – RV Spencer F. Baird ===
+The Proa Expedition, Leg 2, returned Fisher to the Challenger Deep on 12–13 April 1962 aboard the Scripps research vessel Spencer F. Baird (formerly the steel-hulled US Army large tug LT-581) and employed a Precision Depth Recorder (PDR) to verify the extreme depths previously reported. Th
+
+### SOURCE S5: DSV Limiting Factor
+https://en.wikipedia.org/wiki/DSV_Limiting_Factor
+
+DSV Limiting Factor
+https://en.wikipedia.org/wiki/DSV_Limiting_Factor
+
+Limiting Factor, known as Bakunawa since its sale in 2022, and designated Triton 36000/2 by its manufacturer, is a crewed deep-submergence vehicle (DSV) manufactured by Triton Submarines, built for and originally owned and operated (2018–2022) by explorer Victor Vescovo's ocean research firm, Caladan Oceanic, and currently owned and operated by Gabe Newell's Inkfish ocean-exploration research organization. It currently holds the records for the deepest crewed dives in all five oceans. 
+Limiting Factor was commissioned by Victor Vescovo for $37 million and operated by his marine research organization, Caladan Oceanic, between 2018 and 2022. It is commercially certified by DNV for dives to full ocean depth, and is operated by a pilot, with facilities for an observer.
+The vessel was used in the Five Deeps Expedition, becoming the first crewed submersible to reach the deepest point in all five oceans. Over 21 people have visited Challenger Deep, the deepest area on Earth, in the DSV. Limiting Factor was used to identify the wrecks of the destroyers USS Johnston at a depth of 6,469 m (21,224 ft), and USS Samuel B. Roberts at 6,865 m (22,523 ft), in the Philippine Trench, the deepest dives on wrecks. It has also been used for dives to the French submarine Minerve (S647) at about 2,350 m (7,710 ft) in the Mediterranean sea, and RMS Titanic at about 3,800 m (12,500 ft) in the Atlantic.
+
+
+== Design and construction ==
+The submersible is based on a spherical titanium pressure hull for two occupants, seated side by side, which has three wide angle acrylic viewports in front of the crew, one in front of each seat, and one below and between them. If the bow is defined as the side in which the viewports are mounted, the vessel is wider than it is long.
+The vessel is equipped with a manipulator arm on the starboard side of the pressure hull, a system to drop ballast, and a cluster of five, fixed direction, ducted propeller, marine thrusters at each of the port and starboard ends of the outer hull for propulsion and maneuvering, as can be seen in the photographs. These thrusters provide three-axis translational motion and two-axis (yaw and roll) rotation.
+The vessel is commercially certified for unlimited full ocean depth operations by DNV.
+The Limiting Factor normally operates from a dedicated support vessel, DSSV Pressure Drop, but can also be operated from other suitably equipped vessels.
+
+
+=== Specifications ===
+
+
+==== Operational limits ====
+The vessel is certified by DNV for a maximum dive depth of 11,000 m (36,000 ft), exceeding that of the Challenger Deep, the ocean's deepest known point. It can withstand a tested pressure of 14,000 msw (46,000 fsw, 1,400 bar, 20,000 psi), significantly exceeding the certified pressure and affording a large margin of safety. The 36000/2 is commercially rated for repeated dives to full ocean depth.
+
+
+==== Principal dimensions ====
+The vessel is unusual in that it can travel on three primary axes, and in practice does a large amount of traveling vertically. If one uses the direction in which the occupants look out on the surroundings through physical windows to define the bow, it is wider than it is long. Alternatively it may be considered to have a bow at either end of the long axis, depending on the direction of motion at the time, like a proa. The long horizontal axis is 4.6 m (15 ft), while the short horizontal axis extent is only 1.9 m (6 ft 3 in). The height is 3.7 m (12 ft).
+
+
+==== Masses, weights and volumes ====
+Mass = 12,500 kg (27,600 lb)
+Dry weight = 11,700 kg (25,800 lb)
+Variable ballast = up to 500 kg (1,100 lb) dive weights, and 100 kg (220 lb) trim weights
+Payload = approximately 220 kg (490 lb)
+The vessel is operated by a pilot, and has seating for an observer
+
+
+==== Buoyancy ====
+Surface ballast = 2,150 L (76 ft3)
+Syntactic foam buoyancy is used
+
+
+==== Structure ====
+The pressure hull is a 1,500 mm (59 in) inside diameter by 90 mm (3.5 in) thick grade 5 titanium (Ti-6Al-4V ELI) alloy sphere machined to within 99.933% of spherical (for enhanced buckling stability). The sphere was built as two forged titanium domes that interlock with o-ring seals. The structure is certified for repeated dives to full ocean depth. The hydrodynamic fairing of the outer surface shell is non-structural and removable for access to equipment.
+
+
+==== Performance ====
+Endurance = 16 hours +96 hours on emergency systems
+Speed = 1 to 2 kn (1.7 to 3.4 ft/s; 0.5 to 1.0 m/s) vertical, 2 to 3 kn (3.4 to 5.1 ft/s; 1.0 to 1.5 m/s) lateral
+Hull form configuration has been optimized for vertical travel, as much of the traveling time will be spent ascending and descending through the water column
+
+
+==== Power ====
+The vessel is operated from a dual 24 V battery power supply and emergency supply, which can be jettisoned in an emergency. The main battery stores 65 kW·h.
+
+
+==== Propulsion ====
+There are 4 × 5.5 kW (7.4 hp) horizontal propulsion thrusters (main thrusters), 4 × 5.5 kW vertical thrusters, and 2 × 5.5 kW maneuvering thrusters, mounted in two clusters at the opposite extremes of the long dimension. These can each be jettisoned if they become fouled on an obstruction, allowing the vessel to break free in an emergency.
+
+
+=== Manipulator ===
+The DSV is fitted with a single Kraft Telerobotics "Raptor" hydraulically powered 7-function manipulator with force feedback, at the starboard side of the pressure hull.
+
+
+=== Ergonomics, safety, and life support ===
+
+The forward and downward view through the three ultra-wide angle acrylic viewports is unobstructed by structure or appendages, and illuminated by ten externally mounted high output LED lighting panels of 20,000 lumens each. The limited direct field of view through the ports is augmented by an array of four full ocean depth capable low-light cameras. Four high definition cameras are also provided to record missions.
+Maneuvering is by control joystick, touch screen and manual override.
+The cabin is temperature and humidity controlled, and the life support system uses carbon dioxide scrubbers and oxygen replenishment. Emergency life support is rated for 96 hours.
+All routine maintenance can be done using standard tools.
+Emergency release systems are provided for the batteries, so they can be jettisoned if they fail dangerously, and for the thrusters and manipulator arm, in case they get snagged on an obstacle which could prevent the vessel from surfacing.
+
+
+=== Deployment and recovery ===
+Launch and recovery from DSSV Pressure Drop is by a hydraulic luffing (tilting) A-frame over the transom. The vessel is stowed on deck in a cradle.
+
+
+=== Name ===
+The naming of these vessels is a large tip of the hat to, and with no small amount of admiration for, Iain M Banks' brilliant "Culture" science fiction series.
+In Iain M. Banks' novel The Player of Games, the General Offensive Unit (demilitarised) Limiting Factor is the sapient warship provided to the main character Jernau Morat Gurgeh for transport to the Empire of Azad to take part in a board game tournament. It is nominally demilitarised, but retains part of its main armament.
+After the sale of the submersible to the research group Inkfish in 2022, it was renamed Bakunawa after the Filipino mythological creature Bakunawa.
+
+
+== Sale ==
+The DSV and support vessel DSSV Pressure Drop were sold in 2022 for an undisclosed amount to Gabe Newell's Inkfish ocean-exploration research organisation. The sale included a Kongsberg EM124 multibeam echo-sounder and three robot landers.
+Inkfish plans to use the HES system to continue exploring the ocean depths, led by Prof Alan Jamieson of the University of Western Australia, who was chief scientist on most of Vescovo's expeditions.
+The DSV was renamed to Bakunawa and the support vessel to Dagon.
+
+
+== Expeditions as DSV Limiting Factor ==
+
+
+=== Five Deeps Expedition ===
+
+In 2018, Victor Vescovo launched the Five Deeps Expedition, with the objective of visiting the deepest points of all five of the world's oceans, and mapping the vicinity, by the end of September 2019. This expedition was filmed in the documentary television series Expedition Deep Ocean. This objective was achieved one month ahead of schedule, and the expedition's team carried out biological samplings and depth confirmations at each location. Besides the deepest points of the five world oceans, the expedition also made dives in the Horizon Deep and the Sirena Deep, and mapped the Diamantina fracture zone.
+
+In December 2018, the Limiting Factor became the first piloted vessel to reach the deepest point of the Atlantic Ocean, 8,376 m (27,480 ft) below the ocean surface to the bottom of the Puerto Rico Trench, an area subsequently referred to by world media as Brownson Deep.
+
+On 4 February 2019, Vescovo piloted Limiting Factor to the bottom of the South Sandwich Trench, the deepest part of the Southern Ocean, becoming the first person and first vessel to reach that point. In preparation for this dive, the expedition used a Kongsberg EM124 multibeam sonar system for accurate mapping of the trench.
+On 16 April 2019, Vescovo piloted Limiting Factor to the bottom of the Sunda Trench south of Bali, Indonesia, reaching the deepest point of the Indian Ocean. The team reported sightings of what they believed to be previously unknown species, including a hadal snailfish and a gelatinous organism believed to be a stalked ascidian. The same dive was later undertaken by Patrick Lahey, President of Triton Submarines, and the expedition's chief scientist, Dr. Alan Jamieson. This dive was organised subsequent to the scanning of the Diamantina Fracture Zone using multibeam sonar, confirming that the Sunda Trench was deeper and settling the debate about where the deepest point in the Indian Ocean is.
+
+On 28 April 2019, Vescovo descended nearly 11 km (7 mi) in Limiting Factor to the deepest place in the World – the Challenger Deep in the Pacific Ocean's Mariana Trench. On his first descent, he piloted the DSV Limiting Factor to a depth of 10,928 m (35,853 ft), a world record by 16 m (52 ft). 
+This depth was corrected by postprocessing of the data from the DSV and the three lander units which were used to measure temperature, density and salinity profiles of the water column observed at the dive site, and estimated gravity gradient variations, water level, and atmospheric pressure, giving a corrected value of 10,935m(+-6m) at 11°22.3′, 142°35.3′E. The depth is calculated from acoustic altimeter profiles referenced to in-situ pressure.
+Diving for a second time on 1 May, he became the first person to dive the Challenger Deep twice, finding "at least three new species of marine animals" and "some sort of plastic waste". Among the underwater creatures Vescovo encountered were a snailfish at 26,250 ft (8,000 m) and a spoon worm at nearly 23,000 ft (7,000 m), the deepest level at which the species had ever been encountered.
+On 7 May 2019, Vescovo and Jamieson, in Limiting Factor, made the first human-occupied deep submersible dive to the bottom of the Sirena Deep, the third deepest point in the ocean, about 128 mi (206 km) northeast of Challenger Deep. They spent 176 minutes at the bottom, and among the samples they retrieved was a piece of mantle rock from the western slope of the Mariana Trench.
+On 10 June 2019, Vescovo piloted Limiting Factor to the bottom of the Horizon Deep in the Tonga Trench, confirming that it is the second deepest point of the World ocean and the deepest in the Southern Hemisphere at 10,823 m (35,509 ft). In doing so, Vescovo and Limiting Factor had descended to the first, second, and third deepest points in the ocean. Unlike the Sunda and Mariana Trenches, no signs of human contamination were found at Horizon Deep, which was described by the expedition as "completely pristine".
+Vescovo completed the Five Deeps Expedition on 24 August 2019 when he piloted Limiting Factor to a depth of 5,550 m (18,210 ft) at the bottom of the Molloy Deep in the Arctic Ocean.
+
+
+=== USS Johnston ===
+
+USS Johnston (DD-557) was a Fletcher-class destroyer built for the United States Navy during World War II. On 25 October 1944, while assigned as part of the escort to six escort carriers, Johnston, two other Fletcher-class destroyers, and four destroyer escorts were engaged by a large Imperial Japanese Navy flotilla. In what became known as the Battle off Samar, Johnston and the other escort ships charged the Japanese ships to protect nearby US carriers and transport craft. After engaging several Japanese capital ships and a destroyer squadron, Johnston was sunk by gunfire, with 187 dead. The wreck was discovered on 30 October 2019 but was not properly identified until March 2021. Lying more than 20,000 ft (3.8 mi; 6,100 m) below the surface of the ocean, it was the deepest shipwreck ever surveyed until the discovery of USS Samuel B. Roberts on 22 June 2022.
+On 30 October 2019, the Petrel, a research vessel belonging to Vulcan Inc., discovered the remains of what was believed to be Johnston near the bottom of the Philippine Trench. The remains consisted of a deck gun, a propeller shaft, and some miscellaneous debris that could not be used to identify the wreck, but additional debris was observed lying deeper than the ship's ROV could go. On 31 March 2021, the Limiting Factor piloted by Victor Vescovo, surveyed and photographed the deeper wreckage and definitively identified it as Johnston. The wreck lies upright and is well preserved at a depth of 21,180 ft (4.011 mi; 6,460 m). Until Samuel B. Roberts was discovered on 22 June 2022, Johnston was the deepest identified shipwreck in the world.
+
+
+=== USS Samuel B. Roberts ===
+
+USS Samuel B. Roberts (DE-413) was a destroyer escort of the United States Navy that served in World War II and was sunk in the Battle off Samar, in which a small force of U.S. warships prevented a superior Imperial Japanese Navy force from attacking the amphibious invasion fleet off the Philippine island of Leyte. The ship was part of a relatively light flotilla of destroyers, destroyer escorts, and escort carriers called "Taffy 3" which was inadvertently left to fend off a fleet of heavily armed Japanese battleships, cruisers, and destroyers off the island of Samar during the Battle off Samar, one of the engagements making up the larger Battle of Leyte Gulf of October 1944. Steaming through incoming shells, Samuel B. Roberts scored one torpedo hit and several shell hits on larger enemy warships before she was sunk. As of June 2022, it is the deepest shipwreck discovered.
+An exploration team led by Victor Vescovo and made up of personnel of Caladan Oceanic and EYOS Expeditions discovered the wreck of Samuel B. Roberts in June 2022. The team found, identified, and surveyed the wreck during a series of six dives from 17 to 24 June 2022. The team found that the wreck reached the seabed in one piece, although it hit the sea floor bow first and with enough force to cause some buckling, and observed that the ship's stern had separated from the rest of the hull by about 5 m (16 ft). They reported that they had found evidence of damage to the ship inflicted by a Japanese battleship shell, including the vessel's fallen mast. The wreck lies at a depth of 6,865 m (22,523 ft; 4.266 mi), making it the deepest wreck ever identified. It exceeds the previous record of 6,469 m (21,224 ft; 4.020 mi), set in March 2021 when Vescovo's team found and identified the wreck of the destroyer USS Johnston, which was sunk in the same battle.
+
+
+=== French submarine Minerve ===
+
+The French Daphne-class diesel–electric submarine Minerve was lost with all hands in bad weather while returning to her home port of Toulon in January 1968.
+Minerve was one of four submarines lost to unknown causes in 1968 along with the Soviet submarine K-129, the American USS Scorpion, and Israeli submarine INS Dakar. The French government started a new search for Minerve on 4 July 2019 in deep waters about 45 km (28 mi) south of Toulon. The location of the wreck was found on 21 July 2019 by the company Ocean Infinity using the search ship Seabed Constructor. The wreck was found at a depth of 2,350 m (7,710 ft), broken into three main pieces scattered over 300 m (980 ft) along the seabed. Although Minerve's sail was damaged, it was possible to positively identify the wreckage. as the letters "MINE" and "S" (from Minerve and S647, respectively) were still readable on the hull.
+In December 2019, Vescovo proposed a dive on the wreck of the Minerve in the Limiting Factor. On the first dive, 1 February 2020, Vescovo dived with retired French Rear Admiral Jean-Louis Barbier, to gather new information on the cause of the loss.
+On the second dive, 2 February, Vescovo piloted while Hervé Fauve, the son of the submarine's commanding officer, sat in the second seat. At the bottom they placed a granite memorial plaque on a section of Minerve's hull at a depth of over 2,370 m (7,780 ft)
+
+
+== Expeditions as DSV Bakunawa ==
+
+
+=== Nova Canton Expedition ===
+On 16 April 2024, pilot Kate Wawatai and Heather Stewart, in Bakunawa, made the first all-woman deep submersible dive to a depth of 8,000 m (26,000 ft) at the bottom of the Nova-Canton Trough, part of the Clarion-Clipperton zone. During the 10-hour dive, the team studied how geological features such as fracture zones act as pathways for deep ocean currents.
+
+
+== Gallery ==
+
+
+== See also ==
+
+Challenger expedition – Oceanographic research expedition (1872–1876)
+Deep-sea exploration – Investigation of ocean conditions beyond the continental shelf
+Submersible – Small watercraft able to navigate under water
+Deep-submergence vehicle – Self-propelled deep-diving crewed submersible
+Trieste (bathyscaphe) – Deep-sea scientific submersible
+Deepsea Challenger – Submersible that traveled to the Challenger Deep
+Timeline of diving technology – Chronological list of notable events in the history of underwater diving equipment
+
+
+== References ==
+
+
+=== Citations ===
+
+
+=== Bibliography ===
+Bliss, Dominic (2020). "The incredible engineering behind the submarine that plumbed the deepest depths". Professional Engineering Magazine (3): 24–27. ISSN 0953-6639.
+Jamieson, Alan J.; Ramsey, John; Lahey, Patrick (2019). "Hadal Manned Submersible" (PDF). Sea Technology. 60 (9): 22–24. ISSN 0093-3651.
+Young, Josh (2020). Expedition Deep Ocean: The First Descent to the Bottom of All Five Oceans. New York: Pegasus Books. ISBN 978-1-6431-3676-9.
+
+
+== External links ==
+ Media related to Triton 36000/2 at Wikimedia Commons
+
+### SOURCE S6: Deepsea Challenger
+https://en.wikipedia.org/wiki/Deepsea_Challenger
+
+Deepsea Challenger
+https://en.wikipedia.org/wiki/Deepsea_Challenger
+
+Deepsea Challenger (DCV 1) is a 7.3-metre (24 ft) deep-diving submersible designed to reach the bottom of the Challenger Deep, the deepest-known point on Earth. On 26 March 2012, Canadian film director James Cameron piloted the craft to accomplish this goal in the second crewed dive reaching the Challenger Deep. Built in Sydney, Australia, by the research and design company Acheron Project Pty Ltd, Deepsea Challenger includes scientific sampling equipment and high-definition 3-D cameras; it reached the ocean's deepest point after two hours and 36 minutes of descent from the surface.
+
+
+== Development ==
+Deepsea Challenger was built in Australia, in partnership with the National Geographic Society and with support from Rolex, in the Deepsea Challenge program. The construction of the submersible was headed by Australian engineer Ron Allum. Many of the submersible developer team members hail from Sydney's cave-diving fraternity including Allum himself with many years of cave-diving experience.
+Working in a small engineering workshop in Leichhardt, Sydney, Allum created new materials including a specialized structural syntactic foam called Isofloat, capable of withstanding the huge compressive forces at the 11-kilometre (6.8 mi) depth. The new foam was unique in that it was more homogeneous and possessed greater uniform strength than other commercially available syntactic foam. With a specific density of about 0.7, it would float in water. The foam is composed of very small hollow glass spheres suspended in an epoxy resin and comprised about 70% of the submersible's volume.
+The foam's strength enabled the Deepsea Challenger designers to incorporate thruster motors as part of the infrastructure mounted within the foam but without the aid of a steel skeleton to mount various mechanisms. The foam supersedes gasoline-filled tanks for flotation as used in the historic bathyscaphe Trieste.
+Allum also built many innovations, necessary to overcome the limitations of existing products (and presently undergoing development for other deep sea vehicles). These include pressure-balanced oil-filled thrusters; LED lighting arrays; new types of cameras; and fast, reliable penetration communication cables allowing transmissions through the hull of the submersible. Allum gained much of his experience developing the electronic communication used in Cameron's Titanic dives in filming Ghosts of the Abyss, Bismarck and others.
+Power systems for the submarine were supplied by lithium batteries that were housed within the foam and can be clearly seen through clear plastic panels. The lithium battery charging systems were designed by Ron Allum. 
+The submersible contains over 180 onboard systems, including batteries, thrusters, life support, 3D cameras, and LED lighting. These interconnected systems are monitored and controlled by a programmable logic controller (PLC) from Temecula, California-based controls manufacturer Opto 22. During dives, the control system also recorded depth, heading, temperature, pressure, battery status, and other data, and sent it to the support ship at three-minute intervals via an underwater acoustic communication system developed by West Australian company L-3 Nautronix.
+The crucial structural elements, such as the backbone and pilot sphere that carried Cameron, were engineered by the Tasmanian company Finite Elements. The design of the interior of the sphere, including fireproofing, condensation management and mounting of control assemblies, was undertaken by Sydney-based industrial design consultancy Design + Industry.
+
+
+== Specifications ==
+The submersible features a pilot sphere, large enough for only one occupant. The sphere, with steel walls 64 mm (2.5 in) thick, was tested for its ability to withstand the required 114 megapascals (16,500 pounds per square inch) of pressure in a pressure chamber at Pennsylvania State University. The sphere sits at the base of the 11.8-tonne (13.0-short-ton) vehicle. The vehicle operates in a vertical attitude, and carries 500 kg (1,100 lb) of ballast weight that allows it to both sink to the bottom and, when released, rise to the surface. If the ballast weight release system fails, stranding the craft on the seafloor, a backup galvanic release is designed to corrode in salt water in a set period of time, allowing the sub to automatically surface. Deepsea Challenger is less than one-tenth the weight of its predecessor of fifty years, the bathyscaphe Trieste; the modern vehicle also carries dramatically more scientific equipment than Trieste, and is capable of more rapid ascent and descent.
+
+
+== Dives ==
+
+
+=== Early dives ===
+In late January 2012, to test systems, Cameron spent three hours in the submersible while submerged just below the surface in Australia's Sydney Naval Yard. On 21 February 2012, a test dive intended to reach a depth of over 1,000 m (3,300 ft) was aborted after only an hour because of problems with cameras and life support systems. On 23 February 2012, just off New Britain Island, Cameron successfully took the submersible to the ocean floor at 991 m (3,251 ft), where it made a rendezvous with a yellow remote operated vehicle operated from a ship above. On 28 February 2012, during a seven-hour dive, Cameron spent six hours in the submersible at a depth of 3,700 m (12,100 ft). Power system fluctuations and unforeseen currents presented unexpected challenges.
+On 4 March 2012, a record-setting dive to more than 7,260 m (23,820 ft) stopped short of the bottom of the New Britain Trench when problems with the vertical thrusters led Cameron to return to the surface. Days later, with the technical problem solved, Cameron successfully took the submersible to the bottom of the New Britain Trench, reaching a maximum depth of 8,221 m (26,972 ft). There, he found a wide plain of loose sediment, anemones, jellyfish, and varying habitats where the plain met the walls of the canyon.
+
+
+=== Challenger Deep ===
+On 18 March 2012, after leaving the testing area in the relatively calm Solomon Sea, the submersible was aboard the surface vessel Mermaid Sapphire, docked in Apra Harbor, Guam, undergoing repairs and upgrades, and waiting for a calm enough ocean to carry out the dive. By 24 March 2012, having left port in Guam days earlier, the submersible was aboard one of two surface vessels that had departed the Ulithi atoll for the Challenger Deep.
+On 26 March 2012 it was reported that it had reached the bottom of the Challenger Deep.
+
+Descent, from the beginning of the dive to arrival at the seafloor, took two hours and 37 minutes, almost twice as fast as the descent of Trieste. A Rolex watch, "worn" on the sub's robotic arm, continued to function normally throughout the dive. Not all systems functioned as planned on the dive: bait-carrying landers were not dropped in advance of the dive because the sonar needed to find them on the ocean floor was not working, and hydraulic system problems hampered the use of sampling equipment. Nevertheless, after roughly three hours on the seafloor and a successful ascent, further exploration of the Challenger Deep with the unique sub was planned for later in the spring of 2012.
+
+
+=== Records ===
+On 26 March 2012, Cameron reached the bottom of the Challenger Deep, the deepest part of the Mariana Trench. The maximum depth recorded during this record-setting dive was 10,908 metres (35,787 ft). Measured by Cameron, at the moment of touchdown, the depth was 10,898 m (35,756 ft). It was the fourth-ever dive to the Challenger Deep and the second crewed dive (with a maximum recorded depth slightly less than that of Trieste's 1960 dive). It was the first solo dive and the first to spend a significant amount of time (three hours) exploring the bottom.
+
+
+== Subsequent events ==
+Deepsea Challenger was donated to Woods Hole Oceanographic Institution for the study of its technological solutions in order to incorporate some of those solutions into other vehicles to advance deep-sea research. On 23 July 2015, it was transported from Woods Hole Oceanographic Institution to Baltimore to be shipped to Australia for a temporary loan. While on a flatbed truck on Interstate 95 in Connecticut, the truck caught fire, resulting in damage to the submersible. The likely cause of the fire was from the truck's brake failure which ignited its rear tires. Connecticut fire officials speculated that it was a total loss to the Deepsea Challenger, and later, an $8.3 million insurance claim was filed. The submersible was transported back to Woods Hole Oceanographic Institution after the fire. As of February 2016, it had been moved to California for repairs, and by 2018, repairs were still underway. Woods Hole Oceanographic Institution's insurer pursued a lawsuit against several parties involved in transporting the submersible and servicing the transport vehicles.
+The Deepsea Challenger was exhibited in the Natural History Museum of Los Angeles County from 12 December 2022 to 20 February 2023.
+In 2023, the Deepsea Challenger was exhibited until 17 November at the headquarters of the Royal Canadian Geographical Society in Ottawa, Ontario, Canada.
+
+
+== Similar efforts ==
+Several other vessels have been developed to reach the same depths, but not all have done so. 
+
+Triton Submarines, a Florida-based company that designs and manufactures private submarines, whose vehicle, Triton 36000/3, would carry a crew of three to the seabed in 120 minutes. Triton launched DSV Limiting Factor to the bottom of the Marianas trench in August 2019. It has made more than 20 successful crewed dives to Challenger Deep.
+Virgin Oceanic, sponsored by Richard Branson's Virgin Group, took over the development of a submersible originally funded by Steve Fossett (until Fossett's death in September 2007) and designed by Graham Hawkes, DeepFlight Challenger, with which the solo pilot would take 140 minutes to reach the seabed. The Challenger Deep mission for DeepFlight Challenger was scrapped in 2014 after Virgin discovered during pressure testing that it was capable of only a single dive, not the repeated missions planned.
+DOER Marine (Deep Ocean Exploration and Research) announced in 2012 that was developing a vehicle, Deepsearch (and Ocean Explorer HOV Unlimited), with some support from Google's Eric Schmidt. It would have a crew of two or three and take 90 minutes to reach the seabed, as the program Deep Search.
+The Chinese government launched Fendouzhe (奋斗者, Striver) to Challenger Deep on 10 November 2020. Three people were on board, the largest crew to dive Challenger Deep.
+
+
+== See also ==
+
+Challenger expedition – Oceanographic research expedition (1872–1876)
+Deep-sea exploration – Investigation of ocean conditions beyond the continental shelf
+Timeline of diving technology – Chronological list of notable events in the history of underwater diving equipment
+
+
+== References ==
+
+
+== External links ==
+ Media related to Deepsea Challenger at Wikimedia Commons
+Official website 
+Article on usage of Computational Fluid Dynamics during the design process of the Deepsea Challenger
+NGS video: Cameron's return from Challenger Deep
+Deepsea Challenge 3D at IMDb , a 2014 National Geographic Channel documentary.
+
+### SOURCE S7: List of people who descended to Challenger Deep
+https://en.wikipedia.org/wiki/List_of_people_who_descended_to_Challenger_Deep
+
+List of people who descended to Challenger Deep
+https://en.wikipedia.org/wiki/List_of_people_who_descended_to_Challenger_Deep
+
+Challenger Deep (CD) is the deepest known point in the Earth's seabed hydrosphere, a slot-shaped valley in the floor of Mariana Trench, with depths exceeding 10,900 meters. It is located in the Federated States of Micronesia. In 2019, sonar mapping of Challenger Deep by the DSSV Pressure Drop, which employed a Kongsberg SIMRAD EM124 multi beam echosounder system, showed the bottom of Challenger Deep comprised three 'pools' – Western, Central and Eastern.
+In 1950, Don Walsh and Jacques Piccard were the first humans to reach Challenger Deep, completing that dive as a team. 52 years later, James Cameron became the first person to solo dive that point. Piccard, Walsh and Cameron remained the only people to reach the Challenger Deep until 2019, when regular dives in DSV Limiting Factor began. To date, 19 of the 22 successful descents have been made in the Limiting Factor. No other craft has made a repeat descent.
+Astronaut Kathryn D. Sullivan and mountaineer Vanessa O'Brien were the first two women to visit Challenger Deep in 2020. Victor Vescovo has made the most dives to Challenger Deep; by August 2022 he had made eleven dives to the Eastern pool, two to the Western pool, and two to the Central pool for a total of 15 dives.
+The following is a list of individuals who have descended to Challenger Deep in the Federated States of Micronesia. These individuals will have descended at least 10,900 m (35,761 ft) into one of the three pools (western, central or eastern) that constitute Challenger Deep.
+
+
+== References ==
+
+### SOURCE S8: Marine plastic pollution
+https://en.wikipedia.org/wiki/Marine_plastic_pollution
+
+Marine plastic pollution
+https://en.wikipedia.org/wiki/Marine_plastic_pollution
+
+Marine plastic pollution is a type of marine pollution caused by plastics ranging in size from large original material such as bottles and bags, down to microplastics formed from the fragmentation of plastic material. Marine debris is mainly discarded human rubbish which floats on, or is suspended in the ocean. Eighty percent of marine debris is plastic. Microplastics and nanoplastics result from the breakdown or photodegradation of plastic waste in surface waters, rivers or oceans. Recently, scientists have uncovered nanoplastics in heavy snow, more specifically about 3,000 tons that cover Switzerland yearly.
+It is estimated that there is a stock of 86 million tons of plastic marine debris in the worldwide ocean as of the end of 2013, assuming that 1.4% of global plastics produced from 1950 to 2013 has entered the ocean and has accumulated there. Global consumption of plastics is estimated to be 300 million tonnes per year as of 2022, with around 8 million tonnes ending up in the oceans as macroplastics. Approximately 1.5 million tonnes of primary microplastics end up in the seas. Around 98% of this volume is created by land-based activities, with the remaining 2% being generated by sea-based activities. It is estimated that 19–23 million tonnes of plastic leaks into aquatic ecosystems annually. The 2017 United Nations Ocean Conference estimated that the oceans might contain more weight in plastics than fish by the year 2050.
+Oceans are polluted by plastic particles ranging in size from large original material such as bottles and bags, down to microplastics formed from the fragmentation of plastic material. This material is only very slowly degraded or removed from the ocean so plastic particles are now widespread throughout the surface ocean and are known to be having deleterious effects on marine life. Discarded plastic bags, six-pack rings, cigarette butts and other forms of plastic waste which finish up in the ocean present dangers to wildlife and fisheries. Aquatic life can be threatened through entanglement, suffocation, and ingestion. Fishing nets, usually made of plastic, can be left or lost in the ocean by fishermen. Known as ghost nets, these entangle fish, dolphins, sea turtles, sharks, dugongs, crocodiles, seabirds, crabs, and other creatures, restricting movement, causing starvation, laceration, infection, and, in those that need to return to the surface to breathe, suffocation. There are various types of ocean plastics causing problems to marine life. Bottle caps have been found in the stomachs of turtles and seabirds, which have died because of the obstruction of their respiratory and digestive tracts. Ghost nets are also a problematic type of ocean plastic as they can continuously trap marine life in a process known as "ghost fishing". 
+The 10 largest emitters of oceanic plastic pollution worldwide are, from the most to the least, China, Indonesia, Philippines, Vietnam, Sri Lanka, Thailand, Egypt, Malaysia, Nigeria, and Bangladesh, largely through the Yangtze, Indus, Yellow River, Huai He, Nile, Ganges, Pearl River, Amur, Niger, and Mekong, and accounting for "90 percent of all the plastic that reaches the world's oceans". Asia was the leading source of mismanaged plastic waste, with China alone accounting for 2.4 million metric tons. The Ocean Conservancy has reported that China, Indonesia, Philippines, Thailand, and Vietnam dump more plastic in the sea than all other countries combined.
+Plastics accumulate because they do not biodegrade in the way many other substances do. They will photodegrade on exposure to the sun, but they do so properly only under dry conditions, and water inhibits this process. In marine environments, photo-degraded plastic disintegrates into ever-smaller pieces while remaining polymers, even down to the molecular level. When floating plastic particles photodegrade down to zooplankton sizes, jellyfish attempt to consume them, and in this way the plastic enters the ocean food chain.
+Solutions to marine plastic pollution, along with plastic pollution within the whole environment will be intertwined with changes in manufacturing and packaging practices, and a reduction in the usage, in particular, of single or short-lived plastic products. Many ideas exist for cleaning up plastic in the oceans including trapping plastic particles at river mouths before entering the ocean, and cleaning up the ocean gyres.
+
+
+== Scope of the problem ==
+
+Marine pollution caused by plastic substances is recognized as an issue of the highest magnitude, from a pollution perspective. A majority of plastics used in people's day to day lives are never recycled. Single use plastics of this kind contribute significantly to the 8 million tons of plastic waste found in the ocean each year. If this trend continues, by the year 2050 there will be more plastic than fish in the ocean by weight. In just the first decade of the century, more plastic has been created than all the plastic in history up until the year of 2000 and a majority of that plastic is not recycled. One estimate of the historic production of plastic gives a figure of 8,300 million metric tonnes (Mt) for global plastic production up to 2015, of which 79% have been accumulated in landfills or the natural environment. According to the IUCN, this number has grown to 14 million tons of plastic. There is an estimated 15 to 51 trillion pieces of plastic amongst all of the world's oceans stretching from the top of ocean to the seafloor. Oceans are Earth's deepest and most extensive basins with average depths of the abyssal plains being about 4 km beneath sea level. Gravity will naturally move and transfer materials from land to the ocean, with the ocean becoming the end-repository. Oceanic plastic pollution is remarkable for the sheer ubiquity of its presence, from ocean trenches, within deep sea sediment, on the ocean floor and ocean ridges to the ocean surface and coastal margins of oceans. Even remote island atolls can have beaches loaded with plastic from a faraway source. At the ocean surface, plastic debris is concentrated within circular structures of large areal extent, called ocean gyres. Ocean gyres form within all oceans, due to alternating patterns of zonal winds that drive equatorward interior transport in the subtropics, and poleward interior transport in subpolar oceans. Ocean currents concentrate plastic waste within the gyres.
+Plastics have been increasingly manufactured because of their flexible, molding and durable qualities, which provides plastic with a myriad of useful applications. Plastics are remarkably resistant to natural weathering processes that break down many other materials at the Earth's surface. Ocean processes, including storms, wave action, ocean currents, hydration, and surface exposure to the atmospheric weathering processes (e.g. oxidation) and ultraviolet radiation, tend to break plastic particles into ever-decreasing sizes (resulting in microplastics), rather than organically digest or chemically alter plastic substances. Estimates of the total number and weight of plastic across five ocean gyre plastic concentration zones are of the order of 5.25 trillion particles weighing almost 300,000 tons. The reduction in size of plastic particles to the millimeter and micro-scales allow plastic to settle within deep sea sediments, with perhaps four times as much plastic ending up within sediments compared to surface ocean waters. Plastics are now a part of complex biogeochemical cycles with living organisms, such as cetaceans, seabirds, mammals, and bacteria, ingesting plastic. 
+Over 300 million tons of plastic are produced every year, half of which is used in single-use products like cups, bags, and packaging. It is estimated that 19–23 million tonnes of plastic leaks into aquatic ecosystems annually. It is impossible to know for sure, but it is estimated that about 150 million metric tons of plastic exists in our oceans. Plastic pollution makes up 80% of all marine debris from surface waters to deep-sea sediments. Because plastics are light, much of this pollution is seen in and around the ocean surface, but plastic trash and particles are now found in most marine and terrestrial habitats, including the deep sea, Great Lakes, coral reefs, beaches, rivers, and estuaries. Submarine canyons are important accumulation sites as well, contributing to the transfer of such debris to the deep sea. The most eye-catching evidence of the ocean plastic problem are the garbage patches that accumulate in gyre regions. A gyre is a circular ocean current formed by the Earth's wind patterns and the forces created by the rotation of the planet. There are five main ocean gyres: the North and South Pacific Subtropical Gyres, the North and South Atlantic Subtropical Gyres, and the Indian Ocean Subtropical Gyre. There are significant garbage patches in each of these.
+Larger plastic waste (macroplastics) can be ingested by marine species, filling their stomachs and leading them to believe they are full when in fact they have taken in nothing of nutritional value. This can bring seabirds, whales, fish, and turtles to die of starvation with plastic-filled stomachs. Marine species can also be suffocated or entangled in plastic garbage.
+Macroplastic waste can break can weather into smaller fragments of plastic debris, known as microplastics when they are smaller than 5mm in size. Sunlight exposure, temperature, humidity, waves, and wind begin to break the plastic down into pieces smaller than five millimeters long. Plastics can also be broken down by smaller organisms who will eat plastic debris, breaking it down into small pieces, and either excrete these microplastics or spit them out. In lab tests, it was found that amphipods of the species Orchestia gammarellus could quickly devour pieces of plastic bags, shredding a single bag into 1.75 million microscopic fragments. Although the plastic is broken down, it is still a man-made material that does not biodegrade. It is estimated that approximately 90% of the plastics in the pelagic marine environment are microplastics. There are also primary sources of microplastics, such as microbeads and nurdles. These microplastics are frequently consumed by marine organisms at the base of the food chain, like plankton and fish larvae, which leads to a concentration of ingested plastic up the food chain. Plastics are produced with toxic chemicals, so these toxic substances enter the marine food chain, including the fish that some humans eat.
+
+
+== Types of sources and amounts ==
+
+Plastic waste entering the seas is increasing each year with much of the plastic entering the seas is in particles smaller than 5 millimetres. As of 2016 it was estimated that there was approximately 150 million tonnes of plastic pollution in the world's oceans, estimated to grow to 250 million tonnes in 2025. Another study estimated that in 2012, it was approximately 165 million tonnes. In 2020 a study found that the Atlantic Ocean contains approximately ten times more plastic than was previously thought. The largest single type of plastic pollution (~10%) and majority of large plastic in the oceans is discarded and lost nets from the fishing industry.
+The Ocean Conservancy reported that China, Indonesia, Philippines, Thailand, and Vietnam dump more plastic in the sea than all other countries combined.
+One study estimated that there are more than 5 trillion plastic pieces (defined into the four classes of small microplastics, large microplastics, meso- and macroplastics) afloat at sea. In 2020, new measurements found more than 10 times as much plastic in the Atlantic Ocean than previously estimated to be there.
+In October 2019, when research indicated a substantial proportion of ocean plastic pollution comes from Chinese cargo ships, an Ocean Cleanup spokesperson said: "Everyone talks about saving the oceans by stopping using plastic bags, straws and single use packaging. That's important, but when we head out on the ocean, that's not necessarily what we find."
+Almost 20% of plastic debris that pollutes ocean water, which translates to 5.6 million tonnes, comes from ocean-based sources. MARPOL, an international treaty, "imposes a complete ban on the at-sea disposal of plastics". Merchant ships expel cargo, sewage, used medical equipment, and other types of waste that contain plastic into the ocean. In the United States, the Marine Plastic Pollution Research and Control Act of 1987 prohibits discharge of plastics in the sea, including from naval vessels. Naval and research vessels eject waste and military equipment that are deemed unnecessary. Pleasure craft release fishing gear and other types of waste, either accidentally or through negligent handling. The largest ocean-based source of plastic pollution is discarded fishing gear (including traps and nets), estimated to be up to 90% of plastic debris in some areas.
+Continental plastic litter enters the ocean largely through storm-water runoff, flowing into watercourses or directly discharged into coastal waters. Plastic in the ocean has been shown to follow ocean currents which eventually form into what is known as Great Garbage Patches.
+The impact of microplastic and macroplastic into the ocean is not subjected to infiltration directly by dumping of plastic into marine ecosystems, but through polluted rivers that lead or create passageways to oceans across the globe. Rivers can either act as a source or sink depending on the context. Rivers are thought to be a major source of plastic pollution for the ocean, although possibly not as much as direct input from coastal populations.
+The amount of plastic that is recorded to be in the ocean is considerably less than the amount of plastic that is entering the ocean at any given time. According to a study done in the UK, there are "ten top" macroplastic dominant typologies that are solely consumer related (located in the table below). Within this study, 192,213 litter items were counted with an average of 71% being plastic and 59% were consumer related macroplastic items. Even though freshwater pollution is the major contributor to marine plastic pollution there is little studies done and data collection for the amount of pollution going from freshwater to marine. Majority of papers conclude that there is minimal data collection of plastic debris in freshwater environments and natural terrestrial environments, even though these are the major contributor. The need for policy change in production, usage, disposal, and waste management is necessary to decrease the amount and potential of plastic to enter freshwater environments.
+A 1994 study of the seabed using trawl nets in the north-western Mediterranean around the coasts of Spain, France, and Italy reported mean concentrations of debris of 1,935 items per square kilometre. Plastic debris accounted for 77%, of which 93% was plastic bags. 
+A 2026 systematic review highlighted the need for standardized methods to monitor plastic pollution, as differences in sampling and analysis methods can make results difficult to compare across studies.
+
+
+=== Buoyancy ===
+Approximately half of the plastic material introduced to the marine environment is buoyant, but fouling by organisms can cause plastic debris to sink to the sea floor, where it may interfere with sediment-dwelling species and sedimental gas exchange processes. Several factors contribute to microplastic's buoyancy, including the density of the plastic it is composed of as well as the size and shape of the microplastic fragments themselves. Microplastics can also form a buoyant biofilm layer on the ocean's surface. Buoyancy changes in relation to ingestion of microplastics have been clearly observed in autotrophs because the absorption can interfere with photosynthesis and subsequent gas levels. However, this issue is of more importance for larger plastic debris.
+
+
+=== Land-based sources ===
+
+Estimates for the contribution of land-based plastic vary widely. While one study estimated that a little over 80% of plastic debris in ocean water comes from land-based sources, responsible for 800,000 tonnes (880,000 short tons) every year. In 2015, it was calculated that 275 million tonnes (303 million short tons) of plastic waste was generated in 192 coastal countries in 2010, with 4.8 to 12.7 million tonnes (5.3 to 14 million short tons) entering the ocean – a percentage of only up to 5%.
+Most land-based plastic pollution enters the ocean from South, Southeast, and East Asia, with the largest emitters including China, Indonesia, Philippines, and India.
+A source that has caused concern is landfills. Most waste in the form of plastic in landfills are single-use items such as packaging. Discarding plastics this way leads to accumulation. Although disposing of plastic waste in landfills has less of a gas emission risk than disposal through incineration, the former has space limitations. Another concern is that the liners acting as protective layers between the landfill and environment can break, thus leaking toxins and contaminating the nearby soil and water. Landfills located near oceans often contribute to ocean debris because content is easily swept up and transported to the sea by wind or small waterways like rivers and streams. Marine debris can also result from sewage water that has not been efficiently treated, which is eventually transported to the ocean through rivers. Plastic items that have been improperly discarded can also be carried to oceans through storm waters.
+
+
+== Microplastics ==
+
+A growing concern regarding plastic pollution in the marine ecosystem is the use of microplastics. Microplastics are beads of plastic less than 5 millimeters wide, and they are commonly found in hand soaps, face cleansers, and other exfoliators. When these products are used, the microplastics go through the water filtration system and into the ocean, but because of their small size they are likely to escape capture by the preliminary treatment screens on wastewater plants. These beads are harmful to the organisms in the ocean, especially filter feeders, because they can easily ingest the plastic and become sick. The microplastics are such a concern because it is difficult to clean them up due to their size, so humans can try to avoid using these harmful plastics by purchasing products that use environmentally safe exfoliates.
+
+
+=== The extent of marine microplastics ===
+Because plastic is so widely used across the planet, microplastics have become widespread in the marine environment. For example, microplastics can be found on sandy beaches and surface waters as well as in the water column and deep sea sediment. Microplastics are also found within the many other types of marine particles such as dead biological material (tissue and shells) and some soil particles (blown in by wind and carried to the ocean by rivers). Population density and proximity to urban centers have been considered the main factors that influence the abundance of microplastics in the environment.
+
+
+=== Sources of microplastics to the ocean ===
+A greater concentration of microplastics have been associated with rainfall events. The runoff after rainfall on land, where plastic production and degradation rate of plastic debris is higher, could deliver these microplastics into the aquatic environment. The greater the rainfall, the stronger the erosion effect of surface runoff on land will be, and the more plastic debris will be transported.
+Microplastics enter waterways through many avenues including deterioration of road paint, tire wear and city dust entering the waterways, plastic pellets spilled from shipping containers, ghost nets and other synthetic textiles dumped into the ocean, cosmetics discharged and laundry products entering sewage water and marine coatings on ships degrading.
+Coatings used on ships are significant sources of plastic pollution - nearly 80% of plastic fragments collected in the German Bight were determined to have originated from marine coatings rather than land-based sources, based on their polymeric content. Plastic pollution leached from coatings are usually based on polyvinyl chloride or poly(methyl methacrylate) polymers, whereas terrestrial plastics are usually made from polypropylene, polyethylene, and polyethylene terephthalate. Coating surfaces degrade over time due to weathering and the action of waves on the coating surface. Compared with land-based plastics, pollution from marine coatings contains much higher quantities of chemical additives, such as adhesion promoters, biocides, crosslinkers, pigments, plasticizers, and UV absorbers. As such, marine coatings act as a source of toxic chemical substances into the ocean, in addition to microplastics. Biocides are toxic chemical additives, typically heavy metals (though there is a push towards fouling-release technologies), which are added to prevent fouling attaching to the hull. However, as the plastic polymer networks degrade, biocide previously within the polymeric "mesh" leaches into the ocean. The leaching of tributyltin (TBT) biocides from marine coatings was first identified in 1980 as the cause of imposex observed in dog whelks in coastal regions. TBT compounds are endocrine disruptors, which have the ability to mimic sex hormones, which can result in imposex, rendering the non-target organism infertile. Manufacturers are trending towards fouling-release coating technologies, though these coatings have even higher quantities of chemical additives to address their inherent mechanical weakness. These coatings undergo degradation easily, and can act as a vehicle for the release of microplastics into the ocean. To date, the International Convention for the Prevention of Pollution from Ships (MARPOL) does not outline any regulations addressing the leaching of chemical-laced
+
+### SOURCE S9: Mariana Trench Exploration History - From HMS Challenger to Modern ROVs
+https://www.marianatrench.com/exploration
+
+Mariana Trench Exploration History - From HMS Challenger to Modern ROVs
+https://www.marianatrench.com/exploration
+
+Title: Mariana Trench Exploration History
+
+URL Source: https://www.marianatrench.com/exploration
+
+Markdown Content:
+[Skip to main content](https://www.marianatrench.com/exploration#main-content)
+
+[MarianaTrench](https://www.marianatrench.com/)
+
+[Home](https://www.marianatrench.com/)Explore Depth Scale FAQ[References](https://www.marianatrench.com/references)About Toggle theme
+
+Toggle theme
+
+# Exploration History
+
+Timeline of human exploration from first surveys to modern expeditions
+
+Exploration Milestones
+
+Over 150 years of human endeavor to reach and understand Earth's deepest point
+
+1875
+
+First scientific survey
+
+3
+
+Successful manned dives
+
+10,927m
+
+Current depth record
+
+50+
+
+Scientific expeditions
+
+Interactive Expedition Timeline
+
+Explore major expeditions and discoveries by decade
+
+All Decades 1870s 1950s 1960s 1990s 2000s 2010s 2020s
+
+HMS Challenger Expedition
+
+1875
+
+Surface Survey
+
+View Details
+
+Maximum Depth
+
+Sounding to 4,475 fathoms (8,184m)
+
+Significance
+
+First scientific survey of the Mariana Trench region
+
+British Survey Ship Challenger II
+
+1951
+
+Echo Sounding
+
+View Details
+
+Maximum Depth
+
+10,863 meters
+
+Significance
+
+First accurate depth measurement using echo sounding
+
+Trieste Bathyscaphe Dive
+
+1960
+
+Manned Descent
+
+View Details
+
+Maximum Depth
+
+10,916 meters (35,814 feet)
+
+Significance
+
+First and only manned dive to Challenger Deep bottom
+
+ROV Kaiko Dive
+
+1995
+
+Robotic Exploration
+
+View Details
+
+Maximum Depth
+
+10,911 meters
+
+Significance
+
+First unmanned robotic exploration with sample collection
+
+Nereus Hybrid ROV
+
+2009
+
+Robotic Exploration
+
+View Details
+
+Maximum Depth
+
+10,902 meters
+
+Significance
+
+Advanced scientific sampling and high-definition imaging
+
+James Cameron Solo Dive
+
+2012
+
+Manned Descent
+
+View Details
+
+Maximum Depth
+
+10,908 meters
+
+Significance
+
+First solo dive and extensive scientific sampling
+
+Five Deeps Expedition
+
+2019
+
+Manned Descent
+
+View Details
+
+Maximum Depth
+
+10,927 meters
+
+Significance
+
+Multiple dives with new depth record and plastic pollution discovery
+
+Ring of Fire Expedition
+
+2021
+
+Scientific Survey
+
+View Details
+
+Maximum Depth
+
+6,000+ meters
+
+Significance
+
+Comprehensive biological and geological survey
+
+Exploring the Mariana Trench - A Brief History
+
+From early surveys to modern deep-sea exploration
+
+The Mariana Trench was first precisely surveyed in 1951 by the British vessel HMS Challenger II, which confirmed the trench's greatest depth - later named the Challenger Deep after the original 1870s HMS Challenger expedition.
+
+In 1960, Swiss scientist Jacques Piccard and U.S. Navy Lt. Don Walsh became the first humans to descend to the Challenger Deep in the submersible Trieste, which used 70 tons of gasoline for buoyancy. After nearly five hours, they reached the seafloor at a depth of about 10,916 meters (35,814 feet), enduring pressures of more than 16,000 pounds per square inch.
+
+Subsequent missions advanced our understanding of this extreme environment. In 1995, Japan's Kaikō remotely operated vehicle successfully gathered samples from the trench, followed in later decades by U.S. and private expeditions using modern robotic and crewed submersibles.
+
+Historically, sailors measured ocean depths by dropping weighted lines - a slow, imprecise method. Today, scientists map the seafloor with sonar (which bounces sound waves off the bottom) and even use satellite measurements of tiny sea-surface variations caused by gravity to detect features such as ridges and trenches. These technologies have transformed oceanography, revealing the complex structure of Earth's deepest frontier.
+
+Depth Record Progression
+
+How our understanding of the trench's true depth evolved over time
+
+1875
+
+8,184m
+
+HMS Challenger
+
+1951
+
+10,863m
+
+Challenger II
+
+1960
+
+10,916m
+
+Trieste
+
+1995
+
+10,911m
+
+ROV Kaiko
+
+2009
+
+10,902m
+
+Nereus
+
+2012
+
+10,908m
+
+Deepsea Challenger
+
+2019
+
+10,927m
+
+Limiting Factor
+
+Technology Evolution
+
+How deep-sea exploration technology has advanced over 150 years
+
+Technology Timeline Technical Details
+
+1870s-1920s
+
+### Wire Rope & Lead Lines
+
+Hemp rope and lead weights lowered from surface ships
+
+Accuracy: ±100-500 meters
+
+Limitations: Current drift, rope stretch, manual measurement
+
+1920s-1950s
+
+### Echo Sounding
+
+Sound waves transmitted to seafloor and timed
+
+Accuracy: ±10-50 meters
+
+Limitations: Sound velocity variations, rough seafloor
+
+1950s-1980s
+
+### Bathyscaphe
+
+Free-diving manned pressure vessels
+
+Accuracy: Direct observation
+
+Limitations: Limited mobility, short bottom time, high risk
+
+1980s-Present
+
+### ROV Technology
+
+Remotely operated vehicles with manipulators
+
+Accuracy: Centimeter precision
+
+Limitations: Tether limitations, complex operation
+
+2000s-Present
+
+### Full Ocean Depth Vehicles
+
+Advanced manned and unmanned deep-sea vehicles
+
+Accuracy: Millimeter precision with GPS positioning
+
+Limitations: Extreme cost, limited availability
+
+MarianaTrench
+
+Exploring Earth's deepest ocean frontier through science and education.
+
+#### Quick Links
+
+*   [Home](https://www.marianatrench.com/)
+*   Featured Content
+*   Depth Scale
+*   FAQ
+
+#### Explore Pages
+
+*   [Geology & Formation](https://www.marianatrench.com/geology)
+*   [Life in the Mariana Trench](https://www.marianatrench.com/life)
+*   [Exploration History](https://www.marianatrench.com/exploration)
+*   [Conservation](https://www.marianatrench.com/conservation)
+
+#### Resources
+
+*   [References](https://www.marianatrench.com/references)
+*   About
+*   [Privacy Policy](https://www.marianatrench.com/privacy)
+*   [Contact](mailto:marianatrenchdotcom@proton.me)
+
+© 2026 MarianaTrench.com - Educational content for scientific learning
+
+
+### SOURCE S10: The 1875 Expedition That Found the Deepest Part of the Ocean - HISTORY
+https://www.history.com/articles/mariana-trench-hms-challenger
+
+The 1875 Expedition That Found the Deepest Part of the Ocean - HISTORY
+https://www.history.com/articles/mariana-trench-hms-challenger
+
+Title: The 1875 Expedition That Found the Deepest Part of the Ocean | HISTORY
+
+URL Source: https://www.history.com/articles/mariana-trench-hms-challenger
+
+Published Time: 2025-01-03T14:20:17.000Z
+
+Markdown Content:
+## Legal Terms and Privacy
+
+By clicking "Accept & Close", you have read and agree to our [Terms of Use](https://www.history.com/terms-of-use) and agree to the collection and use of your information by cookies and similar technologies, as set forth in our [Privacy Policy](https://www.history.com/privacy-policy).
+
+Accept & Close
+
+[Skip to main content](https://www.history.com/articles/mariana-trench-hms-challenger#main-content)[](https://www.history.com/)
+
+*   [Home](https://www.history.com/)
+*   [Shows](https://www.history.com/shows)
+*   [This Day in History](https://www.history.com/this-day-in-history/december-22)
+*   [Videos](https://www.history.com/videos)
+
+*   U.S. 
+
+## U.S. History
+
+All the major chapters in the American story, from Indigenous beginnings to the present day.  
+    *   [Colonial America](https://www.history.com/topics/colonial-america)
+    *   [American Revolution](https://www.history.com/topics/american-revolution)
+    *   [Early U.S.](https://www.history.com/topics/early-us)
+    *   [Slavery](https://www.history.com/topics/slavery)
+    *   [Civil War](https://www.history.com/topics/american-civil-war)
+    *   [Immigration](https://www.history.com/topics/immigration)
+    *   [Great Depression](https://www.history.com/topics/great-depression)
+    *   [Black History](https://www.history.com/topics/black-history)
+    *   [Hispanic History](https://www.history.com/topics/hispanic-history)
+    *   [Women’s History](https://www.history.com/topics/womens-history)
+    *   [LGBTQ+ History](https://www.history.com/topics/lgbtq)
+    *   [Native American History](https://www.history.com/topics/native-american-history)
+    *   [Asian American, Native Hawaiian & Pacific Islander History](https://www.history.com/topics/aapi)
+    *   [U.S. Presidents](https://www.history.com/topics/us-presidents)
+    *   [First Ladies](https://www.history.com/topics/first-ladies)
+    *   [U.S. Constitution](https://www.history.com/topics/united-states-constitution)
+    *   [U.S. Government and Politics](https://www.history.com/topics/us-government-and-politics)
+    *   [U.S. States](https://www.history.com/topics/us-states)
+    *   [Crime](https://www.history.com/topics/crime)
+
+*   World 
+
+## World History
+
+History from countries and communities across the globe, including the world’s major wars.  
+    *   [African History](https://www.history.com/topics/africa)
+    *   [Asian History](https://www.history.com/topics/asian-history)
+    *   [Cold War](https://www.history.com/topics/cold-war)
+    *   [European History](https://www.history.com/topics/european-history)
+    *   [Exploration](https://www.history.com/topics/exploration)
+    *   [Holocaust](https://www.history.com/topics/holocaust)
+    *   [Industrial Revolution](https://www.history.com/topics/industrial-revolution)
+    *   [Latin American & Caribbean History](https://www.history.com/topics/latin-america)
+    *   [Middle Eastern History](https://www.history.com/topics/middle-east)
+    *   [World War I](https://www.history.com/topics/world-war-i)
+    *   [World War II](https://www.history.com/topics/world-war-ii)
+    *   [Vietnam War](https://www.history.com/topics/vietnam-war)
+
+*   Eras & Ages 
+
+## Eras & Ages
+
+From prehistory, though antiquity and into the 21st century, all of history’s biggest chapters.  
+    *   [Prehistory](https://www.history.com/topics/pre-history)
+    *   [Ancient Greece](https://www.history.com/topics/ancient-greece)
+    *   [Ancient Egypt](https://www.history.com/topics/ancient-egypt)
+    *   [Ancient China](https://www.history.com/topics/ancient-china)
+    *   [Ancient Middle East](https://www.history.com/topics/ancient-middle-east)
+    *   [Ancient Americas](https://www.history.com/topics/ancient-americas)
+    *   [Ancient Rome](https://www.history.com/topics/ancient-rome)
+    *   [Middle Ages](https://www.history.com/topics/middle-ages)
+    *   [Renaissance](https://www.history.com/topics/renaissance)
+    *   [19th Century](https://www.history.com/topics/19th-century)
+    *   [20th Century](https://www.history.com/collections/20th-century)
+    *   [21st Century](https://www.history.com/topics/21st-century)
+
+*   Culture 
+
+## Culture & Tradition
+
+The stories behind the faiths, food, entertainment and holidays that shape our world.  
+    *   [Arts & Entertainment](https://www.history.com/topics/art-history)
+    *   [Food](https://www.history.com/topics/food)
+    *   [Holidays](https://www.history.com/collections/holidays)
+    *   [Landmarks](https://www.history.com/topics/landmarks)
+    *   [Mysteries & Folklore](https://www.history.com/topics/folklore)
+    *   [Religion](https://www.history.com/topics/religion)
+    *   [Sports](https://www.history.com/topics/sports)
+    *   [Books](https://www.history.com/collections/best-history-books)
+
+*   Science & Innovation 
+
+## Science & Innovation
+
+The pivotal discoveries, visionary inventors and natural phenomena that impacted history.  
+    *   [Inventions & Science](https://www.history.com/topics/inventions)
+    *   [Natural Disasters & Environment](https://www.history.com/topics/natural-disasters-and-environment)
+    *   [Space Exploration](https://www.history.com/topics/space-exploration)
+    *   [Archaeology](https://www.history.com/collections/archaeology)
+
+*   [Christmas](https://www.history.com/topics/christmas) 
+*   [Winter History](https://www.history.com/collections/winter) 
+
+[](https://www.history.com/search)
+
+[Stream HISTORY](https://play.history.com/)[Try![Image 1: HISTORY Vault](https://www.history.com/_next/image?url=%2Ficons%2Fvault-logo.png&w=128&q=75&dpl=dpl_5hiCVwg79R92Q9c5j4ke51iFbQc6)](https://www.historyvault.com/?cmpid=HV_O_Site_H_CTA_TryHISTORYVault)
+
+Advertisement
+
+Advertisement
+
+Advertisement
+
+By: Jesse Greenspan
+
+[Landmarks](https://www.history.com/topics/landmarks)
+
+# The 1875 Expedition That Found the Deepest Part of the Ocean
+
+The Mariana Trench remained undiscovered until a crew from the HMS _Challenger_ unsuspectingly lowered a rope into its immense depths.
+
+[![Image 2](https://res.cloudinary.com/aenetworks/image/upload/c_auto,ar_1,w_3840,h_3840,g_face/dpr_auto/f_auto/q_auto:eco/v1/jesse-greenspan?_a=BAVMn6Gg0)Jesse Greenspan](https://www.history.com/authors/jesse-greenspan)
+
+![Image 3](https://res.cloudinary.com/aenetworks/image/upload/c_fill,ar_2,w_3840,h_1920,g_auto/dpr_auto/f_auto/q_auto:eco/v1/mariana-trench-GettyImages-1152368018?_a=BAVMn6Gg0)
+
+Illustration of the Mariana Trench. Credit: Getty Images
+
+Published: January 03, 2025 Last Updated: September 15, 2026
+
+On March 23, 1875, the HMS _Challenger_ stopped in the middle of the Pacific Ocean, southwest of the Mariana Islands, to conduct a routine depth sounding. As they’d done countless times before, the British scientists and sailors onboard lowered a weighted rope into the water. Unlike those other times, however, the rope kept falling, seemingly without end.
+
+After nearly 27,000 feet, or about five miles, it finally hit bottom—the first human foray into what became known as the Mariana Trench.
+
+As subsequent expeditions would reveal, the Mariana Trench actually plunges some 36,000 feet, or nearly seven miles, below the surface at its deepest point. That is [deeper than Mount Everest](https://deepseachallenge.com/the-expedition/the-mariana-trench/#:~:text=If%20Mount%20Everest%20were%20dropped,when%20two%20tectonic%20plates%20collide.) is tall. At such depths, the water pressure is about 1,100 times greater than the pressure at the surface, equivalent to an African elephant standing on a person’s thumb, according to [Mackenzie Gerringer](https://www.geneseo.edu/gerringer-mackenzie), a deep-sea physiol
