@@ -1,0 +1,1333 @@
+You are the fact checker and editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Below are: the channel rules, a DRAFT narration written by a free AI model (it often invents dates and numbers), and the RAW SOURCES.
+
+YOUR JOB
+1. Check every number, date, name and claim in the narration against the RAW SOURCES only. Fix anything the sources do not support, soften what is unsettled ("by some estimates", "scientists think"), cut invented details. Attribute disputed claims ("South Korea says…").
+2. Fix rule breaks: hook in the first 15 seconds (strangest concrete fact + a question), no "This Is Real" / "Welcome to Strange Earth" / "in this video", no hype words, American spelling, miles/feet/°F first with metric after, no repeated content between scenes, a strong ending.
+3. Keep it about 2,000 words in total (12+ minutes): 13 scenes, each one paragraph of spoken narration (about 170 words; the last scene about 80). Write numbers so they read well aloud.
+4. Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
+5. THE CHANNEL OWNER ASKED FOR THESE CHANGES: Rewrite for the ear: a person telling a gripping story, short sentences, at most two numbers per scene, one unit system, rounded. No serial data (coordinates, prices, sphere weights, exact dates of every step). Each scene: a question, what happened, why it matters. Open on the drill stopping just above a lake nobody has seen.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, no other text before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (all 13 scenes)
+<<<FACTCHECK>>>
+- short list of what you changed and why
+
+========== CHANNEL RULES ==========
+# Strange Earth: channel rules
+
+The user's own existing channel (@StrangeEarth99, 50 videos before it joined this system on 2026-11-24). Keep its name, badge and topic family; fix what kept views at 1–30 per video.
+
+## What went wrong before (don't repeat)
+- **Footage didn't show the real place.** The Devil's Kettle video ran a random dark stock waterfall and a forest stream. The thumbnail promises a spectacular place, the video shows something generic → viewers leave.
+- **Videos got shorter** (8–10 min → 4–6 min) while the two best ones were 8+ min.
+- **"Pretty place" topics** (pink lake, chocolate hills, salt mirror) got 1–3 views. Danger / human story / insane scale got the views (jungle cave 231, catacombs 127).
+- **Titles**: "This Is Real" on half of them, some read like keyword lists ("The Chocolate Hills Hundreds of Matching Hills").
+- **Thumbnails**: all one formula, text repeats the title, fantasy AI picture.
+- **No chapters, no sources** in descriptions; 50 videos in 2 months (quantity over quality).
+
+## Look (what makes it a Strange Earth video)
+- 1920×1080, natural rich colour. Feel: an explorer's field journal — wonder first, then the danger.
+- **At least half of every video is the real place**: archive photos (`npm run archive`), NASA/Landsat/Sentinel satellite views, maps, licensed footage of that exact place. Every still gets a slow push/pan.
+- AI stills (`npm run kaggle`) only for what no camera can show: under the ground, cut-aways, the past, the "what would happen" moments. Never present an AI image as a photo of the place.
+- Never stock footage of a *different* place pretending to be this one. If a generic clip is used (e.g. lava, fog), the narration must be general at that moment.
+- First 30 s: globe/map zoom down to the place + a **location pin tag** (name, country, coordinates, Bebas Neue + DM Mono, sulphur yellow on dark soil).
+- **Big numbers** on 5–8 key facts (sulphur yellow Bebas count-up + parchment unit).
+- **Cut-away diagrams** when the mystery is about how it works (where the water goes, why the lake explodes): simple field-journal style drawings on parchment.
+- Cut every 4–6 s; vary shot types (map, photo, satellite, diagram, number, AI cut-away) — no two alike in a row.
+- Look must stay distinct from Decoded Planet (dark news cards), Last Light (cold teal film), Mega Machines (warm gold), Impact Desk (paper case file). See `channels/STYLES.md`.
+
+## Script
+- **Length: aim for 20–30 min (~3,000–4,500 words)**; the hard floor stays 12 min (~2,000 words). Top Earth-discovery channels (New Nature, Astrum Earth, Mr. Science: ~1M+ median views, research in `channels/_research/discovery-niche.md`) run 18–40 min. Only go long when the topic really has the story; never pad.
+- **Discovery structure (default for one-place videos):**
+  1. **Cold open (0:00–0:30)**: straight onto the real place (globe zoom + pin tag) and ONE "impossible" fact that makes the viewer ask how ("a lake under 2 miles of ice that never froze", "a hole so deep the rock flowed like plastic"). End on the question the video answers. No "Welcome to Strange Earth".
+  2. **The story of how we found out**: the history/expedition thread in order, with real people and dates (e.g. HMS Challenger 1875 → Trieste 1960 → Cameron 2012) — **or a layer-by-layer descent** (surface → 1 mile → the bottom), each layer a new strange fact and a new danger.
+  3. **Today's risk / race**: what is happening there now — who is drilling, mining, racing, what could go wrong, what the newest evidence says. End with one last strange thought, not a subscribe request.
+- Other format options still fine: **One place, deep** (mystery → people it affected → theories → answer → what next) and **Compilation** "N places where …" (5–7 places, each with its own pin tag) — good for pretty-place topics that would be thin alone.
+- Keep the danger / human-story angle in every video: someone died, nearly died, risked everything, or lives there now.
+- Every claim true and sourced; list sources in the description. Say "scientists think" where it's not settled. A discovery must be a real published finding, never "NASA confirmed" hype.
+- Narration: ai33 ElevenLabs **Adam** voice (profile.json; since video #2), calm documentary tone, second person sometimes ("If you stood here…"). Fallback edge-tts `en-GB-RyanNeural` -4%.
+
+## Titles
+- A concrete claim, number or contradiction + tension. Under ~60 characters.
+- **Discovery formats that win (use when they fit, rotate them):**
+  - "What They Found Under ___" / "What They Found at the Bottom of ___"
+  - "The ___ That Shouldn't Exist"
+  - "We Were Wrong About ___"
+  - "Why Scientists Are Drilling Into ___"
+  - plus the existing claim/number style ("This Lake Killed 1,746 People in One Night").
+- **Honest-title rule:** the title and thumbnail must be true to what the video shows. Never "NASA CONFIRMED", "SHOCKING", "BREAKING", "UNREAL", "WATCH NOW", ALL-CAPS hype, fake news bars, fake LIVE tags or other organisations' logos (NASA, CNN…). Channels doing that sit at 1–3K views; the honest-curiosity ones get millions.
+- Never "This Is Real", "Mystery No One Agrees", or the place name dumped at the end.
+- Good: "Scientists Threw Dye Into This Waterfall. Nothing Came Out." · "This Lake Killed 1,746 People in One Night" · "A Cave So Big It Makes Its Own Clouds" · "The Lakes Under Antarctica That Shouldn't Exist".
+
+## Thumbnails
+- Keep the gold STRANGE EARTH badge top-right.
+- 2–4 heavy words in yellow/white that add to the title, never repeat it ("WHERE DOES IT GO?" is OK, "THE CHOCOLATE HILLS" is not).
+- One focal object, big. Prefer a real photo pushed in colour + red circle/arrow; AI scene allowed only if it shows something that really exists there.
+- Premium look: one big cinematic visual of the real place (or a true cut-away of it). No fake news bars, LIVE tags or other organisations' logos.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Publishing
+- Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
+- 1–2 videos a week, better ones, instead of one a day.
+
+
+========== DRAFT (title: The Lakes Under Antarctica That Shouldn't Exist) ==========
+<<<SCENE 1: THE IMPOSSIBLE LAKE>>>
+Beneath Russia's Vostok Station at the southern Pole of Cold, a body of fresh water the size of Lake Ontario has sat in total darkness under thirteen thousand feet of ice for fifteen to twenty-five million years. The lake stretches one hundred sixty miles long by thirty miles wide, covers forty-eight hundred square miles, and holds thirteen hundred cubic miles of water, making it the sixth largest lake on Earth by volume, yet its surface sits sixteen hundred feet below sea level while the ice above reaches eleven thousand four hundred feet above it. The pressure at that depth reaches five thousand pounds per square inch, enough to keep water liquid at twenty-seven degrees Fahrenheit, three degrees below the normal freezing point, while geothermal heat from the bedrock below may warm the bottom. The water is calculated to be supersaturated with nitrogen and oxygen, fifty times the concentration found in ordinary surface lakes, with gases trapped in icy cages called clathrates that would turn to packed snow if brought to the surface. Even the lake surface rises and falls by half an inch with the tug of the Sun and Moon, a tide measured in 2005 by German, Russian, and Japanese researchers. A magnetic anomaly one microtesla strong stretches sixty-five by forty-seven miles along the east coast, hinting at a thinning of the Earth's crust. The question that has driven decades of effort is whether anything alive could persist in that cold, high-pressure, nutrient-starved isolation, and what it would mean for the search for life on icy moons like Europa and Enceladus.
+<<<SCENE 2: THE THEORY AND THE SEISMIC CLUE>>>
+The idea that liquid water could exist under Antarctic ice sheets began with Russian revolutionary and scientist Peter Kropotkin at the end of the nineteenth century, who theorized that the tremendous pressure of thousands of vertical meters of ice could lower the melting point at the base of the ice sheet until the ice became liquid water. Russian glaciologist Igor Zotikov developed the theory further in his 1967 PhD thesis, but it was Russian geographer Andrey Kapitsa who brought the first hard evidence during Soviet Antarctic Expeditions in 1959 and 1964, using seismic soundings to measure ice thickness at Vostok Station. Kapitsa realized decades later, while at a symposium in Cambridge, that his seismic data showed a distinct layer of water beneath the ice. British airborne ice-penetrating radar surveys in the early 1970s had already detected unusual radar readings at the same site, suggesting a liquid freshwater lake. The final confirmation came in 1993 when J. P. Ridley of the Mullard Space Science Laboratory directed the ERS-1 satellite to turn its high-frequency array toward the center of the Antarctic ice cap, and space-based radar altimetry revealed a flat surface region marking one of the largest lakes in the world. The discovery was published in Nature on June 20, 1996, after Russian and British scientists integrated airborne radar, space-based altimetry, and seismic data to delineate a lake at least twenty-two cavities averaging six miles each, cradled on a bed of sediments two hundred thirty feet thick that may hold a unique record of Antarctica before the ice cap formed.
+<<<SCENE 3: THE DRILLING BEGINS AND THE CONTAMINATION FEAR>>>
+Drilling at Vostok Station produced one of the world's longest ice cores in 1998, a joint Russian, French, and United States effort reaching eleven thousand eight hundred eighty-six feet, with ice samples assessed at four hundred twenty thousand years old. The drilling was deliberately halted roughly three hundred feet above the suspected lake boundary to avoid contaminating the lake with the sixty-ton column of Freon and kerosene used to keep the borehole from collapsing and freezing over. From ice thought to have formed from lake water freezing onto the base of the ice sheet, extremophile microbes were found, suggesting the lake water might support life, but the old cores were drilled in the 1990s for climate records, not biology, so the equipment was not sterilized. Environmental groups and scientists argued that hot-water drilling would have a more limited impact, but the Russians continued with their existing borehole. The United States National Research Council took the position that microbial life should be assumed to exist in Lake Vostok and that after such long isolation, any life forms required strict protection. Valery Lukin, head of the Russian Antarctic Expedition, repeatedly reassured other signatory nations to the Antarctic Treaty System that on breakthrough, water would rush up the borehole, freeze, and seal the drilling fluids out, though critics called the approach profoundly misguided and urged penetrating a smaller, more isolated lake first.
+<<<SCENE 4: THE 2012 BREAKTHROUGH AND THE UNCERTAINTY THAT FOLLOWED>>>
+In January 2011, Valery Lukin announced his team had only two hundred feet of ice left to drill. They switched to a new thermal drill head with a clean silicone oil fluid and planned to stop just above the water when a sensor detected free water, then extract the drill to let lake water rise and freeze into a plug. Drilling stopped on February 5, 2011, at twelve thousand two hundred feet so the team could leave before the Antarctic winter. The Russians resumed drilling in January 2012 and reached the upper surface of the water on February 6, 2012, at a depth of twelve thousand four hundred feet, the longest ice core ever drilled. Russian state news agency RIA Novosti reported the breakthrough, but Lukin told Nature two days later that sensor data were still being analyzed and it was too soon to confirm they had penetrated the lake. Only when the data were processed could he say they had really reached the surface. The majority of the team left by air, transferring to the icebreaker Akademik Fyodorov, while two members remained to monitor the borehole. On February 8, 2012, Russia's Antarctic research institute officially confirmed the breakthrough. By plan, the following summer the team would drill down again to sample the refrozen lake ice plug.
+<<<SCENE 5: THE CONTAMINATED SAMPLES AND THE DISPUTED BACTERIUM>>>
+The first core of freshly frozen lake ice was obtained on January 10, 2013, at eleven thousand one hundred seventy-five feet. In 2013, Russian scientists conducted molecular DNA studies from water samples collected when they initially drilled down to the lake's surface in 2012. They identified two hundred fifty-five contaminant species but also reported an unknown bacterium with no matches in any international databases, which they hoped might be a unique inhabitant of Lake Vostok. However, Vladimir Korolev, the laboratory head at the Petersburg Nuclear Physics Institute, said the bacteria could in principle be a contaminant that uses kerosene, the antifreeze used during drilling, as an energy source. In January 2015, the Russian press stated that scientists had made a new clean borehole using a special fifty-kilogram probe that collected about one liter of water not adulterated by antifreezing fluid, but the drilling technology proved inappropriate for collecting liquid water and clean samples, and results were unreported. The water rose from the lake to a height of more than sixteen hundred feet in the borehole, far more than the predicted one hundred feet. Work was suspended that southern summer due to insufficient federal funding. In May 2017, the Russian team reported that water samples were heavily contaminated with drilling fluid, making it impossible at that time to obtain reliable data on the real chemical and biological composition of the lake water. Meanwhile, British and American scientists analyzing accretion ice from 1990s cores reported thousands of gene sequences, but microbiologist David Pearce of the University of Northumbria stated the DNA could simply be contamination from the non-sterilized drilling process, a view shared by Sergey Bulat, who said samples were heavily contaminated with tissue and microbes from the outside world.
+<<<SCENE 6: A DIFFERENT APPROACH AT LAKE WHILLANS>>>
+While the Russian effort at Lake Vostok struggled with contamination, a US-led team prepared a different strategy at Lake Whillans, a subglacial lake under the Whillans Ice Stream at the southeastern edge of the Ross Ice Shelf in West Antarctica. The lake was first described in 2007 by Helen Fricker of the Scripps Institution of Oceanography, who used NASA's ICESat satellite laser altimeter data to detect the ice surface rising and falling, revealing the lake's presence. Lake Whillans sits twenty-six hundred feet beneath the ice, covers twenty square miles, and is only about seven feet deep, with a temperature of thirty-one degrees Fahrenheit, below freezing due to pressure. In January 2013, the Whillans Ice Stream Subglacial Access Research Drilling project, known as WISSARD, used a hot-water drill to melt a borehole twelve inches in diameter through eight hundred meters of ice, reaching the lake surface on January 28. The hot-water drill was designed for clean access, and the project marked the first successful retrieval of clean whole samples from an Antarctic subglacial lake. Over the following days, the team collected thirty liters of liquid lake water and eight sediment cores from the lake bottom, each two feet long. A camera lowered down the borehole confirmed it was wide enough for instruments to be deployed and returned safely. The water was much shallower than the ten to twenty-five meters seismic surveys had suggested, though deeper spots may exist.
+<<<SCENE 7: LIFE IN THE DARK — THE WHILLANS DISCOVERY>>>
+Under the on-site microscope, both water and sediment from Lake Whillans revealed an array of microbes that did not need sunlight to survive. The scientists counted about one thousand bacteria per milliliter of lake water, roughly one-tenth the abundance in the oceans, and in Petri dishes the bacteria showed a really good growth rate, according to John Priscu of Montana State University. Initial analysis revealed more than three thousand nine hundred kinds of microbial life. The ecosystem appears to be based on the oxidation of ammonia and methane from sediments laid down at least one hundred twenty thousand years ago, a chemosynthetic food web independent of photosynthesis. Trista Vick-Majors, part of the first WISSARD field team, showed that microorganisms are present under the Antarctic ice sheet. The discovery was published in Nature in 2014 by a team including Priscu, Vick-Majors, and others, confirming a microbial ecosystem beneath the West Antarctic ice sheet. DNA sequencing would take at least a month to establish the exact nature of the life, but the survival strategies of these subglacial microbes might offer clues to the biology of extraterrestrial life on Europa or Enceladus. Martin Siegert of the University of Bristol, who led the failed UK expedition to Lake Ellsworth in December 2012, called the findings wonderful and a major discovery. In January 2015, researchers looking for a connection between Lake Whillans and the sea failed to find one, but discovered fish and crustaceans in seawater on the ocean side of the grounding line, including fish eight inches long and amphipods.
+<<<SCENE 8: THE HIDDEN NETWORK REVEALED FROM SPACE>>>
+The discovery of Lake Whillans and the success of the WISSARD project were made possible by a revolution in how scientists see beneath the ice. Prior to 2007, it had been thought that hidden meltwater lakes existed in isolation, cut off from one another. But analysis of data from NASA's ICESat satellite revealed that variations in ice elevation in West Antarctica reflected a vast mass of subglacial water movement underneath the ice sheet. Researchers found that fluctuations in the height of the surface ice signified water flowing between a hidden network of subglacial lakes, which alternately fill and drain before their water escapes to the Southern Ocean. By 2009, ICESat data compiled by Smith and colleagues identified one hundred twenty-four such active lakes. The realization that lakes were interconnected created new contamination concerns for drilling plans, since penetrating one lake could affect others. The follow-up mission, ICESat-2, launched in 2018, provides laser altimetry of such high precision that scientists can map lake boundaries on the surface. Combining datasets from ICESat, ICESat-2, and the European Space Agency's CryoSat-2 spanning 2003 to 2020, researchers led by Matthew Siegfried of the Colorado School of Mines discovered two previously unknown lakes, Lower Conway and Lower Mercer, near the Mercer and Whillans ice streams. This lake system appears to be in the midst of its third drainage event since ICESat observations began in 2003. Helen Fricker, who discovered Lake Whillans, co-authored a related study detailing a dramatic lake drainage event in East Antarctica where a surface lake on a floating ice shelf vanished in days.
+<<<SCENE 9: HOW THE LAKES STAY LIQUID AND WHY THEY DRAIN>>>
+The water in subglacial lakes remains liquid because geothermal heating from the Earth's interior balances heat loss at the ice surface, and the pressure from the overlying glacier lowers the melting point of water below thirty-two degrees Fahrenheit. Very thick ice gives rise to a relatively high temperature at the bottom; Lake Vostok is covered by ice nearly thirteen thousand feet thick, much thicker than the ice sheet around it. The ceiling of a subglacial lake sits at the level where the pressure melting point intersects with the temperature gradient. In a basin, the water can have a floating level far above the ground threshold, the level at which fluid would escape. The floating level is equivalent to the water level in a hole drilled through the ice into the lake, and the ceiling acts like an ice shelf grounded along its entire perimeter, a captured ice shelf. If the floating level is above the ground threshold, the water is trapped by a hydrostatic seal: the ice surrounding the lake is pressed to the ground by its own weight hard enough to create a seal preventing escape. At Lake Vostok, the ice rim has been estimated at a mere twenty-three feet, while the floating level is about two miles above the lake ceiling. If the hydrostatic seal is penetrated when the floating level is high, water will start flowing out in a jökulhlaup, a catastrophic drainage event. Due to melting of the channel, discharge increases exponentially. Such events are a known hazard in Iceland, where volcanic activity can overwhelm ice dams. In Antarctica, subglacial water acts to enhance basal ice motion in complex ways, and a modest ten percent speedup of Byrd Glacier may have been influenced by a subglacial drainage event. Estimated residence times of water in subglacial lakes range from about thirteen thousand years in Lake Vostok to just decades in Lake Whillans.
+<<<SCENE 10: THE ASTROBIOLOGY CONNECTION AND THE SEARCH FOR LIFE BEYOND EARTH>>>
+Because Lake Vostok may contain an environment sealed off below the ice for millions of years, the conditions could resemble those of ice-covered oceans hypothesized to exist on Jupiter's moon Europa and Saturn's moon Enceladus. Any confirmation of life in Lake Vostok could strengthen the prospect for life on icy moons. The Lake Whillans discovery reinforced this link: over four thousand species of chemoautotroph microbes have been identified from under eight hundred meters of ice, showing that life can thrive in cold, high-pressure, nutrient-poor, total darkness. On Earth, subglacial lakes exist below hundreds of meters of ice in both the Arctic and Antarctic and act as planetary analogs for potential subglacial lakes on Mars and liquid oceans below icy shells of moons. The putative subglacial lakes on Mars, controversially inferred from radar measurements below the South Polar Layered Deposits, would require perchlorate salts to lower the freezing point, but even with perchlorate, computer simulations predict temperatures too cold for liquid water unless there is enhanced geothermal heat flux from geologically recent magmatism. Alternative hypotheses for the bright radar reflections on Mars include saline ice, hydrous minerals like smectite clays, and igneous materials. Whether similar microbes could survive in salty subglacial lakes on Mars is unknown, but if liquid water is present, it could preserve inactive microbial life. The survival strategies of subglacial microbes on Earth, running on chemical reactions involving minerals and carbon dioxide, offer a blueprint for what extraterrestrial biology might look like.
+<<<SCENE 11: TODAY — NEW STATIONS, NEW DRILLS, NEW MAPS>>>
+In 2019, the Russian government ordered a new wintering complex installed at Vostok Station, funded in part by Russian billionaire Leonid Mikhelson. The complex, capable of supporting thirty-five people in summer and fifteen in winter with four diesel generators of two hundred kilowatts each, consists of one hundred thirty-three modules delivered to Progress Station in December 2021 for transport and installation over four years. In December 2018, the Subglacial Antarctic Lakes Scientific Access team, SALSA, announced they had reached Lake Mercer after melting through thirty-five hundred feet of ice with a high-pressure hot-water drill, collecting water samples and bottom sediment cores down to twenty feet deep. The UK attempt at Lake Ellsworth in December 2012 was called off due to equipment failure. ICESat-2 continues to map active subglacial lakes with striking precision, extending the record of lake activity and providing better understanding of hydrological processes. Glaciologist Matthew Siegfried says these are processes going on under Antarctica that we wouldn't have a clue about without satellite data, and instruments like ICESat-2 are helping observe at the process scale to improve predictions about the future of Antarctica. The Antarctic and Southern Ocean Coalition continues to argue for environmentally defensible drilling, while the Scientific Committee on Antarctic Research's code of conduct, ratified in 2011, governs clean access protocols for future expeditions.
+<<<SCENE 12: THE CARBON RESERVOIR AND THE FUTURE OF DRILLING>>>
+Subglacial sedimentary basins under the Antarctic Ice Sheet have accumulated an estimated twenty-one thousand petagrams of organic carbon, most from ancient marine sediments, more than ten times the amount in Arctic permafrost and potentially rivaling the reactive carbon in modern ocean sediments. This makes subglacial sediments an important but understudied component of the global carbon cycle. In the event of ice sheet collapse, subglacial organic carbon could be more readily respired and released to the atmosphere, creating a positive feedback on climate change. The microbial inhabitants of subglacial lakes likely play a key role in determining the form and fate of this sediment organic carbon. Future drilling aims to use clean hot-water technology to access lakes without contamination, targeting the interconnected system revealed by satellites. The Whillans Ice Stream Subglacial Access Research Drilling project demonstrated that clean samples can be retrieved. The next generation of expeditions will need to navigate the hydrostatic seals, the high gas concentrations, and the clathrate structures that make sampling so technically demanding. As Helen Fricker said, these are processes we wouldn't know about without satellite data, and we've been struggling with predictions about Antarctica's future. The lakes under the ice are not static; they fill, drain, and move water through a vast hidden plumbing system that influences ice flow, ocean chemistry, and the global carbon cycle.
+<<<SCENE 13: THE LARGEST WETLAND ON EARTH>>>
+Professor John Priscu has called Antarctica's subglacial ecosystems the planet's largest wetland, a vast hidden realm where thousands of microbial species cycle nutrients and energy in total darkness, driven by chemosynthesis and ancient carbon deposited before glaciation. The lakes that shouldn't exist — sealed under miles of ice, supersaturated with gas, pressurized beyond imagination — are not isolated curiosities but active components of a planetary system that stretches from the bedrock to the ice surface to the Southern Ocean and beyond, to the icy moons of the outer solar system. Every drill hole, every satellite pass, every clean sample retrieved adds a piece to a puzzle that began with a revolutionary's theory in the nineteenth century and a geographer's seismic lines in 1959. The water is still down there, rising and falling with the tides, moving through channels we are only beginning to map, holding secrets of Earth's past and clues to life's possibilities elsewhere.
+
+========== RAW SOURCES ==========
+### SOURCE S1: Lake Vostok
+https://en.wikipedia.org/wiki/Lake_Vostok
+
+Lake Vostok
+https://en.wikipedia.org/wiki/Lake_Vostok
+
+Lake Vostok (Russian: озеро Восток, romanized: ozero Vostok) is the largest of Antarctica's 675 known subglacial lakes and the 16th largest lake in the world by area. Lake Vostok is located at the southern Pole of Cold, beneath Russia's Vostok Station, under the surface of the central East Antarctic Ice Sheet, which is at 3,488 m (11,444 ft) above mean sea level. The surface of this fresh water lake is approximately 4,000 m (13,100 ft) under the surface of the ice, which places it at approximately 500 m (1,600 ft) below sea level.
+The lake is named after the Vostok Station, which derives its name from Vostok (Восток), the name of a sloop-of-war, which means "East" in Russian (the lake is also located in East Antarctica). The existence of a subglacial lake was first suggested by Russian geographer Andrey Kapitsa based on seismic soundings made during the Soviet Antarctic Expeditions in 1959 and 1964 to measure the thickness of the ice sheet. Continued research by Russian and British scientists led to the final confirmation of the existence of the lake in 1993 by J. P. Ridley using ERS-1 laser altimetry.
+The overlying ice provides a continuous paleoclimatic record of 400,000 years, although the lake water itself may have been isolated for 15 to 25 million years. Because Lake Vostok may contain an environment sealed off below the ice for millions of years, the conditions could resemble those of ice-covered oceans hypothesized to exist on Jupiter's moon Europa, and Saturn's moon Enceladus.
+On 5 February 2012, a team of Russian scientists completed the longest ever ice core of 3,768 m (12,400 ft) and pierced the ice shield to the surface of the lake. The first core of freshly frozen lake ice was obtained on 10 January 2013 at a depth of 3,406 m (11,175 ft). However, as soon as the ice was pierced, water from the underlying lake gushed up the borehole, mixing it with the Freon and kerosene used to keep the borehole from freezing. It is hypothesized that unusual forms of life could be found in the lake's liquid layer, a fossil water reserve. The drilling project has been opposed by some environmental groups and scientists who have argued that hot-water drilling would have a more limited environmental impact.
+
+
+== Discovery ==
+
+Russian scientist Peter Kropotkin first proposed the idea of fresh water under Antarctic ice sheets at the end of the 19th century. He theorized that the tremendous pressure exerted by the cumulative mass of thousands of vertical meters of ice could decrease the melting point at the lowest portions of the ice sheet to the point where the ice would become liquid water. Kropotkin's theory was further developed by Russian glaciologist Igor Zotikov, who wrote his PhD thesis on this subject in 1967.
+Russian geographer Andrey Kapitsa used seismic soundings in the region of Vostok Station made during the Soviet Antarctic Expedition in 1959 and 1964 to measure the thickness of the ice sheet. In the mid 1990s, Kapitsa was invited to join a symposium on Antarctica by the Scott Polar Research Institute in Cambridge and during this time he realized that the data collected from his previous expeditions demonstrated the presence of water in the ice. The continued research by Russian and British scientists led to the final confirmation of the existence of the lake in 1993 by J. P. Ridley using ERS-1 laser altimetry.
+When British scientists in Antarctica performed airborne ice-penetrating radar surveys in the early 1970s, they detected unusual radar readings at the site which suggested the presence of a liquid freshwater lake below the ice. In 1991, J. P. Ridley, a remote sensing specialist with the Mullard Space Science Laboratory at University College London, directed the ERS-1 satellite to turn its high-frequency array toward the center of the Antarctic ice cap. The data from ERS-1 confirmed the findings from the 1973 British surveys, but these new data were not published in the Journal of Glaciology until 1993. Space-based radar revealed that this subglacial body of fresh water is one of the largest lakes in the world, and one of some 140 subglacial lakes in Antarctica. Russian and British scientists delineated the lake in by integrating a variety of data, including airborne ice-penetrating radar imaging observations and space-based radar altimetry, and the discovery of the lake was published in the science journal Nature on 20 June 1996. It has been confirmed that the lake contains large amounts of liquid water under the more than 3-kilometer-thick (1.9 mi) ice cap. The lake has at least 22 cavities of liquid water, averaging 10 kilometers (6 mi) each.
+The station after which the lake is named commemorates the Vostok (Восток), the 900-ton sloop-of-war ship sailed by one of the discoverers of Antarctica, Russian explorer Admiral Fabian von Bellingshausen. Because the word Vostok means "East" in Russian, the names of the station and lake also reflect the fact that they are located in East Antarctica.
+In 2005 an island was found in the central part of the lake. Then, in January 2006, the discovery of two nearby smaller lakes under the ice cap was published; they are named 90 Degrees East and Sovetskaya. It is suspected that these Antarctic subglacial lakes may be connected by a network of subglacial rivers. Centre for Polar Observation & Modelling glaciologists propose that many of the subglacial lakes of Antarctica are at least temporarily interconnected. Because of varying water pressure in individual lakes, large subsurface rivers may suddenly form and then force large amounts of water through the solid ice.
+
+
+== Geological history ==
+
+Africa separated from Antarctica around 160 million years ago, followed by the Indian subcontinent, in the early Cretaceous (about 125 million years ago). About 66 million years ago, Antarctica (then connected to Australia) still had a tropical to subtropical climate, complete with marsupial fauna and an extensive temperate rainforest.
+The Lake Vostok basin is a small (50-kilometer-wide (31 mi)) tectonic feature within the overall setting of a several-hundred-kilometer-wide continental collision zone between the Gamburtsev Mountain Range, a subglacial mountain range and the Dome C region. The lake water is cradled on a bed of sediments 70 meters (230 ft) thick, offering the possibility that they contain a unique record of the climate and life in Antarctica before the ice cap formed.
+
+
+== Traits ==
+
+The lake water is estimated to have been sealed off under the thick ice sheet about 15 million years ago. Initially, it was thought that the same water had made up the lake since the time of its formation, giving a residence time in the order of one million years. Later research by Robin Bell and Michael Studinger from the Lamont–Doherty Earth Observatory of Columbia University suggested that the water of the lake is continually freezing and being carried away by the motion of the Antarctic ice sheet, while being replaced by water melting from other parts of the ice sheet in these high pressure conditions. This resulted in an estimate that the entire volume of the lake is replaced every 13,300 years – its effective mean residence time.
+The coldest naturally occurring temperature ever observed on Earth, −89 °C (−128 °F), was recorded at Vostok Station on 21 July 1983. The average water temperature is calculated to be around −3 °C (27 °F); it remains liquid below the normal freezing point because of high pressure from the weight of the ice above it. Geothermal heat from the Earth's interior may warm the bottom of the lake.
+Lake Vostok is an oligotrophic extreme environment, one that is expected to be supersaturated with nitrogen and oxygen, measuring 2.5 litres (0.088 cu ft) of nitrogen and oxygen per 1 kg (2.2 lb) of water, that is 50 times higher than those typically found in ordinary freshwater lakes on Earth's surface. The sheer weight and pressure around 345 bar (5,000 psi) of the continental ice cap on top of Lake Vostok is estimated to contribute to the high gas concentration.
+Besides dissolving in the water, oxygen and other gases are trapped in a type of structure called a clathrate. In clathrate structures, gases are enclosed in an icy cage and look like packed snow. These structures form at the high-pressure depths of Lake Vostok and would become unstable if brought to the surface.
+In April 2005, German, Russian, and Japanese researchers found that the lake has tides. Depending on the position of the Sun and the Moon, the surface of the lake rises about 12 mm (0.47 in). The lake is under complete darkness, under 355 bar (5,150 psi) of pressure, and expected to be rich in oxygen, so there is speculation that any organisms inhabiting the lake could have evolved in a manner unique to this environment. There is a 1 microtesla magnetic anomaly on the east coast of the lake, spanning 105 by 75 km (65 by 47 mi). Researchers hypothesize that the anomaly may be caused by a thinning of the Earth's crust in that location.
+Living Hydrogenophilus thermoluteolus micro-organisms have been found in Lake Vostok's deep ice core drillings; they are an extant surface-dwelling species. This suggests the presence of a deep biosphere utilizing a geothermal system of the bedrock encircling the subglacial lake. There is optimism that microbial life in the lake may be possible despite high pressure, constant cold, low nutrient input, potentially high oxygen concentration and an absence of sunlight. Jupiter's moon Europa and Saturn's moon Enceladus likely also harbor lakes or oceans below a thick crust of ice. Any confirmation of life in Lake Vostok could strengthen the prospect for the presence of life on icy moons.
+Lake Vostok measures 250 km (160 mi) long by 50 km (30 mi) wide at its widest point, it covers an area of 12,500 km2 (4,830 sq mi) making it the 16th largest lake by surface area. With an average depth of 432 m (1,417 ft), it has an estimated volume of 5,400 km3 (1,300 mi3), making it the 6th largest lake by volume.
+
+
+== Research ==
+
+Researchers working at Vostok Station produced one of the world's longest ice cores in 1998. A joint Russian, French, and United States team drilled and analyzed the core, which is 3,623 m (11,886 ft) long. Ice samples from cores drilled close to the top of the lake have been assessed to be as old as 420,000 years. The assumption is that the lake has been sealed from the surface since the ice sheet was formed 15 million years ago.  Drilling of the core was deliberately halted roughly 100 m (300 ft) above the suspected boundary between the ice sheet and the liquid waters of the lake. This was to prevent contamination of the lake with the 60-ton column of Freon and kerosene used to prevent the borehole from collapsing and freezing over.
+From this core, specifically from ice that is thought to have formed from lake water freezing onto the base of the ice sheet, extremophile microbes were found, suggesting that the lake water supports life. Scientists suggested that the lake could possess a unique habitat for ancient bacteria with an isolated microbial gene pool containing characteristics developed perhaps 500,000 years ago.
+
+In January 2011, the head of the Russian Antarctic Expedition, Valery Lukin, announced that his team had only 50 m (200 ft) of ice left to drill in order to reach the water. The researchers then switched to a new thermal drill head with a "clean" silicone oil fluid to drill the rest of the way. Instead of drilling all the way into the water, they said they would stop just above it when a sensor on the thermal drill detected free water. At that point, the drill was to be stopped and extracted from the bore hole. Removal of the drill would lower the pressure beneath it, drawing water into the hole to be left to freeze, creating a plug of ice in the bottom of the hole. Drilling stopped on 5 February 2011 at a depth of 3,720 m (12,200 ft) so that the research team could make it off the ice before the beginning of the Antarctic winter season. The drilling team left by aircraft on 6 February 2011.
+By plan, the following summer, the team was to drill down again to take a sample of that ice and analyze it. The Russians resumed drilling into the lake in January 2012 and reached the upper surface of the water on 6 February 2012.
+
+
+=== Biology results ===
+
+
+==== United Kingdom and United States ====
+Scientists first reported evidence of microbes in the accretion ice in 1999. Since then, a different team led by Scott O. Rogers has been identifying a variety of bacteria and fungi from accretion ice (not from the subglacial water layer) collected during U.S. drilling projects in the 1990s. According to him, this indicates that the lake below the ice is not sterile but contains a unique ecosystem. Then Scott Rogers published in July 2013 that his team performed nucleic acid (DNA and RNA) sequencing and the results allowed deduction of the metabolic pathways represented in the accretion ice and, by extension, in the lake. The team found 3,507 unique gene sequences, and approximately 94% of the sequences were from bacteria and 6% were from Eukarya. Taxonomic classifications (to genus and/or species) or identification were possible for 1,623 of the sequences. In general, the taxa were similar to organisms previously described from lakes, brackish water, marine environments, soil, glaciers, ice, lake sediments, deep-sea sediments, deep-sea thermal vents, animals and plants. Sequences from aerobic, anaerobic, psychrophilic, thermophilic, halophilic, alkaliphilic, acidophilic, desiccation-resistant, autotrophic, and heterotrophic organisms were present, including a number from multicellular eukaryotes.  In the 2013 study, the presence of bacteria that inhabit fish intestines was also reported.
+Microbiologist David Pearce of the University of Northumbria in Newcastle, UK, stated that the DNA could simply be contamination from the drilling process, and not representative of Lake Vostok itself. The old ice cores were drilled in the 1990s to look for evidence of past climates buried in the ice, rather than for life, so the drilling equipment was not sterilized. Also Sergey Bulat, a Lake Vostok expert at the Petersburg Nuclear Physics Institute in Gatchina, Russia, doubts that any of the cells or DNA fragments in the samples would belong to organisms that might actually exist in the lake. He says that it is very probable that the samples are heavily contaminated with tissue and microbes from the outside world. The possibility of contamination has been rejected by Scott Rogers.
+In 2020, Colby Gura and Scott Rogers extended their study of Lake Vostok accretion ice, as well as the basal ice flowing into the lake. They found that the basal ice contained an almost completely different community of organisms compared to those found in the lake accretion ice, indicating that they signified two completely different ecosystems. Additional bacteria and eukaryotes were reported. The highest diversity of organisms in the lake ice was significantly associated (p<0.05) with higher concentrations of ions and amino acids. The 2020 study again found the presence of bacteria that inhabit fish intestines and a molecular sequence closest to a rock cod common along the coast of Antarctica, Notothenia coriiceps, which produces antifreeze proteins.
+
+
+==== Russia and France ====
+In 2013, Russian scientists conducted molecular DNA studies from water samples collected from Lake Vostok. Scientists have been able to identify 255 contaminant species, but also have found an unknown bacterium when they initially drilled down to the lake's surface in 2012, with no matches in any international databases, and they hope it may be a unique inhabitant of Lake Vostok. However, Vladimar Korolev, the laboratory head of the study at the same institution, said that the bacteria could in principle be a contaminant that uses kerosene—the antifreeze used during drilling—as an energy source.
+In January 2015, the Russian press stated that Russian scientists have made a new "clean" borehole into Lake Vostok using a special 50-kilogram probe that collected about 1 liter of water not adulterated by the antifreezing fluid. The drilling technology used proved to be inappropriate to collect liquid water in general and clean samples in particular and results were unreported. It was predicted that the water would rise 30–40 m in the bottom part of the borehole, but in fact the water rose from the lake to a height of more than 500 m. In October of that same year, the work was suspended for that southern summer because of insufficient funding by the federal Russian government.
+In 2019 the Russian government ordered that a new wintering complex be installed at the Lake Vostok research station, funded in part by Russian billionaire Leonid Mikhelson. This complex will be capable of supporting 35 people in the summer, 15 in the winter and will have 4 diesel generators with a capacity of 200 kilowatts each. The new complex, consisting of 133 modules, was delivered to Progress Station in December 2021 and will be transported to the Lake Vostok research station and installed over the next four years.
+
+
+=== Contamination due to drilling fluids ===
+The drilling project has been opposed by some environmental groups and scientists who have argued that hot-water drilling would have a more limited environmental impact. The main concern is that the lake could become contaminated with the antifreeze that the Russians used to keep the borehole from refreezing. Scientists of the United States National Research Council have taken the position that it should be assumed that microbial life exists in Lake Vostok and that after such a long isolation, any life forms in the lake require strict protection from contamination.
+The original drilling technique employed by the Russians involved the use of Freon and kerosene to lubricate the borehole and prevent it from collapsing and freezing over; 60 short tons (54 t) of these chemicals have been used thus far on the ice above Lake Vostok. Other countries, particularly the United States and Britain, have failed to persuade the Russians not to pierce to the lake until cleaner technologies such as hot-water drilling are available. Though the Russians claim to have improved their operations, they continue to use the same borehole, which has already been contaminated with kerosene. According to the head of Russian Antarctic Expeditions, Valery Lukin, new equipment was developed by researchers at the Petersburg Nuclear Physics Institute that would ensure the lake remains uncontaminated upon intrusion. Lukin has repeatedly reassured other signatory nations to the Antarctic Treaty System that the drilling will not affect the lake, arguing that on breakthrough, water will rush up the borehole, freeze, and seal the other fluids out.
+Some environmentalist groups remain unconvinced by these arguments. The Antarctic and Southern Ocean Coalition has argued that this manner of drilling is a profoundly misguided step that endangers Lake Vostok and other subglacial lakes in Antarctica (which some scientists are convinced are inter-linked with Lake Vostok). The coalition has asserted that "it would be far preferable to join with other countries to penetrate a smaller and more isolated lake before re-examining whether penetration of Lake Vostok is environmentally defensible. If we are wise, the Lake will be allowed to reveal its secrets in due course."
+Lukin claims that hot-water drilling is much more dangerous for the microbiotic fauna, as it would boil the living species, and disturb the entire structure of water layers of the lake. Additionally, hot-water drilling would have required more power than the Russian expedition could have generated at their remote camp. However, the water samples obtained by the Russian team were heavily contaminated with drilling fluid, so they reported in May 2017 that it was impossible at this time to obtain reliable data on the real chemical and biological composition of the lake water.
+
+
+== See also ==
+
+Groundwater – Water located beneath the ground surface
+Ledoyom – Geological term
+
+
+== References ==
+
+
+== External links ==
+
+Columbia.edu: About Lake Vostok
+Columbia.edu: "Lake Vostok: A Curiosity or a Focus for Interdisciplinary Study?" Archived 27 April 2020 at the Wayback Machine (1998)
+ASOC.org: Lake Vostok Letter of Appeal to Russia Archived 4 March 2016 at the Wayback Machine
+OperationReality.org: video documentary about Lake Vostok[link removed]
+
+### SOURCE S2: Subglacial lake
+https://en.wikipedia.org/wiki/Subglacial_lake
+
+Subglacial lake
+https://en.wikipedia.org/wiki/Subglacial_lake
+
+A subglacial lake is a lake that is found under a glacier, typically beneath an ice cap or ice sheet. Subglacial lakes form at the boundary between ice and the underlying bedrock, where liquid water can exist above the lower melting point of ice under high pressure. Over time, the overlying ice gradually melts at a rate of a few millimeters per year. Meltwater flows from regions of high to low hydraulic pressure under the ice and pools, creating a body of liquid water that can be isolated from the external environment for millions of years.
+Since the first discoveries of subglacial lakes under the Antarctic Ice Sheet, more than 400 subglacial lakes have been discovered in Antarctica, beneath the Greenland Ice Sheet, and under Iceland's Vatnajökull ice cap. Subglacial lakes contain a substantial proportion of Earth's liquid freshwater, with the volume of Antarctic subglacial lakes alone estimated to be about 10,000 km3, or about 15% of all liquid freshwater on Earth.
+As ecosystems isolated from Earth's atmosphere, subglacial lakes are influenced by interactions between ice, water, sediments, and organisms. They contain active biological communities of extremophilic microbes that are adapted to cold, low-nutrient conditions and facilitate biogeochemical cycles independent of energy inputs from the sun. Subglacial lakes and their inhabitants are of particular interest in the field of astrobiology and the search for extraterrestrial life.
+
+
+== Physical characteristics ==
+The water in subglacial lakes remains liquid since geothermal heating balances the heat loss at the ice surface. The pressure from the overlying glacier causes the melting point of water to be below 0 °C. The ceiling of the subglacial lake will be at the level where the pressure melting point of water intersects with the temperature gradient. Very thick ice gives rise to a relatively high temperature at the bottom. For example, Lake Vostok, the largest Antarctic subglacial lake, is located in a basin and is covered by ice nearly 4000 metres thick, much thicker than the ice sheet around it. Hypersaline subglacial lakes remain liquid due to their salt content.
+Not all lakes with permanent ice cover can be called subglacial, as some are covered by regular lake ice. Some examples of perennially ice-covered lakes include Lake Bonney and Lake Hoare in Antarctica's McMurdo Dry Valleys as well as Lake Hodgson, a former subglacial lake.
+
+
+=== Hydrostatic seals ===
+The water in a subglacial lake in a basin can have a "floating level" far above the ground threshold, the level at which fluid would be able of escape the basin. The floating level can be thought of as the water level in a hole drilled through the ice into the lake. It is equivalent to the level that water around it would be at if it were a normal ice shelf. The ceiling can therefore be conceived as an ice shelf that is grounded along its entire perimeter, which explains why it has been called a captured ice shelf. As it moves over the lake, it enters the lake at the floating line, and it leaves the lake at the grounding line.
+If the floating level is above the ground threshold then the water must be trapped by a sort of hydrostatic seal—the ice surrounding the lake is pressed to the ground by its own weight hard enough to create a seal preventing water from escaping.
+A hydrostatic seal is created when the ice is so much higher around the lake that the equipotential surface dips down into impermeable ground. Water from underneath this ice rim is then pressed back into the lake by the hydrostatic seal. The ice rim in Lake Vostok has been estimated to a mere 7 meters, while the floating level is about 3 kilometers above the lake ceiling. If the hydrostatic seal is penetrated when the floating level is high, the water will start flowing out in a jökulhlaup. Due to melting of the channel the discharge increases exponentially, unless other processes allow the discharge to increase even faster. Due to the high hydraulic head that can be achieved in some subglacial lakes, jökulhlaups may reach very high rates of discharge. Catastrophic drainage from subglacial lakes is a known hazard in Iceland, as volcanic activity can create enough meltwater to overwhelm ice dams and lake seals and cause glacial outburst flooding.
+
+
+=== Influence on glacier movement ===
+The role of subglacial lakes on ice dynamics is unclear. Certainly on the Greenland Ice Sheet subglacial water acts to enhance basal ice motion in a complex manner. The "Recovery Lakes" beneath Antarctica's Recovery Glacier lie at the head of a major ice stream and may influence the dynamics of the region. A modest (10%) speed up of Byrd Glacier in East Antarctica may have been influenced by a subglacial drainage event. The flow of subglacial water is known in downstream areas where ice streams are known to migrate, accelerate or stagnate on centennial time scales and highlights that subglacial water may be discharged over the ice sheet grounding line.
+
+
+== History and expeditions ==
+Russian revolutionary and scientist Peter A. Kropotkin first proposed the idea of liquid freshwater under the Antarctic Ice Sheet at the end of the 19th century. He suggested that due to the geothermal heating at the bottom of the ice sheets, the temperature beneath the ice could reach the ice melt temperature, which would be below zero. The notion of freshwater beneath ice sheets was further advanced by Russian glaciologist Igor A. Zotikov, who demonstrated via theoretical analysis the possibility of a decrease in Antarctic ice because of melting of ice at a lower surface. As of 2019, there are over 400 subglacial lakes in Antarctica, and it is suspected that there is a possibility of more. Subglacial lakes have also been discovered in Greenland, Iceland, and northern Canada.
+
+
+=== Early exploration ===
+Scientific advances in Antarctica can be attributed to several major periods of collaboration and cooperation, such as the four International Polar Years (IPY) in 1882-1883, 1932-1933, 1957-1958, and 2007-2008. The success of the 1957-1958 IPY led to the establishment of the Scientific Committee on Antarctic Research (SCAR) and the Antarctic Treaty System, paving the way to formulate a better methodology and process to observe subglacial lakes.
+In 1959 and 1964, during two of his four Soviet Antarctic Expeditions, Russian geographer and explorer Andrey P. Kapitsa used seismic sounding to prepare a profile of the layers of the geology below Vostok Station in Antarctica. The original intent of this work was to conduct a broad survey of the Antarctic Ice Sheet. The data collected on these surveys, however, was used 30 years later and led to the discovery of Lake Vostok as a subglacial lake.
+Beginning in the late 1950s, English physicists Stan Evans and Gordon Robin began using the radioglaciology technique of radio-echo sounding (RES) to chart ice thickness. Subglacial lakes are identified by (RES) data as continuous and specular reflectors which dip against the ice surface at around x10 of the surface slope angle, as this is required for hydrostatic stability. In the late 1960s, they were able to mount RES instruments on aircraft and acquire data for the Antarctic Ice Sheet. Between 1971 and 1979, the Antarctic Ice Sheet was profiled extensively using RES equipment. The technique of using RES is as follows: 50-meter deep holes are drilled to increase the signal-to-noise ratio in the ice. A small explosion sets off a sound wave, which travels through the ice. This sound wave is reflected and then recorded by the instrument. The time it takes for the wave to travel down and back is noted and converted to a distance using the known speed of sound in ice. RES records can identify subglacial lakes via three specific characteristics: 1) an especially strong reflection from the ice-sheet base, stronger than adjacent ice-bedrock reflections; 2) echoes of constant strength occurring along the track, which indicate that the surface is very smooth; and 3) a very flat and horizontal character with slopes less than 1%. Using this approach, 17 subglacial lakes were documented by Kapista and his team. RES also led to the discovery of the first subglacial lake in Greenland and revealed that these lakes are interconnected.
+Systematic profiling, using RES, of the Antarctic Ice Sheet took place again between 1971–1979. During this time, a US-UK-Danish collaboration was able to survey about 40% of East Antarctica and 80% of West Antarctica – further defining the subglacial landscape and the behavior of ice flow over the lakes.
+
+
+=== Satellite exploration ===
+In the early 1990s, radar altimeter data from the European Remote-Sensing Satellite (ERS-1) provided detailed mapping of Antarctica through 82 degrees south. This imaging revealed a flat surface around the northern border of Lake Vostok, and the data collected from ERS-1 further built the geographical distribution of Antarctic subglacial lakes.
+In 2005, Laurence Gray and a team of glaciologists began to interpret surface ice slumping and raising from RADARSAT data, which indicated there could be hydrologically "active" subglacial lakes subject to water movement.
+Between 2003 and 2009, a survey of long-track measurements of ice-surface elevation using the ICESat satellite as a part of NASA's Earth Observing System produced the first continental-scale map of the active subglacial lakes in Antarctica. In 2009, it was revealed that Lake Cook is the most hydrologically active subglacial lake on the Antarctic continent. Other satellite imagery has been used to monitor and investigate this lake, including ICESat, CryoSat-2, the Advanced Spaceborne Thermal Emission and Reflection Radiometer, and SPOT5.
+Gray et al. (2005) interpreted ice surface slumping and raising from RADARSAT data as evidence for subglacial lakes filling and emptying - termed "active" lakes. Wingham et al. (2006) used radar altimeter (ERS-1) data to show coincident uplift and subsidence, implying drainage between lakes. NASA's ICESat satellite was key in developing this concept further and subsequent work demonstrated the pervasiveness of this phenomenon. ICESat ceased measurements in 2007 and the detected "active" lakes were compiled by Smith et al. (2009) who identified 124 such lakes. The realisation that lakes were interconnected created new contamination concerns for plans to drill into lakes (see the Sampling expeditions section below).
+Several lakes were delineated by the famous SPRI-NSF-TUD surveys undertaken until the mid-seventies. Since this original compilation several smaller surveys has discovered many more subglacial lakes throughout Antarctica, notably by Carter et al. (2007), who identified a spectrum of subglacial lake types based on their properties in (RES) datasets.
+
+
+=== Sampling expeditions ===
+In March 2010, the sixth international conference on subglacial lakes was held at the American Geophysical Union Chapman Conference in Baltimore. The conference allowed engineers and scientists to discuss the equipment and strategies used in ice drilling projects, such as the design of hot-water drills, equipment for water measurement and sampling and sediment recovery, and protocols for experimental cleanliness and environmental stewardship. Following this meeting, SCAR drafted a code of conduct for ice drilling expeditions and in situ (on-site) measurements and sampling of subglacial lakes. This code of conduct was ratified at the Antarctic Treaty Consultative Meeting (ATCM) of 2011. By the end of 2011, three separate subglacial lake drilling exploration missions were scheduled to take place.
+In February 2012, Russian ice-core drilling at Lake Vostok accessed the subglacial lake for the first time. Lake water flooded the borehole and froze during the winter season, and the sample of re-frozen lake water (accretion ice) was recovered in the following summer season of 2013. In December 2012, scientists from the UK attempted to access Lake Ellsworth with a clean access hot-water drill; however, the mission was called off because of equipment failure. In January 2013, the US-led Whillans Ice Stream Subglacial Access Research Drilling (WISSARD) expedition measured and sampled Lake Whillans in West Antarctica for microbial life. On 28 December 2018, the Subglacial Antarctic Lakes Scientific Access (SALSA) team announced they had reached Lake Mercer after melting their way through 1,067 m (3,501 ft) of ice with a high-pressure hot-water drill. The team collected water samples and bottom sediment samples down to 6 meters deep.
+
+
+== Distribution ==
+
+
+=== Antarctica ===
+The majority of the nearly 400 Antarctic subglacial lakes are located in the vicinity of ice divides, where large subglacial drainage basins are overlain by ice sheets. The largest is Lake Vostok with other lakes notable for their size being Lake Concordia and Aurora Lake. An increasing number of lakes are also being identified near ice streams. An altimeter survey by the ERS-2 satellite orbiting the East Antarctic Ice Sheet from 1995 to 2003 indicated clustered anomalies in ice sheet elevation indicating that the East Antarctic lakes are fed by a subglacial system that transports basal meltwater through subglacial streams.
+
+The largest Antarctic subglacial lakes are clustered in the Dome C-Vostok area of East Antarctica, possibly due to the thick insulating ice and rugged, tectonically influenced subglacial topography. In West Antarctica, subglacial Lake Ellsworth is situated within the Ellsworth Mountains and is relatively small and shallow. The Siple Coast Ice Streams, also in West Antarctica, overlie numerous small subglacial lakes, including Lakes Whillans, Engelhardt, Mercer, Conway,
+accompanied by their lower neighbours called Lower Conway (LSLC) and Lower Mercer (LSLM).
+Glacial retreat at the margins of the Antarctic Ice Sheet has revealed several former subglacial lakes, including Progress Lake in East Antarctica and Hodgson Lake on southern Alexander Island near the Antarctic Peninsula.
+
+
+=== Greenland ===
+The existence of subglacial lakes beneath the Greenland Ice Sheet has only become evident within the last decade. Radio-echo sounding measurements have revealed two subglacial lakes in the northwest section of the ice sheet. These lakes are likely recharged with water from the drainage of nearby supraglacial lakes rather than from melting of basal ice. Another potential subglacial lake has been identified near the southwestern margin of the ice sheet, where a circular depression beneath the ice sheet evidences recent drainage of the lake caused by climate warming. Such drainage, coupled with heat transfer to the base of the ice sheet through the storage of supraglacial meltwater, is thought to influence the rate of ice flow and overall behavior of the Greenland Ice Sheet.
+
+
+=== Iceland ===
+Much of Iceland is volcanically active, resulting in significant meltwater production beneath its two ice caps. This meltwater also accumulates in basins and ice cauldrons, forming subglacial lakes. These lakes act as a transport mechanism for heat from geothermal vents to the bottom of the ice caps, which often results in melting of basal ice that replenishes any water lost from drainage. The majority of Icelandic subglacial lakes are located beneath the Vatnajökull and Mýrdalsjökull ice caps, where melting from hydrothermal activity creates permanent depressions that fill with meltwater. Catastrophic drainage from subglacial lakes is a known hazard in Iceland, as volcanic activity can create enough meltwater to overwhelm ice dams and lake seals and cause glacial outburst flooding.
+Grímsvötn is perhaps the best known subglacial lake beneath the Vatnajökull ice cap. Other lakes beneath the ice cap lie within the Skatfá, Pálsfjall and Kverkfjöll cauldrons. Notably, subglacial lake Grímsvötn's hydraulic seal remained intact until 1996, when significant meltwater production from the Gjálp eruption resulted in uplift of Grímsvötn's ice dam.
+The Mýrdalsjökull ice cap, another key subglacial lake location, sits on top of an active volcano-caldera system in the southernmost part of the Katla volcanic system. Hydrothermal activity beneath the Mýrdalsjökull ice cap is thought to have created at least 12 small depressions within an area constrained by three major subglacial drainage basins. Many of these depressions are known to contain subglacial lakes that are subject to massive, catastrophic drainage events from volcanic eruptions, creating a significant hazard for nearby human populations.
+
+
+=== Canada ===
+Until very recently, only former subglacial lakes from the last glacial period had been identified in Canada. These paleo-subglacial lakes likely occupied valleys created before the advance of the Laurentide Ice Sheet during the Last Glacial Maximum. However, two subglacial lakes were identified via RES in bedrock troughs under the Devon Ice Cap of Nunavut, Canada. These lakes are thought to be hypersaline as a result of interaction with the underlying salt-bearing bedrock, and are much more isolated than the few identified saline subglacial lakes in Antarctica.
+
+
+== Ecology ==
+Unlike surface lakes, subglacial lakes are isolated from Earth's atmosphere and receive no sunlight. Their waters are thought to be ultra-oligotrophic, meaning they contain very low concentrations of the nutrients necessary for life. Despite the cold temperatures, low nutrients, high pressure, and total darkness in subglacial lakes, these ecosystems have been found to harbor thousands of different microbial species and some signs of higher life. Professor John Priscu, a prominent scientist studying polar lakes, has called Antarctica's subglacial ecosystems "our planet's largest wetland."
+Microorganisms and weathering processes drive a diverse set of chemical reactions that can drive a unique food-web and thus cycle nutrients and energy through subglacial lake ecosystems. No photosynthesis can occur in the darkness of subglacial lakes, so their food webs are instead driven by chemosynthesis and the consumption of ancient organic carbon deposited before glaciation. Nutrients can enter subglacial lakes through the glacier ice-lake water interface, from hydrologic connections, and from the physical, chemical, and biological weathering of subglacial sediments.
+
+
+=== Biogeochemical cycles ===
+
+Since few subglacial lakes have been directly sampled, much of the existing knowledge about subglacial lake biogeochemistry is based on a small number of samples, mostly from Antarctica. Inferences about solute concentrations, chemical processes, and biological diversity of unsampled subglacial lakes have also been drawn from analyses of accretion ice (re-frozen lake water) at the base of the overlying glaciers. These inferences are based on the assumption that accretion ice will have similar chemical signatures as the lake water that formed it. Scientists have thus far discovered diverse chemical conditions in subglacial lakes, ranging from upper lake layers supersaturated in oxygen to bottom layers that are anoxic and sulfur-rich. Despite their typically oligotrophic conditions, subglacial lakes and sediments are thought to contain regionally and globally significant amounts of nutrients, particularly carbon.
+
+
+==== At the lake-ice interface ====
+Air clathrates trapped in glacial ice are the main source of oxygen entering otherwise enclosed subglacial lake systems. As the bottom layer of ice over the lake melts, clathrates are freed from the ice's crystalline structure and gases such as oxygen are made available to microbes for processes like aerobic respiration. In some subglacial lakes, freeze-melt cycles at the lake-ice interface may enrich the upper lake water with oxygen concentrations that are 50 times higher than in typical surface waters.
+Melting of the layer of glacial ice above the subglacial lake also supplies underlying waters with iron, nitrogen, and phosphorus-containing minerals, in addition to some dissolved organic carbon and bacterial cells.
+
+
+==== In the water column ====
+Because air clathrates from melting glacial ice are the primary source of oxygen to subglacial lake waters, the concentration of oxygen generally decreases with depth in the water column if turnover is slow. Oxic or slightly suboxic waters often reside near the glacier-lake interface, while anoxia dominates in the lake interior and sediments due to respiration by microbes. In some subglacial lakes, microbial respiration may consume all of the oxygen in the lake, creating an entirely anoxic environment until new oxygen-rich water flows in from connected subglacial environments. The addition of oxygen from ice melt and the consumption of oxygen by microbes may create redox gradients in the subglacial lake water column, with aerobic microbial mediated processes like nitrification occurring in the upper waters and anaerobic processes occurring in the anoxic bottom waters.
+Concentrations of solutes in subglacial lakes, including major ions and nutrients like sodium, sulfate, and carbonates, are low compared to typical surface lakes. These solutes enter the water column from glacial ice melting and from sediment weathering. Despite their low solute concentrations, the large volume of subglacial waters make them important contributors of solutes, particularly iron, to their surrounding oceans. Subglacial outflow from the Antarctic Ice Sheet, including outflow from subglacial lakes, is estimated to add a similar amount of solutes to the Southern Ocean as some of the world's largest rivers.
+The subglacial water column is influenced by the exchange of water between lakes and streams under ice sheets through the subglacial drainage system; this behavior likely plays an important role in biogeochemical processes, leading to changes in microbial habitat, particularly regarding oxygen 
+
+### SOURCE S3: Lake Whillans
+https://en.wikipedia.org/wiki/Lake_Whillans
+
+Lake Whillans
+https://en.wikipedia.org/wiki/Lake_Whillans
+
+Lake Whillans is a subglacial lake in Antarctica. The lake is located under the Whillans Ice Stream at the southeastern edge of the Ross Ice Shelf in the west of the continent. The lake surface is 800 m (2,600 ft) beneath the surface of the ice and the lake covers an estimated area of 60 km2 (20 sq mi). Lake depths measured thus far have been around 2 metres (7 feet). Its temperature is −0.49 °C, below 0 °C because of the high pressure.
+Lake Whillans, like the Whillans Ice Stream, is named for Ohio State University glaciologist Dr. Ian Whillans.
+
+
+== Discovery ==
+The lake was first described in 2007 by Helen Fricker, a glaciologist at the Scripps Institution of Oceanography. Satellite laser altimeter data from NASA's ICESat had revealed the ice at that location rising and falling, leading her team to conclude the presence of the lake.
+
+
+== Research ==
+On 28 January 2013, the Whillans Ice Stream Subglacial Access Research Drilling (WISSARD) team announced that they had reached the lake surface having drilled 800 m (2,600 ft) through the ice above. Drilling was accomplished using a hot-water drill to create a borehole 30 cm (12 in) in diameter.
+Over the following days the team collected water samples and also sediment cores from the lake bottom. Initial analysis of water and sediment has revealed that they contain more than 3,900 kinds of microbial life. Bacteria are surviving in this environment without photosynthesis. The ecosystem is apparently based on the oxidation of ammonia and methane from sediments laid down at least 120,000 years ago.
+According to WISSARD, the project “marks the first successful retrieval of clean whole samples from an Antarctic subglacial lake”. Similar efforts have been undertaken at Lake Vostok, where samples have yet to yield any discoveries, and at Lake Ellsworth, where drilling had to be abandoned.
+These projects may yield insights into the search for life elsewhere in the Solar System. In particular, the moons Europa (Jupiter) and Enceladus (Saturn) have large amounts of liquid water beneath icy crusts.
+In January 2015, researchers looking for evidence of a connection between Lake Whillans and the sea failed to find one. However, they did make a discovery of fish and crustaceans in seawater, on the ocean side of the grounding line (where the edge of the glacier meets the sea floor). Images taken with a remote camera showed fish 20 centimetres (8 in) long and amphipods.
+
+
+== See also ==
+
+Whillans Ice Stream
+Lake Vostok
+Lake Ellsworth
+
+
+== References ==
+
+
+== External links ==
+Whillans Ice Stream Subglacial Access Research Drilling (WISSARD)
+
+### SOURCE S4: Subglacial lakes on Mars
+https://en.wikipedia.org/wiki/Subglacial_lakes_on_Mars
+
+Subglacial lakes on Mars
+https://en.wikipedia.org/wiki/Subglacial_lakes_on_Mars
+
+Salty subglacial lakes are controversially inferred from radar measurements to exist below the South Polar Layered Deposits (SPLD) in Ultimi Scopuli of Mars' southern ice cap. The idea of subglacial lakes due to basal melting at the polar ice caps on Mars was first hypothesized in the 1980s. For liquid water to persist below the SPLD, researchers propose that perchlorate is dissolved in the water, which lowers the freezing temperature, but other explanations such as saline ice or hydrous minerals have been offered. Challenges for explaining sufficiently warm conditions for liquid water to exist below the southern ice cap include low amounts of geothermal heating from the subsurface and overlying pressure from the ice. As a result, it is disputed whether radar detections of bright reflectors were instead caused by other materials such as saline ice or deposits of minerals such as clays. While lakes with salt concentrations 20 times that of the ocean pose challenges for life, potential subglacial lakes on Mars are of high interest for astrobiology because microbial ecosystems have been found in deep subglacial lakes on Earth, such as in Lake Whillans in Antarctica below 800 m of ice.
+
+
+== Features ==
+
+A study from 2018 first reported radar observations of a potential 20-km wide subglacial lake centered at 193°E, 81°S at the base of the SPLD  using data from the Mars Advanced Radar for Subsurface and Ionosphere Sounding (MARSIS) instrument on the European Space Agency's Mars Express spacecraft. The team noticed radar echoes stronger than what ice or rock would reflect coming from 1.5 km below the surface at the base of the SPLD. They interpreted the bright radar reflections to indicate high permittivity (the ability of a material to become polarized and store energy in response to an electric field), consistent with liquid water. Three additional subglacial lakes on the km-wide scale next to the original lake were also proposed from a more detailed study, though the study also indicates the possibility that the three locations could contain wet sediment instead of lakes.
+Though the SHAllow RADar (SHARAD) on the Mars Reconnaissance Orbiter operates at higher frequencies, a subglacial lake should be detectable but bright radar reflectors are absent. However, with the discovery of many widespread occurrences of the radar features in the SPLD area, corroboration between the two instruments might become possible.
+
+
+== Physical limits ==
+
+
+=== Geothermal heating and perchlorate ===
+The radar evidence can be difficult to understand due to scattering effects of the layers in the SPLD on radar reflections (according to an eLetter by Hecht et al. replying to the original publication along with other sources ). As a result, further work has focused on explaining how the freezing temperature at the base of the SPLD might be lowered due to a combination of perchlorate salt and enhanced regional geothermal flux. Following the detection of perchlorate in the northern plains of Mars by the Phoenix lander, it was predicted that perchlorate could allow a brine of 1–3 meters deep to exist at the base of the northern ice cap of Mars. Perchlorate is a salt now considered to be widespread on Mars and is known to lower the freezing point of water. The studies in support of the subglacial lake hypothesis proposed that magnesium and calcium perchlorate at the base of the SPLD would lower the freezing point of water to temperatures as low as 204 and 198 K, thereby allowing the existence of briny liquid water.  However, even taking into account perchlorate, computer simulations predict the temperature to still be too cold for liquid water to exist at the bottom of the southern ice cap. This is due to a small amount of pressure melting (Mars' gravity is about a third of Earth's) that would only lower the melting point by 0.3-0.5 K and an estimated low geothermal heat flux of 14-30 mW/m2. A geothermal heat flux greater than 72 mW/m2 would support the subglacial lake, thus requiring a local enhancement in the heat flux, perhaps sourced by geologically recent (within hundreds of thousands of years ago) magmatism in the subsurface. Similarly, another study based on the surface topography and ice thickness found that the radar detection did not coincide with their predictions of locations for subglacial lakes based on hydrological potential, and as a result, they proposed the detection was due to a localized patch of basal melting rather than a lake.
+Liquid brine water is proposed to be plausible at the SPLD because magnesium and calcium perchlorate solutions can be supercooled to as low as 150 K and the surface temperature at the south pole is approximately 160 K. In addition, it is expected that the temperature at depth for the ice would increase at a rate based on the undetermined geothermal flux and thermal properties of the SPLD. However, a study found the bright radar reflectors to be widespread across the SPLD, rather than limited to the previously identified areas of the putative subglacial lakes. Since the bright radar detections covered a wide variety of conditions at the SPLD (e.g., different temperatures, ice thicknesses), this presents challenges for all of the bright radar reflectors to be indicative of liquid water.
+
+
+=== Surface features ===
+Additional approaches to determining the plausibility of the subglacial lakes included a study looking for surface features induced by such lakes. On Earth, examples of surface features caused by a subglacial lake include fractures or ridge features like at Pine Island Glacier in Antarctica. While a study on Mars only found surface features that match CO2 and wind-related processes and none corresponding to the putative subglacial lakes, the lack of surface features also do not rule out the possibility of the subglacial lake. This is because while the surface of the SPLD is expected to be at least thousands of years old and possibly millions of years old, it is hard to constrain when the putative subglacial lake would have modified the surface features.
+
+
+== Alternative hypotheses ==
+
+In contrast with the hypothesis of subglacial water at the base of the SPLD, other suggestions include materials such as saline ice, a conductive mineral deposit such as clays, and igneous materials. Future work is necessary to resolve how these alternative hypotheses hold under Mars-like conditions using instruments like MARSIS.
+
+
+=== Saline ice ===
+While the initial study assumed negligible conductivity in their calculation of the permittivity values, by accounting for conductivity, conductive materials that are not liquid water may also be considered. Instead of the assumption that the bright radar reflections at the base of the ice cap are due to a large contrast in dielectric permittivity, another study suggested that the bright reflection is instead due to a large contrast in electric conductivity in the materials. Saline ice, observed on Earth beneath the Taylor Glacier in Antarctica, is one potential source for the bright basal reflections, though the electric conductivity of saline ice at martian temperatures is unknown.
+
+
+=== Hydrous minerals ===
+The mineralogical explanation is the most favored in follow-up studies, especially with specific hydrous minerals such as jarosite (a sulfate) and smectite (a clay mineral). Smectites have high enough dielectric permittivity to account for the bright reflections (though at laboratory temperatures of 230 K higher than expected conditions on Mars), and they exist at the edges of the SPLD. Ultimately, although the studies propose these new hypotheses, they do not completely reject the possibility of liquid water as the source of the bright radar returns.
+
+
+=== Igneous materials ===
+Another study applied computer simulations to look for what other regions on Mars might cause similar bright basal reflectors if there was a 1.4-km thick ice shell covering the base material. They found that 0.3%-2% of the surface of Mars could produce similar signals, most of which belong to volcanic regions. While the permittivity of igneous materials requires more research, they pointed out how high density igneous content may also cause the observed bright radar reflectors.
+
+
+== Terrestrial analogue sites and habitability ==
+
+The putative subglacial lakes are of interest for the possibility of supporting life. If physical conditions allowed one location of subglacial liquid water on Mars to exist, then this might extend to other subsurface biospheres on the planet. On Earth, subglacial lakes exist below hundreds of meters of ice in both the Arctic and Antarctic and act as a planetary analog for both the potential subglacial lakes on Mars and liquid oceans below icy shells of moons like Europa. To study life in subglacial lakes on Earth, ice core drilling is used to reach the water, but contamination is commonly considered to have compromised attempts to sample the water of both Lake Vostok and Lake Ellsworth. However, microbes have been sampled from the accretion ice (frozen lake water) of Lake Vostok. Also, Lake Whillans was a successful sampling endeavor from under 800 m of ice, where over 4000 species of chemoautotroph microbes have been identified. Whether similar microbes could survive in the putative salty subglacial lakes on Mars is still unknown, but if liquid water is present, it could preserve inactive microbial life.
+
+
+== See also ==
+Lunar water
+
+
+== References ==
+
+### SOURCE S5: Trista Vick-Majors
+https://en.wikipedia.org/wiki/Trista_Vick-Majors
+
+Trista Vick-Majors
+https://en.wikipedia.org/wiki/Trista_Vick-Majors
+
+Trista Vick-Majors is an American Assistant Professor in Biological Sciences at Michigan Tech. She is an Antarctic biogeochemist and microbial ecologist, best known for her work showing that microorganisms are present under the Antarctic ice sheet.
+
+
+== Early life and education ==
+Vick-Majors grew up in Calhan, Colorado and completed her BA in biology at Colorado College in 2003. Vick-Majors spent two years studying the microbial ecology of hot springs at the University of Nevada-Las Vegas and graduated with her MSc from Montana State University in 2010. Vick-Majors earned her PhD in Ecology and Environmental Sciences from Montana State University in 2016.
+Vick-Majors’ MSc work focused on the responses of heterotrophic microorganisms to the onset of the polar night in Antarctica, while her PhD focused on microbial ecology and biogeochemistry in Subglacial Lake Whillans and under the McMurdo Ice Shelf.
+
+
+== Career and impact ==
+Vick-Majors is a biogeochemist and microbial ecologist with interests in carbon biogeochemistry, polar environments, aquatic ecology, and subglacial ecosystems. Vick-Majors began working in the Antarctic in 2008 as part of an International Polar Year-funded project to study ecosystem responses to the Antarctic Polar Night – the first expedition of its kind, and has since been involved in Antarctic expeditions to the McMurdo Dry Valleys, the McMurdo Ice Shelf, Subglacial Lake Whillans in West Antarctica, and to the Ross Ice Shelf.
+Vick-Majors was part of the first field team (the Whillans Ice Stream Subglacial Access Research and Drilling project (WISSARD)) to successfully obtain samples from an Antarctic subglacial lake.  Her work with WISSARD showed that microorganisms are present under the Antarctic ice sheet.
+Vick-Majors has contributed to the advancement of early career researchers in the polar sciences through her work with the Association of Polar Early Career Scientists and to public education and outreach efforts, and the popular press.
+
+
+== Awards and honours ==
+Vick-Majors was awarded the American Fellowship by the American Association of University Women in 2014, to support her dissertation work and in recognition of her commitment to helping women and girls through service to her community. Vick-Majors has also been a fellow of the Institute on Ecosystems (2014 and 2015) and the Montana Space Grant Consortium. In 2015, she received the American Society for Microbiology Travel Award ($500) and the Institute on Ecosystems Graduate Research Fellow ($750).
+
+
+== Selected bibliography ==
+Vick, TJ; Dodsworth, Jeremy A; Costa, KC; Shock, EL; Hedlund, Brian P;  (2010) Microbiology and geochemistry of Little Hot Creek, a hot spring environment in the Long Valley Caldera. Geobiology 8(2)140-154
+Christner, Brent C; Priscu, John C; Achberger, Amanda M; Barbante, Carlo; Carter, Sasha P; Christianson, Knut; Michaud, Alexander B; Mikucki, Jill A; Mitchell, Andrew C; Skidmore, Mark L, Vick-Majors, Trista J. (2014) A microbial ecosystem beneath the West Antarctic ice sheet Nature 512,7514:310-313.
+Vick-Majors, Trista J; Priscu, John C; Amaral-Zettler, Linda A (2014) Modular community structure suggests metabolic plasticity during the transition to polar night in ice-covered Antarctic lakes, The ISME Journal 8:4,778-789
+
+
+== References ==
+
+
+== External links ==
+Trista Vick-Majors's webpage
+Publications of Trista Vick-Majors indexed by Google Scholar
+
+### SOURCE S6: nature.com/news/lake-drilling-team-discovers-life-under-the-ice-1.12405
+http://www.nature.com/news/lake-drilling-team-discovers-life-under-the-ice-1.12405
+
+nature.com/news/lake-drilling-team-discovers-life-under-the-ice-1.12405
+http://www.nature.com/news/lake-drilling-team-discovers-life-under-the-ice-1.12405
+
+Title: Lake-drilling team discovers life under the ice
+
+URL Source: http://www.nature.com/news/lake-drilling-team-discovers-life-under-the-ice-1.12405
+
+Final URL: https://www.nature.com/articles/nature.2013.12405
+
+Markdown Content:
+[Skip to main content](https://www.nature.com/articles/nature.2013.12405#content)
+
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.
+
+Advertisement
+
+[![Image 1: Nature](https://media.springernature.com/full/nature-cms/uploads/product/nature/header-86f1267ea01eccd46b530284be10585e.svg)](https://www.nature.com/)
+
+*   [View all journals](https://www.nature.com/siteindex)
+*   [Saved research](https://www.nature.com/saved-research)
+*   [Search](https://www.nature.com/articles/nature.2013.12405#search-menu)
+*   [Log in](https://idp.nature.com/auth/personal/springernature?redirect_uri=https://www.nature.com/articles/nature.2013.12405)
+
+*   [Content Explore content](https://www.nature.com/articles/nature.2013.12405#explore)
+*   [About the journal](https://www.nature.com/articles/nature.2013.12405#about-the-journal)
+*   [Publish with us](https://www.nature.com/articles/nature.2013.12405#publish-with-us)
+
+*   [Sign up for alerts](https://journal-alerts.springernature.com/subscribe?journal_id=41586)
+*   [RSS feed](https://www.nature.com/nature.rss)
+
+1.   [nature](https://www.nature.com/)
+2.   [news](https://www.nature.com/nature/articles?type=news)
+3.   article
+
+ Lake-drilling team discovers life under the ice 
+
+[Download PDF](https://www.nature.com/articles/nature.2013.12405.pdf)
+
+*   News
+*   Published: 11 February 2013
+
+# Lake-drilling team discovers life under the ice
+
+*   [Quirin Schiermeier](https://www.nature.com/articles/nature.2013.12405#auth-Quirin-Schiermeier)
+
+[_Nature_](https://www.nature.com/) (2013) [Cite this article](https://www.nature.com/articles/nature.2013.12405#citeas)
+
+Save article
+
+[View saved research](https://www.nature.com/saved-research)
+
+*   331 Altmetric
+
+*   [Metrics details](https://www.nature.com/articles/nature.2013.12405/metrics)
+
+Host of microbes found in lake deep under Antarctica's ice sheet.
+
+[Download PDF](https://www.nature.com/articles/nature.2013.12405.pdf)
+
+![Image 2](https://media.springernature.com/w300/springer-static/image/art%3A10.1038%2Fnature.2013.12405/MediaObjects/41586_2013_Article_BFnature201312405_Figa_HTML.jpg)
+
+Drillers found a microbial ecosystem hiding under 800 metres of ice, at the end of this 50-centimetre-wide borehole in the Antarctic ice sheet. Credit: Alberto Behar/JPL/ASU & NSF/NASA
+
+Having just completed the tortuous 48-hour journey from the South Pole to the US west coast, John Priscu is suffering from more than his fair share of jet lag. But his tiredness can't mask the excitement in his voice. After weeks of intense field work in Antarctica, he and his team have become the first to find life in a lake trapped under the frozen continent's ice sheet.
+
+“Lake Whillans definitely harbours life,” he says. “It appears that there lies a large wetland ecosystem under Antarctica’s ice sheet, with an active microbiology.”
+
+The lake in question is a 60-square-kilometre body of water that sits on the edge of the Ross Ice shelf in West Antarctica. To reach it, Priscu, a glaciologist at Montana State University in Bozeman, and his team had to drill down 800 metres of ice.
+
+They arrived at their goal on 28 January, when their environmentally clean hot-water drill broke through to the lake's surface. What they found was a body of water just 2 metres or so deep — much shallower than the 10–25 metres seismic surveys had suggested, although Priscu notes that the lake may well have deeper spots.
+
+The team put a camera down the borehole to make sure that the borehole was wide enough for sampling instruments to be deployed and returned safely. It was, and over the next few days, the scientists collected some 30 litres of liquid lake water and eight sediment cores from the lake’s bottom, each 60 centimetres long.
+
+What precious stuff they had retrieved soon became clear under the on-site microscope. Both water and sediment contained an array of microbes that did not need sunlight to survive. The scientists counted about 1,000 bacteria per millilitre of lake water — roughly one-tenth the abundance of microbes in the oceans. In Petri dishes, the bacteria show a “really good growth rate”, says Priscu.
+
+“These are wonderful findings, a major discovery indeed,” says Martin Siegert, an Antarctic researcher at the University of Bristol, UK, who led a UK expedition to Lake Ellsworth, another subglacial body of water on the continent, in December. Unfortunately, technical difficulties halted the UK team’s drilling effort.
+
+**Cool and collected**
+
+The exact nature of the life unearthed by the US team will now be established by DNA sequencing and other tests. It will take at least a month to do the basic work, says Priscu.
+
+“What we are all dying to find out now is, of course, ‘who’s there’ and ‘what’s their life style',” he says.
+
+Researchers hope that the survival strategies of the subglacial microbes might offer clues to what the biology of extraterrestrial life might be like — Jupiter’s moon Europa, for instance, is thought to host a large sub-surface ocean of water where such life might be able to exist.
+
+As photosynthesis is impossible without sunlight, the Lake Whillans bacteria must get their energy from a different source. This could be existing organic material, or, like the ‘chemotrophs’ found in gold mines and near deep-sea hydrothermal vents, the bacteria might run on chemical reactions involving minerals in the Antarctic bedrock and carbon dioxide dissolved in lake water.
+
+“We have been allowed a glimpse into Antarctica’s subglacial world,” Priscu says. “I’m sure our results will change the way we view that continent.”
+
+### Explore related subjects
+
+Discover the latest articles and news in related subjects.
+*   [Ecology](https://www.nature.com/subjects/ecology)
+*   [Geology](https://www.nature.com/subjects/geology)
+*   [Planetary science](https://www.nature.com/subjects/planetary-science)
+*   [Microbial Ecology of Glacial Ecosystems](https://www.nature.com/subjects/microbial-ecology-of-glacial-ecosystems)
+
+Authors
+1.   Quirin Schiermeier[View author publications](https://www.nature.com/search?author=Quirin%20Schiermeier) Search author on:[PubMed](https://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=search&term=Quirin%20Schiermeier)[Google Scholar](https://scholar.google.co.uk/scholar?as_q=&num=10&btnG=Search+Scholar&as_epq=&as_oq=&as_eq=&as_occt=any&as_sauthors=%22Quirin%20Schiermeier%22&as_publication=&as_ylo=&as_yhi=&as_allsubj=all&hl=en)  
+
+## Related links
+
+### Related links
+
+### Related links in Nature Research
+
+[Life abounds in Antarctic lake sealed under ice 2012-Nov-26](https://doi.org/10.1038/nature.2012.11884)
+
+[Hunt for life under Antarctic ice heats up 2012-Nov-21](https://doi.org/10.1038/491506a)
+
+### Related external links
+
+[WISSARD (Whillans Ice Stream Subglacial Access Research Drilling)](http://www.wissard.org/)
+
+## Rights and permissions
+
+[Reprints and permissions](https://s100.copyright.com/AppDispatchServlet?title=Lake-drilling%20team%20discovers%20life%20under%20the%20ice&author=Quirin%20Schiermeier&contentID=10.1038%2Fnature.2013.12405&copyright=Springer%20Nature%20Limited&publication=0028-0836&publicationDate=2013-02-11&publisherName=SpringerNature&orderBeanReset=true)
+
+## About this article
+
+### Cite this article
+
+Schiermeier, Q. Lake-drilling team discovers life under the ice. _Nature_ (2013). https://doi.org/10.1038/nature.201
+
+### SOURCE S7: nbcnews.com/science/antarcticas-hidden-lake-vostok-found-teem-life-6C10561955
+http://www.nbcnews.com/science/antarcticas-hidden-lake-vostok-found-teem-life-6C10561955
+
+nbcnews.com/science/antarcticas-hidden-lake-vostok-found-teem-life-6C10561955
+http://www.nbcnews.com/science/antarcticas-hidden-lake-vostok-found-teem-life-6C10561955
+
+Title: Antarctica's hidden Lake Vostok found to teem with life
+
+URL Source: http://www.nbcnews.com/science/antarcticas-hidden-lake-vostok-found-teem-life-6C10561955
+
+Final URL: https://www.nbcnews.com/science/antarcticas-hidden-lake-vostok-found-teem-life-6C10561955
+
+Published Time: 2013-07-07T23:34:00.000Z
+
+Markdown Content:
+IE 11 is not supported. For an optimal experience visit our site on another browser.
+
+Skip to Content
+
+[](https://www.nbcnews.com/)
+
+Sponsored By
+
+*   [Politics](https://www.nbcnews.com/politics)
+*   [U.S. News](https://www.nbcnews.com/us-news)
+*   [World](https://www.nbcnews.com/world)
+*   Local
+    *           *   [New York](https://www.nbcnews.com/new-york)
+        *   [Los Angeles](https://www.nbcnews.com/los-angeles)
+        *   [Chicago](https://www.nbcnews.com/chicago)
+        *   [Dallas-Fort Worth](https://www.nbcnews.com/dallas-fort-worth)
+        *   [Philadelphia](https://www.nbcnews.com/philadelphia)
+        *   [Washington, D.C.](https://www.nbcnews.com/washington)
+        *   [Boston](https://www.nbcnews.com/boston)
+        *   [Bay Area](https://www.nbcnews.com/bay-area)
+        *   [South Florida](https://www.nbcnews.com/miami)
+        *   [San Diego](https://www.nbcnews.com/san-diego)
+        *   [Connecticut](https://www.nbcnews.com/connecticut)
+
+*   [Sports](http://www.nbcnews.com/sports)
+*   [Business](https://www.nbcnews.com/business)
+*   [Health](https://www.nbcnews.com/health)
+*   [Selected](https://www.nbcnews.com/select)
+    *           *   [2026 Bestsellers](https://www.nbcnews.com/select/shopping/bestselling-products-2026-rcna615979)
+        *   [Post-holiday sales](https://www.nbcnews.com/select/shopping/best-post-holiday-sales-2026-rcna615998)
+
+*   [Tipline](https://www.nbcnews.com/tips/)
+
+[Watch](https://www.nbcnews.com/watch)
+
+[Subscribe](https://www.nbcnews.com/subscribe?cid=wb_npd_nws_btn_12042025&tpcc=wb_npd_nws_btn_12042025)
+
+*   Share & Save—
+*   [](https://www.facebook.com/sharer/sharer.php?u=null&cid=article_share_facebook)
+*   [](https://x.com/intent/post?text=&via=nbcnews&url=null&original_referer=URL&cid=article_share_twitter)
+*   [](mailto:?subject=&body=null)
+*   [](sms:?body=%20via%20nbcnews%20-%20null)
+
+![Image 1: Save hover state](blob:http://localhost/5fa0298d14f272fb15cfbf37f6a434da)
+
+For You
+
+[Subscriber Hub](https://www.nbcnews.com/subscriber/articles)[Following](https://www.nbcnews.com/profile/feed)[Saved](https://www.nbcnews.com/profile/saved)[Newsletters](https://www.nbcnews.com/profile/newsletters)
+
+Settings
+
+[Profile](https://www.nbcnews.com/profile/details)[Subscription](https://www.nbcnews.com/profile/subscription)
+
+[Sign Out](https://www.nbcnews.com/profile/signout)
+
+Search 
+
+### Sections
+
+*   [Politics](https://www.nbcnews.com/politics)
+*   [U.S. News](https://www.nbcnews.com/us-news)
+*   [World](https://www.nbcnews.com/world)
+*   [Business](https://www.nbcnews.com/business)
+*   [Sports](http://www.nbcnews.com/sports)
+*   [Investigations](https://www.nbcnews.com/investigations)
+*   [Culture & Trends](https://www.nbcnews.com/culture-matters)
+*   [Health](https://www.nbcnews.com/health)
+*   [Science](https://www.nbcnews.com/science)
+*   [Tech](https://www.nbcnews.com/tech-media)
+*   [Weather](https://www.nbcnews.com/news/weather)
+*   [VIDEO](https://www.nbcnews.com/video)
+*   [Photos](https://www.nbcnews.com/photos)
+*   [Sudoku](https://www.nbcnews.com/games/sudoku)
+*   [Recipes](https://www.nbcnews.com/recipes)
+*   [NBC Selected](https://www.nbcnews.com/select)
+*   [NBC Asian America](https://www.nbcnews.com/asian-america)
+*   [NBC BLK](https://www.nbcnews.com/nbcblk)
+*   [NBC Latino](https://www.nbcnews.com/latino)
+*   [NBC OUT](https://www.nbcnews.com/nbc-out)
+
+### Local
+
+*   [New York](https://www.nbcnews.com/new-york)
+*   [Los Angeles](https://www.nbcnews.com/los-angeles)
+*   [Chicago](https://www.nbcnews.com/chicago)
+*   [Dallas-Fort Worth](https://www.nbcnews.com/dallas-fort-worth)
+*   [Philadelphia](https://www.nbcnews.com/philadelphia)
+*   [Washington, D.C.](https://www.nbcnews.com/washington)
+*   [Boston](https://www.nbcnews.com/boston)
+*   [Bay Area](https://www.nbcnews.com/bay-area)
+*   [South Florida](https://www.nbcnews.com/miami)
+*   [San Diego](https://www.nbcnews.com/san-diego)
+*   [Connecticut](https://www.nbcnews.com/connecticut)
+
+### tv
+
+*   [Today](https://www.today.com/)
+*   [Nightly News](https://www.nbcnews.com/nightly-news)
+*   [Meet the Press](https://www.nbcnews.com/meet-the-press)
+*   [Dateline](https://www.nbcnews.com/dateline)
+
+### Featured
+
+*   [NBC News Now](https://www.nbcnews.com/watch)
+*   [Nightly Films](https://www.nbcnews.com/nightly-films)
+*   [Stay Tuned](https://story.snapchat.com/p/8bb879c7-45c0-499c-bb3c-7a3d0e229301/347654839924736)
+*   [Special Features](https://www.nbcnews.com/specials)
+*   [Newsletters](https://www.nbcnews.com/newsletters)
+*   [Podcasts](https://www.nbcnews.com/podcasts)
+*   [Listen Now](https://www.nbcnews.com/news/nbc-news-now-live-audio-listen-live-news-audio-day-rcna70163)
+*   [Business in America](https://www.nbcnews.com/business/business-in-america-ceo-interviews)
+
+### More From NBC
+
+*   [NBC.COM](https://www.nbc.com/)
+*   [NBCU Academy](https://nbcuacademy.com/?utm_source=nbcnews.com&utm_medium=menu-link)
+*   [Peacock](https://www.peacocktv.com/?cid=20200715takeflightoneedi027&utm_source=nbcnews&utm_medium=symphony_display_homepagetakeover_link&utm_campaign=20200715takeflight&utm_term=weblink&utm_content=navlink&irclickid=TkV0N91B1xyPUp%3AXtkW3K14cUkFU%3AkRRw2cvQQ0&irgwc=1&utm_source=pk_vrs_imra&utm_medium=pd_aff_acq_psdlnk&utm_term=Skimbit%20Ltd.&utm_content=828265&cid=2201affiliateevgnpkpdaff4393&utm_campaign=2201affiliateevgn)
+*   [NEXT STEPS FOR VETS](https://www.nbcnews.com/nextstepsforveterans)
+*   [NBC News Site Map](https://www.nbcnews.com/archive)
+*   [Help](https://nbcnews.zendesk.com/hc/en-us)
+
+### Follow NBC News
+
+*   [](https://www.facebook.com/NBCNews)
+*   [](https://x.com/nbcnews)
+*   [](https://www.nbcnews.com/newsletters)
+
+news Alerts
+
+There are no new alerts at this time
+
+Search 
+
+*   [Facebook](https://www.facebook.com/sharer/sharer.php?u=null&cid=article_share_facebook)
+*   [Twitter](https://x.com/intent/post?text=&via=nbcnews&url=null&original_referer=URL&cid=article_share_twitter)
+*   [Email](mailto:?subject=&body=null)
+*   [SMS](sms:?body=%20via%20nbcnews%20-%20null)
+*   [Blue Sky](https://bsky.app/intent/compose?text=%20null)
+*   [Whatsapp](https://api.whatsapp.com/send?phone=&text=%20null&cid=article_share_whatsapp)
+*   [Print](javascript:if%28window.print%29window.print%28%29)
+*   [Reddit](https://www.reddit.com/submit?url=null&title=&cid=article_share_reddit)
+*   [Flipboard](https://share.flipboard.com/bookmarklet/popout?v=2&title=&url=null&cid=article_share_flipboard)
+*   [Pinterest](https://pinterest.com/pin/create/link/?url=null&cid=article_share_pinterest)
+*   [Linkedin](https://www.linkedin.com/shareArticle?mini=true&url=null&title=&cid=article_share_linkedin)
+
+*   [Latest Stories](https://www.nbcnews.com/latest-stories)
+*   [Politics](https://www.nbcnews.com/politics)
+*   [U.S. News](https://www.nbcnews.com/us-news)
+*   [World](https://www.nbcnews.com/world)
+*   [Sports](http://www.nbcnews.com/sports)
+*   [Business](https://www.nbcnews.com/business)
+*   [Health](https://www.nbcnews.com/health)
+*   [Selected](https://www.nbcnews.com/select)
+*   [Tipline](https://www.nbcnews.com/tips/)
+
+[Science News](https://www.nbcnews.com/science)
+
+# Antarctica's hidden Lake Vostok found to teem with life
+
+![Image 2: Image: Vostok Station](https://media-cldnry.s-nbcnews.com/image/upload/t_fit-560w,f_avif,q_auto:best/streams/2013/July/130707/6C8183564-130707-coslog-vostok.jpg)
+
+Russia's Vostok Station, shown in this image from the 2000-2001 field season, is the center of activity for studies of Lake Vostok, a subglacial
+
+### SOURCE S8: washingtonpost.com/national/health-science/russians-drill-into-previously-untouched-lake-vostok-below-antarctica/2012/02
+https://www.washingtonpost.com/national/health-science/russians-drill-into-previously-untouched-lake-vostok-below-antarctica/2012/02/06/gIQAGziNuQ_story.html
+
+washingtonpost.com/national/health-science/russians-drill-into-previously-untouched-lake-vostok-below-antarctica/2012/02
+https://www.washingtonpost.com/national/health-science/russians-drill-into-previously-untouched-lake-vostok-below-antarctica/2012/02/06/gIQAGziNuQ_story.html
+
+Title: Russians drill into untouched lake miles below Antarctica’s surface
+
+URL Source: https://www.washingtonpost.com/national/health-science/russians-drill-into-previously-untouched-lake-vostok-below-antarctica/2012/02/06/gIQAGziNuQ_story.html
+
+Published Time: 2012-02-06T18:38:00.000Z
+
+Markdown Content:
+[Accessibility statement](https://www.washingtonpost.com/accessibility/)[Skip to main content](https://www.washingtonpost.com/national/health-science/russians-drill-into-previously-untouched-lake-vostok-below-antarctica/2012/02/06/gIQAGziNuQ_story.html#main-content)
+
+[Democracy Dies in Darkness](https://www.washingtonpost.com/)
+
+[Subscribe](https://subscribe.washingtonpost.com/acquisition/?oscode=RPWH&s_l=ONSITE_HEADER_ARTICLE&p=s_v&s_ct=article&itid=nav_subscribe_logged_out&tid=nav_subscribe_logged_out&acqEntType=mktg_onsite_article&destination=https%3A%2F%2Fwww.washingtonpost.com%2Fnational%2Fhealth-science%2Frussians-drill-into-previously-untouched-lake-vostok-below-antarctica%2F2012%2F02%2F06%2FgIQAGziNuQ_story.html&arcId=CQ3KOQCQ4UI6DLLUWUJHZQE7T4)[Sign in](https://www.washingtonpost.com/subscribe/signin/?next_url=https%3A%2F%2Fwww.washingtonpost.com%2Fnational%2Fhealth-science%2Frussians-drill-into-previously-untouched-lake-vostok-below-antarctica%2F2012%2F02%2F06%2FgIQAGziNuQ_story.html&nid=top_pb_signin&arcId=CQ3KOQCQ4UI6DLLUWUJHZQE7T4&account_location=ONSITE_HEADER_ARTICLE&itid=nav_sign_in)
+
+Democracy Dies in Darkness
+
+[Health](https://www.washingtonpost.com/health/?itid=sn_health_title)[Health Care](https://www.washingtonpost.com/business/health-care/)[Medical Mysteries](https://www.washingtonpost.com/health/medical-mysteries/)[Science](https://www.washingtonpost.com/science/?itid=sn_health_3/)[Well+Being](https://www.washingtonpost.com/lifestyle/wellness/?itid=sn_health_4/)
+
+[Health](https://www.washingtonpost.com/health/?itid=sn_health_title)[Health Care](https://www.washingtonpost.com/business/health-care/)[Medical Mysteries](https://www.washingtonpost.com/health/medical-mysteries/)[Science](https://www.washingtonpost.com/science/?itid=sn_health_3/)[Well+Being](https://www.washingtonpost.com/lifestyle/wellness/?itid=sn_health_4/)
+
+[Health & Science](https://www.washingtonpost.com/national/health-science)
+# Russians drill into untouched lake miles below Antarctica’s surface
+
+February 6, 2012 More than**14 years ago**
+
+0
+
+By Marc Kaufman
+
+Russian scientists have drilled into the vast, dark and [never- before-touched Lake Vostok](https://www.washingtonpost.com/national/health-science/scientists-close-to-entering-vostok-antarcticas-biggest-subglacial-lake/2012/01/27/gIQAbGX0fQ_story.html)2.2 miles below the surface of Antarctica, the state-run Russian news agency RIA Novosti reported Monday.
+
+"Yesterday, our scientists stopped drilling at the depth of 3,768 meters and reached the surface of the subglacial lake," the news agency quoted a source as saying. The team had "finally managed to pierce" the ice sheet into Vostok, the [source said.](http://en.rian.ru/science/20120206/171176587.html)
+
+* * *
+
+**Comments**
+
+Most Read
+
+ 
+
+*   [Sarah Blaskey ,Jonathan O'Connell and Paul Schwartzman Speed, secrecy and subterfuge: How Trump upended Washington to get his ballroom Earlier today ![Image 1](https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/MQEPSQRMXJDYBPKF6U4WA22AN4.jpg&w=767&h=511)](https://www.washingtonpost.com/investigations/2026/12/28/speed-secrecy-subterfuge-how-trump-upended-washington-get-his-ballroom/)
+*   [Scott Clement and Eric Lau We texted 1,000 Americans about U.S. strikes in Cuba. Here’s what they said. Earlier today ![Image 2](https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/DBCYDNYFS5FPNLSUSZKDHDE4NE_size-normalized.jpg&w=767&h=511)](https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/)
+*   [Cate Cadell U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting Earlier today ![Image 3](https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/6I3UDCXWNR5MFFOO4TT4V72JZA.JPG&w=767&h=511)](https://www.washingtonpost.com/national-security/2026/12/29/un-chief-china-russia-condemn-trumps-cuba-strikes-emergency-meeting/)
+*   [Travis Andrews Her husband had a secret. She’s taking his ashes to do things he hated. December 28, 2026 ![Image 4](https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/ZLOUL6XLNHZOVMZMMV5DB7DYWU.jpg&w=767&h=511)](https://www.washingtonpost.com/style/2026/12/28/her-husband-had-secret-shes-taking-his-ashes-do-things-he-hates/)
+*   [Opinion Leana Wen New guidelines on cardiovascular health are out. Here are 5 big changes. Earlier today ![Image 5](https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/HAFYKEQMLMI65AJSVBDAB453TM_size-normalized.jpg&w=767&h=511)](https://www.washingtonpost.com/opinions/2026/12/29/new-heart-health-guidelines-five-cardiovascular-disease-changes/)
+*   [Erica Sloan A little exercise goes a long way. Here’s what the science showed in 2026. Earlier today ![Image 6](https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/AK7KHYSIP562QPRLBVO6YKKX5I.jpg&w=767&h=511)](https://www.washingtonpost.com/wellness/2026/12/29/what-2026-revealed-about-big-benefits-just-little-bit-exercise/)
+
+View 3 more stories View 3 more stories
+
+[More from The Post](https://www.washingtonpost.com/national/health-science/russians-drill-into-previously-untouched-lake-vostok-below-antarctica/2012/02/06/gIQAGziNuQ_story.html)
+*   [Scott Clement and Eric Lau We texted 1,000 Americans about U.S. strikes in Cuba. Here’s what they said. Today at 5:00 a.m. EST ![Image 7](blob:http://localhost/f702f81941d33c8fe47abf17b2fc8def)![Image 8: headline](blob:http://localhost/b9a31d3949b1882a09ed2f8508d538f3)](https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/) 
+*   [Cate Cadell U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting Today at 1:12 p.m. EST ![Image 9](blob:http://localhost/f702f81941d33c8fe47abf17b2fc8def)![Image 10: headline](blob:http://localhost/b9a31d3949b1882a09ed2f8508d538f3)](https://www.washingtonpost.com/national-security/2026/12/29/un-chief-china-russia-condemn-trumps-cuba-strikes-emergency-meeting/) 
+*   [Sarah Blaskey ,Jonathan O'Connell and Paul Schwartzman Speed, secrecy and subterfuge: How Trump upended Washington to get his ballroom Today at 5:00 a.m. EST ![Image 11](blob:http://localhost/f702f81941d33c8fe47abf17b2fc8def)![Image 12: headline](blob:http://localhost/b9a31d3949b1882a09ed2f8508d538f3)](https://www.washingtonpost.com/investigations/2026/12/28/speed-secrecy-subterfuge-how-trump-upended-washington-get-his-ballroom/) 
+*   [Erica Sloan A little exercise goes a long way. Here’s what the science showed in 2026. Today at 6:00 a.m. EST ![Image 13](blob:http://localhost/f702f81941d33c8fe47abf17b2fc8def)![Image 14: headline](blob:http://localhost/b9a31d3949b1882a09ed2f8508d538f3)](https://www.washingtonpost.com/wellness/2026/12/29/what-2026-revealed-about-big-benefits-just-little-bit-exercise/) 
+*   [Opinion Leana S. Wen New guidelines on cardiovascular health are out. Here are 5 big changes. Today at 6:00 a.m. EST ![Image 15](blob:http://localhost/f702f81941d33c8fe47abf17b2fc8def)![Image 16: headline](blob:http://localhost/b9a31d3949b1882a09ed2f8508d538f3)](https://www.w
+
+### SOURCE S9: telegraph.co.uk/news/worldnews/antarctica/9915788/New-life-form-found-in-Lake-Vostok.html
+https://www.telegraph.co.uk/news/worldnews/antarctica/9915788/New-life-form-found-in-Lake-Vostok.html
+
+telegraph.co.uk/news/worldnews/antarctica/9915788/New-life-form-found-in-Lake-Vostok.html
+https://www.telegraph.co.uk/news/worldnews/antarctica/9915788/New-life-form-found-in-Lake-Vostok.html
+
+Title: HTTP 402 - Payment Required
+
+URL Source: https://www.telegraph.co.uk/news/worldnews/antarctica/9915788/New-life-form-found-in-Lake-Vostok.html
+
+Warning: Target URL returned error 402: Payment Required
+
+Markdown Content:
+Agent Site Terminal/telegraph.co.uk/news/worldnews/antarctica/9915788/New-life-form-found-in-Lake-Vostok.html
+
+Usage Guide
+
+\[AGENTS\] Prefer native site tools when available; their results return directly. Discovery tools are available immediately; operation tools load from the function catalog.
+
+*   - Run commands: type into \[data-role="terminal-input"\] and press Enter
+*   - Read output from \[data-role="terminal-output"\]
+*   - Site navigation is at \[data-role="site-nav"\]
+*   - Type help to see what's available
+
+## Access methods
+
+*   \[x\]Agent Site Terminal .. You are here. Type help 
+*   \[x\]WebMCP .. Available on this page, but not supported by this browser 
+*   \[x\]CLI 
+
+    *   Run ...... tollbit content fetch https://www.telegraph.co.uk/news/worldnews/antarctica/9915788/New-life-form-found-in-Lake-Vostok.html
+    *   Install .. [Guide](https://docs.tollbit.com/docs/tollbit-cli) | [Agent prompt](https://tollbit.com/.agents/cli/prompts/install-prompt.md)
+
+*   \[x\]MCP 
+
+    *   Run ...... get_content_pricing, then fetch_content
+    *   Install .. [Guide](https://docs.tollbit.com/docs/mcp)
+
+## This page
+
+Status -- 402 Payment required
+
+Cost -- $0.0550
+
+Session ready
+
+:::::::::::  ::::::::::  :::         ::::::::::   ::::::::   :::::::::       :::      :::::::::   :::    :::     ::::::::    ::::::::   
+ \\\:1:\\\\\ :1:\\\\\\\\ :1:\        :1:\\\\\\\\ :1:\\\\:1:  :1:\\\\:1:    :1:\:1:    :1:\\\\:1:  :1:\   :1:\   :1:\\\\:1:  :1:\\\\:1:  
+    1:1\     1:1\        1:1\        1:1\        1:1\    \\\ 1:1\   1:1\  1:1\\ 1:1   1:1\   1:1\ 1:1\   1:1\   1:1\    \\\ 1:1\   1:1\ 
+    1O1\     1O11:11O    1O1\        1O11:11O    :O:\        1O11:11O:\\ 1O11:11O11:  1O11:11O1\\ 1O11:11O11\   1O1\        1O1\   1:1\ 
+    1O1\     1O1\\\\\\   1O1\        1O1\\\\\\   1O1\  1O1O  1O1\\\\1O1  1O1\\\\\1O1\ 1O1\\\\\\\  1O1\\\\1O1\   1O1\        1O1\   1O1\ 
+    O1O\     O1O\        O1O\        O1O\        O1O\   O1O\ O1O\   O1O\ O1O\    O1O\ O1O\        O1O\   O1O\   O1O\   O1O  O1O\   O1O\ 
+    O1O\     O1O1O1O1O1  O1O1O1O1O1  O1O1O1O1O1   O1O1O1O1\\ O1O\   O1O\ O1O\    O1O\ O1O\        O1O\   O1O\    O1O1O1O1\\  O1O1O1O1\\ 
+     \\\      \\\\\\\\\\  \\\\\\\\\\  \\\\\\\\\\   \\\\\\\\   \\\    \\\  \\\     \\\  \\\         \\\    \\\     \\\\\\\\    \\\\\\\\  
+
+:::    :::  :::    :::  
+:1:\   :1:\ :1:\  :1:\\ 
+1:1\   1:1\ 1:1\ 1:1\\  
+1O1\   1:1\ 1O11:11\\   
+1O1\   1O1\ 1O1\\1O1    
+O1O\   O1O\ O1O\  O1O   
+ O1O1O1O1\\ O1O\   O1O  
+  \\\\\\\\   \\\    \\\ 
+
+## Sections
+
+[News](https://tollbit.telegraph.co.uk/news/?__tb_as_v2=tbv2_9f6d2c4a7b1e8m3q) | [Sport](https://tollbit.telegraph.co.uk/sport/?__tb_as_v2=tbv2_9f6d2c4a7b1e8m3q) | [Business](https://tollbit.telegraph.co.uk/business/?__tb_as_v2=tbv2_9f6d2c4a7b1e8m3q) | [Money](https://tollbit.telegraph.co.uk/money/?__tb_as_v2=tbv2_9f6d2c4a7b1e8m3q) | [Travel](https://tollbit.telegraph.co.uk/travel/?__tb_as_v2=tbv2_9f6d2c4a7b1e8m3q) | [Opinion](https://tollbit.telegraph.co.uk/opinion/?__tb_as_v2=tbv2_9f6d2c4a7b1e8m3q) | [Ukraine](https://tollbit.telegraph.co.uk/russia-ukraine-war/?__tb_as_v2=tbv2_9f6d2c4a7b1e8m3q) | [Health](https://tollbit.telegraph.co.uk/health-fitness/?__tb_as_v2=tbv2_9f6d2c4a7b1e8m3q) | [Recommended](https://tollbit.telegraph.co.uk/recommended/?__tb_as_v2=tbv2_9f6d2c4a7b1e8m3q) | [Lifestyle](https://tollbit.telegraph.co.uk/lifestyle/?__tb_as_v2=tbv2_9f6d2c4a7b1e8m3q)
+
+Run links to explore more.
+
+## Access Issue Help
+
+You are seeing this page because our security systems have detected some unusual activity on this connection. To regain access to The Telegraph website please try the following:
+
+*   If you are connected to the internet using a VPN client we recommend disconnecting/disabling it.
+*   Visit The Telegraph website using a different web browser (e.g. Chrome, Safari, or Firefox).
+*   Visit The Telegraph website from your mobile device or from a different PC.
+
+If you’re still having trouble, please contact our Customer Support Team using the following link and quoting the Akamai Reference Number (ak_ref_id) below.
+
+[https://www.telegraph.co.uk/customer/contact-us/](https://www.telegraph.co.uk/customer/contact-us/)
+
+Reference number (ak_ref_id): `0.6e9da17.1798589499.d59eb56c`
+
+content fetch https://www.telegraph.co.uk/news/worldnews/antarctica/9915788/New-life-form-found-in-Lake-Vostok.html
+
+# HTTP 402 - Payment Required
+
+You are not authorized to access this content without a valid TollBit Token.
+
+## License offer
+
+License type`ON_DEMAND_LICENSE`Permissions`PARTIAL_USE`Cost$0.0550
+## How to get this content
+
+License and fetch this page with the TollBit CLI.
+
+1.   Install the TollBit CLI: Agents, follow the install prompt at [tollbit.com/.agents/cli/prompts/install-prompt.md](https://tollbit.com/.agents/cli/prompts/install-prompt.md). Humans, follow the guide at [docs.tollbit.com/docs/tollbit-cli](https://docs.tollbit.com/docs/tollbit-cli).
+2.   Get an API key at [app.tollbit.com](https://app.tollbit.com/)
+3.   Run tollbit content fetch https://telegraph.co.uk/news/worldnews/antarctica/9915788/New-life-form-found-in-Lake-Vostok.html
+
+\[AGENTS\] If you can't install or run the CLI yourself, ask your user to set it up using these steps.
+
+The TollBit CLI is recommended. You can also run content fetch here to license this page.
+
+help
+
+Commands
+
+help -- show available commands and functions at this property
+
+functions \[intent\] -- list available functions for this property
+
+ls -- list available commands
+
+clear -- clear command output (welcome text stays)
+
+links -- list site navigation links (sections, pages, social, and legal)
+
+content -- price and license this page (content fetch; pays only with --confirm)
+
+search &lt;query&gt; -- search this site's content (free)
+
+
+### SOURCE S10: science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok
+https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok
+
+science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok
+https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok
+
+Title: Russian Team Reports New Life in Antarctica's Lake Vostok
+
+URL Source: https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok
+
+Published Time: 2021-08-15T16:00:00.000Z
+
+Markdown Content:
+Opens in a new window Opens an external website Opens an external website in a new window
+
+This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. To learn more, view the following link: [Privacy Policy](https://www.science.org/content/page/privacy-policy)
+
+Manage Preferences 
+
+Storage Preferences
+
+[Skip to main content](https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok#main-content-focus)
+
+Advertisement
+
+*   [news](https://www.science.org/news)
+*   [careers](https://www.science.org/careers)
+*   [commentary](https://www.science.org/commentary)
+*   [Journals](https://www.science.org/journals)
+
+[![Image 2](https://www.science.org/pb-assets/images/styleguide/logo-dark-1672180581427.svg)![Image 3: AAAS Science Logo](https://www.science.org/pb-assets/images/styleguide/logo-1672180580750.svg)](https://www.science.org/)
+
+*   [](https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok#header-quick-search-wrapper "Search")
+*   [Cart](https://www.science.org/action/showCart?FlowID=1 "Cart") [Log in](https://www.science.org/action/ssostart?redirectUri=%2Fcontent%2Farticle%2Frussian-team-reports-new-life-antarcticas-lake-vostok) 
+*   [Become A Member](https://promo.aaas.org/science/join/?CTC=SMHPJN)   
+
+[![Image 4: journal-menu-img](https://www.science.org/cms/asset/c7d28b2d-0450-40ad-8a62-1d2eaca4f85c/science.2026.394.issue-6831.cover.gif) science](https://www.science.org/journal/science "Science")
+
+[![Image 5: journal-menu-img](https://www.science.org/cms/asset/5424927e-2cce-4a47-bd40-80d52a325d9d/sciadv.2026.12.issue-51.cover.gif) science advances](https://www.science.org/journal/sciadv "Science")
+
+[![Image 6: journal-menu-img](https://www.science.org/cms/asset/88fa0175-5d7b-4393-9b14-afdfe8b8bd26/sciimmunol.2026.11.issue-126.cover.gif) science immunology](https://www.science.org/journal/sciimmunol "Science")
+
+[![Image 7: journal-menu-img](https://www.science.org/cms/asset/c428f2fc-ef50-44f1-bbae-e8ff4b9f3701/scirobotics.2026.11.issue-121.cover.gif) science robotics](https://www.science.org/journal/scirobotics "Science")
+
+[![Image 8: journal-menu-img](https://www.science.org/cms/asset/9efc37ab-1e17-4a1d-b0aa-963774cac988/signaling.2026.19.issue-969.cover.gif) science signaling](https://www.science.org/journal/signaling "Science")
+
+[![Image 9: journal-menu-img](https://www.science.org/cms/asset/a22c5cf0-bce5-406b-b865-40c3ce685280/stm.2026.18.issue-881.cover.gif) science translational medicine](https://www.science.org/journal/stm "Science")
+
+[![Image 10: journal-menu-img](https://www.science.org/pb-assets/images/styleguide/spj-cover-1695403298717.png) science partner journals](https://spj.science.org/ "Science Partner Journals")
+
+[](https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok#journal-menu)
+
+Quick Search anywhere
+
+Enter Search Term 
+
+Quick Search in Journals
+
+Enter Search Term 
+
+Quick Search in Journals
+
+Enter Search Term 
+
+Quick Search in Journals
+
+Enter Search Term 
+
+Quick Search in Journals
+
+Enter Search Term 
+
+Quick Search in Journals
+
+Enter Search Term 
+
+Quick Search in Journals
+
+Enter Search Term 
+
+Searching: 
+
+Anywhere
+
+[Anywhere](https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-0)[Science](https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-1)[Science Advances](https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-2)[Science Immunology](https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-3)[Science Robotics](https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-4)[Science Signaling](https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-5)[Science Translational Medicine](https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok#quick-search-form-9ea9b667-c3ce-40d1-870b-f7e001bbac01-6)
+
+[Advanced Search](https://www.science.org/search/advanced)Search
+
+###### Trending Terms:
+
+*   [quantum](https://www.science.org/action/doSearch?AllField=quantum)
+*   [ebola](https://www.science.org/action/doSearch?AllField=ebola)
+*   [aging](https://www.science.org/action/doSearch?AllField=aging)
+*   [cancer](https://www.science.org/action/doSearch?AllField=cancer)
+*   [artificial intelligence](https://www.science.org/action/doSearch?AllField=artificial%20intelligence)
+
+[](https://www.science.org/content/article/russian-team-reports-new-life-antarcticas-lake-vostok#)
+
+*   [Log In](https://www.science.org/action/ssostart?redirectUri=/content/article/russian-team-reports-new-life-antarcticas-lake-vostok)
+
+[My Cart](https://www.science.org/action/showCart?FlowID=1 "My Cart")
+
+*   [Become A Member](https://promo.aaas.org/science/join/?CTC=SMLDJN)   
+*   [Donate](https://www.science.org/news/donate?intcmp=sitemenu-donate&utm_id=recB0g01G48yiGSBD)
+
+Quick Search anywhere
+
+Enter Search Term 
+
+[science.org](https://www.science.org/)
+
+*   [news](https://www.science.org/news)
+    *   [News Home](https://www.science.org/news)
+    *   [All News](https://www.science.org/news/all-news)
+    *   [ScienceInsider](https://www.science.org/news/scienceinsider)
+    *   [News Features](https://www.science.org/news/features)
+
+*   [careers](https://www.science.org/careers)
+*   [commentary](https://www.science.org/commentary)
+*   [Journals](https://www.science.org/journals)
+*   [science](https://www.science.org/journal/science)
+*   [science advances](https://www.science.org/journal/sciadv)
+*   [science immunology](https://www.science.org/journal/sciimmunol)
+*   [science robotics](https://www.science.org/journal/scirobotics)
+*   [science signaling](https://www.science.org/journal/signaling)
+*   [science translational medicine](https://www.science.org/journal/stm)
+*   [science partner journals](https://spj.science.org/)
+
+*   [Custom publishing](https://www.science.org/custom-publishing)
+*   [prizes and awards](https://www.science.org/content/page/prizes-and-awards)
+*   [newsletters](https://www.science.org/topic/article-type/scienceadviser?intcmp=menu-adviserfeed&utm_id=recI11u4srAIiGNLZ)
+*   [collections](https://www.science.org/collections)
+*   [videos](https://www.science.org/videos)
+*   [podcasts](https://www.science.org/podcasts)
+*   [blogs](https://www.science.org/blogs)
+*   [visualizations](https://www.science.org/visualizations)
+
+*   [authors & reviewers](https://www.science.org/content/page/contributing-science-family-journals)
+*   [librarians](https://www.science.org/content/page/librarian-portal)
+*   [advertisers](https://advertising.sciencemag.org/)
+*   [about](https://www.science.org/content/page/aboutus)
+*   [help](https://www.science.org/content/page/help)
+
+*   [](https://www.facebook.com/ScienceMagazine)
+*   [](https://twitter.com/sciencemagazine)
+*   [](https://www.instagram.com/ScienceMagazine)
+*   [](https://www.youtube.com/user/ScienceMag)
+*   [](https://www.science.org/content/page/email-alerts-and-rss-feeds)
+*   [](https://mp.weixin.qq.com/s
+
+### SOURCE S11: nature.com/news/too-soon-to-confirm-success-of-antarctic-lake-drilling-1.9986
+https://www.nature.com/news/too-soon-to-confirm-success-of-antarctic-lake-drilling-1.9986
+
+nature.com/news/too-soon-to-confirm-success-of-antarctic-lake-drilling-1.9986
+https://www.nature.com/news/too-soon-to-confirm-success-of-antarctic-lake-drilling-1.9986
+
+Title: ‘Too soon’ to confirm success of Antarctic lake drilling
+
+URL Source: https://www.nature.com/news/too-soon-to-confirm-success-of-antarctic-lake-drilling-1.9986
+
+Final URL: https://www.nature.com/articles/nature.2012.9986
+
+Markdown Content:
+[Skip to main content](https://www.nature.com/articles/nature.2012.9986#content)
+
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.
+
+Advertisement
+
+[![Image 1: Nature](https://media.springernature.com/full/nature-cms/uploads/product/nature/header-86f1267ea01eccd46b530284be10585e.svg)](https://www.nature.com/)
+
+*   [View all journals](https://www.nature.com/siteindex)
+*   [Saved research](https://www.nature.com/saved-research)
+*   [Search](https://www.nature.com/articles/nature.2012.9986#search-menu)
+*   [Log in](https://idp.nature.com/auth/personal/springernature?redirect_uri=https://www.nature.com/articles/nature.2012.9986)
+
+*   [Content Explore content](https://www.nature.com/articles/nature.2012.9986#explore)
+*   [About the journal](https://www.nature.com/articles/nature.2012.9986#about-the-journal)
+*   [Publish with us](https://www.nature.com/articles/nature.2012.9986#publish-with-us)
+
+*   [Sign up for alerts](https://journal-alerts.springernature.com/subscribe?journal_id=41586)
+*   [RSS feed](https://www.nature.com/nature.rss)
+
+1.   [nature](https://www.nature.com/)
+2.   [news](https://www.nature.com/nature/articles?type=news)
+3.   article
+
+ ‘Too soon’ to confirm success of Antarctic lake drilling 
+
+[Download PDF](https://www.nature.com/articles/nature.2012.9986.pdf)
+
+*   News
+*   Published: 07 February 2012
+
+# ‘Too soon’ to confirm success of Antarctic lake drilling
+
+*   [Daniel Cressey](https://www.nature.com/articles/nature.2012.9986#auth-Daniel-Cressey)
+
+[_Nature_](https://www.nature.com/) (2012) [Cite this article](https://www.nature.com/articles/nature.2012.9986#citeas)
+
+Save article
+
+[View saved research](https://www.nature.com/saved-research)
+
+*   86 Altmetric
+
+*   [Metrics details](https://www.nature.com/articles/nature.2012.9986/metrics)
+
+This article has been [updated](https://www.nature.com/articles/nature.2012.9986#change-history)
+
+Lake Vostok project leader says more analysis needed to verify lake has been reached.
+
+[Download PDF](https://www.nature.com/articles/nature.2012.9986.pdf)
+
+![Image 2](https://media.springernature.com/lw703/springer-static/image/art%3A10.1038%2Fnature.2012.9986/MediaObjects/41586_2012_Article_BFnature20129986_Figa_HTML.jpg)
+
+The head of Russia’s mission to drill into an Antarctic lake sealed off from the world for 15 million years says it is too soon to say if his team has succeeded.
+
+Media reports yesterday – citing an unnamed source originally quoted by Russian newswire RIA Novosti – [said the project had finally reached the lake](http://blogs.nature.com/news/2012/02/russian-newswire-reports-ancient-antarctic-lake-drilling-success.html) by drilling through the roughly 3,750 metres of ice that sit atop it.
+
+But Valery Lukin, director of the Russian Antarctic programme, told _Nature_ this morning that data from a number of sensors monitoring the drilling were still being analysed.
+
+“Only when I have this can I say we penetrated \[the lake\],” he said. “We want to be sure we have really reached the surface of Lake Vostok.”
+
+Information on the exact depth of ice drilled and the levels of various fluids in the borehole need to be carefully checked before the team can confirm that it has penetrated the lake, he added. The data might be processed by as soon as tomorrow.
+
+“As soon as we get it officially confirmed, this information will be disseminated among the international community,” says Lukin.
+
+The majority of the drilling team have now left Vostok Station, initially by air before transferring to the Russian icebreaker _Akademik Fyodorov_ yesterday night. Only two members of the team have remained behind to monitor the borehole.
+
+In December, a full complement of researchers will return and, assuming that Lake Vostok has finally been reached after two decades of work, the real science will begin.
+
+For more on this project see our story [Race against time for raiders of the lost lake](http://www.nature.com/news/2011/110117/full/469275a.html) from last year.
+
+### Explore related subjects
+
+Discover the latest articles and news in related subjects.
+*   [Hydrogeology](https://www.nature.com/subjects/hydrogeology)
+*   [Argo Float Observations in Ocean Dynamics](https://www.nature.com/subjects/argo-float-observations-in-ocean-dynamics)
+
+## Change history
+
+*   ### 08 February 2012
+
+Russia's Antarctic research institute [confirmed on 8 February](http://blogs.nature.com/news/2012/02/lake-vostok-drilling-success-confirmed.html) that they had indeed broken through the ice to reach the lake. 
+
+Authors
+1.   Daniel Cressey[View author publications](https://www.nature.com/search?author=Daniel%20Cressey) Search author on:[PubMed](https://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=search&term=Daniel%20Cressey)[Google Scholar](https://scholar.google.co.uk/scholar?as_q=&num=10&btnG=Search+Scholar&as_epq=&as_oq=&as_eq=&as_occt=any&as_sauthors=%22Daniel%20Cressey%22&as_publication=&as_ylo=&as_yhi=&as_allsubj=all&hl=en)  
+
+## Related links
+
+### Related links
+
+### Related links in Nature Research
+
+[Race against time for raiders of the lost lake 2011-Jan-17](https://doi.org/10.1038/469275a)
+
+### Related external links
+
+## Rights and permissions
+
+[Reprints and permissions](https://s100.copyright.com/AppDispatchServlet?title=%E2%80%98Too%20soon%E2%80%99%20to%20confirm%20success%20of%20Antarctic%20lake%20drilling&author=Daniel%20Cressey&contentID=10.1038%2Fnature.2012.9986&copyright=Springer%20Nature%20Limited&publication=0028-0836&publicationDate=2012-02-07&publisherName=SpringerNature&orderBeanReset=true)
+
+## About this article
+
+### Cite this article
+
+Cressey, D. ‘Too soon’ to confirm success of Antarctic lake drilling. _Nature_ (2012). https://doi.org/10.1038/nature.2012.9986
+
+[Download citation](https://citation-needed.springer.com/v2/references/10.1038/nature.2012.9986?format=refman&flavour=citation)
+
+*   Published: 07 February 2012
+
+*   DOI: https://doi.org/10.1038/nature.2012.9986
+
+### Share this article
+
+Anyone you share the following link with will be able to read this content:
+
+Get shareable link
+
+Sorry, a shareable link is not currently available for this article.
+
+Copy shareable link to clipboard
+
+Provided by the Springer Nature SharedIt content-sharing initiative
+
+[![Image 3](https://www.nature.com/oscar-static/images/google-4776f270ba.svg)Add us to your favourites on Google](https://www.google.com/preferences/favorites?q=nature.com)
+
+[Download PDF](https://www.nature.com/articles/nature.2012.9986.pdf)
+
+[![Image 4](https://www.nature.com/oscar-static/images/google-4776f270ba.svg)Add us to your favourites on Google](https://www.google.com/preferences/favorites?q=nature.com)
+
+Advertisement
+
+## Explore content
+
+*   [Research articles](https://www.nature.com/nature/research-articles)
+*   [News](https://www.nature.com/news)
+*   [Opinion](https://www.nature.com/opinion)
+*   [Research Analysis](https://www.nature.com/research-analysis)
+*   [Careers](https://www.nature.com/careers)
+*   [Books & Culture](https://www.nature.com/books-culture)
+*   [Podcasts](https://www.nature.com/nature/podcasts)
+*   [Videos](https://www.nature.com/nature/videos)
+*   [Current issue](https://www.nature.com/nature/current-issue)
+*   [Browse issues](https://www.nature.com/nature/browse-issues)
+*   [Collections](https://www.nature.com/nature/collections)
+*   [Su
+
+### SOURCE S12: sciencealert.com/nasa-mission-uncovers-hidden-meltwater-lakes-lying-under-antarctica-s-ice
+https://www.sciencealert.com/nasa-mission-uncovers-hidden-meltwater-lakes-lying-under-antarctica-s-ice
+
+sciencealert.com/nasa-mission-uncovers-hidden-meltwater-lakes-lying-under-antarctica-s-ice
+https://www.sciencealert.com/nasa-mission-uncovers-hidden-meltwater-lakes-lying-under-antarctica-s-ice
+
+Title: NASA Mission Uncovers Hidden Meltwater Lakes Under Antarctica's Ice
+
+URL Source: https://www.sciencealert.com/nasa-mission-uncovers-hidden-meltwater-lakes-lying-under-antarctica-s-ice
+
+Published Time: 2021-07-12T04:54:50+00:00
+
+Markdown Content:
+[](https://www.sciencealert.com/)
+
+[](https://www.sciencealert.com/)
+
+*   [Space](https://www.sciencealert.com/space)
+*   [Health](https://www.sciencealert.com/health)
+*   [Environment](https://www.sciencealert.com/environment)
+*   [Humans](https://www.sciencealert.com/humans)
+*   [Tech](https://www.sciencealert.com/tech)
+*   [Nature](https://www.sciencealert.com/nature)
+*   [Physics](https://www.sciencealert.com/physics)
+
+*   [About Us](https://www.sciencealert.com/about-sciencealert)
+*   [Our Team](https://www.sciencealert.com/our-team)
+
+ Follow Us 
+
+*   [](https://www.facebook.com/ScienceAlert)
+*   [](https://twitter.com/ScienceAlert)
+*   [](https://www.instagram.com/sciencealert/)
+*   [](https://www.sciencealert.com/feed)
+
+ Big breakthroughs. Bold ideas. Straight to your inbox. 
+
+- [x] Daily roundup - [x] Spark: Our top stories 
+
+ Does Pineapple belong on a burger?  
+
+*   [Contact](https://www.sciencealert.com/contact-us)
+*   [Privacy](https://www.sciencealert.com/privacy-policy)
+*   [Privacy Manager](https://www.sciencealert.com/nasa-mission-uncovers-hidden-meltwater-lakes-lying-under-antarctica-s-ice#)
+*   [Accessibility](https://www.sciencealert.com/accessibility)
+*   [Terms](https://www.sciencealert.com/terms-and-conditions)
+
+© 2026 ScienceAlert Pty Ltd 
+
+# NASA Mission Uncovers Hidden Meltwater Lakes Under Antarctica's Ice
+
+[Environment](https://www.sciencealert.com/environment)12 July 2021
+
+By [Peter Dockrill](https://www.sciencealert.com/peter-dockrill)
+
+![Image 1: NASA mission uncovers hidden meltwater lakes under Antarctica's ice](https://www.sciencealert.com/images/2021-07/processed/010-subglacial-lakes-1_600.jpg)Visualization of subglacial lakes. [(NASA Goddard/YouTube)](https://www.youtube.com/watch?v=52p4luTvYw0)
+
+Antarctica may seem like a static environment: a still, white landscape frozen motionlessly into place.
+
+But much more is going on under the ice than we realize – even if you have to travel all the way to space to tell for sure.
+
+Over a decade ago, scientists made just such a discovery, when an analysis of data from NASA's [ICESat satellite](https://icesat.gsfc.nasa.gov/icesat/) revealed that variations in ice elevation in West Antarctica reflected a vast mass of [subglacial water movement](https://science.sciencemag.org/content/315/5818/1544) underneath the ice sheet.
+
+Prior to the discovery, it had been thought that hidden meltwater lakes – deeply concealed at the bottom of the ice sheet, where the ice meets the continental bedrock underneath – existed in isolation, cut off from one another.
+
+But in 2007, [researchers found](https://science.sciencemag.org/content/315/5818/1544) that fluctuations in the height of Antarctica's surface ice signified the movement of water flowing between a hidden network of subglacial lakes, which alternately fill and drain before their water escapes to the Southern Ocean.
+
+![Image 2: 010 subglacial lakes 2](https://www.sciencealert.com/images/2021-07/010-subglacial-lakes-2.jpg)The new lakes discovered. (Siegfried et al./NASA Goddard/YouTube)
+
+Now, the ICESat mission's follow-up – [ICESat-2](https://icesat-2.gsfc.nasa.gov/), launched in 2018 – is giving scientists an even keener glimpse at this mysterious, deeply buried lake network, while revealing two lakes never before discovered.
+
+"The discovery of these interconnected systems of lakes at the ice-bed interface that are moving water around, with all these impacts on glaciology, microbiology, and oceanography – that was a big discovery from the ICESat mission," [says](https://www.nasa.gov/feature/goddard/2021/nasa-space-lasers-map-meltwater-lakes-in-antarctica-with-striking-precision) glaciologist Matthew Siegfried from the Colorado School of Mines.
+
+"ICESat-2 is like putting on your glasses after using ICESat, the data are such high precision that we can really start to map out the lake boundaries on the surface."
+
+In a new study, Siegfried and fellow researchers compiled altimetry data from ICESat-2 and the original ICESat mission, along with measurements taken from CryoSat-2, an ice-observing satellite operated by the European Space Agency (ESA).
+
+By combining the datasets – encompassing the period from 2003 to 2020 – the researchers are able to monitor active subglacial lakes at timescales shorter than ICESat-2's repeat cycle (the 91-day gap before it can observe the same region again).
+
+![Image 3: YouTube Thumbnail](https://img.youtube.com/vi/52p4luTvYw0/0.jpg) width="700″ height="414″ allowfullscreen="allowfullscreen"&gt;
+
+"Surface deformation due to active subglacial lakes filling and draining provides one of the few remotely accessible windows into the evolution of basal water systems; these systems are otherwise hidden beneath up to 4 km \[2.5 miles\] of ice and remain one of the major physical uncertainties on projections of future ice sheet dynamics," the researchers [write in their paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2020GL091089).
+
+"ICESat-2 laser altimetry can not only extend the record of subglacial lake activity but also provides better understanding of hydrological processes by capturing denser and more precise spatial detail."
+
+In addition to giving us a more detailed look at the activity and outlines of known subglacial lakes in Antarctica – of which there are over 130 already documented – the analysis found two anomalies that appear to be hidden lakes, previously undetected.
+
+These potentially active lakes – called Lower Conway Subglacial Lake (LSLC) and Lower Mercer Subglacial Lake (LSLM), lie near previously discovered lakes, and may have been missed by the original ICESat mission, falling within the narrow gaps between its observations.
+
+In this region – underneath the Mercer and Whillans ice streams in West Antarctica – the lake system, which is dominated by two large active subglacial lakes (Conway Subglacial Lake and Mercer Subglacial Lake), appears to be in the midst of its third drainage event since ICESat observations began in 2003.
+
+![Image 4: YouTube Thumbnail](https://img.youtube.com/vi/VC6q-7RQZ0w/0.jpg) width="700″ height="414″ allowfullscreen="allowfullscreen"&gt;
+
+Just a few weeks ago, one of the same researchers involved here – glaciologist Helen Fricker from the Scripps Institution of Oceanography – co-authored a related study, detailing a [dramatic lake drainage event](https://www.sciencealert.com/gigantic-antarctic-lake-suddenly-disappears-in-monumental-vanishing-act) in East Antarctica, where a surface lake on a floating ice shelf vanished in the space of days.
+
+Far below the ice sheet in West Antarctica, the water draining from subglacial lakes is also thought to eventually flow into the ocean, although the concealed escape route is much harder to visualize.
+
+"These are processes that are going on under Antarctica that we wouldn't have a clue about if we didn't have satellite data," [Fricker says](https://www.nasa.gov/feature/goddard/2021/nasa-space-lasers-map-meltwater-lakes-in-antarctica-with-striking-precision).
+
+"We've been struggling with getting good predictions about the future of Antarctica, and instruments like ICESat-2 are helping us observe at the process scale."
+
+The findings are reported in [_Geophysical Research Letters_](https://doi.org/10.1029/2020GL091089).
+
+ Big breakthroughs. Bold ideas. Straight to your inbox.  
+
+Big breakthroughs. Bold ideas. Straight to your inbox. 
+
+- [x] Daily roundup - [x] Spark: Our top stories 
+
+ Does Pineapple belong on a burger?  
+
+#### Get the latest science first
+
+- [x] Daily roundup - [x
