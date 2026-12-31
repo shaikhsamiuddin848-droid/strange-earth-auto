@@ -272,7 +272,8 @@
   {
    "slug": "mariana-trench",
    "topic": "What They Found at the Bottom of the Mariana Trench (Challenger 1875, Trieste 1960, Cameron 2012, plastic + life, deep-sea mining race)",
-   "status": "active"
+   "status": "done",
+   "doneAt": "2026-12-31"
   },
   {
    "slug": "antarctica-subglacial-lakes",

@@ -85,28 +85,46 @@
    "seconds": 2377
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T10:38:53.473Z"
+   "at": "2026-12-31T10:41:11.054Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T09:27:43.591Z"
+   "at": "2026-12-31T10:53:12.471Z",
+   "started": "2026-12-31T10:41:11.112Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/52950000205"
+   },
+   "seconds": 721
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T09:27:43.594Z"
+   "at": "2026-12-31T10:53:12.471Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/mariana-trench.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T09:27:43.597Z"
+   "at": "2026-12-31T10:53:26.257Z",
+   "started": "2026-12-31T10:53:12.472Z",
+   "result": {
+    "descriptionChars": 3703,
+    "thumbs": 3,
+    "newsThumbs": 3
+   },
+   "seconds": 14
   },
   "renders": {
    "status": "done",
@@ -200,7 +218,17 @@
    "at": "2026-12-31T08:06:23.190Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: real place 70% (photos 543s + maps 6s) · context 158s · own graphics 73s · AI 0% · 43 photos used · 17 video clips"
+  },
+  {
+   "at": "2026-12-31T10:41:11.054Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-31T10:53:12.471Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-31T10:38:53.473Z"
+ "updated": "2026-12-31T10:53:26.257Z"
 }
