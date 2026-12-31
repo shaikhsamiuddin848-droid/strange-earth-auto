@@ -1,5 +1,8 @@
 {
  "draftPreview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-thwaites-glacier/draft-preview.mp4",
  "repo": "shaikhsamiuddin848-droid/strange-earth-auto",
- "tag": "se-thwaites-glacier"
+ "tag": "se-thwaites-glacier",
+ "renderStarted": "2026-12-31T13:30:17.332Z",
+ "quality": "delivery",
+ "final": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-thwaites-glacier/thwaites-glacier.mp4"
 }

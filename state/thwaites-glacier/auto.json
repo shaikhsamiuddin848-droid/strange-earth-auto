@@ -85,28 +85,46 @@
    "seconds": 2477
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T13:24:31.552Z"
+   "at": "2026-12-31T13:29:50.484Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T12:19:48.312Z"
+   "at": "2026-12-31T13:53:13.257Z",
+   "started": "2026-12-31T13:29:50.568Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/52973456461"
+   },
+   "seconds": 1403
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T12:19:48.314Z"
+   "at": "2026-12-31T13:53:13.257Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/thwaites-glacier.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T12:19:48.315Z"
+   "at": "2026-12-31T13:53:20.620Z",
+   "started": "2026-12-31T13:53:13.258Z",
+   "result": {
+    "descriptionChars": 3371,
+    "thumbs": 1,
+    "newsThumbs": 1
+   },
+   "seconds": 7
   },
   "renders": {
    "status": "done",
@@ -210,7 +228,17 @@
    "at": "2026-12-31T08:57:35.464Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 59% (photos 421s + maps 2s) · context 250s · own graphics 40s · AI 0% · 50 photos used · 14 video clips"
+  },
+  {
+   "at": "2026-12-31T13:29:50.484Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-31T13:53:13.257Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-31T13:24:31.552Z"
+ "updated": "2026-12-31T13:53:20.620Z"
 }

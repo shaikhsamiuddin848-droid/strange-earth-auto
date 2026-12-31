@@ -283,7 +283,8 @@
   {
    "slug": "thwaites-glacier",
    "topic": "Why Scientists Are Drilling Into the Doomsday Glacier (Thwaites, Icefin robot, what happens to coasts)",
-   "status": "active"
+   "status": "done",
+   "doneAt": "2026-12-31"
   },
   {
    "slug": "camp-century",
