@@ -1,0 +1,860 @@
+You are the writer and fact checker for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+TOPIC: They Drilled Into Magma by Accident (Krafla, Iceland, 2009 well)
+Below are the channel rules and the RAW SOURCES (Wikipedia articles and the news/science pages they cite).
+
+YOUR JOB: write the full narration of a 9–11 minute documentary, using ONLY facts from the RAW SOURCES.
+- 10 or 11 scenes. Each scene is ONE paragraph of spoken narration, about 130–160 words; the last scene about 70 words. Total 1,380–1,640 words: the video must stay UNDER 12 minutes.
+- Format "one place, deep": the strangest concrete fact as the hook (first 15 seconds) + a question → how it formed / works → the people it affected (deaths, accidents, rescues, human stories) → the science → what it is like today → what happens next.
+- Every number, date and name must be in the sources. Say "scientists think" / "by some estimates" where it is not settled. Attribute disputed claims. No invented quotes, people or details.
+- No "This Is Real", "Welcome to Strange Earth", "in this video", no hype words; American spelling; miles/feet/°F first, metric after; numbers written so they read well aloud; no lists, headings or stage directions inside the narration.
+- Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<PIN>>>
+PLACE NAME | REGION · COUNTRY | latitude (decimal, e.g. 44.4280) | longitude (decimal, e.g. -110.5885)
+<<<TAGS>>>
+10–14 YouTube search tags, comma separated
+<<<PHOTOS>>>
+1: 3 short Wikimedia Commons search phrases for REAL photos of what scene 1 shows, separated by ;
+2: …
+(one line per scene)
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports the key numbers (e.g. "S1: 1,000 hot springs"), and anything you left out because the sources disagree
+
+========== CHANNEL RULES ==========
+# Strange Earth: channel rules
+
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
+The user's own existing channel (@StrangeEarth99, 50 videos before it joined this system on 2026-11-24). Keep its name, badge and topic family; fix what kept views at 1–30 per video.
+
+## What went wrong before (don't repeat)
+- **Footage didn't show the real place.** The Devil's Kettle video ran a random dark stock waterfall and a forest stream. The thumbnail promises a spectacular place, the video shows something generic → viewers leave.
+- **Videos got shorter** (8–10 min → 4–6 min) while the two best ones were 8+ min.
+- **"Pretty place" topics** (pink lake, chocolate hills, salt mirror) got 1–3 views. Danger / human story / insane scale got the views (jungle cave 231, catacombs 127).
+- **Titles**: "This Is Real" on half of them, some read like keyword lists ("The Chocolate Hills Hundreds of Matching Hills").
+- **Thumbnails**: all one formula, text repeats the title, fantasy AI picture.
+- **No chapters, no sources** in descriptions; 50 videos in 2 months (quantity over quality).
+
+## Look (what makes it a Strange Earth video)
+- 1920×1080, natural rich colour. Feel: an explorer's field journal — wonder first, then the danger.
+- **At least half of every video is the real place**: archive photos (`npm run archive`), NASA/Landsat/Sentinel satellite views, maps, licensed footage of that exact place. Every still gets a slow push/pan.
+- AI stills (`npm run kaggle`) only for what no camera can show: under the ground, cut-aways, the past, the "what would happen" moments. Never present an AI image as a photo of the place.
+- Never stock footage of a *different* place pretending to be this one. If a generic clip is used (e.g. lava, fog), the narration must be general at that moment.
+- First 30 s: globe/map zoom down to the place + a **location pin tag** (name, country, coordinates, Bebas Neue + DM Mono, sulphur yellow on dark soil).
+- **Big numbers** on 5–8 key facts (sulphur yellow Bebas count-up + parchment unit).
+- **Cut-away diagrams** when the mystery is about how it works (where the water goes, why the lake explodes): simple field-journal style drawings on parchment.
+- Cut every 4–6 s; vary shot types (map, photo, satellite, diagram, number, AI cut-away) — no two alike in a row.
+- Look must stay distinct from Decoded Planet (dark news cards), Last Light (cold teal film), Mega Machines (warm gold), Impact Desk (paper case file). See `channels/STYLES.md`.
+
+## Script
+- **Length: aim for 20–30 min (~3,000–4,500 words)**; the hard floor stays 12 min (~2,000 words). Top Earth-discovery channels (New Nature, Astrum Earth, Mr. Science: ~1M+ median views, research in `channels/_research/discovery-niche.md`) run 18–40 min. Only go long when the topic really has the story; never pad.
+- **Discovery structure (default for one-place videos):**
+  1. **Cold open (0:00–0:30)**: straight onto the real place (globe zoom + pin tag) and ONE "impossible" fact that makes the viewer ask how ("a lake under 2 miles of ice that never froze", "a hole so deep the rock flowed like plastic"). End on the question the video answers. No "Welcome to Strange Earth".
+  2. **The story of how we found out**: the history/expedition thread in order, with real people and dates (e.g. HMS Challenger 1875 → Trieste 1960 → Cameron 2012) — **or a layer-by-layer descent** (surface → 1 mile → the bottom), each layer a new strange fact and a new danger.
+  3. **Today's risk / race**: what is happening there now — who is drilling, mining, racing, what could go wrong, what the newest evidence says. End with one last strange thought, not a subscribe request.
+- Other format options still fine: **One place, deep** (mystery → people it affected → theories → answer → what next) and **Compilation** "N places where …" (5–7 places, each with its own pin tag) — good for pretty-place topics that would be thin alone.
+- Keep the danger / human-story angle in every video: someone died, nearly died, risked everything, or lives there now.
+- Every claim true and sourced; list sources in the description. Say "scientists think" where it's not settled. A discovery must be a real published finding, never "NASA confirmed" hype.
+- Narration: ai33 ElevenLabs **Adam** voice (profile.json; since video #2), calm documentary tone, second person sometimes ("If you stood here…"). Fallback edge-tts `en-GB-RyanNeural` -4%.
+
+## Titles
+- A concrete claim, number or contradiction + tension. Under ~60 characters.
+- **Discovery formats that win (use when they fit, rotate them):**
+  - "What They Found Under ___" / "What They Found at the Bottom of ___"
+  - "The ___ That Shouldn't Exist"
+  - "We Were Wrong About ___"
+  - "Why Scientists Are Drilling Into ___"
+  - plus the existing claim/number style ("This Lake Killed 1,746 People in One Night").
+- **Honest-title rule:** the title and thumbnail must be true to what the video shows. Never "NASA CONFIRMED", "SHOCKING", "BREAKING", "UNREAL", "WATCH NOW", ALL-CAPS hype, fake news bars, fake LIVE tags or other organisations' logos (NASA, CNN…). Channels doing that sit at 1–3K views; the honest-curiosity ones get millions.
+- Never "This Is Real", "Mystery No One Agrees", or the place name dumped at the end.
+- Good: "Scientists Threw Dye Into This Waterfall. Nothing Came Out." · "This Lake Killed 1,746 People in One Night" · "A Cave So Big It Makes Its Own Clouds" · "The Lakes Under Antarctica That Shouldn't Exist".
+
+## Thumbnails
+- Keep the gold STRANGE EARTH badge top-right.
+- 2–4 heavy words in yellow/white that add to the title, never repeat it ("WHERE DOES IT GO?" is OK, "THE CHOCOLATE HILLS" is not).
+- One focal object, big. Prefer a real photo pushed in colour + red circle/arrow; AI scene allowed only if it shows something that really exists there.
+- Premium look: one big cinematic visual of the real place (or a true cut-away of it). No fake news bars, LIVE tags or other organisations' logos.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Publishing
+- Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
+- 1–2 videos a week, better ones, instead of one a day.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: 2023–2025 Sundhnúkur eruptions
+https://en.wikipedia.org/wiki/2023%E2%80%932025_Sundhn%C3%BAkur_eruptions
+
+2023–2025 Sundhnúkur eruptions
+https://en.wikipedia.org/wiki/2023%E2%80%932025_Sundhn%C3%BAkur_eruptions
+
+The 2023–2025 Sundhnúkur eruptions (Icelandic: Eldgosin við Sundhnúksgíga 2023–2025) are a series of volcanic eruptions on the Reykjanes Peninsula, near the town of Grindavík, Iceland. Nine eruptions have occurred since December 2023, with the most recent taking place in August 2025. The seismic and volcanic activity caused significant disruption across the western part of the peninsula, especially for the town of Grindavík. However, the Capital Region, including Reykjavík, has remained physically unaffected.
+Volcanic activity began with an intense earthquake swarm in the Eldvörp–Svartsengi volcanic system on 24 October 2023, caused by a magmatic intrusion underneath the area. The frequency and intensity of the earthquakes dramatically increased on 10 November 2023, with around 20,000 tremors recorded by that time, the largest of which exceeded magnitude 5.3. Grindavík was evacuated due to the creation of large-scale subsidence, including the formation of an extensive graben valley, which caused significant damage. This extensional tectonic activity likely altered magma pathways and triggered subsequent eruptions.
+The volcanic eruption series at the Sundhnúksgígar crater chain began on 18 December 2023, with an initial eruption that lasted for three days. This eruption was preceded by land uplift in the Svartsengi area, which subsequently deflated upon eruption, indicating the accumulation of magma at a depth of 4–5 km (2.5–3.1 mi) beneath Svartsengi. This magma source fed the initial eruption as well as all subsequent eruptions in the series. The second eruption occurred on 14 January 2024, lasting approximately two days. During this event, a fissure opened less than 100 m (330 ft) from the nearby town of Grindavík. The eruption breached anti-lava defences and destroyed three homes. Additionally, the eruption formed a new graben, although it was substantially less extensive than the one formed in November 2023. Tragically, just before this eruption, one person was reported missing and presumed to have fallen into a crack caused by seismic activity, resulting in their death. On 8 February 2024, the third eruption caused extensive damage, including the disruption of a hot-water pipeline from the Svartsengi power station. Although the eruption lasted only about two days, it resulted in a loss of hot water supply for several days across the Reykjanes Peninsula. The Capital Region, however, remained unaffected. The fourth eruption started on 16 March 2024 and became the longest in the series, spanning 54 days. A magmatic intrusion had occurred earlier in the month but did not reach the surface. The fifth eruption, which began on 29 May 2024, continued for 24 days. This eruption caused damage to power lines and cut off several road sections. On 22 August 2024, the sixth eruption commenced, lasting 14 days. It released 61 million m3 (2.2 billion cu ft) of lava, covering an area of 15.8 km2 (6.1 sq mi) and resulting in 40 cm (16 in) of land subsidence. Despite being the largest eruption in the series so far, it did not cause any infrastructure damage. The seventh eruption began on 20 November 2024 and extended over 18 days. It quickly engulfed the parking lot of the Blue Lagoon and threatened protective barriers in the area. The eighth eruption commenced on 1 April 2025 and concluded approximately seven hours later the same day, marking the shortest and least intense event in the eruptive series to date. In the days following the eruption, a substantial magmatic dike intruded underground without breaching the surface. The ninth eruption of the series commenced on 16 July 2025 and persisted for roughly 20 days. While it posed no threat to infrastructure, the gas pollution spread unusually far during the eruption's early stages and the measured pollution levels in nearby towns and cities were higher than those typically observed during the previous eruptions in the series.
+Land uplift has resumed since the last eruption and is ongoing, with the current rate of vertical ground deformation lower than that observed before the previous eruption, although magmatic inflow into the magma chamber remains steady. Since March 2024, each eruption has been preceded by the accumulation of roughly 17–23 million m3 (600–810 million cu ft) of magma in the reservoir. By the end of November 2025, the interval since the previous eruption had become the longest recorded within the eruptive sequence that began in November 2023, exceeding 115 days since the conclusion of the July–August 2025 eruption. In mid-March 2026, the volume of magma beneath the area reached more than 23 million m3 (810 million cu ft), representing the highest threshold observed in the eruptive series to that point. As of 18 August 2026, the accumulated volume was estimated at between 28.3 million m3 (1,000 million cu ft) and 29.9 million m3 (1.06 billion cu ft), more than a year after the latest eruption in the series concluded. The Icelandic Meteorological Office considers a new magmatic intrusion to be more likely than not to occur, which may culminate in a volcanic eruption.
+
+
+== Etymology ==
+The name "Sundhnúkur" [ˈsʏnt.n̥ʏː.kʏr] literally translates to "passage peak". It is the highest point in the old crater row in the area, standing at 134 m (440 ft) above sea level. Historically, the name reflects the navigational challenges faced by sailors due to numerous rocks and skerries near the shore. Sundhnúkur served as a crucial visual marker for sailors navigating to the town of Grindavík, as its peak was visible from beyond the shore. Notably, the passage through the rocks is known by a different name, emphasising that Sundhnúkur specifically denotes the peak itself as a landmark rather than the passage. Sailors of the time also needed to be knowledgeable about various leading marks to safely reach the harbour. The term "Sundhnúksgígar" [ˈsʏnt.n̥ʏːks.ciː.ɣar], meaning "passage peak craters", was coined by geologist Jón Jónsson in 1974, highlighting the series of craters associated with this notable landmark.
+
+
+== Background ==
+
+The Sundhnúksgígar crater row was formed approximately 2420 ± 100 radiocarbon years before present (BP), as determined by carbon-14 (14C) dating conducted by Uppsala University, using 1950 as the baseline. This ancient lava flow was measured to cover an area of 25.77 km2 (9.95 sq mi) and has an estimated volume of at least 520 million m3 (18 billion cu ft). It originated from a crater row extending nearly 9 km (5.6 mi) in length. The crater row includes two named craters: Sundhnúkur and Melhóll [ˈmɛl.houːtl̥], with the latter situated nearly 2 km (1.2 mi) to the south-west of Sundhnúkur. The lava from this period was a mixture of pāhoehoe and ʻaʻā lava, indicative of varying eruption dynamics. Additionally, there are likely traces of an even older lava field beneath the circa 2400-year-old lava, though much of it has been obscured by the more recent eruption. The town of Grindavík is located along the south-western boundary of this ancient lava field. The most recent shield volcanoes to form in this particular area of the Reykjanes region were Sandfellshæð [ˈsant.fɛtl̥s.haiθ] and Þráinsskjöldur [ˈθrau.ɪns.scœl.tʏr̥], which emerged around 14,000 years ago. This volcanic activity was triggered by the retreat of glaciers at the conclusion of the last glacial period. As the ice melted, the Earth's crust underwent isostatic rebound, a process where the reduction in pressure allowed magma to rise more easily to the surface, initiating volcanic activity. Given these factors, it is considered highly unlikely that a shield volcano is currently forming in the region.
+The Reykjanes [ˈreiː.ca.nɛs] Peninsula, located in south-western Iceland, has entered a new volcanic cycle after a period of approximately 800 years of relative inactivity. This resurgence was marked by heightened seismic events and volcanic activity near the hyaloclastite mountain Þorbjörn [ˈθɔr.pʲœrtn̥] beginning in late 2019. The preceding period of volcanic activity occurred between 780 and 1240 AD, with the final phase, known as the Reykjanes Fires, occurring between 1210 and 1240 AD. This phase resulted in the formation of one of the largest continuous lava fields in Iceland's historical record, Arnarseturshraun [ˌar.nar.ˈsɛt.ʏrs.r̥œyːn] and Eldvarpahraun [ˈɛlt.var̥.pa.r̥œyːn]. This activity was concentrated primarily west and north of Svartsengi [ˈsvar̥t.seiːŋ.ɡɪ] and Þorbjörn. Volcanic periods on the peninsula typically span 400 to 600 years, during which eruptions occur at six to seven distinct locations, including regions near the Capital Region. These periods are composed of multiple phases, each lasting from several years to several decades, typically interspersed with breaks between 100 and 150 years. Furthermore, volcanic activity may shift to different areas of the peninsula every 30 to 50 years. Based on historical patterns, the current cycle is expected to continue until approximately 2400–2600 CE.
+Iceland frequently experiences earthquakes due to its position on the Mid-Atlantic Ridge, where the Eurasian and North American tectonic plates meet. However, the 2023 seismic swarm was unusually extensive and has been attributed to a roughly 15 km (9.3 mi) magmatic intrusion that originated south-west of Kálffellsheiði [ˈkaul.fɛtl̥s.ˌheiðɪ], followed the Sundhnúksgígar crater chain, and terminated offshore just beyond the town of Grindavík [ˈkrɪn.ta.viːk], reaching a shallowest depth of approximately 800 m (2,600 ft). The largest earthquakes originated beneath this crater chain, the strongest of which reached magnitude 5.3. This occurred in the Eldvörp–Svartsengi volcanic system, which has experienced 16 magmatic intrusions since January 2020 and 12 of them since October 2023. Nine of these intrusions have resulted in volcanic eruptions, whereas the others did not reach the surface. Previous volcanic unrest during this period had been predominantly associated with the Fagradalsfjall [ˈfaːɣ.ra.dals.fjatl̥] system, where three out of four magmatic intrusions led to eruptions. Since 2021, there have been 12 identified volcanic eruptions on the Reykjanes Peninsula.
+
+
+== Earthquakes ==
+
+
+=== October 2023 earthquakes ===
+An intense earthquake swarm began near Svartsengi, north of Grindavík, on the night of 24 October 2023. By the morning of 25 October, the Icelandic Meteorological Office (IMO) had reported over 1,000 earthquakes, including events of magnitudes 3.9 and 4.5 at around 5 km (3.1 mi) depth. The swarm, interpreted as being triggered by stress changes related to previous intrusive magmatic activity on the Reykjanes Peninsula, continued through 26 and 27 October, with about 5,800 earthquakes recorded since its onset. On 28 October, ground uplift near Svartsengi, likely due to a magmatic intrusion, was detected, and by 29 October, deformation rates were higher than during similar events in 2020 and 2022. Seismic activity had decreased by 29 October, but over 7,000 earthquakes had occurred since the beginning of the swarm. On 30 October, GPS data confirmed that deformation was still ongoing, and modelling suggested that the magmatic intrusion was occurring at about 4 km (2.5 mi) depth, with around 1,300 earthquakes detected on the Reykjanes Peninsula in the previous 24 hours. On 31 October, an intense earthquake swarm beneath the mountain Þorbjörn, with a maximum magnitude of 3.7, indicated continued magma movement. IMO and Civil Defence closely monitored the situation, noting that rapid changes were possible, but that magma movements could also fade without leading to an eruption.
+The first clear signs of a new magma intrusion near the Svartsengi area, located north-west of Þorbjörn on the Reykjanes Peninsula, were detected in late October 2023. This phenomenon, identified through the latest GPS data and InSAR images derived from satellite data, showed accelerated land uplift centred near the Blue Lagoon, approximately 1.5 km (0.93 mi) north-west of Þorbjörn. It was the fifth occurrence of such uplift in the area since 2020, suggesting increased pressure likely due to magma intrusion. The rapid uplift and associated fracturing raised the likelihood of renewed seismic activity in the area that could potentially allow magma to move closer to the Earth's surface. Geophysical models were used to estimate the depth and size of the intrusion, although experts emphasised that the unrest might still subside without producing a volcanic eruption.
+
+
+=== November 2023 earthquakes ===
+In November 2023, seismic activity around the mountain Þorbjörn remained intense, with over 800 earthquakes recorded on 1 November, including a magnitude 3.7 quake. GPS and satellite data confirmed ongoing uplift due to a magma intrusion at a depth of 4–5 km (2.5–3.1 mi) north-west of Mt. Þorbjörn in the Svartsengi area. On 2 November, approximately 400 earthquakes were recorded, with the largest being magnitude 2.8, continuing the seismic trend. By 3 November, a magnitude 4.3 earthquake occurred, and the area continued to experience significant seismic activity, though there were no clear signs of magma moving closer to the surface. Seismicity dropped on 4 November, but uplift continued, with rockfall risks from larger earthquakes. On 6 November, 1,300 earthquakes were detected, with uplift reaching 7 cm (2.8 in) since the start of the inflation, and magma inflow into a sill-type intrusion at around 5 km (3.1 mi) depth estimated at 7 m3/s (250 cu ft/s). Seismic activity remained episodic, with another 900 earthquakes on 7 November. On 8 November, approximately 1,200 earthquakes were recorded, and magma accumulation persisted at 5 km (3.1 mi) depth north-west of Þorbjörn with no signs of surface eruption. On 9 November, seismic activity spiked, with 1,400 earthquakes and seven above magnitude 4.0, including a magnitude 4.8. Nearly 800 earthquakes occurred on 10 November, continuing the pattern of magma accumulation and seismic release, but IMO reported at that stage no clear indications that magma was forcing its way to the surface.
+Around 15:00 UTC on 10 November 2023, a significant wave of seismic activity began approximately 3 km (1.9 mi) north-east of Grindavík. As a result, the civil protection phase was raised from Uncertainty Phase to Alert Phase later that afternoon. By 23:00 UTC, the Icelandic Meteorological Office (IMO) assessed that a magma intrusion had likely extended beneath the town. This event resulted from a substantial magmatic intrusion that spanned 15 km (9.3 mi), with its shallowest part less than about 1 km (0.62 mi) beneath the surface, and was likely fed by magma from a reservoir beneath Svartsengi. A state of emergency was declared shortly thereafter, and the evacuation of Grindavík commenced. The largest of the earthquakes to date reached magnitude 5.3 on 10 November 2023. By this time, over 22,000 earthquakes had been recorded since the beginning of the swarm in October 2023. The Icelandic Meteorological Office (IMO) predicted that an eruption was likely, stating that "it will take several days (rather than hours) for magma to reach the surface". The greatest extent of the magma intrusion was inferred to be around the Sundhnúksgígar crater chain, approximately 3.5 km (2.2 mi) north of Grindavík. A DOAS spectrometer on Húsafell [ˈhuːsaˌfɛtl̥] detected the presence of sulfur dioxide (SO2) in the atmosphere on 13–14 November, indicating that magma was several hundred metres (a few thousand feet) below the surface. Although the number of earthquakes decreased somewhat since 10 November, the IMO was still recording between 700 and 1,000 earthquakes daily by 14 November.
+Ground deformation sensors at Festarfjall [ˈfɛs.tar.fjatl̥] and the Svartsengi area recorded that the ground had moved apart by 120 cm (47 in). Satellite measurements recorded the subsidence depth of about 1 m (3 ft 3 in) over a swathe of land approximately 5 km long and 2 km wide (5 by 2 km (3.1 by 1.2 mi)), extending from the Sundhnúksgígar craters to the western side of Grindavík. The creation of this graben-like formation on 10 November has enabled scientists to estimate the volume of the magmatic intrusion, which formed in a remarkably short period of six hours, as approximately 70 million m3 (2.5 billion cu ft). Further analysis revealed that about 7,000 m3/s (250,000 cu ft/s) flowed into this magma intrusion, providing valuable insights into the dynamics of volcanic processes and the scale of subsurface magma movement. It was estimated that the subsidence continued at a daily rate of about 4 cm (1.6 in) in the week following the disaster. A large crack opened up through the town, which old maps indicated was a reactivation of an existing fault. Scientists at the University of Iceland believe that the fault was created by the last Sundhnúksgígar eruption over 2,000 years ago.
+
+Sensors emplaced in a borehole in Svartsengi detected the presence of sulfur dioxide on 16 November 2023, a classic signature of magma close to the surface. This led the IMO to conclude that the area around the volcanic edifice of Hagafell [ˈhaː.ɣa.fɛtl̥], approximately 2 km (1.2 mi) north of Grindavík, was at the highest level of risk. A rapid 3 cm (1.2 in) uplift of the ground in the Svartsengi area was recorded from 18 to 21 November, likely indicating an upwelling of magma from a source 5 or more km (3.1 or more mi) below the ground. An eruption was still regarded as likely on 21 November, but as seismic activity declined from 24 November, that likelihood also began to decline.
+In November 2023, Benedikt Ófeigsson, a geophysicist at the IMO, posited that Fagradalsfjall, rather than Svartsengi, might be the source of volcanic activity near Grindavík, noting the difficulty in assessing the activity's depth, location, and magma volume amidst seismic disturbances. He anticipated that InSAR satellite imagery would clarify these uncertainties. Supporting Benedikt's hypothesis, Freysteinn Sigmundsson from the University of Iceland, in February 2024, observed that minor seismic activity near Fagradalsfjall indicated potential magma movement, hinting at a possible eruption. He highlighted the magma's potential new pathways, particularly its shift towards the Svartsengi system and the persistent pressure in Fagradalsfjall post-eruption. Additional evidence bolstering the theory came from the pattern of land uplift in these systems. In Fagradalsfjall, an uplift began following the end of volcanic activity in early August 2023 and persisted until the end of October 2023. Notably, as this intrusion concluded in Fagradalsfjall, a fresh phase of land uplift initiated in Svartsengi around the same time. Scientists from Uppsala University appeared to have confirmed the theory proposed by their counterparts at the University of Iceland.
+
+According to Professor Magnús Tumi Guðmundsson, a geophysicist at the University of Iceland, the magma channel, approximately 2 m (6 ft 7 in) wide, had undergone rapid solidification. Approximately 90% of the magma solidified within 10 to 15 days following the subsidence in November 2023, due to the cold nature of the Earth's crust. However, some magma near Sundhnúksgígar remained, posing potential risks for further activity due to the possibility of increased underground pressure. Magnús noted that while magma generally cools quickly, the surrounding rock stays hot and weak, maintaining a state of geological vulnerability in the area for several months, necessitating ongoing caution and monitoring. If an eruption were to occur, it was most likely to take place in the area between Sýlingarfell [ˈsiːlɪŋk.ar.fɛtl̥] and Hagafell mountains. Over the span of several weeks, the possibility of an eruption in Eldvörp [ˈɛlt.vœr̥p], north-east of Grindavík, was also being monitored.
+Significant land movements were recorded around the Svartsengi area during the subsidence, with a displacement of about 100 cm (39 in) to the west and 25 cm (9.8 in) to the north. During the evacuation of Grindavík on 10 November, the ground near Svartsengi initially descended by 35 cm (14 in) and subsequently rose by 25 cm (9.8 in). A GPS station at Festarfjall, situated east of Grindavík, underwent a shift of 60 cm (24 in) eastward and 40 cm (16 in) southward, along with an upward movement of 12 cm (4.7 in). On the same day, the GPS station in Grindavík, located directly above the magma conduit, moved 30 cm (12 in) eastward while dropping 100 cm (39 in), with an additional sinking of 20 cm (7.9 in) occurring in the following days.
+
+
+=== December 2023 earthquakes ===
+In December 2023, seismic activity around the Svartsengi area had remained weak, with micro-earthquakes concentrated near Hagafell. By 6 December, geodetic modelling suggested that magma inflow to the dike formed on 10 November 2023 had likely ceased, significantly decreasing the chances of an eruption along that dike. However, magma accumulation beneath Svartsengi continued, keeping the possibility of further dikes or an eruption alive. Inflation in Svartsengi persisted, though at a slightly reduced rate by 13 December 2023, still higher than before the November dike. Seismic activity remained low, with weak activity mostly around Hagafell. On 15 December 460 earthquakes were recorded, with 30 greater than magnitude 1.0, and the largest being magnitude 2.8 near Hagafell. Uplift around Svartsengi continued, indicating ongoing magma accumulation. A hazard map from 6 December remained valid until 20 December, but conditions were subject to rapid change. As of 16 December, it was too early to say whether magma accumulation at Svartsengi had stopped and the inflation was over, and scientists would continue analysing data, with a new hazard map scheduled for 20 December.
+
+It was determined that the magma accumulating beneath Svartsengi was most likely feeding the dike beneath Grindavík, oriented along the approximately 15 km (9.3 mi) Sundhnúksgígar crater chain, where the magma intrusion occurred. Deformations are still being measured at stations near the dike, but these are now mainly interpreted as due to the land uplift occurring at Svartsengi. At the beginning of December 2023, recent GPS data from the Icelandic Meteorological Office (IMO) showed that the land had risen above its level prior to the start of the earthquake series at the end of October 2023. Professor Þorvaldur Þórðarson, a volcanology expert from the University of Iceland, theorised that this elevation could be attributed to a combination of tectonic movements and magma build-up. Notably, the pronounced terrestrial shifts on 10 November 2023 may have facilitated the migration of magma from deeper reservoirs to more superficial ones.
+
+In the weeks following the subsidence, the volcanic activity at Svartsengi entered a new phase with increased chances of magma propagation and potential eruptions. The observed pattern suggested a possible repetition of events, where magma accumulating beneath Svartsengi feeds a dike beneath Grindavík and north-east towards Sundhnúksgígar, similar to the one formed on 10 November. At the beginning of December 2023, magma was estimated to be accumulating in the chamber under Svartsengi at a rate comparable to the discharge of the Elliðaár rivers in Reykjavík, or on the order of several cubic m/s (a few hundred cubic ft/s). The magma was believed to be located at a depth of about 5–6 km (3.1–3.7 mi). The rate of magma inflow from the Earth's mantle into the magma chamber beneath Svartsengi has steadily but gradually decreased since the beginning of the eruptive series and is currently estimated at 1 m3/s (35 cu ft/s).
+The recent seismic trends at Svartsengi, characterised by varying intensities and a concentration of activity along a dike, closely resembled the seismic and volcanic patterns experienced during the Krafla Fires, which began in 1975. During this prolonged eruptive series, spanning nearly nine years, the region experienced 20 distinct magma intrusions, nine of which resulted in eruptions. These events were marked by varying magma volumes feeding the same dike, leading to different eruption scales. The intervals between eruptions also varied considerably, with nearly three years separating some eruptions. In Svartsengi, geodetic data showed a similar pattern of reduced magma volumes compared to levels observed before the 10 November 2023 dike intrusion, parallelling the smaller magma accumulations at Krafla that were sufficient to trigger new propagations and subsequent eruptions.
+From the beginning of the earthquakes until 10 November, the land at Svartsengi elevated by more than 10 cm (3.9 in) within a span of 16 days. Following a substantial subsidence of 35 cm (14 in), a new phase of activity led to a land rise of 20 cm (7.9 in) over an equivalent 16-day period. This phase reached
+
+### SOURCE S2: Iceland declares state of emergency over volcanic eruption threat
+https://www.theguardian.com/world/2023/nov/10/iceland-declares-state-of-emergency-over-volcanic-eruption-threat
+
+Iceland declares state of emergency over volcanic eruption threat
+https://www.theguardian.com/world/2023/nov/10/iceland-declares-state-of-emergency-over-volcanic-eruption-threat
+
+Title: Iceland declares state of emergency over volcanic eruption threat
+
+URL Source: https://www.theguardian.com/world/2023/nov/10/iceland-declares-state-of-emergency-over-volcanic-eruption-threat
+
+Published Time: 2023-11-10T21:21:06.000Z
+
+Markdown Content:
+[Skip to main content](https://www.theguardian.com/world/2023/nov/10/iceland-declares-state-of-emergency-over-volcanic-eruption-threat#maincontent)[Skip to navigation](https://www.theguardian.com/world/2023/nov/10/iceland-declares-state-of-emergency-over-volcanic-eruption-threat#navigation)
+
+Close dialogue 1/1 Next image Previous image Toggle caption
+
+[Print subscriptions](https://support.theguardian.com/subscribe/weekly?REFPVID=undefined&INTCMP=undefined&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22PrintSubscriptionsHeaderLink%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22referrerUrl%22%3A%22%22%7D)
+
+[Newsletters](https://www.theguardian.com/email-newsletters)
+
+US - [x] 
+*   [US edition](https://www.theguardian.com/preference/edition/us)
+*   [UK edition](https://www.theguardian.com/preference/edition/uk)
+*   [Australia edition](https://www.theguardian.com/preference/edition/au)
+*   [Europe edition](https://www.theguardian.com/preference/edition/eur)
+*   [International edition](https://www.theguardian.com/preference/edition/int)
+
+[The Guardian - Back to home The Guardian](https://www.theguardian.com/)
+
+- [x] 
+
+*   [News](https://www.theguardian.com/)
+*   [Opinion](https://www.theguardian.com/commentisfree)
+*   [Sport](https://www.theguardian.com/sport)
+*   [Culture](https://www.theguardian.com/culture)
+*   [Lifestyle](https://www.theguardian.com/lifeandstyle)
+
+Show more Hide expanded menu 
+
+*   - [x] News 
+    *   [View all News](https://www.theguardian.com/)
+    *   [US news](https://www.theguardian.com/us-news)
+    *   [US politics](https://www.theguardian.com/us-news/us-politics)
+    *   [World news](https://www.theguardian.com/world)
+    *   [Climate crisis](https://www.theguardian.com/environment/climate-crisis)
+    *   [Middle East](https://www.theguardian.com/world/middleeast)
+    *   [Ukraine](https://www.theguardian.com/world/ukraine)
+    *   [US immigration](https://www.theguardian.com/us-news/usimmigration)
+    *   [Soccer](https://www.theguardian.com/us/soccer)
+    *   [Business](https://www.theguardian.com/us/business)
+    *   [Environment](https://www.theguardian.com/us/environment)
+    *   [Tech](https://www.theguardian.com/us/technology)
+    *   [Science](https://www.theguardian.com/science)
+    *   [Newsletters](https://www.theguardian.com/email-newsletters)
+    *   [The Filter](https://www.theguardian.com/thefilter-us)
+    *   [Wellness](https://www.theguardian.com/us/wellness)
+
+*   - [x] Opinion 
+    *   [View all Opinion](https://www.theguardian.com/commentisfree)
+    *   [The Guardian view](https://www.theguardian.com/profile/editorial)
+    *   [Columnists](https://www.theguardian.com/us/columnists)
+    *   [Letters](https://www.theguardian.com/tone/letters)
+    *   [Opinion videos](https://www.theguardian.com/type/video+tone/comment)
+    *   [Cartoons](https://www.theguardian.com/tone/cartoons)
+
+*   - [x] Sport 
+    *   [View all Sport](https://www.theguardian.com/sport)
+    *   [Soccer](https://www.theguardian.com/us/soccer)
+    *   [NFL](https://www.theguardian.com/sport/nfl)
+    *   [Tennis](https://www.theguardian.com/sport/tennis)
+    *   [MLB](https://www.theguardian.com/sport/mlb)
+    *   [MLS](https://www.theguardian.com/football/mls)
+    *   [NBA](https://www.theguardian.com/sport/nba)
+    *   [WNBA](https://www.theguardian.com/sport/wnba)
+    *   [NHL](https://www.theguardian.com/sport/nhl)
+    *   [F1](https://www.theguardian.com/sport/formulaone)
+    *   [Golf](https://www.theguardian.com/sport/golf)
+
+*   - [x] Culture 
+    *   [View all Culture](https://www.theguardian.com/culture)
+    *   [Film](https://www.theguardian.com/film)
+    *   [Books](https://www.theguardian.com/books)
+    *   [Music](https://www.theguardian.com/music)
+    *   [Art & design](https://www.theguardian.com/artanddesign)
+    *   [TV & radio](https://www.theguardian.com/tv-and-radio)
+    *   [Stage](https://www.theguardian.com/stage)
+    *   [Classical](https://www.theguardian.com/music/classicalmusicandopera)
+    *   [Games](https://www.theguardian.com/games)
+    *   [Design a better world](https://www.theguardian.com/artanddesign/series/design-a-better-world)
+
+*   - [x] Lifestyle 
+    *   [View all Lifestyle](https://www.theguardian.com/lifeandstyle)
+    *   [The Filter](https://www.theguardian.com/thefilter-us)
+    *   [Wellness](https://www.theguardian.com/us/wellness)
+    *   [Fashion](https://www.theguardian.com/fashion)
+    *   [Food](https://www.theguardian.com/us/food)
+    *   [Recipes](https://www.theguardian.com/tone/recipes)
+    *   [Love & sex](https://www.theguardian.com/lifeandstyle/love-and-sex)
+    *   [Home & garden](https://www.theguardian.com/lifeandstyle/home-and-garden)
+    *   [Health & fitness](https://www.theguardian.com/lifeandstyle/health-and-wellbeing)
+    *   [Family](https://www.theguardian.com/lifeandstyle/family)
+    *   [Travel](https://www.theguardian.com/travel)
+    *   [Money](https://www.theguardian.com/money)
+
+*   Search input  google-search Search   
+
+    *   [Support us](https://support.theguardian.com/?acquisitionData=%7B%22source%22:%22GUARDIAN_WEB%22,%22componentType%22:%22ACQUISITIONS_HEADER%22,%22componentId%22:%22side_menu_support%22%7D&INTCMP=side_menu_support)
+    *   [Print subscriptions](https://support.theguardian.com/subscribe/weekly?REFPVID=undefined&INTCMP=undefined&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22PrintSubscriptionsHeaderLink%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22referrerUrl%22%3A%22%22%7D)
+    *   [Newsletters](https://www.theguardian.com/email-newsletters)
+    *   [Download the app](https://app.adjust.com/1hskf6nd?adgroup=USHeader)
+
+*       *   [Digital Archive](https://theguardian.newspapers.com/)
+    *   [Guardian Licensing](https://licensing.theguardian.com/)
+    *   [Advertise with us](https://usadvertising.theguardian.com/)
+    *   [Live events](https://www.theguardian.com/guardian-live-events?INTCMP=live_us_header_dropdown)
+    *   [About Us](https://www.theguardian.com/about)
+    *   [The Guardian app](https://app.adjust.com/16xt6hai)
+    *   [Video](https://www.theguardian.com/video)
+    *   [Podcasts](https://www.theguardian.com/podcasts)
+    *   [Pictures](https://www.theguardian.com/inpictures)
+    *   [Inside the Guardian](https://www.theguardian.com/insidetheguardian)
+    *   [Guardian Weekly](https://www.theguardian.com/weekly?INTCMP=gdnwb_mawns_editorial_gweekly_GW_TopNav_US)
+    *   [Crosswords](https://www.theguardian.com/crosswords)
+    *   [Puzzles & games](https://www.theguardian.com/puzzles-and-games)
+    *   [Corrections](https://www.theguardian.com/theguardian/series/corrections-and-clarifications)
+    *   [Tips](https://www.theguardian.com/tips)
+
+*   Search input  google-search Search   
+    *   [Digital Archive](https://theguardian.newspapers.com/)
+    *   [Guardian Licensing](https://licensing.theguardian.com/)
+    *   [Advertise with us](https://usadvertising.theguardian.com/)
+    *   [Live events](https://www.theguardian.com/guardian-live-events?INTCMP=live_us_header_dropdown)
+    *   [About Us](https://www.theguardian.com/about)
+
+*   [World](https://www.theguardian.com/world)
+*   [Europe](https://www.theguardian.com/world/europe-news)
+*   [US news](https://www.theguardian.com/us-news)
+*   [Americas](https://www.theguardian.com/world/americas)
+*   [Asia](https://www.theguardian.com/world/asia)
+*   [Australia](https://www.theguardian.com/australia-news)
+*   [Middle East](https://www.theguardian.com/world/middleeast)
+*   [Africa](https://www.theguardian.com/world/africa)
+*   [Inequality](https://www.theguardian.com/inequality)
+*   [Global development](https://www.theguardian.com/global-development)
+
+![Image 2: March 2021: A red shimmer from magma from the erupting Fagradalsfjall volcano is visible behind the famous Blue Lagoon, near the town of Grindavik.](https://i.guim.co.uk/img/media/7b689029b042e69c5c7606e2e746e36ea87b6521/0_189_5472_3283/master/5472.jpg?width=465&dpr=1&s=none&crop=none)
+
+- [x] 
+
+March 2021: A red shimmer from magma from the erupting Fagradalsfjall volcano is visible behind the famous Blue Lagoon, near the town of Grindavik. Photograph: Halldor Kolbeins/AFP/Getty Images
+
+[View image in fullscreen](https://www.theguardian.com/world/2023/nov/10/iceland-declares-state-of-emergency-over-volcanic-eruption-threat#img-1)
+
+March 2021: A red shimmer from magma from the erupting Fagradalsfjall volcano is visible behind the famous Blue Lagoon, near the town of Grindavik. Photograph: Halldor Kol
+
+### SOURCE S3: Iceland’s Blue Lagoon closed as 1,000 earthquakes hit in 24 hours
+https://www.cnn.com/travel/article/iceland-earthquakes-eruption-blue-lagoon/index.html
+
+Iceland’s Blue Lagoon closed as 1,000 earthquakes hit in 24 hours
+https://www.cnn.com/travel/article/iceland-earthquakes-eruption-blue-lagoon/index.html
+
+Title: Iceland’s Blue Lagoon closed as 1,000 earthquakes hit in 24 hours
+
+URL Source: https://www.cnn.com/travel/article/iceland-earthquakes-eruption-blue-lagoon/index.html
+
+Published Time: 2023-11-10T14:59:26Z
+
+Markdown Content:
+Ad Feedback
+
+### CNN values your feedback
+
+ 1. How relevant is this ad to you? 
+
+ 2. Did you encounter any technical issues? 
+
+- [x]  No
+
+ Video player was slow to load content - [x]   Video content never loaded - [x]   Ad froze or did not finish loading - [x]   Video content did not start after ad - [x]   Audio on ad was too loud - [x]   Other issues - [x]  
+
+ Ad never loaded - [x]   Ad prevented/slowed the page from loading - [x]   Content moved around while ad loaded - [x]   Ad was repetitive to ads I've seen previously - [x]   Other issues - [x]  
+
+ Cancel  Submit 
+
+Thank You!
+
+ Your effort and contribution in providing this feedback is much appreciated. 
+
+ Close 
+
+[](https://www.cnn.com/ "CNN logo")[](https://www.cnn.com/travel)
+
+[Destinations](https://www.cnn.com/travel/destinations)
+
+[Food & Drink](https://www.cnn.com/travel/food-and-drink)
+
+[News](https://www.cnn.com/travel/news)
+
+[Stay](https://www.cnn.com/travel/stay)
+
+[Video](https://www.cnn.com/travel/videos)
+
+ More 
+
+[Destinations](https://www.cnn.com/travel/destinations)[Food & Drink](https://www.cnn.com/travel/food-and-drink)[News](https://www.cnn.com/travel/news)[Stay](https://www.cnn.com/travel/stay)[Video](https://www.cnn.com/travel/videos)
+
+[Watch](https://www.cnn.com/subscription/all-access?source=sub_web_wall-wat-nav)[Listen](https://www.cnn.com/audio)New Year's: 50% off[Download app Get app](https://cnn.onelink.me/PVpf/pf4ghgl3)
+
+ Sign in 
+
+ My Account 
+
+*   [Settings](https://www.cnn.com/account/settings)
+*   [Newsletters](https://www.cnn.com/newsletters)
+*   [Topics you follow](https://www.cnn.com/follow?iid=fw_var-nav)
+*   [Sign out](https://www.cnn.com/travel/article/iceland-earthquakes-eruption-blue-lagoon/index.html#)
+
+Your CNN account Sign in to your CNN account
+
+[](https://www.cnn.com/travel/article/iceland-earthquakes-eruption-blue-lagoon/index.html#)
+
+ Sign in 
+
+ My Account 
+
+*   [Settings](https://www.cnn.com/account/settings)
+*   [Newsletters](https://www.cnn.com/newsletters)
+*   [Topics you follow](https://www.cnn.com/follow?iid=fw_var-nav)
+*   [Sign out](https://www.cnn.com/travel/article/iceland-earthquakes-eruption-blue-lagoon/index.html#)
+
+Your CNN account Sign in to your CNN account
+
+[](https://www.cnn.com/account/log-in)
+
+* * *
+
+[Listen](https://www.cnn.com/audio)[Watch](https://www.cnn.com/subscription/all-access?source=sub_web_wall-wat-nav)
+
+* * *
+
+ Edition 
+
+[US](https://us.cnn.com/?hpt=header_edition-picker)
+
+[International](https://edition.cnn.com/?hpt=header_edition-picker)
+
+[Arabic](https://arabic.cnn.com/?hpt=header_edition-picker)
+
+[Español](https://cnnespanol.cnn.com/?hpt=header_edition-picker)
+
+ Edition
+
+*   [US](https://us.cnn.com/?hpt=header_edition-picker)
+*   [International](https://edition.cnn.com/?hpt=header_edition-picker)
+*   [Arabic](https://arabic.cnn.com/?hpt=header_edition-picker)
+*   [Español](https://cnnespanol.cnn.com/?hpt=header_edition-picker)
+
+* * *
+
+[Destinations](https://www.cnn.com/travel/destinations)
+
+[Food & Drink](https://www.cnn.com/travel/food-and-drink)
+
+[News](https://www.cnn.com/travel/news)
+
+[Stay](https://www.cnn.com/travel/stay)
+
+[Video](https://www.cnn.com/travel/videos)
+
+* * *
+
+Follow CNN Travel
+*   [](https://facebook.com/cnntravel "Visit us on Facebook")
+*   [](https://twitter.com/cnntravel "Visit us on X")
+*   [](https://instagram.com/cnntravel "Visit us on Instagram")
+
+Download the CNN App
+
+[](https://cnn.onelink.me/PVpf/q9j1odhf)[](https://cnn.onelink.me/PVpf/43qg6lsp)
+
+* * *
+
+*   [US](https://www.cnn.com/us)
+    *   [Crime & Justice](https://www.cnn.com/us/crime-and-justice)
+    *   [Immigration](https://www.cnn.com/us/immigration)
+    *   [Education](https://www.cnn.com/us/education)
+    *   [Transportation](https://www.cnn.com/us/transportation)
+    *   [Race & Identity](https://www.cnn.com/us/race-and-identity)
+
+*   [World](https://www.cnn.com/world)
+    *   [Africa](https://www.cnn.com/world/africa)
+    *   [Americas](https://www.cnn.com/world/americas)
+    *   [Asia](https://www.cnn.com/world/asia)
+    *   [Australia](https://www.cnn.com/world/australia)
+    *   [China](https://www.cnn.com/world/china)
+    *   [Europe](https://www.cnn.com/world/europe)
+    *   [India](https://www.cnn.com/world/india)
+    *   [Middle East](https://www.cnn.com/world/middle-east)
+    *   [United Kingdom](https://www.cnn.com/world/united-kingdom)
+
+*   [Politics](https://www.cnn.com/politics)
+    *   [Elections 2026](https://www.cnn.com/election/2026)
+    *   [Trump](https://www.cnn.com/politics/president-donald-trump-47)
+    *   [Facts First](https://www.cnn.com/politics/fact-check)
+    *   [CNN Polls](https://www.cnn.com/polling)
+    *   [2028 Candidate Tracker](https://www.cnn.com/interactive/politics/2028-presidential-candidates-vis/)
+    *   [Epstein Files](https://www.cnn.com/politics/epstein-files)
+
+*   [Business](https://www.cnn.com/business)
+    *   [Tech](https://www.cnn.com/business/tech)
+    *   [Media](https://www.cnn.com/business/media)
+    *   [Calculators](https://www.cnn.com/business/financial-calculators)
+    *   [Videos](https://www.cnn.com/business/videos)
+
+*   [Markets](https://www.cnn.com/markets)
+    *   [Pre-markets](https://www.cnn.com/markets/premarkets)
+    *   [After-Hours](https://www.cnn.com/markets/after-hours)
+    *   [Fear & Greed](https://www.cnn.com/markets/fear-and-greed)
+    *   [Investing](https://www.cnn.com/business/investing)
+
+*   [Health](https://www.cnn.com/health)
+    *   [Life, But Better](https://www.cnn.com/interactive/life-but-better/)
+    *   [Fitness](https://www.cnn.com/health/life-but-better/fitness)
+    *   [Food](https://www.cnn.com/health/life-but-better/food)
+    *   [Sleep](https://www.cnn.com/health/life-but-better/sleep)
+    *   [Mindfulness](https://www.cnn.com/health/life-but-better/mindfulness)
+    *   [Relationships](https://www.cnn.com/health/life-but-better/relationships)
+
+*   [CNN Underscored](https://www.cnn.com/cnn-underscored)
+    *   [Electronics](https://www.cnn.com/cnn-underscored/electronics)
+    *   [Fashion](https://www.cnn.com/cnn-underscored/fashion)
+    *   [Beauty](https://www.cnn.com/cnn-underscored/beauty)
+    *   [Health & Fitness](https://www.cnn.com/cnn-underscored/health-fitness)
+    *   [Home](https://www.cnn.com/cnn-underscored/home)
+    *   [Reviews](https://www.cnn.com/cnn-underscored/reviews)
+    *   [Deals](https://www.cnn.com/cnn-underscored/deals)
+    *   [Money](https://www.cnn.com/cnn-underscored/money)
+    *   [Gifts](https://www.cnn.com/cnn-underscored/gifts)
+    *   [Travel](https://www.cnn.com/cnn-underscored/travel)
+    *   [Outdoors](https://www.cnn.com/cnn-underscored/outdoors)
+    *   [Pets](https://www.cnn.com/cnn-underscored/pets)
+
+*   [Weather](https://www.cnn.com/weather)
+    *   [Video](https://www.cnn.com/weather/video)
+    *   [Climate](https://www.cnn.com/climate)
+
+*   [Entertainment](https://www.cnn.com/entertainment)
+    *   [Movies](https://www.cnn.com/entertainment/movies)
+    *   [Television](https://www.cnn.com/entertainment/tv-shows)
+    *   [Celebrity](https://www.cnn.com/entertainment/celebrities)
+
+*   [Tech](https://www.cnn.com/business/tech)
+    *   [Innovate](https://www.cnn.com/business/tech/innovate)
+
+*   [Style](https://www.cnn.com/style)
+    *   [Arts](https://www.cnn.com/style/arts)
+    *   [Design](https://www.cnn.com/style/design)
+    *   [Fashion](https://www.cnn.com/style/fashion)
+    *   [Architecture](https://www.cnn.com/style/architecture)
+    *   [Luxury](https://www.cnn.com/style/luxury)
+    *   [Beauty](https://www.cnn.com/style/beauty)
+    *   [Video](https://www.cnn.com/style/videos)
+
+*   [Travel](https://www.cnn.com/travel)
+    *   [Destinations](https://www.cnn.com/travel/destinations)
+    *   [Food & Drink](https://www.cnn.com/travel/food-and-drink)
+    *   [Stay](https://www.cnn.com/travel/stay)
+    *   [Videos](https://www.cnn.com/travel/videos)
+
+*   [Sports](https://www.cnn.com/sports)
+    *   [NFL](https://www.cnn.com/sport/nfl)
+    *   [NBA](https://www.cnn.com/sport/nba)
+    *   [MLB](https://www.cnn.com/sport/mlb)
+    *   [WNBA](https://www.cnn.com/sport/wnba)
+    *   [Golf](https://www.cnn.com/sport/golf)
+    *   [Soccer](https://www.cnn.com/sport/soccer)
+    *   [Tennis](https://www.cnn.com/sport/tennis)
+    *   [Motorsport](https://www.cnn.com/sport/motorsport)
+    *   [College Sports](https://www.cnn.com/sport/college-sports)
+    *   [Olympics](https://www.cnn.com/sport/milan-cortina-winter-olympics-2026)
+    *   [Bleacher Report](https://bleacherreport.com/)
+
+*   [Science](https://www.cnn.com/science)
+    *   [Space](https://www.cnn.com/science/space)
+    *   [Life](https://w
+
+### SOURCE S4: Iceland volcano: Emergency declared over volcano Fagradalsfjall eruption concerns
+https://www.bbc.com/news/world-europe-67387827
+
+Iceland volcano: Emergency declared over volcano Fagradalsfjall eruption concerns
+https://www.bbc.com/news/world-europe-67387827
+
+Title: Iceland volcano: Emergency declared over volcano Fagradalsfjall eruption concerns
+
+URL Source: https://www.bbc.com/news/world-europe-67387827
+
+Published Time: 2023-11-11T04:33:28.000Z
+
+Markdown Content:
+[Skip to content](https://www.bbc.com/news/world-europe-67387827#bbc-main)
+
+[Watch Live](https://www.bbc.com/watch-live-news/)
+
+[](https://www.bbc.com/)
+
+*   [Home](https://www.bbc.com/) 
+*   [News](https://www.bbc.com/news) 
+*   [Sport](https://www.bbc.com/sport) 
+*   [Business](https://www.bbc.com/business) 
+*   [Technology](https://www.bbc.com/technology) 
+*   [Health](https://www.bbc.com/health) 
+*   [Culture](https://www.bbc.com/culture) 
+*   [Arts](https://www.bbc.com/arts) 
+*   [Travel](https://www.bbc.com/travel) 
+*   [Earth](https://www.bbc.com/future-planet) 
+*   [Audio](https://www.bbc.com/audio) 
+*   [Video](https://www.bbc.com/video) 
+*   [Live](https://www.bbc.com/live) 
+*   [Documentaries](https://www.bbc.com/video/docs) 
+
+Site search 
+
+[Home](https://www.bbc.com/)
+
+News
+
+[Sport](https://www.bbc.com/sport)
+
+Business
+
+Technology
+
+[Health](https://www.bbc.com/health)
+
+Culture
+
+Arts
+
+Travel
+
+Earth
+
+Audio
+
+Video
+
+Live
+
+Documentaries
+
+[Weather](https://www.bbc.com/weather)
+
+[Newsletters](https://www.bbc.com/newsletters)
+
+[Watch Live](https://www.bbc.com/watch-live-news/)
+
+# Iceland volcano: Emergency declared over volcano Fagradalsfjall eruption concerns
+
+12 November 2023
+
+Share Save
+
+[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)
+
+Adam Durbin BBC News
+
+Couple film house shaking as tremors hit Icelandic town
+
+**The chance of a volcanic eruption in Iceland is rising, posing a threat to a now-evacuated town, experts say.**
+
+Iceland has declared a state of emergency after a series of earthquakes.
+
+Authorities have ordered thousands of people living in the southwestern town of Grindavík to leave as a precaution.
+
+The Icelandic Meteorological Office (IMO) said there was a considerable risk of an eruption.
+
+The probability of an eruption on or just off the Reykjanes peninsula has increased since the morning, IMO says.
+
+An eruption could start at any time in the next few days, according to the statement.
+
+Thor Thordason, professor of volcanology at the University of Iceland, said a 15km-long (nine mile) river of magma running under the peninsula was still active.
+
+"That's why we're talking about an imminent eruption unfortunately. The most likely eruption side appears to be within the boundary of the town of Grindavík," he told the BBC.
+
+Thousands of tremors have been recorded around the nearby Fagradalsfjall volcano in recent weeks.
+
+They have been concentrated in Iceland's Reykjanes Peninsula, which had remained dormant to volcanic activity for 800 years before a 2021 eruption.
+
+![Image 1](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 2: Ragnar Visage/RUV Subsidence at Grindavik golf course, 11 Nov 23](https://ichef.bbci.co.uk/news/480/cpsprodpb/1063B/production/_131713176_2fc8ab36-3010-49c9-8b89-24248defb31c.jpg.webp)Ragnar Visage/RUV
+
+Earth tremors have caused the ground to slip at this golf course and elsewhere in Grindavik
+
+In a statement on Saturday the agency said a tunnel of magma, or molten rock, that extends northeast across Grindavík and some 10km further inland, was estimated at a depth of less than 800 metres, compared with 1,500 metres earlier in the day.
+
+On Thursday, the increased seismic activity in the area [prompted the closure of the nearby Blue Lagoon landmark](https://www.bbc.co.uk/news/world-europe-67370401).
+
+More than 20,000 tremors have been recorded in southwest Iceland since late October.
+
+Iceland's Civil Protection Agency said the decision to evacuate came after the IMO could not rule out a "magma tunnel that is currently forming could reach Grindavík".
+
+And on Friday, the agency said people must leave the town, but also emphasised it was not an "emergency evacuation" - calling on them to "remain calm, because we have a good amount of time to react".
+
+"There is no immediate danger imminent, the evacuation is primarily preventive with the safety of all Grindavík residents as the principal aim," it added.
+
+All roads into the town of around 4,000 people are closed other than for emergencies, to ensure traffic can get in and out.
+
+Alda Sigmundsdottir, a journalist in Reykjavik, said that people were going back into the town "to get their absolute bare necessities" and pets.
+
+"We are just currently waiting for the eruption to start," she told the BBC's Newshour.
+
+![Image 3](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 4: Ragnar Visage/RUV Road damage in Grindavik](https://ichef.bbci.co.uk/news/480/cpsprodpb/12D4B/production/_131713177_bcdf7a5a-02ca-4312-a974-c93e00d6de25.jpg.webp)Ragnar Visage/RUV
+
+Cracks from the volcanic activity have damaged roads in Grindavik
+
+Iceland is one of the most geologically active regions in the world, with around 30 active volcanic sites.
+
+Volcanic eruptions occur when magma, which is lighter than the solid rock around it, rises to the earth's surface from deep below it.
+
+In July, Litli-Hrutur, or Little Ram, erupted in the Fagradalsfjall area, drawing tourists to the site of the "world's newest baby volcano".
+
+The site was dormant for eight centuries until eruptions in 2021, 2022 and 2023.
+
+## [Watch: Drone captures Icelandic volcano eruption](https://www.bbc.com/news/world-europe-66161173)
+
+[Volcanoes](https://www.bbc.com/news/topics/c340r9zgpnkt)
+
+[Iceland](https://www.bbc.com/news/topics/cx1m7zg0wqzt)
+
+* * *
+
+Related
+
+## [Hawaii volcano breaks record with 59th eruption since 2024](https://www.bbc.com/news/videos/cjy55nglq72vo)
+
+## [Hawaii's iconic 550-year-old Hōlei Sea Arch collapses](https://www.bbc.com/news/articles/crd6dy4xepgyo)
+
+## [Volcano eruption leaves 170,000 passengers stranded in Indonesia](https://www.bbc.com/news/articles/cvgy5k4n07ko)
+
+* * *
+
+More from the BBC
+
+[23 Dec 2026 ![Image 5](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 6: A man is wearing a red knitted cardigan and is standing next to his grandma with his hand around her shoulder. She is holding a frying pan with a cooked chapatis on it. They are both inside a kitchen.](https://ichef.bbci.co.uk/news/480/cpsprodpb/c780/live/8c2f77a0-fe17-11f1-946f-6352b676968a.jpg.webp) ## Grandmas share recipes before they are 'challenged by AI' Grandmas from across the world share their comfort food recipes and heritage in a Bristol-based project. 23 Dec 2026](https://www.bbc.com/news/articles/cxnv4e719g5ro)
+
+[21 Dec 2026 ![Image 7](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 8: A polar bear stands on a block of ice](https://ichef.bbci.co.uk/news/480/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg.webp) ## Two polar bears killed in Iceland after rare sighting in country The animals, thought to be mother and cub, were shot as they were "unpredictable predators", police said. 21 Dec 2026](https://www.bbc.com/news/articles/c5evvjwm0l7no)
+
+[14 Dec 2026 ![Image 9](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 10: A visualisation of the store, which is flat-roofed and has cars parked outside.](https://ichef.bbci.co.uk/news/480/cpsprodpb/b1d0/live/acc1fd20-f7e2-11f1-8f49-fb98da549395.jpg.webp) ## Iceland store approved despite refusal advice The planning committee votes to approve supermarket Iceland opening a Food Warehouse in Braddan. 14 Dec 2026](https://www.bbc.com/news/articles/cx7v24jvlqevo)
+
+[10 Dec 2026 ![Image 11](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 12: Richard Walker looks to the right of frame while wearing a white shirt and standing outside with a bokeh background, while waiting for a meeting with politicians in London in 2024.](https://ichef.bbci.co.uk/news/480/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg.webp) ## Iceland supermarket bought jet before boss was made UK cost-of-living champion Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar. 10 Dec 2026](https://www.bbc.com/news/articles/cwly4e14vxxzo)
+
+[29 Oct 2026 ![Image 13](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 14: A pilot and her daughter in the cockpit of a plane, both smiling and looking at the camera](https://ichef.bbci.co.uk/news/480/cpsprodpb/e7d9/live/3f4a5df0-d3ac-11f1-93e1-3b657b665bcf.jpg.webp) ## Mum pilots daughter and classmates on Iceland flight Marnie Munns says it was "a huge privil
+
+### SOURCE S5: Geothermal spa closes in Iceland as guests flee after series of earthquakes
+https://www.theguardian.com/world/2023/nov/09/iceland-blue-lagoon-geothermal-resort-closes-seismic-storm-volcanic-eruption-fears
+
+Geothermal spa closes in Iceland as guests flee after series of earthquakes
+https://www.theguardian.com/world/2023/nov/09/iceland-blue-lagoon-geothermal-resort-closes-seismic-storm-volcanic-eruption-fears
+
+Title: Geothermal spa closes in Iceland as guests flee after series of earthquakes
+
+URL Source: https://www.theguardian.com/world/2023/nov/09/iceland-blue-lagoon-geothermal-resort-closes-seismic-storm-volcanic-eruption-fears
+
+Published Time: 2023-11-09T12:45:26.000Z
+
+Markdown Content:
+[Skip to main content](https://www.theguardian.com/world/2023/nov/09/iceland-blue-lagoon-geothermal-resort-closes-seismic-storm-volcanic-eruption-fears#maincontent)[Skip to navigation](https://www.theguardian.com/world/2023/nov/09/iceland-blue-lagoon-geothermal-resort-closes-seismic-storm-volcanic-eruption-fears#navigation)
+
+Close dialogue 1/1 Next image Previous image Toggle caption
+
+[Print subscriptions](https://support.theguardian.com/subscribe/weekly?REFPVID=undefined&INTCMP=undefined&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22PrintSubscriptionsHeaderLink%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22referrerUrl%22%3A%22%22%7D)
+
+[Newsletters](https://www.theguardian.com/email-newsletters)
+
+US - [x] 
+*   [US edition](https://www.theguardian.com/preference/edition/us)
+*   [UK edition](https://www.theguardian.com/preference/edition/uk)
+*   [Australia edition](https://www.theguardian.com/preference/edition/au)
+*   [Europe edition](https://www.theguardian.com/preference/edition/eur)
+*   [International edition](https://www.theguardian.com/preference/edition/int)
+
+[The Guardian - Back to home The Guardian](https://www.theguardian.com/)
+
+- [x] 
+
+*   [News](https://www.theguardian.com/)
+*   [Opinion](https://www.theguardian.com/commentisfree)
+*   [Sport](https://www.theguardian.com/sport)
+*   [Culture](https://www.theguardian.com/culture)
+*   [Lifestyle](https://www.theguardian.com/lifeandstyle)
+
+Show more Hide expanded menu 
+
+*   - [x] News 
+    *   [View all News](https://www.theguardian.com/)
+    *   [US news](https://www.theguardian.com/us-news)
+    *   [US politics](https://www.theguardian.com/us-news/us-politics)
+    *   [World news](https://www.theguardian.com/world)
+    *   [Climate crisis](https://www.theguardian.com/environment/climate-crisis)
+    *   [Middle East](https://www.theguardian.com/world/middleeast)
+    *   [Ukraine](https://www.theguardian.com/world/ukraine)
+    *   [US immigration](https://www.theguardian.com/us-news/usimmigration)
+    *   [Soccer](https://www.theguardian.com/us/soccer)
+    *   [Business](https://www.theguardian.com/us/business)
+    *   [Environment](https://www.theguardian.com/us/environment)
+    *   [Tech](https://www.theguardian.com/us/technology)
+    *   [Science](https://www.theguardian.com/science)
+    *   [Newsletters](https://www.theguardian.com/email-newsletters)
+    *   [The Filter](https://www.theguardian.com/thefilter-us)
+    *   [Wellness](https://www.theguardian.com/us/wellness)
+
+*   - [x] Opinion 
+    *   [View all Opinion](https://www.theguardian.com/commentisfree)
+    *   [The Guardian view](https://www.theguardian.com/profile/editorial)
+    *   [Columnists](https://www.theguardian.com/us/columnists)
+    *   [Letters](https://www.theguardian.com/tone/letters)
+    *   [Opinion videos](https://www.theguardian.com/type/video+tone/comment)
+    *   [Cartoons](https://www.theguardian.com/tone/cartoons)
+
+*   - [x] Sport 
+    *   [View all Sport](https://www.theguardian.com/sport)
+    *   [Soccer](https://www.theguardian.com/us/soccer)
+    *   [NFL](https://www.theguardian.com/sport/nfl)
+    *   [Tennis](https://www.theguardian.com/sport/tennis)
+    *   [MLB](https://www.theguardian.com/sport/mlb)
+    *   [MLS](https://www.theguardian.com/football/mls)
+    *   [NBA](https://www.theguardian.com/sport/nba)
+    *   [WNBA](https://www.theguardian.com/sport/wnba)
+    *   [NHL](https://www.theguardian.com/sport/nhl)
+    *   [F1](https://www.theguardian.com/sport/formulaone)
+    *   [Golf](https://www.theguardian.com/sport/golf)
+
+*   - [x] Culture 
+    *   [View all Culture](https://www.theguardian.com/culture)
+    *   [Film](https://www.theguardian.com/film)
+    *   [Books](https://www.theguardian.com/books)
+    *   [Music](https://www.theguardian.com/music)
+    *   [Art & design](https://www.theguardian.com/artanddesign)
+    *   [TV & radio](https://www.theguardian.com/tv-and-radio)
+    *   [Stage](https://www.theguardian.com/stage)
+    *   [Classical](https://www.theguardian.com/music/classicalmusicandopera)
+    *   [Games](https://www.theguardian.com/games)
+    *   [Design a better world](https://www.theguardian.com/artanddesign/series/design-a-better-world)
+
+*   - [x] Lifestyle 
+    *   [View all Lifestyle](https://www.theguardian.com/lifeandstyle)
+    *   [The Filter](https://www.theguardian.com/thefilter-us)
+    *   [Wellness](https://www.theguardian.com/us/wellness)
+    *   [Fashion](https://www.theguardian.com/fashion)
+    *   [Food](https://www.theguardian.com/us/food)
+    *   [Recipes](https://www.theguardian.com/tone/recipes)
+    *   [Love & sex](https://www.theguardian.com/lifeandstyle/love-and-sex)
+    *   [Home & garden](https://www.theguardian.com/lifeandstyle/home-and-garden)
+    *   [Health & fitness](https://www.theguardian.com/lifeandstyle/health-and-wellbeing)
+    *   [Family](https://www.theguardian.com/lifeandstyle/family)
+    *   [Travel](https://www.theguardian.com/travel)
+    *   [Money](https://www.theguardian.com/money)
+
+*   Search input  google-search Search   
+
+    *   [Support us](https://support.theguardian.com/?acquisitionData=%7B%22source%22:%22GUARDIAN_WEB%22,%22componentType%22:%22ACQUISITIONS_HEADER%22,%22componentId%22:%22side_menu_support%22%7D&INTCMP=side_menu_support)
+    *   [Print subscriptions](https://support.theguardian.com/subscribe/weekly?REFPVID=undefined&INTCMP=undefined&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22PrintSubscriptionsHeaderLink%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22referrerUrl%22%3A%22%22%7D)
+    *   [Newsletters](https://www.theguardian.com/email-newsletters)
+    *   [Download the app](https://app.adjust.com/1hskf6nd?adgroup=USHeader)
+
+*       *   [Digital Archive](https://theguardian.newspapers.com/)
+    *   [Guardian Licensing](https://licensing.theguardian.com/)
+    *   [Advertise with us](https://usadvertising.theguardian.com/)
+    *   [Live events](https://www.theguardian.com/guardian-live-events?INTCMP=live_us_header_dropdown)
+    *   [About Us](https://www.theguardian.com/about)
+    *   [The Guardian app](https://app.adjust.com/16xt6hai)
+    *   [Video](https://www.theguardian.com/video)
+    *   [Podcasts](https://www.theguardian.com/podcasts)
+    *   [Pictures](https://www.theguardian.com/inpictures)
+    *   [Inside the Guardian](https://www.theguardian.com/insidetheguardian)
+    *   [Guardian Weekly](https://www.theguardian.com/weekly?INTCMP=gdnwb_mawns_editorial_gweekly_GW_TopNav_US)
+    *   [Crosswords](https://www.theguardian.com/crosswords)
+    *   [Puzzles & games](https://www.theguardian.com/puzzles-and-games)
+    *   [Corrections](https://www.theguardian.com/theguardian/series/corrections-and-clarifications)
+    *   [Tips](https://www.theguardian.com/tips)
+
+*   Search input  google-search Search   
+    *   [Digital Archive](https://theguardian.newspapers.com/)
+    *   [Guardian Licensing](https://licensing.theguardian.com/)
+    *   [Advertise with us](https://usadvertising.theguardian.com/)
+    *   [Live events](https://www.theguardian.com/guardian-live-events?INTCMP=live_us_header_dropdown)
+    *   [About Us](https://www.theguardian.com/about)
+
+*   [World](https://www.theguardian.com/world)
+*   [Europe](https://www.theguardian.com/world/europe-news)
+*   [US news](https://www.theguardian.com/us-news)
+*   [Americas](https://www.theguardian.com/world/americas)
+*   [Asia](https://www.theguardian.com/world/asia)
+*   [Australia](https://www.theguardian.com/australia-news)
+*   [Middle East](https://www.theguardian.com/world/middleeast)
+*   [Africa](https://www.theguardian.com/world/africa)
+*   [Inequality](https://www.theguardian.com/inequality)
+*   [Global development](https://www.theguardian.com/global-development)
+
+![Image 2: Guests bathe at the Blue Lagoon geothermal spa](https://i.guim.co.uk/img/media/0acbfea430a5044bbcb7de942c31ed8d9c2ddf00/0_146_4000_2400/master/4000.jpg?width=465&dpr=1&s=none&crop=none)
+
+- [x] 
+
+Guests reportedly fled the Blue Lagoon after earthquakes began on the Reykjanes peninsula. Photograph: Bloomberg/Getty Images
+
+[View image in fullscreen](https://www.theguardian.com/world/2023/nov/09/iceland-blue-lagoon-geothermal-resort-closes-seismic-storm-volcanic-eruption-fears#img-1)
+
+Guests reportedly fled the Blue Lagoon after earthquakes began on the Reykjanes peninsula. Photograph: Bloomberg/Getty Images
+
+[Iceland](https://www.theguardian.com/world/iceland)
+
+This article is more than **3 years old**
+
+# Geotherma

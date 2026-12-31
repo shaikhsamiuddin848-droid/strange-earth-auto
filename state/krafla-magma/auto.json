@@ -1,0 +1,59 @@
+{
+ "slug": "krafla-magma",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T20:31:12.777Z",
+   "at": "2026-12-31T20:31:24.901Z",
+   "result": {
+    "sources": 5,
+    "facts": false
+   },
+   "seconds": 12
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T20:31:24.901Z",
+   "at": "2026-12-31T20:31:24.903Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-31T20:31:24.909Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-31T20:31:24.909Z"
+}
