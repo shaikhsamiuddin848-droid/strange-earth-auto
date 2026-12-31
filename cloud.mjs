@@ -295,7 +295,7 @@ function packProject(slug) {
   if (!parts.length) return;
   const tgz = path.join(ROOT, `project-${slug}.tgz`);
   if (!process.env.GITHUB_ACTIONS) { mkdirSync(path.dirname(upMark(slug)), { recursive: true }); writeFileSync(upMark(slug), ""); }
-  execFileSync("tar", ["-czf", path.basename(tgz), "--exclude=work/draft/*.mp4", "--exclude=work/delivery", "--exclude=work/uploading", "--exclude=work/bundle", "--exclude=*.tgz", ...parts], { cwd: ROOT, stdio: "inherit" });
+  try { execFileSync("tar", ["-czf", path.basename(tgz), "--exclude=work/draft/*.mp4", "--exclude=work/delivery", "--exclude=work/uploading", "--exclude=work/bundle", "--exclude=*.tgz", ...parts], { cwd: ROOT, stdio: "inherit" }); } catch (e) { rmSync(tgz, { force: true }); rmSync(upMark(slug), { force: true }); throw e; } // disk full: no half-made package stays behind
   try { uploadAsset(release(slug), tgz, "project.tgz"); } finally { rmSync(upMark(slug), { force: true }); if (!process.env.GITHUB_ACTIONS) rmSync(tgz, { force: true }); }
 }
 function uploadOutputs(slug) {
