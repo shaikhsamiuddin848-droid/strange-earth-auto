@@ -665,5 +665,15 @@
   "url": "",
   "at": "2026-12-31T10:40:34.094Z",
   "from": "network-hq"
+ },
+ {
+  "id": "0c5329c0-25d8-4f3d-9bd5-7b8724fa8962",
+  "type": "approve",
+  "slug": "thwaites-glacier",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-31T13:28:50.294Z",
+  "from": "network-hq"
  }
 ]
