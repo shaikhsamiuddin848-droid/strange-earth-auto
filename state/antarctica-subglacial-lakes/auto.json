@@ -24,15 +24,15 @@
    "note": "written by Claude (free claude.ai)"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-31T00:50:33.202Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 3159 words",
-   "request": "Rewrite for the ear: a person telling a gripping story, short sentences, at most two numbers per scene, one unit system, rounded. No serial data (coordinates, prices, sphere weights, exact dates of every step). Each scene: a question, what happened, why it matters. Open on the drill stopping just above a lake nobody has seen.",
+   "status": "done",
+   "at": "2026-12-31T01:07:30.864Z",
+   "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2011 words",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2026-12-31T00:50:33.143Z",
+   "status": "waiting",
+   "at": "2026-12-31T01:07:26.134Z",
    "note": "Rewrite for the ear: a person telling a gripping story, short sentences, at most two numbers per scene, one unit system, rounded. No serial data (coordinates, prices, sphere weights, exact dates of every step). Each scene: a question, what happened, why it matters. Open on the drill stopping just above a lake nobody has seen."
   },
   "voice": {
@@ -80,7 +80,32 @@
    "at": "2026-12-31T00:50:33.143Z",
    "stage": "approve_script",
    "note": "Rewrite for the ear: a person telling a gripping story, short sentences, at most two numbers per scene, one unit system, rounded. No serial data (coordinates, prices, sphere weights, exact dates of every step). Each scene: a question, what happened, why it matters. Open on the drill stopping just above a lake nobody has seen."
+  },
+  {
+   "at": "2026-12-31T00:56:19.367Z",
+   "stage": "factcheck",
+   "note": "free Claude: 2225 words"
+  },
+  {
+   "at": "2026-12-31T00:57:25.570Z",
+   "stage": "factcheck",
+   "note": "free Claude: 2218 words"
+  },
+  {
+   "at": "2026-12-31T01:04:50.574Z",
+   "stage": "factcheck",
+   "note": "free Claude: 2054 words"
+  },
+  {
+   "at": "2026-12-31T01:07:26.133Z",
+   "stage": "factcheck",
+   "note": "free Claude: 2011 words"
+  },
+  {
+   "at": "2026-12-31T01:07:30.864Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2011 words"
   }
  ],
- "updated": "2026-12-31T00:50:33.202Z"
+ "updated": "2026-12-31T01:07:30.864Z"
 }

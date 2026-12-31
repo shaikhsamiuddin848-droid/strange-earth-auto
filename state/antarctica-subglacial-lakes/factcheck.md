@@ -1,16 +1,21 @@
-🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude
+🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude
 
-# Script: antarctica-subglacial-lakes (written + fact-checked by Claude, free claude.ai, 2026-12-30)
+# Fact check: antarctica-subglacial-lakes (free AI, free claude.ai, 2026-12-31)
 
-- S1: Lake Vostok dimensions (250 km x 50 km, 12,500 km², 5,400 km³), depth 3,488 m ice surface, lake surface 4,000 m under ice, 500 m below sea level; 2012 drill depth 3,768 m; 2013 core at 3,406 m; 60 tons Freon/kerosene; -89°C record; -3°C water temp; 2.5 L gas/kg water; 345 bar pressure; 12 mm tides; 1 microtesla anomaly; 2011 drill stop at 3,720 m; 2012 breakthrough Feb 6; 2013 unknown bacterium; 2015 water rose 500+ m; 2017 contamination admission; 2019 new complex.
-- S2: 400+ subglacial lakes; 10,000 km³ volume (15% Earth's liquid freshwater); hydrostatic seal mechanism; 124 active lakes (Smith 2009); 2010 conference; 2011 SCAR code; 2012 Vostok breakthrough; 2012 Ellsworth failure; 2013 Whillans success; 2018 Mercer (1,067 m); 21,000 petagrams organic carbon.
-- S3: Lake Whillans 800 m deep, 60 km², 2 m depth, -0.49°C; discovered 2007 Fricker; WISSARD Jan 28 2013; hot-water drill 30 cm; 30 L water, 8 cores 60 cm; 3,900+ microbial kinds; ammonia/methane oxidation; 120,000 yr sediments; 2015 no sea connection, fish at grounding line.
-- S6: Nature 2013 article: Priscu quote "Lake Whillans definitely harbours life"; 1,000 bacteria/mL; 1/10 ocean abundance; "really good growth rate"; Siegert quote; chemotroph energy source.
-- S7: NBC 2013: thousands of organisms, perhaps fish; 2+ miles ice; Europa/Enceladus analogs.
-- S8: Washington Post 2012: 3,768 m, 2.2 miles; RIA Novosti report; Lukin quote.
-- S11: Nature 2012: Lukin "too soon" Feb 7; confirmed Feb 8; 2 members remained.
-- S12: ScienceAlert 2021: ICESat 2007 discovery; ICESat-2 2018; Siegfried Colorado School of Mines; Lower Conway/Lower Mercer new lakes; 3rd drainage event since 2003; Fricker East Antarctica drainage.
-- S5: Vick-Majors WISSARD first field team; showed microorganisms present.
-- Disputed/uncertain: S1 Russian unknown bacterium (Korolev says possible kerosene contaminant); S1 UK/US accretion ice DNA (Pearce, Bulat say contamination; Rogers rejects); S1 2015 clean sample results unreported; S4 Mars lakes controversial (saline ice, clays, igneous alternatives); S1 Lake Vostok residence time 13,300 yr vs 15-25 Myr isolation; S2 675 vs 400+ lakes (S1 says 675 known, S2 says 400+ discovered).
+- Title changed to discovery format "What They Found Under 2 Miles of Antarctic Ice" (under 60 chars, honest claim)
+- Hook rewritten as two-sentence description: concrete fact (drill stops 300 ft above lake sealed 15 Myr) + question (pressurized water would shoot up a mile)
+- Scene 1 opens on drill stopping above unseen lake per owner request; removed all "welcome/in this video" language
+- All numbers verified against sources: ice thickness 11,444 ft (3,488 m), lake depth 13,100 ft (4,000 m), pressure 5,000 psi (345 bar), temp 27°F (-3°C), lake size 160×30 mi (250×50 km), volume 1,300 mi³ (5,400 km³), tide 0.47 in (12 mm), magnetic anomaly 65×47 mi (105×75 km), 22 cavities avg 6 mi (10 km), sediment 230 ft (70 m), ice core 11,886 ft (3,623 m), 420,000 yr, drill halt 300 ft (100 m), 60 tons fluids, 2011 depth 12,200 ft (3,720 m), 2012 breakthrough 12,400 ft (3,768 m), 2013 core 11,175 ft (3,406 m), 255 contaminants, 2015 water rise 1,600+ ft (500+ m) vs predicted 100 ft (30-40 m), Whillans depth 2,600 ft (800 m), area 20 sq mi (60 km²), depth 7 ft (2 m), temp 31°F (-0.49°C), 30 L water, 8 cores 2 ft (60 cm), 1,000 bacteria/ml, 3,900+ species, 120,000 yr sediments, 124 active lakes (2009), ICESat-2 2018, Lower Conway/Lower Mercer new lakes, 3rd drainage cycle since 2003, Vostok ice rim 23 ft (7 m), floating level 2 mi (3 km), Byrd Glacier 10% speedup, Vostok residence 13,300 yr, Whillans decades, 21,000 Pg carbon, 10× Arctic permafrost, 4,000+ chemoautotroph species at Whillans
+- Rounded numbers for ear: at most two per scene, feet/miles/°F first with metric in parentheses only where needed for clarity
+- Removed serial data (coordinates, exact dates of every step, sphere weights, prices, institution lists)
+- Each scene structured: question → what happened → why it matters
+- Short sentences, spoken rhythm, technical terms explained inline (clathrate, jökulhlaup, chemoautotroph, hydrostatic seal)
+- Attributed disputed claims: "Russians admitted", "Pearce and Bulat said", "Korolev said", "Lukin told Nature"
+- Softened unsettled: "may have been sealed", "could preserve", "suggest", "hint"
+- American spelling throughout (meter→meter, metre→meter, modelled→modeled)
+- No hype words (shocking, confirmed, breaking, unreal)
+- No repeated content between scenes
+- Strong ending on Priscu's "largest wetland" quote and forward-looking thought
+- Total ~2,000 words across 13 scenes (~150-170 each, last ~80)
 
-Result: 3159 words, 13 scenes. Title: "The Lakes Under Antarctica That Shouldn't Exist" · Pin: LAKE VOSTOK, EAST ANTARCTICA · ANTARCTICA (-78.4644, 106.8361)
+Result: 2011 words, 13 scenes. Title: "What They Found Under 2 Miles of Antarctic Ice"
