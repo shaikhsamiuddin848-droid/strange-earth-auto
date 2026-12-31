@@ -70,16 +70,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T10:59:25.474Z"
+   "at": "2026-12-31T12:08:45.340Z",
+   "started": "2026-12-31T11:26:50.964Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-thwaites-glacier/draft-preview.mp4",
+    "realPct": 57,
+    "aiPct": 0,
+    "warnings": 0,
+    "summary": "real place 57% (photos 391s + maps 2s) · context 271s · own graphics 32s · AI 0% · 64 photos used · 19 video clips · 14 mood shots"
+   },
+   "seconds": 2514
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2026-12-31T10:59:25.476Z"
+   "at": "2026-12-31T12:08:45.341Z"
   },
   "delivery": {
    "status": "todo",
@@ -203,5 +212,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 59% (photos 421s + maps 2s) · context 250s · own graphics 40s · AI 0% · 50 photos used · 14 video clips"
   }
  ],
- "updated": "2026-12-31T10:59:25.482Z"
+ "updated": "2026-12-31T12:08:45.341Z"
 }
