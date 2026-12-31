@@ -1,0 +1,345 @@
+You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Video: "What They Found at the Bottom of the Mariana Trench" about CHALLENGER DEEP (MARIANA TRENCH · FEDERATED STATES OF MICRONESIA; lat 11.3717, lon 142.5958).
+I am attaching 6 CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …; vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return an edit plan.
+Rules (the channel's view count depends on them):
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. If the video visits SEVERAL places, "this place" is the place that scene talks about: match every photo to the scene's own place, and give "pins" (see the answer shape) for every scene about another place than the one above, else the globe shows the wrong country. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
+- VIDEO CLIPS (vNN, written "ph:v01") bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+- 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\"num\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
+- "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
+- "pos": "50% 10%" on portrait photos so heads/tops are not cut.
+- music: 5–8 sections, each [track, first scene] with tracks: night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
+- thumbs: 3 options {"img": "cNNN", "l1": "2-4 HEAVY", "l2": "WORDS", "pos": "50% 50%", "zoom": "130%", "size": "170", "tag": "REAL PHOTO · PLACE", "news": {"tag": "RED LABEL, 2-4 WORDS", "head": "2-3 BIG WORDS!", "glow": "x,y,r", "arrow": "x,y,rot"}}; the words must NOT repeat the title; one big focal object; sharp photo. "news" is the second, news-style set (red label + white headline bar on the same photo, 1280x720 frame): glow = red hot-spot on the focal object, arrow points at it (optional ring "x,y,r" = green circle, optional "b": "cNNN" for a split second photo); the headline must still be true to the video (no "BREAKING", no "LIVE", no NASA/CNN or other logos).
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
+```json
+{
+ "kinds": { "c001": "place", "c002": "context", "c003": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
+  "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
+ },
+ "pins": { "07": { "name": "MOUNT SINABUNG", "country": "NORTH SUMATRA · INDONESIA", "lat": 3.17, "lon": 98.392 } },
+ "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
+ "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
+}
+```
+pins: only when the video visits several places; leave it out for one place. kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PHOTOS (id | title | description | date) ==========
+c001 | GEBCO 2019 bathymetry Challenger Deep and Sirena Deep.jpg | GEBCO 2019 bathymetry of the Challenger Deep and the Sirena Deep. (a) Mariana Trench multibeam bathymetry data gridded a | 2021-05-18
+c002 | A deep channel caused by flowing water.jpg | A deep channel created by the overflow of Sanga Dam. | 2026-06-21
+c003 | Cross section of mariana trench He.jpg | A cross-section of the Mariana Trench depicting main structures and features. For more details, please see the original  | 2011-08-17
+c004 | Deep Seabed Mining Operating Areas within the Clarion-Clipperton Zone.jpg | Permit areas for deep seabed mining operations within the Clarion-Clipperton Zone. Source: National Oceanic and Atmosphe | 1991-12-01
+c005 | Deepsea Challenger - Cité de la Mer-7935.jpg | Deepsea Challenger - Cité de la Mer | 2021-12-27
+c006 | Marine plastic pollution (41).jpg | Marine plastic pollution | 2023-02-10
+c007 | Photo of Dr. Dawn Wright with Snoopy at Challenger Deep 071222 in the submersibl | This photograph was taken by submersible pilot and explorer Victor L. Vescovo onboard the Deep Submergence Vessel (DSV)  | 2022-07-12
+c008 | USN 1044872 Bathyscaphe Trieste.tif | Left to Right: Lieutenant Larry Shumaker, Assistant Officer in Charge; Lieutenant Donald Walsh, Officer in Charge; Dr. A | 1959-11-16
+c009 | Deepsea Challenger Bottom.jpg | Bottom part of Deepsea Challenger which has the pilot sphere inside. The black rectangle area is to put ballast weights  | 2014-08-08
+c010 | Impact pathway of marine plastic pollution.jpg | Impact pathway of marine plastic pollution Impact pathway of plastics into the ocean and key policy levers. | 2020-07
+c011 | Dr Dawn Wright and Pilot Victor Vescovo Pre Challenger Deep Dive 072.jpg | Picture taken with camera on timer propped on ready room bookshelf prior to Challenger Deep Dive on July 12, 2022 with D | 07/12/2022
+c012 | Mariana-trench.jpg | Mariana-trench. | 2020-02-13
+c013 | USN 1044871 Bathyscaphe Trieste.tif | Bathyscaphe Trieste after her dive at 18,600 feet. On the conning tower are Dr. Andrea B. Rechnitzer (left) and Jacques  | 1959-11-15
+c014 | Larry Connor DSV Limiting Factor.jpg | Larry aboard DSV Limiting Factor. | 2021-12-09
+c015 | Deepsea Challenger Batteries.jpg | Battery array of Deepsea Challenger | 2014-08-08
+c016 | Setting policy goals to reduce marine plastic pollution.jpg | Setting policy goals to reduce marine plastic pollution Identifying policy entry points and setting policy goals. | 2020-07
+c017 | Stalked Anenome on Challenger Deep Dive Dr Dawn Wright and Pilot Victor Vescovo  | Wildlife along the Southern Wall of Challenger Deep, western pool taken with a Samsung S23+ camera phone by Victor Vesco | 07/12/2022
+c018 | USN 1044871 Bathyscaphe Trieste.jpg | Bathyscaphe Trieste after her dive at 18,600 feet. On the conning tower are Dr. Andrea B. Rechnitzer (left) and Jacques  | 1959-11-15
+c019 | Starboard bow of the wreck of the USS Johnston DD-557.jpg | Photo taken from inside the submersible DSV Limiting Factor by pilot Victor Vescovo during a dive on 31 March 2021 to 6, | 2021-03-31
+c020 | Deepsea Challenger Top.jpg | The top of Deepsea Challenger which contains locating and lighting systems to allow the sub to be located when it is at  | 2014-08-08
+c021 | In Submersible Limiting Factor during Challenger Deep Dive - Dr Dawn Wright and  | Dr Dawn Wright and Pilot Victor Vescovo in Submersible Limiting Factor July 12, 2022 at Challenger Deep, Mariana Trench | 2022-07-12
+c022 | Bathyscaphe Trieste2 DSV1 2.jpg |  | 
+c023 | Gun turret No. 51 on the bow of the wreck of the USS Johnston DD-557.jpg | Photo taken from inside the submersible DSV Limiting Factor by pilot Victor Vescovo during a dive on 31 March 2021 to 6, | 2021-03-31
+c024 | Deepsea Challenger Thruster.jpg | One of the thrusters of Deepsea Challenger | 2014-08-08
+c025 | Challenger Deep EM124 Sonar Map and Diving History 101119.jpg | This map was created by the DSSV Pressure Drop's Kngsberg EM124 sonar system over the course of two weeks to map the Cha | 2019-05-15
+c026 | Rolex Deepsea Sea-Dweller 116660 Blue Dial 'James Cameron'.jpg | Rolex Deepsea Sea-Dweller 116660 Blue Dial. Notice the relatively large distance bwtween the date window and minute mark | 2017-02-08
+c027 | Mariana trench.png | SRTM bathymetry map of the Mariana trench region | 2017-08-27
+c028 | DEEP SEA MINING PUMPED HYDRAULIC SYSTEM - NARA - 17467268.jpg | Scope and content: The original finding aid described this as: Capture Date: 1/6/1977 Keywords: Larsen Scan | 1973 – 201
+c029 | The bow of the USS Samuel B. Roberts, DE-413 lost during the Battle off Samar, 1 | This photo was taken from the submersible DSV Limiting Factor during the deepest shipwreck dive ever (6,895 meters) up u | 2022-06-22
+c030 | Deepsea Challenger Panorama.jpg | Panorama view of Deepsea Challenger | 2014-08-08
+c031 | Stages of marine plastic biodegradation.jpg | Stages of plastic biodegradation at sea The different steps of plastic biodegradation at sea (modified from Dussud and G | 2019-04-05
+c032 | Challenger Deep Dive 071222 by V Vescovo in DSV Limiting Factor - Southern Wall  | This is an image of the southern subduction slope and wall as photographed by a Samsung phone on July 12, 2022 in the We | 2022-07-12
+c033 | Rolex Deepsea Sea-Dweller 116660 Blue Dial 'James Cameron' (without background,  | Rolex Deepsea Sea-Dweller 116660 Blue Dial. This Blue Dial model was released to honor James Cameron's 10,898.4 metres ( | 2017-02-08
+c034 | Broken Stern Section of the USS Samuel B. Roberts, DE-413 lost at the Battle Off | This photo was taken from the submersible DSV Limiting Factor during the deepest shipwreck dive ever (6,895 meters) up u | 2022-07-22
+c035 | Deepsea Challenger Pilot Sphere Hatch.JPG | Hatch of the pilot sphere model of Deepsea Challenger | 2014-08-08
+c036 | Impact of marine plastic in the microbial loop.jpg | Impact of marine plastic in the microbial loop Illustration of the potential impact of plastic in the regulatory role of | 2019-04-10
+c037 | Challenger deep size comparison Mt Everest.JPG | Size comparison of the Challenger Deep with Mount Everest. The location is so deep that Mt Everest could be placed withi | 14 May 200
+c038 | Rolex Deepsea Sea-Dweller 116660 Blue Dial 'James Cameron' (cropped and turned). | Rolex Deepsea Sea-Dweller 116660 Blue Dial. This Blue Dial model was released to honor James Cameron's 10,898.4 metres ( | 2017-02-08
+c039 | Mariana Trench Map 1907.jpg | Otto Krummel's map of the Mariana Trench. In: "Handbuch der Ozeanographie", 1907. | 1907
+c040 | Bathyscaphe Trieste2 1.jpg |  | 
+c041 | Torpedo tubes of the wrecked Samuel B. Roberts DE-413 off Samar Island, Philipin | This photo was taken from the submersible DSV Limiting Factor during the deepest shipwreck dive ever (6,895 meters) up u | 2022-06-21
+c042 | Deepsea Challenger Pilot Sphere.jpg | Pilot sphere model of Deepsea Challenger. The actual pilot sphere is located inside the bottom part of the sub. | 2014-08-08
+c043 | Dr Dawn Wright and CDR Victor Vescovo Challenger Deep Dive 071222 Western Pool-1 | This photo was taken inside the control capsule of the submersible DSV Limiting Factor during a dive to 10,919 meters +/ | 2022-07-13
+c044 | Pseudoliparis swirei in Mariana Trench map.jpg | Map of collection locations of Pseudoliparis swirei within the Mariana Trench. Isobaths are added between 5,000 and 9,00 | 2017
+c045 | Bathyscaphe Trieste2 DSV1 1.jpg |  | 
+c046 | Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9.jpg | Three Sisters, Blue Mountains National Park, New South Wales, AustraliaThe Blue Mountains National Park is located west  | Taken on 2
+c047 | Bridge and Mk 37 Gun Fire Control System (top) of wreck of the USS Johnston DD-5 | Photo taken from inside the submersible DSV Limiting Factor by pilot Victor Vescovo during a dive on 31 March 2021 to 6, | 2021-03-31
+c048 | Deepsea Challenger Pilot Sphere Interior.jpg | Interior of the pilot sphere model of Deepsea Challenger. The bottom part of the picture is the seat. | 2014-08-08
+c049 | Live Alicella gigantea feeding.jpg | Live Alicella gigantea at 5,000m deep in the Mariana Trench | 2023
+c050 | Bathyscaphe Trieste2 2.jpg |  | 
+c051 | Hull number 413 of the USS Samuel B Roberts, Destroyer Escort, lost during the B | This photo was taken from the submersible DSV Limiting Factor during the deepest shipwreck dive ever (6,895 meters) up u | 2022-06-22
+c052 | Deepsea 챌린저의 파노라마 사진입니다. 잠수함의 왼쪽 위 부분입니다.jpg | Deepsea 챌린저의 파노라마 사진입니다. 잠수함의 왼쪽 위 부분입니다. | 2022-05-28
+c053 | Map of sample station distribution for measuring global ocean plastic pollution. | "A total of 11,777 stations were used to model a global time trend. https://doi.org/10.1371/journal.pone.0281596.g001" | 2023-03-08
+c054 | TRIESTE II.jpg |  | 
+c055 | Pilot House and 40mm gun mount of the Samuel B. Roberts - DE-413.jpg | This photo was taken from the submersible DSV Limiting Factor during the deepest shipwreck dive ever (6,895 meters) up u | 2022-06-22
+c056 | Susan Avery speaking at a dockside ceremony in June 2013 to celebrate the arriva | Susan Avery speaking at a dockside ceremony in June 2013 to celebrate the arrival of DEEPSEA CHALLENGER vehicle donated  | 2013-06-14
+c057 | Plastic Bag Jelly Fish.jpg | An exhibit at the Mote Marine Aquarium that displayed plastic bags in the ocean that look similar to jelly fish. | 2018-09-16
+c058 | Aft Gun Mount - GM3 Paul H. Carr's Position on the Destroyer Escort Samuel B. Ro | This photo was taken from the submersible DSV Limiting Factor during the deepest shipwreck dive ever (6,895 meters) up u | 2022-06-22
+c059 | User-Candlewicke ITN Challenger Deep.jpg | ITN | 2009-06-03
+c060 | Marine Plastic Pollution - weight.tif | Model results for global weight density in four size classes. Model prediction of global weight density (g km−2; see col | 2014-12-10
+c061 | Bathyscaphe Trieste 2025.jpg | Bathyscaphe Trieste in the centre of Piazza Unità in Trieste in october 2025 | 2025
+c062 | Susan Avery DSC 6-14-13.jpg | Susan Avery speaking at dockside ceremony in June 2013 to celebrate arrival of Deepsea Challenger vehicle donated to WHO | 2013-06-14
+c063 | Kakuk challenger-ledge-hires.jpg | Brian Kakuk collects samples around Challenger seamount. Image courtesy of Jill Heinerth, Bermuda Deep Water Caves 2011, | 2011-06-18
+c064 | Bathyscaphe Trieste II (6907819487) (2).jpg | en.wikipedia.org/wiki/Trieste_II Great story on what "Research" means www.space.com/17055-classified-hexagon-satellite-c | 2012-02-19
+c065 | Marine Plastic Pollution - count.tif | Model results for global count density in four size classes. Model prediction of global count density (pieces km−2; see  | 2014-12-10
+c066 | Kakuk challenger-side-hires3.jpg | Brian Kakuk collects samples around Challenger seamount while looking for marine caves. Image courtesy of Jill Heinerth, | 2011-06-18
+c067 | VVescovo at Calypso Deep Feb 2020 Prior to Diving.tif | This photo was taken as Victor Vescovo was watching the Deep-Diving Submersible "Limiting Factor" being prepped for a tw | 2020-04-29
+c068 | Marianas Trench 2012.jpg | Marianas Trench performing live in 2012. | 2012-09-30
+c069 | Trieste II 2023.png | The Trieste II bathyscaphe at the Naval Undersea Museum in Keyport, WA, April 1, 2023 | 2023-04-01
+c070 | Plastic Pollution Debris Attributed to Distal Marine-Based Sources accumulated o | Plastic Pollution Debris Attributed to Distal Marine-Based Sources Accumulated on Windward Coast Aruba | 2011-04-11
+c071 | Kakuk challenger-line-hires2.jpg | Brian Kakuk reeling back to starting point from depth. A reel was used to lead the deep diving team back to the mooring  | 2011-06-18
+c072 | VVescovo at the Calypso Deep Prior to Diving Feb 2020.jpg | This photo was taken as Victor Vescovo was watching the Deep-Diving Submersible "Limiting Factor" being prepped for a tw | 2020-02-10
+c073 | Mariana Subduction.jpg | Mariana Subduction Diagram | 2018-06-03
+c074 | Earth, sky, and sea (1956) (20507716944).jpg | Title: Earth, sky, and sea Identifier: earthskysea00picc (find matches) Year: 1956 (1950s) Authors: Piccard, Auguste, 18 | 1956
+c075 | Plastic Pollution Debris Attributed to Distal Marine-Based Sources Accumulated o | Plastic Pollution Debris Attributed to Distal Marine-Based Sources Accumulated on Windward Coast Aruba | 2011-04-11
+c076 | Fowler Challenger III Crawler Tractor RNLI.png | Plans for the Fowler Challenger III RNLI amphibious crawler tractor | 2000-04-05
+c077 | Earth, sky, and sea (1956) (21120245132).jpg | Title: Earth, sky, and sea Identifier: earthskysea00picc (find matches) Year: 1956 (1950s) Authors: Piccard, Auguste, 18 | 1956
+c078 | Pathway-of-plastic-to-ocean.png | A bar chart showing the impact of plastic on the world's oceans. | 2015-09-10
+c079 | Earth, sky, and sea (1956) (21130290665).jpg | Title: Earth, sky, and sea Identifier: earthskysea00picc (find matches) Year: 1956 (1950s) Authors: Piccard, Auguste, 18 | 1956
+c080 | Earth, sky, and sea (1956) (21104034416).jpg | Title: Earth, sky, and sea Identifier: earthskysea00picc (find matches) Year: 1956 (1950s) Authors: Piccard, Auguste, 18 | 1956
+c081 | Microplastic-found-key-largo-beach-state-park.jpg | Microplastic pollution collected at a Key largo, Florida beach State Park by Ocean Blue Project a nonprofit. | 2019-11-15
+c082 | VVescovo at the Calypso Deep Prior to Diving Feb 2020 (cropped).jpg | This photo was taken as Victor Vescovo was watching the Deep-Diving Submersible "Limiting Factor" being prepped for a tw | 2020-02-10
+c083 | Bathyscaphe Trieste with USS Lewis (DE-535) over the Marianas Trench, 23 January | The U.S. Navy Bathyscaphe Trieste, just before her record dive to the bottom of the Marianas Trench, 23 January 1960. Th | 23 January
+c084 | USN 1044872 Bathyscaphe Trieste.jpg | Left to Right: Lieutenant Larry Shumaker, Assistant Officer in Charge; Lieutenant Donald Walsh, Officer in Charge; Dr. A | 1959-11-16
+c085 | Victor Lance Vescovo.jpg | Victor Vescovo on board his ship Pressure Drop picture taken during the Five Deeps Expedition | 2018-10-24
+c086 | Alicella Sampling sites.jpg | Figure 1. Top right: Fresh caught specimen of the supergiant amphipod A. gigantea, from 6746 m in the Murray Fracture Zo | 2025-05-21
+c087 | Bathyscaphe Trieste with USS Lewis (DE-535) over the Marianas Trench on 23 Janua | The U.S. Navy bathyscaphe Trieste, just before her record dive to the bottom of the Marianas Trench, 23 January 1960. Th | 23 January
+c088 | 2018-2022 Voyage of the PD+LF v3.jpg | This graphic shows where the exploration vessel DSSV (Deep Submergence Support Vessel) Pressure Drop went during the Fiv | 2022-11-16
+c089 | Bathyscaphe Trieste Piccard-Walsh.jpg | Lieutenant Don Walsh, USN, and Jacques Piccard in the bathyscaphe TRIESTE. Location: Marianas Trench Photo Date: 1960 Im | 1960
+c090 | Bathyscaphe Trieste.jpg | Bathyscaphe Trieste, a Italian-built deep-diving research submersible vehicle, which with its crew of two reached a reco | between 19
+c091 | 330-ps-9873--428-gx-usn-10446612 15357890721 o.jpg | 330-PS-9873 (428-GX-USN 10446612): U.S. Navy Bathyscaphe Trieste (1958-1963). Just before her record dive to the bottom  | 2014-09-24
+c092 | Don Walsh and James Cameron in front of the Bathyscaph Trieste.jpg | Filmmaker James Cameron, left, and Don Walsh meet by the Trieste at the National Museum of the U.S. Navy in Washington,  | 2013-06-10
+c093 | S647 Minerve Dive 020120 V Vescovo and Admiral Jean-Louis Barbier.jpg | On February 1st, 2020, Caladan Oceanic's ultra-deep diving submersible Limiting Factor descended off the coast of Toulon | 2020-04-28
+c094 | VV Mariana Trench Profile(2).jpg | Victor Vescovo in full dive gear during his 2019 dives to the bottom of the Mariana Trench's Challenger Deep. | 2019-06-17
+c095 | Victor Vescovo South Sandwich Trench.jpg | Victor Vescovo, submersible pilot and primary sponsor of the Five Deeps Expedition laughing as he prepares to dive his s | 2019-02-03
+v01 | VIDEO CLIP 7.5s, real | VIDEO CLIP: Campagne EDEN 2024- Nodules polymétalliques lors du vidage carottier | Polymetallic nodules during the emptying of the USNEL core barrel during the EDEN campaign. The EDEN mission aimed to as | 
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Red tanker in a coastal inlet Video | A red tanker moves through a coastal inlet framed by forest and mountains. oil tanker, cargo ship, vessel, bow, ship, sh | 
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Statue of Liberty beneath a dramatic sky Video | The Statue of Liberty rises beneath a dramatic, cloud-filled sky in New York. statue, liberty, freedom, usa, icon, monum | 
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Insect on green twine around a wooden post video | Close-up of an insect on green twine wrapped around a wooden post. insect, arthropod, nature, wildlife, tropical, forest | 
+v07 | VIDEO CLIP 5.53s, STOCK | VIDEO CLIP: Golden beer splash animation Video | Golden beer bursts into a dramatic liquid splash against a black background. bottle, braking, animation, rendered, graph | 
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Diver watch and gold flower jewelry Video | Close-up of a diver watch fades to a gold flower jewel on a black background. wristwatch, diver-watch, analog, watch-dia | 
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Surfer enters the ocean with a surfboard Video | Surfer enters the ocean with a surfboard and heads into the waves. surfer, surfboard, ocean, wave, surfing, beach, shore | 
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 85.4s)
+  0.40  A submersible's lights catch something sitting in the mud.
+  4.14  Seven miles down.
+  6.30  A beer bottle.
+  8.05  Just sitting there on the ooze.
+  10.48  The pilot leans forward.
+  12.84  The camera zooms.
+  14.86  It's real.
+  16.41  Not a rock.
+  18.09  Not a shell.
+  19.77  A bottle.
+  21.21  With a label you could still read if you brushed the silt away.
+  25.01  They found it in a narrow valley on the bottom.
+  28.13  A scientist watched it happen.
+  30.73  The pressure out there crushes tons on every square inch.
+  34.58  It would flatten a car in an instant.
+  37.46  The water hovers just above freezing.
+  40.40  And a beer bottle rests on the bottom like someone set it down yesterday.
+  45.01  Plastic trash litters the same floor.
+  48.02  Researchers say every single amphipod they've pulled from these depths has plastic in its gut.
+  53.62  Tiny shrimp-like things.
+  55.99  All of them.
+  57.53  Eating our trash.
+  59.56  The trench stretches fifteen hundred miles long.
+  63.16  A crescent scar where one tectonic plate slides under another.
+  67.42  The crust here is a hundred seventy million years old.
+  71.41  Most of it is a protected zone.
+  74.14  But the deepest part sits just outside in another country's waters.
+  78.74  The question isn't what lives down here.
+  81.71  It's what we've already left behind.
+SCENE 02 (length 56.6s)
+  0.40  But long before that bottle fell, a British sailing ship stumbled into the story.
+  5.55  In eighteen seventy-five HMS Challenger was heading for Guam when baffling winds pushed her off course.
+  12.03  The crew lowered a weighted hemp rope for a routine depth check.
+  16.18  The rope kept running out, mile after mile.
+  19.61  Five miles down it finally hit bottom.
+  22.85  That was deeper than anyone had ever measured.
+  25.77  They confirmed it with a second drop.
+  28.61  Their navigation by the stars was rough.
+  31.71  They had no idea they sat above a canyon far deeper than they imagined.
+  36.52  The ship was the first built just for ocean science.
+  40.17  They pulled up strange tiny skeletons, radiolarians, later named by a German scientist.
+  46.56  That measurement stood as the world's deepest for seventy-six years.
+  51.03  A sailing ship and a rope found the planet's deepest scar by pure luck.
+SCENE 03 (length 59.2s)
+  0.40  Decades later, a British survey ship returned with a new tool.
+  4.84  They called it echo sounding — sound waves sent down, timed on the return.
+  10.01  It was accurate to tens of meters, not hundreds.
+  13.75  The senior scientist, Thomas Gaskell, was aboard.
+  17.80  On a southbound run from Japan to New Zealand, they checked the machine with a wire and a hundred-forty-pound weight.
+  24.74  It took an hour and a half to fall, nearly dark by the time it struck bottom.
+  29.73  The reading came back at thirty-five thousand six hundred feet.
+  33.88  In New Zealand, the dockyard boosted the sounder.
+  37.58  They ran lines across the trench axis and found a broad basin deeper than thirty-five thousand feet — the western basin.
+  45.17  The deepest spot was just a bit more.
+  48.13  They named it Challenger Deep, honoring both British ships.
+  52.08  Now they knew where the bottom was.
+  54.71  The next question was wild: could a person go there?
+SCENE 04 (length 64s)
+  0.40  That site was where they sent the Trieste.
+  3.31  Engineers built a steel sphere seven feet wide with walls thick as a man's hand.
+  8.67  Forged in sections and machined to fit.
+  11.78  They hung it beneath a float filled with gasoline — tons of it, lighter than water, that would not crush.
+  18.20  The tanks stayed open at the bottom so the sea balanced the pressure inside.
+  23.02  Ballast was iron shot held in hoppers by magnets powered from the battery.
+  27.66  Cut the power and the shot drops.
+  30.33  You rise.
+  31.95  On a January morning, Jacques Piccard and Don Walsh climbed down a vertical shaft that flooded with cold seawater.
+  39.06  They sealed the hatch.
+  41.09  Their air scrubbed clean by chemical canisters.
+  44.50  They began to fall at a walking pace.
+  47.51  Nearly five hours of falling.
+  50.18  Deep in the dark an outer acrylic pane cracked and the whole vessel rang like a bell.
+  55.23  They held on.
+  56.94  At last they touched bottom nearly seven miles down.
+  60.73  Deeper than Everest is tall.
+SCENE 05 (length 65.6s)
+  0.40  So what do you do with twenty minutes at the bottom of the world?
+  4.36  Piccard and Walsh switched on their lamp and looked out through one small window.
+  9.30  The cabin was cold as a refrigerator.
+  12.31  Outside, the floor was pale and soft, like flour.
+  16.52  To their surprise, the phone worked.
+  19.53  They could talk to the ship above, but every message took seven seconds to climb through the water, and seven more for the answer to fall back down.
+  27.71  Then Piccard saw something.
+  30.17  A flat, pale shape, about a foot long, with two round eyes.
+  35.03  A fish, he said.
+  37.25  It rose off the bottom and slowly swam away.
+  40.78  That one sentence started an argument that has lasted more than sixty years.
+  45.66  Because most biologists today think no fish can live that deep.
+  49.91  Its own body chemistry would fail.
+  52.77  What he saw may have been a sea cucumber.
+  55.83  But nobody could go back and check.
+  58.59  After twenty minutes, they cut the power, the iron dropped, and the Trieste began the long climb home.
+SCENE 06 (length 63.6s)
+  0.40  And then, silence.
+  2.59  For decades, no one went back.
+  5.72  Think about that.
+  7.55  We were walking on the Moon, and the deepest place on Earth sat empty.
+  11.99  When something finally did return, in the nineties, there was nobody inside.
+  17.30  It was a Japanese robot called Kaiko, on the end of a very long cable.
+  22.21  Its camera showed a sea cucumber.
+  25.03  A worm.
+  26.54  A shrimp.
+  28.01  So something was living down there after all.
+  31.25  Kaiko scooped up a little mud, and the mud was the real treasure.
+  35.59  In it were hundreds of kinds of foraminifera, tiny creatures made of a single cell.
+  40.96  Most of them had soft bodies, with no hard shell, because at that depth a chalk shell simply dissolves.
+  47.36  A second robot, Nereus, made the trip in two thousand nine.
+  52.02  It was one of the best deep-sea machines ever built.
+  55.52  Five years later, in another trench, it was lost.
+  59.50  The deep does not always give things back.
+SCENE 07 (length 60.2s)
+  0.40  The next person to go down was a film director.
+  3.81  James Cameron, the man who made Titanic, had a small submarine built in secret in Australia.
+  10.31  It was tall and thin and bright green, and it fell through the water standing upright, like a torpedo.
+  16.55  There was room for one.
+  18.66  He sat folded up inside a steel ball so tight he could barely move his legs.
+  23.91  In March twenty twelve he dropped to the bottom in about two and a half hours, alone.
+  29.34  What did he find?
+  31.30  Almost nothing.
+  33.18  A wide, empty plain, soft and pale, in every direction.
+  37.92  He later described feeling completely cut off from all of humanity.
+  42.45  He stayed about three hours.
+  45.01  Things began to break.
+  47.24  The hydraulics leaked, the arm stopped working, and he had to come up early.
+  52.03  But he had done it.
+  53.92  One man, alone, at the very bottom, and he came home with the pictures to prove it.
+SCENE 08 (length 57.6s)
+  0.40  Until then, every visit had been a one-time stunt.
+  4.00  One dive, and the machine went to a museum.
+  7.50  Victor Vescovo wanted something different: a submarine that could go down, come up, and go again next week.
+  14.58  So he paid for one.
+  16.67  Its heart is a ball of titanium, big enough for two people, and so perfectly round that the pressure pushes on it equally from every side.
+  24.87  In spring twenty nineteen he took it to the Challenger Deep.
+  28.87  A few days later he did it again, and became the first person ever to go twice.
+  34.35  And on the floor, among the pale mud, he saw something made by people.
+  39.39  Plastic, by the look of it.
+  41.98  He kept going back.
+  44.10  By twenty twenty-two he had made fifteen dives, more than anyone in history, and he took others with him.
+  50.70  One of them was the scientist Dawn Wright.
+  53.70  That was the dive that found the beer bottle.
+SCENE 09 (length 61.8s)
+  0.40  So how can anything live here at all?
+  3.24  The secret is that the pressure is only deadly if you have air inside you.
+  7.75  Most deep-sea animals don't.
+  10.38  They are water all the way through, so the sea pushes in and their bodies push back.
+  15.52  Fish have a special trick.
+  17.84  Their cells are packed with a molecule that props up their proteins, like poles inside a tent.
+  23.71  But even that trick has a limit, about five miles down.
+  27.93  Beyond that, no fish has ever been filmed.
+  31.20  The champion is the Mariana snailfish: small, pink, soft as jelly, and the top hunter in its world.
+  38.14  Below it, the giants take over.
+  41.09  Shrimp-like amphipods, many times bigger than their cousins on the beach.
+  45.87  Single cells wider than your palm.
+  48.91  And microbes, everywhere.
+  51.45  In twenty twenty-five, scientists reported thousands of kinds from the deepest trenches.
+  57.34  Nearly nine out of ten had never been seen before.
+SCENE 10 (length 41s)
+  0.40  Researchers tested tiny scavengers trapped from the deep mud and found their bodies full of industrial poisons that had traveled down from surface factories.
+  9.36  Scientists measured heavy amounts of the banned chemicals locked inside the creatures.
+  14.62  The poisons did not fade further down.
+  17.88  They stayed thick in the dark floor mud where these animals live.
+  21.94  The same chemical signature appeared everywhere across the seabed.
+  26.13  It showed that the trench acts as a trap where industrial waste settles and stays.
+  31.43  No depth spared the creatures from the heavy poison burden.
+  35.42  It proved that human pollution reaches the most remote corners of the world.
+SCENE 11 (length 57.8s)
+  0.40  And now there is a new reason to go down.
+  3.52  Money.
+  4.82  In parts of the deep Pacific, the sea floor is covered with dark lumps, about the size of a potato.
+  11.22  They are full of the metals that go into batteries.
+  14.70  Companies want to collect them with machines that crawl along the bottom like giant vacuum cleaners.
+  20.42  Not in the deepest part of the trench itself, but on the plains of the same ocean.
+  25.47  In twenty twenty-five, the American president ordered permits to move faster.
+  30.61  Other countries are pushing back.
+  33.23  What worries the scientists is the dust.
+  36.48  The machines stir up clouds of mud, and those clouds can drift, and settle on animals that have lived in clear, still water for millions of years.
+  45.25  How long does it take to heal?
+  47.72  In places where people tested mining decades ago, much of the life still has not come back.
+  53.84  Down there, twenty years is nothing.
+SCENE 12 (length 52.3s)
+  0.40  Is it at least quiet down there?
+  2.90  In twenty fifteen, a team decided to listen.
+  6.54  They put a microphone inside a titanium shell and let it sink, very slowly, for more than six hours, so the pressure would not crack it.
+  15.08  For three weeks it lay on the bottom, in the dark, recording.
+  19.28  They expected silence.
+  21.68  That is not what they got.
+  23.92  They heard earthquakes, rumbling near and far.
+  27.37  They heard whales, calling from miles above.
+  30.94  They heard the roar of a typhoon passing over the surface.
+  34.79  And under all of it, they heard us.
+  37.75  The propellers of ships, humming down through seven miles of water.
+  42.37  The deepest place on Earth is not silent, and it is not far enough away.
+  47.51  We were there, in the sound, before we ever arrived.
+SCENE 13 (length 54s)
+  0.40  More people have been to space than to the bottom of this trench.
+  4.12  By twenty twenty-two, only about two dozen had ever seen it.
+  8.52  And after all those dives, we still hardly know the place.
+  12.75  We know how deep it is, give or take a few feet.
+  16.89  We know there is life in the mud.
+  19.48  We do not know most of its names.
+  22.46  In a hundred and fifty years, we have gone from a rope, to a steel ball, to a submarine that can dive again and again.
+  29.95  And somewhere along the way, our trash got there first.
+  33.96  So think of that bottle one last time.
+  37.06  It is still there, probably.
+  39.52  No current strong enough to move it.
+  42.45  No sunlight to fade it.
+  44.79  It may still be lying in that same spot long after the ship it fell from is gone.
+  49.88  The deepest thing we have ever left behind.
