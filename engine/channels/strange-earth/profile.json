@@ -9,16 +9,24 @@
   "description": "Existing channel (50 videos by 2026-11-24, 4–10 min, ~2 subs). Taken into this system on 2026-11-24 to fix: generic stock that never showed the real place, videos getting shorter, same-formula thumbnails, weak titles. From now on every video shows the REAL place (archive photos, NASA/satellite, maps) and is 12+ min.",
   "audit": "2026-11-24: best views = 'The Cave So Big It Has Its Own Jungle and Clouds' (231), '6 Million People Are Buried Beneath This City' (127), Oymyakon (38), Door to Hell (37), Centralia (34). Pretty-place topics (pink lake, chocolate hills, salt flat) got 1–3 views.",
   "language": "English (American spelling; miles/feet/°F first, metric in brackets)",
-  "minMinutes": 12,
+  "minMinutes": 9,
   "targetMinutes": [
-    20,
-    30
+    9,
+    11
   ],
   "script": {
-    "wordsTarget": 3500,
+    "wordsTarget": 1507,
     "rules": "rules.md",
     "topics": "topics.md",
-    "note": "2026-12-09: discovery formula (cold open + impossible fact → expedition story or layer-by-layer descent → today's risk/race), 20–30 min target, 12 min floor. See rules.md."
+    "note": "Under 12 minutes since 2026-12-31 (user); aim 9–11 min.",
+    "wordsRange": [
+      1377,
+      1637
+    ],
+    "scenes": [
+      9,
+      14
+    ]
   },
   "voice": {
     "engine": "edge-tts",
