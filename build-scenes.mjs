@@ -85,6 +85,10 @@ export function buildScenes(slug, only = []) {
       }
       if (b.chapter || (i === 0 && n !== "01" && n !== last && b.chapter !== false)) extra.push(I(`SE.chapter(${+n - 1}, ${q(b.chapter || titles[n] || "")})`, 100, 80, null, 0.3, "left", { dx: 200, out: Math.min(4.4, d - 0.3) }));
       if (b.pin) extra.push(I(`SE.pin(${q(pin.name)}, ${q(pin.sub)}, ${q(pin.coords)}, {})`, 100, 90, null, 0.4, "left", { dx: 160, dur: 0.7 }));
+      // a free AI sometimes writes a number card as big:{span,unit,to}: make it a proper number, never show "undefined"
+      if (b.big && !b.big.text) { if (!b.num && b.big.to !== undefined) b.num = { big: '<span class="num">0</span>', unit: b.big.unit, to: +b.big.to }; else stats.warn.push(`${n}@${b.t}: number card without text left out`); delete b.big; }
+      if (b.num && !b.num.big) { if (b.num.to !== undefined) b.num.big = '<span class="num">0</span>'; else { stats.warn.push(`${n}@${b.t}: number card without a number left out`); delete b.num; } }
+      if (b.quote && !b.quote.text) delete b.quote;
       if (b.num) extra.push(I(`SE.num(${q(b.num.big)}, ${q(b.num.unit || "")}, ${q({ size: b.num.size })})`, 0, 300, 1920, 0.3, "up", b.num.to !== undefined ? { count: { to: b.num.to, dur: 1.4, fmt: "(n)=>Math.round(n).toLocaleString('en-US')" } } : {}));
       if (b.big) extra.push(I(q(`<div style="text-align:center;font-family:Bebas Neue;font-size:200px;line-height:.9;color:${b.big.color || "#ffc928"}">${b.big.text}</div>${b.big.sub ? `<div style="text-align:center;font-family:DM Sans;font-weight:700;font-size:48px;color:#e6d6b2;margin-top:20px">${b.big.sub}</div>` : ""}`), 0, 330, 1920, 0.3, "pop"));
       if (b.quote) extra.push(I(q(`<div style="text-align:center;font-family:DM Sans;font-weight:700;font-size:62px;line-height:1.25;color:#3a2c1a">${b.quote.text}</div>${b.quote.by ? `<div style="text-align:center;font-family:DM Mono;font-size:34px;letter-spacing:.08em;color:#8a5a1a;margin-top:34px">${b.quote.by}</div>` : ""}`), 260, 300, 1400, 0.3, "up"));
