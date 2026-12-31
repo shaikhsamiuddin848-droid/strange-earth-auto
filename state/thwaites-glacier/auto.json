@@ -32,7 +32,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-31T08:23:34.007Z",
+   "at": "2026-12-31T08:24:39.094Z",
    "note": "Rewrite for the ear: a person telling a story, short sentences. Say each measure ONCE, in one unit system, rounded, max two numbers per scene. Lead with people on the ice and under it (the robot, the camp, the ship), then what they found. Calm and honest about sea level, no doom."
   },
   "voice": {
@@ -127,5 +127,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 1977 words · ⚠ 2 unconfirmed points, see the fact check"
   }
  ],
- "updated": "2026-12-31T08:23:34.007Z"
+ "updated": "2026-12-31T08:24:39.094Z"
 }
