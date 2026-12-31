@@ -278,7 +278,8 @@
   {
    "slug": "antarctica-subglacial-lakes",
    "topic": "The Lakes Under Antarctica That Shouldn't Exist (Lake Vostok + 400 subglacial lakes, 2012 drill, Lake Whillans microbes)",
-   "status": "active"
+   "status": "done",
+   "doneAt": "2026-12-31"
   },
   {
    "slug": "thwaites-glacier",

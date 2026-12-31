@@ -85,28 +85,46 @@
    "seconds": 2210
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T13:51:54.997Z"
+   "at": "2026-12-31T13:56:50.674Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T12:42:48.489Z"
+   "at": "2026-12-31T14:08:04.470Z",
+   "started": "2026-12-31T13:56:50.753Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/52977319894"
+   },
+   "seconds": 674
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T12:42:48.492Z"
+   "at": "2026-12-31T14:08:04.470Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/antarctica-subglacial-lakes.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T12:42:48.495Z"
+   "at": "2026-12-31T14:08:07.826Z",
+   "started": "2026-12-31T14:08:04.471Z",
+   "result": {
+    "descriptionChars": 4401,
+    "thumbs": 1,
+    "newsThumbs": 1
+   },
+   "seconds": 3
   },
   "renders": {
    "status": "done",
@@ -195,7 +213,17 @@
    "at": "2026-12-31T08:16:37.272Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 51% (photos 389s + maps 2s) · context 363s · own graphics 19s · AI 0% · 21 photos used · 65 video clips"
+  },
+  {
+   "at": "2026-12-31T13:56:50.674Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-31T14:08:04.470Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-31T13:51:54.997Z"
+ "updated": "2026-12-31T14:08:07.826Z"
 }
