@@ -27,8 +27,8 @@ function writePacket(slug) {
 TOPIC: ${t.topic}${t.angle ? "\nANGLE: " + t.angle : ""}
 Below are the channel rules and the RAW SOURCES (Wikipedia articles and the news/science pages they cite).
 
-YOUR JOB: write the full narration of a 12–15 minute documentary, using ONLY facts from the RAW SOURCES.
-- 12 or 13 scenes. Each scene is ONE paragraph of spoken narration, about 160–190 words; the last scene about 80 words. Total 2,000–2,300 words.
+YOUR JOB: write the full narration of a 9–11 minute documentary, using ONLY facts from the RAW SOURCES.
+- 10 or 11 scenes. Each scene is ONE paragraph of spoken narration, about 130–160 words; the last scene about 70 words. Total 1,380–1,640 words: the video must stay UNDER 12 minutes.
 - Format "one place, deep": the strangest concrete fact as the hook (first 15 seconds) + a question → how it formed / works → the people it affected (deaths, accidents, rescues, human stories) → the science → what it is like today → what happens next.
 - Every number, date and name must be in the sources. Say "scientists think" / "by some estimates" where it is not settled. Attribute disputed claims. No invented quotes, people or details.
 - No "This Is Real", "Welcome to Strange Earth", "in this video", no hype words; American spelling; miles/feet/°F first, metric after; numbers written so they read well aloud; no lists, headings or stage directions inside the narration.
@@ -83,7 +83,7 @@ Below are: the channel rules, a DRAFT narration written by a free AI model (it o
 YOUR JOB
 1. Check every number, date, name and claim in the narration against the RAW SOURCES only. Fix anything the sources do not support, soften what is unsettled ("by some estimates", "scientists think"), cut invented details. Attribute disputed claims ("South Korea says…").
 2. Fix rule breaks: hook in the first 15 seconds (strangest concrete fact + a question), no "This Is Real" / "Welcome to Strange Earth" / "in this video", no hype words, American spelling, miles/feet/°F first with metric after, no repeated content between scenes, a strong ending.
-3. Keep it about 2,000 words in total (12+ minutes): ${vo.length} scenes, each one paragraph of spoken narration (about 170 words; the last scene about 80). Write numbers so they read well aloud.
+3. Keep it about 1,500 words in total (9–11 minutes, always UNDER 12): ${vo.length} scenes, each one paragraph of spoken narration (about ${Math.round(1500 / Math.max(1, vo.length))} words; the last scene shorter). Write numbers so they read well aloud.
 4. Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.${request ? `\n5. THE CHANNEL OWNER ASKED FOR THESE CHANGES: ${request}` : ""}
 
 ANSWER IN EXACTLY THIS FORMAT (plain text, no other text before or after, keep the <<< >>> markers):
@@ -188,7 +188,7 @@ function applyFactcheck(slug, ans) {
   }
   scenes.forEach((s, i) => { if (s.n !== i + 1) errs.push(`scene numbers out of order at ${s.n}`); if (words(s.vo) < 40) errs.push(`scene ${s.n} is almost empty`); });
   const total = scenes.reduce((a, s) => a + words(s.vo), 0);
-  if (total < (write ? 1900 : 1700)) errs.push(`only ${total} words (needs ~2,000 for 12+ min)`);
+  if (total < 1300 || total > 1720) errs.push(`${total} words (needs 1350–1650)`); // every video under 12 minutes (user, 31 Dec 2026)
   const all = scenes.map((s) => s.vo).join(" ");
   if (/this is real|welcome to strange earth|in this video|\[S\d+\]|narrator:/i.test(all)) errs.push("narration still has a banned phrase / source tag / 'Narrator:'");
   if (errs.length) throw new Error("Claude's answer was not used: " + errs.join("; ") + ". Ask Claude to answer again in the exact format.");
@@ -216,7 +216,7 @@ function applyWritten(slug, { title, hook, pin, scenes, total, warn, notes, tags
   const sources = readJson(path.join(d, "research/sources.json"), []);
   const q = Object.fromEntries(photos.split("\n").map((l) => l.match(/^\s*(\d+)\s*[:.)-]\s*(.+)$/)).filter(Boolean).map((m) => [+m[1], m[2].split(/[;|]/).map((x) => x.trim()).filter(Boolean).slice(0, 4)]));
   if (Object.keys(q).length < scenes.length / 2) warn.push("few photo searches given; the photo stage also searches the place name");
-  writeFileSync(path.join(d, "script.md"), `# ${slug}\n\nChannel: Strange Earth (strange-earth) · style: footage · min 12 min (~2,000 words)\nRules: channels/strange-earth/rules.md\nTitle: ${title}\nFormat: one place, deep · written + fact-checked by Claude (free claude.ai) from the raw sources, see factcheck.md\n\n`
+  writeFileSync(path.join(d, "script.md"), `# ${slug}\n\nChannel: Strange Earth (strange-earth) · style: footage · 9–11 min (~1,500 words)\nRules: channels/strange-earth/rules.md\nTitle: ${title}\nFormat: one place, deep · written + fact-checked by Claude (free claude.ai) from the raw sources, see factcheck.md\n\n`
     + scenes.map((s) => `## Scene ${s.n}: ${s.title}\n**VISUAL:** ${(q[s.n] || []).join(" · ")}\n\n**VO:** ${s.vo}\n`).join("\n")
     + `\n## Sources\n${sources.map((s) => `- ${s.title}: ${s.url}`).join("\n")}\n`);
   writeFileSync(path.join(d, "voiceover-ai.txt"), scenes.map((s) => s.vo).join("\n\n") + "\n");

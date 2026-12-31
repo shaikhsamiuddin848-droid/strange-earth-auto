@@ -1,4 +1,4 @@
-// Stage "script": outline (1 call) + one call per scene (so the length lands at ~2,000 words) → script.md, voiceover-ai.txt, publish.json
+// Stage "script": outline (1 call) + one call per scene (so the length lands at ~1,500 words) → script.md, voiceover-ai.txt, publish.json
 // Free LLM writes the draft from research/facts.md + the raw sources. A Claude fact check (stage "factcheck") follows before the user sees it.
 import { writeFileSync, readFileSync, existsSync } from "node:fs";
 import path from "node:path";
@@ -20,9 +20,9 @@ export default async function script(slug) {
   if (!llmAvailable()) { log("no free LLM here: Claude writes the script from the sources (dashboard → free-Claude packet)"); return { byClaude: true }; }
   const facts = readFileSync(path.join(dir, "research/facts.md"), "utf8");
   const sources = readJson(path.join(dir, "research/sources.json"), []);
-  const n = t.scenes || 12, perScene = Math.round((t.words || 2050) / (n - 0.5));
+  const n = 10, perScene = Math.round(1500 / (n - 0.5)); // every video under 12 minutes (user, 31 Dec 2026)
   // 1. outline
-  const outline = jsonOf(await ask(`${RULES}\n\nTOPIC: ${t.topic}\nANGLE: ${t.angle || "danger / human story first"}\n\nRESEARCH FACTS:\n${facts.slice(0, 30000)}\n\n---\nPlan a ${n}-scene, 12–14 minute documentary (format: cold open on the place + one impossible fact → how we found out (expeditions, people, dates) or a layer-by-layer descent → the people it affected / the danger → today's risk or race → what happens next). Scene ${n} is a short ending (~70 words) that leaves one last strange thought (no subscribe request).
+  const outline = jsonOf(await ask(`${RULES}\n\nTOPIC: ${t.topic}\nANGLE: ${t.angle || "danger / human story first"}\n\nRESEARCH FACTS:\n${facts.slice(0, 30000)}\n\n---\nPlan a ${n}-scene, 9–11 minute documentary (format: cold open on the place + one impossible fact → how we found out (expeditions, people, dates) or a layer-by-layer descent → the people it affected / the danger → today's risk or race → what happens next). Scene ${n} is a short ending (~70 words) that leaves one last strange thought (no subscribe request).
 Return ONLY JSON: {"title": "<under 60 chars; a discovery format (What They Found Under ___ / The ___ That Shouldn't Exist / We Were Wrong About ___ / Why Scientists Are Drilling Into ___) or a concrete claim or number + tension; never 'This Is Real', NASA CONFIRMED, SHOCKING, BREAKING>", "altTitles": ["", ""], "hook": "<2 sentences for the YouTube description>", "tags": ["10-14 search tags"], "pin": {"name": "<PLACE NAME>", "country": "<REGION · COUNTRY>", "lat": 0.0, "lon": 0.0}, "scenes": [{"n": 1, "title": "<3-5 words>", "beats": "<what this scene tells, in order>", "facts": ["<the exact facts from the list it uses, with [S#]>"], "pin": {"name": "<ONLY when the video visits several places: the place of THIS scene>", "country": "", "lat": 0.0, "lon": 0.0}, "visual": "<which real photos/maps/numbers would show it>", "photoQueries": ["<3 short Wikimedia Commons search phrases for real photos of what this scene shows>"]}]}
 Leave the scene "pin" out when the whole video is about one place.`, { json: true, maxTokens: 8000 }));
   if (!outline.scenes || outline.scenes.length < n - 2) throw new Error(`outline has ${outline.scenes?.length} scenes`);
@@ -50,11 +50,11 @@ Leave the scene "pin" out when the whole video is about one place.`, { json: tru
   }
   // 3. checks
   const warn = [], total = vo.reduce((a, v) => a + words(v), 0);
-  if (total < 1850) warn.push(`only ${total} words (< 1,850 → under 12 min)`);
+  if (total < 1300 || total > 1720) warn.push(`${total} words (needs 1350–1650)`);
   if (/this is real|welcome to strange earth|smash|in this video/i.test(vo.join(" "))) warn.push("banned phrase in narration");
   if (outline.title.length > 65 || /this is real/i.test(outline.title)) warn.push("title breaks the title rule");
   // 4. files
-  const md = `# ${slug}\n\nChannel: Strange Earth (strange-earth) · style: footage · min 12 min (~2,000 words)\nRules: channels/strange-earth/rules.md\nTitle: ${outline.title}\nAlt titles: ${(outline.altTitles || []).map((a) => `"${a}"`).join(" · ")}\nFormat: one place, deep · DRAFT written by the free LLM (Strange Earth Auto), fact-checked by Claude before approval\n\n` +
+  const md = `# ${slug}\n\nChannel: Strange Earth (strange-earth) · style: footage · 9–11 min (~1,500 words)\nRules: channels/strange-earth/rules.md\nTitle: ${outline.title}\nAlt titles: ${(outline.altTitles || []).map((a) => `"${a}"`).join(" · ")}\nFormat: one place, deep · DRAFT written by the free LLM (Strange Earth Auto), fact-checked by Claude before approval\n\n` +
     outline.scenes.map((s, i) => `## Scene ${s.n}: ${s.title}\n**VISUAL:** ${s.visual || ""}\n\n**VO:** ${vo[i]}\n`).join("\n") +
     `\n## Sources\n${sources.map((s) => `- ${s.title}: ${s.url}`).join("\n")}\n`;
   writeFileSync(path.join(dir, "script.md"), md);
