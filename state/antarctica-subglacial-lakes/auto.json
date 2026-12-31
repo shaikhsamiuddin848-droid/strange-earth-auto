@@ -25,14 +25,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T12:17:12.076Z",
+   "at": "2026-12-31T12:42:48.464Z",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 2011 words",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T12:17:12.080Z",
+   "at": "2026-12-31T12:42:48.470Z",
    "note": "approved by Claude after corrections",
    "error": null,
    "request": null
@@ -41,7 +41,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T01:18:07.797Z",
-   "at": "2026-12-31T12:17:12.082Z",
+   "at": "2026-12-31T12:42:48.473Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -54,7 +54,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T01:21:24.594Z",
-   "at": "2026-12-31T12:17:12.083Z",
+   "at": "2026-12-31T12:42:48.476Z",
    "result": {
     "photos": 44,
     "sheets": 3
@@ -64,7 +64,7 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-31T12:17:12.087Z",
+   "at": "2026-12-31T12:42:48.482Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 51% (photos 389s + maps 2s) · context 363s · own graphics 19s · AI 0% · 21 photos used · 65 video clips",
    "request": null,
    "error": null
@@ -73,37 +73,37 @@
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-31T12:17:12.089Z"
+   "at": "2026-12-31T12:42:48.485Z"
   },
   "approve_draft": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-31T12:17:12.091Z"
+   "at": "2026-12-31T12:42:48.487Z"
   },
   "delivery": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-31T12:17:12.093Z"
+   "at": "2026-12-31T12:42:48.489Z"
   },
   "mix": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-31T12:17:12.095Z"
+   "at": "2026-12-31T12:42:48.492Z"
   },
   "finish": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-31T12:17:12.097Z"
+   "at": "2026-12-31T12:42:48.495Z"
   },
   "renders": {
    "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T12:17:12.085Z"
+   "at": "2026-12-31T12:42:48.479Z"
   }
  },
  "log": [
@@ -188,5 +188,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 51% (photos 389s + maps 2s) · context 363s · own graphics 19s · AI 0% · 21 photos used · 65 video clips"
   }
  ],
- "updated": "2026-12-31T12:17:12.097Z"
+ "updated": "2026-12-31T12:42:48.495Z"
 }
