@@ -250,9 +250,11 @@
   {
    "slug": "places-that-kill",
    "topic": "7 places on Earth that can kill you without warning (compilation)",
-   "status": "done",
+   "status": "uploaded",
    "format": "compilation",
-   "doneAt": "2026-12-29"
+   "doneAt": "2026-12-29",
+   "uploadedAt": "2026-12-31",
+   "youtube": "https://youtu.be/yliVlJ3UJTQ"
   },
   {
    "slug": "caves-own-weather",
