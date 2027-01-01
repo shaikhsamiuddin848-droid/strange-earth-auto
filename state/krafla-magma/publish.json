@@ -1,19 +1,31 @@
 {
  "title": "They Drilled Into Magma by Accident",
- "hook": "In 2009 a drill bit punched into 1,650-degree molten rock just 1.3 miles down — the second time in history anyone had ever done it. Instead of sealing the hole and walking away, the crew turned it into the most powerful geothermal well on Earth.",
+ "hook": "In 2009, drillers in Iceland were looking for hot water. A little over a mile down, they hit liquid rock instead. Most people would have sealed the hole and left. They kept it open.",
  "tags": [
-  "Krafla",
-  "Iceland Deep Drilling Project",
-  "IDDP-1",
+  "krafla",
   "magma drilling",
+  "iceland volcano",
+  "iceland deep drilling project",
+  "IDDP-1",
   "geothermal energy",
-  "supercritical steam",
-  "volcanic caldera",
-  "Mid-Atlantic Ridge",
-  "renewable energy",
-  "Iceland volcanoes",
+  "krafla magma testbed",
+  "drilled into magma",
+  "volcano",
+  "magma chamber",
+  "iceland",
   "strange places on earth",
   "Strange Earth"
  ],
- "titleIdeas": []
+ "titleIdeas": [
+  "The Hole That Hit Liquid Rock",
+  "Iceland Drilled Into a Volcano and Didn't Stop",
+  "What Happens If You Drill Into Magma?"
+ ],
+ "sources": [
+  "Krafla, Wikipedia: https://en.wikipedia.org/wiki/Krafla",
+  "Iceland Deep Drilling Project, Wikipedia: https://en.wikipedia.org/wiki/Iceland_Deep_Drilling_Project",
+  "Drilling surprise opens door to volcano-powered electricity, The Conversation, 2014: https://theconversation.com/drilling-surprise-opens-door-to-volcano-powered-electricity-22515",
+  "Krafla Magma Testbed, project site: https://kmt.is/about/",
+  "How Iceland turned a magma borehole into a geothermal well, Engineerine: https://engineerine.com/iceland-magma-geothermal-well/"
+ ]
 }

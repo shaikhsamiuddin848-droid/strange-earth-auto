@@ -2,21 +2,35 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Krafla",
+  "title": "Krafla, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Krafla",
   "file": "more-41.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Iceland Deep Drilling Project",
+  "title": "Iceland Deep Drilling Project, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Iceland_Deep_Drilling_Project",
   "file": "more-42.txt"
  },
  {
   "id": "S3",
   "kind": "web",
-  "title": "How Iceland Turned a 900°C Magma Borehole Into ... - Engineerine",
+  "title": "Drilling surprise opens door to volcano-powered electricity, The Conversation, 2014",
+  "url": "https://theconversation.com/drilling-surprise-opens-door-to-volcano-powered-electricity-22515",
+  "file": "web-53.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Krafla Magma Testbed, project site",
+  "url": "https://kmt.is/about/",
+  "file": "web-54.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "How Iceland turned a magma borehole into a geothermal well, Engineerine",
   "url": "https://engineerine.com/iceland-magma-geothermal-well/",
   "file": "more-52.md"
  }

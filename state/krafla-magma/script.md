@@ -1,66 +1,79 @@
 # krafla-magma
 
-Channel: Strange Earth (strange-earth) · style: footage · 9–11 min (~1,500 words)
+Channel: Strange Earth (strange-earth) · style: footage · 9–11 min · English
 Rules: channels/strange-earth/rules.md
 Title: They Drilled Into Magma by Accident
-Format: one place, deep · draft by the free LLM, fact-checked + rewritten by Claude (free claude.ai, see factcheck.md)
+Alt titles: "The Hole That Hit Liquid Rock" · "Iceland Drilled Into a Volcano and Didn't Stop" · "What Happens If You Drill Into Magma?"
+Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
 
-## Scene 1: THE ACCIDENTAL STRIKE
-**VISUAL:** Krafla caldera aerial view · Viti crater green lake · Krafla geothermal power station
+## Scene 1: The wrong kind of hot
+**VISUAL:** real: Krafla drilling rig IDDP-1 · Krafla geothermal steam · Krafla power station · drill rig Iceland
 
-**VO:** The drill struck magma at 2,100 meters. Just like that. The bit had broken into molten rhyolite where the magma topped 900 Celsius — 1,650 Fahrenheit. The only other time anyone hit magma like this, in Hawaii two years earlier, they cemented the hole shut and walked away. This team made a different call. They kept the well open. They installed a perforated steel liner just above the magma and started forcing cold water down to see what would come back up. The well never fed a watt to the grid. But the question that hung over the rig floor that day was plain: could a man-made hole survive direct contact with magma long enough to actually produce energy? Or would the heat simply melt the steel and end the whole experiment in days?
+**VO:** In 2009, a drilling crew in the north of Iceland was looking for hot water. Very hot water, two and a half miles down. They were barely halfway there when the drill went into something that wasn't rock. At least, not solid rock. A little over a mile under their feet, they'd drilled straight into magma. Liquid stone, at more than nine hundred degrees Celsius. Nobody had planned it. It had happened only once before, anywhere in the world. That time, they filled the hole with concrete. "Most people," one scientist said later, "would pack their bags and leave." This crew didn't leave. And what came out of that hole next broke a world record.
 
-## Scene 2: THE CALDERA ON THE RIDGE
-**VISUAL:** Mid-Atlantic Ridge Iceland map · tectonic plate boundary Thingvellir · North American Eurasian plate boundary
+## Scene 2: A volcano that looks like a field
+**VISUAL:** real: Krafla caldera aerial · Krafla landscape Iceland · Mývatn lake aerial · Mid-Atlantic Ridge Iceland rift
 
-**VO:** Imagine standing on a plain where the earth itself seems to be pulling apart. The ground beneath you is a huge bowl, a volcanic caldera—a giant crater—roughly six miles across, formed where two giant plates drift away from each other. As the plates separate, molten rock rises, creating a permanent heat source – the Iceland hotspot, a plume of super‑hot mantle that keeps the area steaming. At the bottom of the bowl a green lake fills a crater called Víti, which in the old tongue means “hell.” Around the rim, steam whistles from bubbling mud pools, and thin cracks in the surface spill fresh red lava that paints the black basalt. Because the crust is thin and the mantle is hot, the heat can be tapped for geothermal power, turning the restless earth into a clean‑energy kitchen. That’s why Krafla is more than a pretty landscape; it’s a natural power plant.
+**VO:** If you drove past Krafla, you might not notice you were on a volcano. There's a mountain with that name, but it's only a small part of it. The real thing is a shallow bowl, about six miles wide, with a road through it. Iceland sits where two plates of the Earth's crust are pulling apart. The crack runs right through the country, and it runs right through here. So this isn't a volcano with one neat chimney. It's a wound about fifty-six miles long, and it opens wherever it likes. People in the area know that. In recorded history, it's happened twenty-nine times.
 
-## Scene 3: THE FIRES THAT MAPPED THE MAGMA
-**VISUAL:** Krafla fires 1975 1984 lava fountains · Maurice Katia Krafft volcano photography · Iceland volcanic eruption 1980s
+## Scene 3: The crater called Hell
+**VISUAL:** real: Víti crater Krafla · Hverir mud pools Námafjall · Námafjall fumaroles · Hverir steam vent
 
-**VO:** Between 1975 and 1984 the Krafla fires ripped open the caldera nine times, sending lava fountains high enough to be seen from the south coast. Maurice and Katia Krafft filmed the fountains up close, footage that later appeared in the documentary Fire of Love. The episode also produced fifteen distinct uplift and subsidence events as magma surged into and drained from a deep reservoir. By tracking those movements with seismometers, geophysicists mapped a large magma chamber sitting three to five kilometers down — hotter and shallower than anyone had expected. Even before the fires ended, a sixty-megawatt power station began drawing steam from the field in 1977. A later survey in 2006 confirmed extreme temperatures at those same depths, turning Krafla from a hazard into the target for the most ambitious geothermal drilling project Iceland had ever attempted.
+**VO:** In the middle of it there's a crater lake, and the water's a strange, calm green. It's called Víti. In Icelandic, that means hell. A few miles south, at a place called Hverir, the ground is yellow and orange, and it boils. Grey mud goes plop, like porridge on a stove. Steam screams out of piles of stones. You can walk between the pools on marked paths, and you really do want to stay on them. All of that heat is coming from somewhere below. For centuries, the only question people asked about it was when it would come up next.
 
-## Scene 4: DEEP VISION AND THE SUPERCRITICAL BET
-**VISUAL:** Iceland Deep Drilling Project drilling rig · geothermal well head Iceland · IDDP-1 drill site Krafla
+## Scene 4: The farms
+**VISUAL:** real: Reykjahlíð church lava · Reykjahlíð Mývatn · Leirhnjúkur lava field · Krafla lava field
 
-**VO:** Back then the government and the main power companies formed a consortium they called Deep Vision. Their bet was simple: drill deeper than any Icelandic well had ever gone, chasing water so hot and pressurized it carries five to ten times the energy of normal steam. They aimed for a rift in the mid-ocean ridge, two and a half miles down, where the rock runs hotter than 800 degrees Fahrenheit. If they hit that target, a single well could do the work of ten ordinary ones. Deep Vision knew they could not do the science alone, so they opened the project to researchers from abroad. Those teams studied the rock cores and fluid chemistry, hoping the data would also explain the black smokers on the ocean floor, where seawater circulates through hot rock and feeds entire ecosystems without sunlight.
+**VO:** In 1724, it came up. Cracks opened across the land, one after another, and it didn't stop for five years. The fountains of lava were so high that people could see them from the south of the country. One stream came slowly down toward the lake and the village of Reykjahlíð, and it buried three farms. Nobody was hurt. Imagine that, though. Standing outside with everything you could carry, and watching your house go, at walking speed. Then the ground closed again. And for the next two hundred and fifty years, people almost let themselves forget.
 
-## Scene 5: DRILLING BLIND INTO THE UNKNOWN
-**VISUAL:** Drill bit hitting magma illustration · rhyolite magma close up · volcanic rock obsidian formation
+## Scene 5: The power station that woke a volcano up
+**VISUAL:** real: Krafla eruption 1980 · Krafla fires 1984 lava fountain · Krafla power station construction · Katia Maurice Krafft
 
-**VO:** Conventional wells hit a hard ceiling. They topped out around two fifty Celsius. Each borehole coughed up only a few megawatts. To power a station you needed dozens of them, spreading cost and damage across the land. The team saw the trap. They started from zero. They drilled over a mile down into the caldera, straight into a pocket of melt. They set a liner just above the magma, topped with hardened wellheads. Then they drew steam at four fifty Celsius — superheated and dry, carrying an order of magnitude more energy than the old stuff. They didn't just hope it worked. The well flowed unaided for a long stretch, producing data that validated the approach. The heat held steady. That run gave practical proof that steel and cement can survive the environment. Those findings now guide wells designed to operate for years.
+**VO:** In the nineteen seventies, Iceland decided to use all that heat. They began to drill wells and build a power station, right inside the bowl. You can guess what happened. In 1975, Krafla woke up. Over the next nine years it erupted nine times. Between eruptions the whole floor of the volcano rose and sank, fifteen times, as if something underneath was breathing. The famous volcano filmers Maurice and Katia Krafft came and stood in front of it. And the engineers? They kept building. The station started up in 1977, in the middle of all this. It's still running today, and it makes sixty megawatts.
 
-## Scene 6: THE DECISION TO STAY
-**VISUAL:** Steel well casing cementing operation · high temperature wellhead equipment · geothermal steam venting
+## Scene 6: Something down there
+**VISUAL:** real: Krafla seismometer · Krafla geothermal borehole · geothermal well Iceland steam · Krafla pipes
 
-**VO:** Standard procedure said abandon the hole. Magma would eat the casing, the cement would fail, and the well would become a liability. But the project scientists argued the magma itself was the high-temperature heat source they had been chasing. They cemented a perforated liner just above the melt at sixty-nine hundred feet and began a flow test, injecting cold water down the tubing string. The water flashed to steam instantly upon contact with rock hotter than nine hundred degrees Celsius — sixteen fifty Fahrenheit — roaring up the annulus, dry and superheated, carrying more enthalpy than any geothermal well had ever produced. The test confirmed the well as the first operational magma-driven geothermal system and, at that moment, the most powerful geothermal well ever drilled, with a calculated output of thirty-six megawatts. The run proved magma-contact geothermal extraction is possible, and the telemetry captured steam behavior at conditions no textbook had anticipated.
+**VO:** Those nine years did one useful thing. Every time the ground shook, instruments listened. And from the way the shaking moved through the rock, scientists could tell there was a big pocket of magma somewhere below. So they knew it was there. What they didn't have was a good map of it. And that matters, because a group of Icelandic energy companies had an idea. They called themselves Deep Vision. A normal hot well makes a few megawatts. But go deep enough, past four kilometers, and water turns into something else. It's not quite a liquid, not quite a gas, and it carries far more energy. One well could do the work of many.
 
-## Scene 7: THE MOST POWERFUL WELL ON EARTH
-**VISUAL:** Supercritical steam turbine testing · geothermal power plant control room · steam pressure gauges
+## Scene 7: Twenty-one hundred meters
+**VISUAL:** real: IDDP-1 well Krafla · drill bit geothermal · drilling rig night Iceland · obsidian rhyolite
 
-**VO:** The test results filled a 2014 Geothermics volume, where teams from Davis, Riverside, Stanford, and Oregon parsed the borehole's telemetry. Engineers quenched the bit and engineered every stage from first principles to overcome entrenched physical bottlenecks. Structured empirical protocols mapped the narrow thermodynamic margins that cripple conventional hardware, while measurable physical telemetry captured steam behavior at the melt interface. This singular dataset now defines the physics of the melt interface for every engineer who follows.
+**VO:** In 2006, a survey showed very high temperatures deep under Krafla. It looked like the perfect place. They wanted to get to four thousand meters or more. At twenty-one hundred, it was over. The drill had found the one thing they were hoping to stay above. So here's what you have at that moment. A narrow hole, more than a mile deep, and at the bottom of it, an open door into a pool of molten rock. And at the top, a group of people standing around the other end. I think most of us would have the same question. Why didn't it blow up?
 
-## Scene 8: THE VALVE THAT ENDED THE RUN
-**VISUAL:** Krafla Magma Testbed KMT concept art · magma observatory design · future drilling site Iceland
+## Scene 8: Why it didn't erupt
+**VISUAL:** real: magma chamber diagram · rhyolite lava · Krafla crater aerial · Iceland lava glowing
 
-**VO:** The plan was to tie the well into the Krafla power station's main steam header, feeding the central generator. During the connection a valve failed and the well had to be shut in immediately. The well was shut down after this valve failure while attempting to connect to the generator. It had flowed on its own heat without a pump, confirming the magma-EGS approach worked in practice, but never delivered a watt to the grid despite its proven capacity. The shutdown ended a test that had shown the well could produce steady steam flow without mechanical assistance. The magma-EGS well fell silent after an extended run, its proof secured in the data that now guides the next wells engineered to endure the melt.
+**VO:** We imagine magma as something that's always trying to get out. Poke it, and up it comes. But most of the time, it isn't pushing. It's just sitting there, thick and slow, under the weight of more than a mile of rock. Gillian Foulger, a geophysicist in England, put it simply. If a chamber isn't active, "there's no reason to expect a violent eruption, even if you drill into it." To be fair, she also said she wouldn't do it next to a city. Because how many times has anybody tried this? Once, in Hawaii, where they shut the hole. And now here.
 
-## Scene 9: THE MAGMA TESTBED RISES FROM THE ASHES
-**VISUAL:** Valve failure repair geothermal well · wellhead maintenance Iceland · geothermal station shutdown
+## Scene 9: They kept it open
+**VISUAL:** real: IDDP-1 steam plume Krafla · steel well casing drilling · geothermal wellhead Iceland · Landsvirkjun Krafla
 
-**VO:** The encounter with molten rhyolite at 2.1 km sparked the Krafla Magma Testbed concept – an international magma observatory that will deliberately drill into the melt and remain there for continuous observation. Rather than a single short‑term experiment, the plan calls for a purpose‑built borehole that can stay in contact with the magma, housing instrumentation to monitor temperature, pressure and seismic signals over years. It builds on the IDDP‑1 experience, where a perforated steel liner was cemented just above the melt and the well continued to produce steam for an extended run, showing that hardware can survive magma contact for years. The goal is to watch the melt breathe, to capture the physics of a live magma chamber and to provide data that can guide future high‑temperature drilling worldwide. With the scientific community already involved and funding secured, the next campaign will install the observatory and begin the long‑term watch.
+**VO:** So they had a choice. Concrete, like in Hawaii. Or see what happens. They lowered a steel pipe into the hole. The last part of it, closest to the magma, was full of small openings, so that heat and steam could get in. They sent down cold water. And then they let the hole warm up, and waited. What came back up wasn't like any steam they'd worked with. It was dry, and hotter than four hundred and fifty degrees. That's hot enough to melt lead. No well on Earth had ever given steam that hot, and it didn't last an afternoon. It went on and on, for about two years.
 
-## Scene 10: WHAT THE NEXT DRILL BIT WILL FIND
-**VISUAL:** Iceland geothermal energy landscape · renewable energy Iceland · hot springs steam vents Mývatn
+## Scene 10: More than half a power station
+**VISUAL:** real: Krafla power station turbines · Krafla steam pipes · geothermal power plant Iceland · IDDP-1 wellhead
 
-**VO:** While they waited for the green light at Krafla, a crew on the Reykjanes peninsula deepened an old well, pushing the borehole to roughly 2.9 miles deep. At that depth the rock reached around 800 °F and the pressure squeezed the formation. Down there the water becomes supercritical—a dense fluid that carries far more energy than ordinary steam. Core samples showed permeable rocks at the bottom, allowing the supercritical fluid to circulate. The well became the deepest hole ever drilled in Iceland, demonstrating that the concept works along the spreading ridge, not only beneath a volcanic conduit. Core plugs were retrieved and analysed. Funding came from the energy authority, the island’s power companies and a suite of international research partners. The Krafla Magma Testbed concept now envisages an international magma observatory and further scientific drilling to deliberately reach the magma body.
+**VO:** They worked out what that single hole could make. Thirty-six megawatts. Remember, the whole station next door, with all its wells, makes sixty. One hole, that they'd drilled by accident, could do more than half of that alone. Wilfred Elders, a scientist on the project, called it the first system in the world to get its heat "directly from molten magma". The next step was obvious. Connect it to the power station. Turn on some lights with a volcano. They were getting ready to do exactly that, when a valve failed. They had to close the hole. And it never lit a single lamp.
 
-## Scene 11: THE HOLE THAT CHANGED THE QUESTION
-**VISUAL:** Northern lights over Krafla caldera · Iceland night sky volcano · Mývatn region winter
+## Scene 11: The deepest hole in Iceland
+**VISUAL:** real: Reykjanes power plant · Reykjanes geothermal field Gunnuhver · IDDP-2 drilling rig Reykjanes · Reykjanes peninsula aerial
 
-**VO:** The review panels have spoken. The magma strike is a proven framework for high-grade heat worldwide. The proposals lay out a phased return to the melt. Next campaign: a deliberate observatory built to stay. Continuous watch. Calibrated. Not a moment. A presence. That steady gaze will guide energy systems everywhere and write the rules for future drilling. The accident has become an engineered practice. We go back on purpose this time. To stay and watch the melt breathe.
+**VO:** But nobody who'd seen it was going to forget it. In August 2016, they tried again, at the other end of the country, on the Reykjanes peninsula. No magma this time. They took an old well and just kept going, for a hundred and sixty-seven days. They stopped nearly three miles down. At the bottom it was four hundred and twenty-seven degrees, under enormous pressure. And there, they found it: water that was no longer really water, just as they'd hoped back at the start. So the original plan does work. But by then, the accident at Krafla had given some people a much stranger idea.
+
+## Scene 12: Going back on purpose
+**VISUAL:** real: Krafla Magma Testbed · Krafla scientists field work · volcano monitoring station Iceland · Krafla crater Víti winter
+
+**VO:** What if you went back, and did it on purpose? Think about it. We've sent machines to Mars, but nobody has ever put an instrument into a magma chamber and left it there. Everything we know about them comes from the outside. There's a project now called the Krafla Magma Testbed. They want to drill down to that same pocket and stay. One well to listen to the magma, one to learn how to use its heat. They call Krafla "the only accessible place in the world where we know where magma is". If we could hear what it does before an eruption, we might get better at warning the people who live on top of one.
+
+## Scene 13: Under the green lake
+**VISUAL:** real: Krafla landscape sunset · Krafla Víti lake · aurora Mývatn · Mývatn landscape
+
+**VO:** So the next time you see a picture of that quiet green lake, think about what's under it. Not as deep as you'd imagine. If you could walk straight down, you'd be there in under half an hour. Three hundred years ago, that heat took three farms. In the seventies, it shook a power station. And in 2009, for about two years, somebody held a door open to it, and it just breathed. We know where it is now. We know it can be touched. And one day, someone's going to go back down there, and knock.
 
 ## Sources
-- Krafla: https://en.wikipedia.org/wiki/Krafla
-- Iceland Deep Drilling Project: https://en.wikipedia.org/wiki/Iceland_Deep_Drilling_Project
-- How Iceland Turned a 900°C Magma Borehole Into ... - Engineerine: https://engineerine.com/iceland-magma-geothermal-well/
+- Krafla, Wikipedia: https://en.wikipedia.org/wiki/Krafla
+- Iceland Deep Drilling Project, Wikipedia: https://en.wikipedia.org/wiki/Iceland_Deep_Drilling_Project
+- Drilling surprise opens door to volcano-powered electricity, The Conversation, 2014: https://theconversation.com/drilling-surprise-opens-door-to-volcano-powered-electricity-22515
+- Krafla Magma Testbed, project site: https://kmt.is/about/
+- How Iceland turned a magma borehole into a geothermal well, Engineerine: https://engineerine.com/iceland-magma-geothermal-well/
