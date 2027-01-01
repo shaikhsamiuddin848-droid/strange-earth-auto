@@ -1,0 +1,265 @@
+You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Video: "What They Found Under Greenland's Ice" about Camp Century (Greenland · Denmark; lat 77.44, lon -61.135).
+I am attaching 4 CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …; vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return an edit plan.
+Rules (the channel's view count depends on them):
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. If the video visits SEVERAL places, "this place" is the place that scene talks about: match every photo to the scene's own place, and give "pins" (see the answer shape) for every scene about another place than the one above, else the globe shows the wrong country. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
+- VIDEO CLIPS (vNN, written "ph:v01") bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+- 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\"num\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
+- "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
+- "pos": "50% 10%" on portrait photos so heads/tops are not cut.
+- music: 5–8 sections, each [track, first scene] with tracks: night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
+- thumbs: 3 options {"img": "cNNN", "l1": "2-4 HEAVY", "l2": "WORDS", "pos": "50% 50%", "zoom": "130%", "size": "170", "tag": "REAL PHOTO · PLACE", "news": {"tag": "RED LABEL, 2-4 WORDS", "head": "2-3 BIG WORDS!", "glow": "x,y,r", "arrow": "x,y,rot"}}; the words must NOT repeat the title; one big focal object; sharp photo. "news" is the second, news-style set (red label + white headline bar on the same photo, 1280x720 frame): glow = red hot-spot on the focal object, arrow points at it (optional ring "x,y,r" = green circle, optional "b": "cNNN" for a split second photo); the headline must still be true to the video (no "BREAKING", no "LIVE", no NASA/CNN or other logos).
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
+```json
+{
+ "kinds": { "c001": "place", "c002": "context", "c003": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
+  "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
+ },
+ "pins": { "07": { "name": "MOUNT SINABUNG", "country": "NORTH SUMATRA · INDONESIA", "lat": 3.17, "lon": 98.392 } },
+ "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
+ "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
+}
+```
+pins: only when the video visits several places; leave it out for one place. kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PHOTOS (id | title | description | date) ==========
+c001 | Capt. Della H. Raney, Army Nurse Corps, who now heads the nursing staff at the s | Делла Г. Рейні була першою афроамериканкою, прийнятою в армійський корпус медсестер, США. | Taken on 1
+c002 | President Herbert Hoover and Lou Henry Hoover on a footbridge at Rapidan Camp.jp | President and Lou Henry Hoover on a footbridge at Rapidan Camp | 
+c003 | AMH-5589-NA Map of the southern surroundings of Surabaya, from the Camp to Wono  | Title in the Leupe catalogue (NA): Caarte van het Camp tot Wono Cramo, alsmede het vyandelyk Retranchement op Capoetran  | 1719date Q
+c004 | Gromalia prisoner of war camp.jpg | The Axis retreat and the Tunisian campaign 1942 - 1943: Scores of German and Italian prisoners at Gromalia prisoner of w | Taken on 1
+c005 | Efterladt slæde ved Camp Tuto.JPG | Abandoned sled at Camp Tuto near Thule Air Base. It was used to transport goods to Camp Century. | July 1993 
+c006 | Bermuda - Warwick Camp circa 1900.jpg |  | 
+c007 | 19th century temple's statue of Five Camp Generals (五营将军）.jpg | 19th century temple's statue of Five Camp Generals (五营将军） | 2026-11-08
+c008 | War Canoe Race at Adirondack Camp in Century Old Color War.jpg | Blue Team racing in War Canoe for Coed Sleepaway Camp Adirondack Camp's Color War | 2025-08-17
+c009 | Refugee camp, Beirut from Bain Collection, no date (LOC).jpg | Public Domain. Suggested credit: Bain/Library of Congress via pingnews. Additional information from source: TITLE: Refug | between ca
+c010 | Royal Artillery and Royal Engineers camp at Tucker's Town, St. George's Parish,  | The Royal Artillery and Royal Engineers tent camp at Tucker's Town, St. George's Parish, Bermuda in 1867. The soldiers w | 1867-12-28
+c011 | Vej til indlandsisen fra Camp Tuto.JPG | Road to the Greenland ice sheet from Camp Tuto near Thule Air Base. The road is/was used for sled-transports to Camp Cen | July 1993 
+c012 | Rainsborough Camp - geograph.org.uk - 99344.jpg | Rainsborough Camp. Rainsborough Camp is a hillfort constructed and first occupied by Iron Age tribes during the 6th cent | 2005-12-31
+c013 | Summit Camp Greenland, overview, aerial photography.jpg | Aerial recording of Summit Camp (3208 m, Greenland) | 2016-05-23
+c014 | Painting of the attack on Baba Bir Singh of Naurangabad's camp (dera), gouache,  | Painting of the attack on Baba Bir Singh of Naurangabad's camp (dera), gouache, Sikh school, Punjab Plains, circa mid-19 | circa mid-
+c015 | Swiss Camp (Greenland), aerial photography 4.jpg | Aerial recording of Swiss Camp (1106 m, Greenland) | 2015-05-12
+c016 | Artillery bombardment via cannons, detail of a painting of the attack on Baba Bi | Artillery bombardment via cannons, detail of a painting of the attack on Baba Bir Singh of Naurangabad's camp (dera), go | circa mid-
+c017 | Group of Jagirdari Fauj troops, detail of a painting of the attack on Baba Bir S | Group of Jagirdari Fauj troops, detail of a painting of the attack on Baba Bir Singh of Naurangabad's camp (dera), gouac | circa mid-
+c018 | Group of Jagirdari Fauj troops on-horseback, detail of a painting of the attack  | Group of Jagirdari Fauj troops on-horseback, detail of a painting of the attack on Baba Bir Singh of Naurangabad's camp  | circa mid-
+c019 | The Camp Laundry MET 268555.jpg | Print; Prints | 14 Februar
+c020 | A Pirate's Camp MET DP820637.jpg | Drawing; Drawings | 17th centu
+c021 | Campus Randers, VIA University College.jpg | Picture of Campus Randers, VIA University College | 2016-02-15
+c022 | Camp des Fourches, barracks.jpg | Camp des Fourches, the 19-century military barracks in Alpes maritimes. This building is indexed in the base Mérimée, a  | 2025-08-22
+c023 | Camp des Fourches, ruins of barracks.jpg | Camp des Fourches, the 19-century military barracks in Alpes maritimes. This building is indexed in the base Mérimée, a  | 2025-08-22
+c024 | Camp des Fourches, the road M 2205.jpg | Camp des Fourches, the 19-century military barracks in Alpes maritimes. This building is indexed in the base Mérimée, a  | 2025-08-22
+c025 | Camp Jened advertisement.jpg | An advertisement for Camp Jened | mid 1950s–
+c026 | Camp des Fourches, a view from the M 2205 road.jpg | Camp des Fourches, the 19-century military barracks in Alpes maritimes. This building is indexed in the base Mérimée, a  | 2025-08-22
+c027 | Camp follower G-W 2016 jeh.jpg | Looking west as Carolina M. Capehart tells of her duties and difficulties in the Revolutionary War. | Taken on 2
+c028 | Rzeczpospolita voivodships.png | w:Voivodships of the Republic of Both Nations. The names of the voivodships are in Polish. In Polish the voivodships and | 
+c029 | Campement de nomades.jpg | Un campement nomade s'est établit dans un décor de plaine rocheuse. L'ensemble est de couleurs vives. Dans la moitié sup | 2022-04-26
+c030 | Unidentified artist, American, mid-19th century - Camp Butler, Maryland - 47.121 |  | 1861
+c031 | Ambon 1943.jpg | "Sketch Map of Tan Toey Prisoners of War Camp, Amboina Island, Former camp of the Australian troops, built by the Nether | 13 April 2
+c032 | Navvie,s camp 21st century (7338450644).jpg | Navvie,s camp 21st century | 2012-06-04
+c033 | New View of the “City Under the Ice” (153616 - aerial radar lrg).jpg | In April 2024, NASA scientist Chad Greene flew aboard a Gulfstream III with a team of engineers, monitoring a radar inst | 25 Novembe
+c034 | Tunnel for creek through the Battery Kirby embattlement.jpg | This tunnel was created to drain the creek that runs down Kirby Cove canyon through Battery Kirby. Without this tunnel,  | 2010-08-10
+c035 | Drawing of PM-2A in Greenland - USACE-p15141coll5-4153.jpeg | Cutaway view of PM-2A, Camp Century, Greenland | between ci
+c036 | 2018 - Christiansborg from the Marble Bridge.jpg | in the Heritage Agency of Denmark database for Listed Buildings. | 2018-04-29
+c037 | Early Melt on the Greenland Ice Sheet (33354485670).jpg | On June 15, 2016, the Advanced Land Imager (ALI) on NASA’s Earth Observing-1 satellite acquired a natural-color image of | 2016-06-30
+c038 | CRREL engineers capture an ice core in Greenland - USACE-p15141coll5-654.jpeg | Engineers with the Cold Regions Research and Engineering Laboratory capture an ice core at Camp Century, Greenland. From | between ci
+c039 | Lunatisporites transversundatus (Jansonius, 1962) Fisher, 1979.jpg | Early Triassic (251 Ma) gymnosperm pollen Lunatisporites transversundatus (Jansonius) Fisher from the Vologda Region (Eu | 2022-08-03
+c040 | Layla and Majnun2.jpg | “The fainting of Laylah and Majnun” This folio depicts a well-known passage from the tragic story of Layla and Majnun de | between 15
+c041 | Malvern Hills British Fort.jpg | The British Camp is an Iron Age hill fort located at the top of Herefordshire Beacon in the Malvern Hills. The fort is t | 
+c042 | Metro Manila Subway Anonas station May 10 2026 construction 09.jpg | ‘Project of the Century’ underneath a creek started February 13th, 2023 preparations for the construction | 2026-05-10
+c043 | Hunting Camp.jpg | [Hunting Camp]; Willoughby Wallace Hooper (English, 1837 - 1912); India; about 1872; Albumen silver print; 20.3× 28 cm ( | about 1872
+c044 | Metro Manila Subway Anonas station May 10 2026 construction 05.jpg | ‘Project of the Century’ underneath a creek started February 13th, 2023 preparations for the construction | 2026-05-10
+c045 | Negotiations between Alwand and Ismail before the battle of Sharur (1501). Habib | Battle between Ismail and the Aq Qoyunlu, end of 16th century. National Museum "This painting comes from a famous, proba | late 16th 
+c046 | A Mélange of Ice - NASA Earth Observatory.jpg | To download the full resolution and other files go to: earthobservatory.nasa.gov/IOTD/view.php?id=77824&amp;src=... For  | 2012-04-14
+c047 | Metro Manila Subway Anonas station May 10 2026 construction 02.jpg | ‘Project of the Century’ underneath a creek started February 13th, 2023 preparations for the construction | 2026-05-10
+c048 | Consultation at Camp.jpg | [Consultation at Camp]; Willoughby Wallace Hooper (English, 1837 - 1912); India; 1860s–1870s; Albumen silver print; 17.6 | 1860s–1870
+c049 | Metro Manila Subway Anonas station May 10 2026 construction 06.jpg | ‘Project of the Century’ underneath a creek started February 13th, 2023 preparations for the construction | 2026-05-10
+c050 | M1908 6-inch howitzer, Camp Kearny, California.jpg | Black and white photograph of a 6-inch howitzer, Model of 1908, at Camp Kearny, Linda Vista, California, during World Wa | Taken in 1
+c051 | Metro Manila Subway Anonas station May 10 2026 construction 08.jpg | ‘Project of the Century’ underneath a creek started February 13th, 2023 preparations for the construction | 2026-05-10
+c052 | Lucas Cranach dÆ, Melankolien, 1532, KMSsp722, Statens Museum for Kunst.jpg | Fra det håndskrevne katalog: "Billedets emne synes at være modsætningen mellem den melankolske kvindefigur og de muntre, | 1532date Q
+c053 | Ice core researchers from AWI drilling at the EastGRIP ice core site, Greenland  | Ice core researchers from AWI drilling at the EastGRIP ice core site, Greenland | 2017-07-09
+c054 | Oceans Melting Greenland (35028283171).jpg | Ice from the Greenland Ice Sheet flows down an ocean-terminating glacier (from the bottom of the photo to the middle), w | Taken on 2
+c055 | A glimpse of Guatemala - Camp in the Forest - Tikál.jpg | Camp in the Forest—Tikál. | 1899
+c056 | Metro Manila Subway Anonas station May 10 2026 construction 04.jpg | ‘Project of the Century’ underneath a creek started February 13th, 2023 preparations for the construction | 2026-05-10
+c057 | My Tho, Vietnam. A Viet Cong base camp being. In the foreground is Private First | General notes: The following changes were applied to this restoration: global sharpness increased, filaments/dust remove | 5 April 19
+c058 | Metro Manila Subway Anonas station May 10 2026 construction 07.jpg | ‘Project of the Century’ underneath a creek started February 13th, 2023 preparations for the construction | 2026-05-10
+c059 | Greenland Ice Sheet Gets a Refresh (154793 - 821 lrg).jpg | Ice covers about 1.7 million square kilometers (656,000 square miles) of Greenland, forming the largest ice sheet on Ear | Taken on 2
+c060 | Camp with Ambulance MET 186210.jpg | Watercolor; Drawings | 1918date Q
+c061 | Metro Manila Subway Anonas station May 10 2026 construction 10.jpg | ‘Project of the Century’ underneath a creek started February 13th, 2023 preparations for the construction | 2026-05-10
+c062 | Greenland Ice Sheet Gets a Refresh (154793 - 906 lrg).jpg | Ice covers about 1.7 million square kilometers (656,000 square miles) of Greenland, forming the largest ice sheet on Ear | Taken on 2
+c063 | Camp and Waterfall MET 210822.jpg | Watercolor; Drawings | 1916date Q
+c064 | Metro Manila Subway Anonas station May 10 2026 construction 03.jpg | ‘Project of the Century’ underneath a creek started February 13th, 2023 preparations for the construction | 2026-05-10
+c065 | Greenland’s Bejeweled Ice Sheet (154534 - greenland meltponds oli2 20250702 lrg) | In spring 2025, jewel-toned points of blue began to appear on the white surface of the Greenland Ice Sheet. As summer ar | Taken on 2
+c066 | Greenland melt pond 2 (7637755560).jpg | While surface melting at high altitudes will result in the conversion of snow to slush that will then refreeze into dens | 2007-12-01
+c067 | Le Hillfort British Camp du IIe siècle avant notre ère.jpg | Le Hillfort British Camp du IIe siècle avant notre ère, est situé au sommet du Herefordshire Beacon dans les Malvern Hil | 2023-04-18
+c068 | Metro Manila Subway Anonas station May 10 2026 construction 01.jpg | ‘Project of the Century’ underneath a creek started February 13th, 2023 preparations for the construction | 2026-05-10
+c069 | Aboriginal camp, ca.1858.jpg | Aboriginal camp, Victoria. Richard Daintree and Antoine Fauchery, circa 1858. | 1858
+c070 | Greenland melt pond (7637725834).jpg | While surface melting at high altitudes will result in the conversion of snow to slush that will then refreeze into dens | 2007-12-01
+v01 | VIDEO CLIP 7.27s, real | VIDEO CLIP: NASA G-III Captures Heat Shield Data for Artemis II Mission (AFRC-20 | A NASA Gulfstream G-III aircraft is preparing for flight on Friday, March 27, 2026, at NASA’s Armstrong Flight Research  | 
+v03 | VIDEO CLIP 6.43s, real | VIDEO CLIP: NASA G-IlI Captures Heat Shield Data for Artemis II Mission (AFRC-20 | A NASA Gulfstream G-Ill aircraft is preparing for flight on Friday, March 27, 2026, at NASA's Armstrong Flight Research  | 
+v05 | VIDEO CLIP 5s, STOCK | VIDEO CLIP: Abandoned indoor swimming pool Video | An abandoned indoor pool decays with tiled walls, stagnant water and broken windows. chernobyl, nuclear, radiation, radi | 
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Man planning at a whiteboard Video | A man writes and sketches ideas on a whiteboard in an office. man, businessman, whiteboard, writing, drawing, planning,  | 
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rushing water over rocks Video | Clear water rushes over rocks in a natural stream. river, waterfall, flow, stones, forest, mountain, kennedy, calm, camp | 
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Boat among Greenland icebergs Video | A boat sails through an Arctic fjord among Greenland icebergs in the evening light. drone, landscape, greenland, iceberg | 
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Ice Floes on a Frozen Lake at Sunset Video | Ice floes and a frozen shoreline glow at sunset over a winter lake. ice, cold, winter, frozen, river, water, shore, lake | 
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Honeybees at the beehive entrance Video | Honeybees gather and fly around the entrance to a beehive. bees, insects, beehive, honey, wildlife, nature, closeup, hon | 
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Alpine flowers and mountain stream Video | Pink alpine roses bloom beside a mountain stream beneath glacier-covered peaks. mountain, stream, alpenrose, alpine, flo | 
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 47.7s)
+  0.40  April 2024.
+  2.80  A NASA jet is flying over the far north of Greenland, with a radar fixed to its belly.
+  8.46  Below it there's nothing.
+  10.55  No town, no road, no rock.
+  13.71  Just white, in every direction.
+  16.62  The scientists on board want to see the bottom of the ice.
+  20.60  But on the screen, there's something else.
+  23.67  Shapes.
+  25.12  Straight ones, side by side, about a hundred feet down.
+  29.78  Ice doesn't make straight lines.
+  32.42  We didn't know what it was at first," said Alex Gardner, one of the scientists.
+  37.63  What the radar had found was a city.
+  40.60  Two hundred people once lived in it.
+  43.44  And what they'd been told about it wasn't the whole truth.
+SCENE 02 (length 45.1s)
+  0.40  Go back to 1959.
+  3.27  The US Army starts cutting trenches into the ice sheet, about a hundred and thirty miles from its air base at Thule.
+  10.35  Everything has to come across the ice on heavy sleds that move at two miles an hour.
+  15.51  One trip takes seventy hours.
+  18.27  In all, they haul six thousand tons.
+  21.42  The idea is simple.
+  23.67  Dig a deep trench, put a steel arch over the top, and let the snow cover it.
+  28.80  Inside, they set down wooden buildings, like boxes in a drawer.
+  33.46  Twenty-one tunnels.
+  35.63  The longest is over a thousand feet.
+  38.62  They call it Main Street.
+  40.82  Outside it can drop to seventy below zero.
+SCENE 03 (length 43.7s)
+  0.40  And inside, it's almost normal.
+  3.16  There's a hospital.
+  4.99  A shop, a cinema, a church.
+  7.93  Proper bathrooms.
+  10.00  The Army isn't hiding any of this.
+  12.71  It makes a film about the place.
+  15.38  Journalists come to visit.
+  17.77  In America it becomes famous as the city under the ice: a brave little town where science never sleeps.
+  24.38  In 1960, two Boy Scouts, one Danish and one American, even get to spend the winter there.
+  30.86  If you were a kid in those years, it must have looked like a moon base.
+  35.48  Only one thing in the brochure seemed a little odd.
+  38.92  Why would a research camp need its own nuclear reactor?
+SCENE 04 (length 40.9s)
+  0.40  It was called the PM-2A, and there had never been one quite like it.
+  5.70  A reactor that came in boxes.
+  8.41  They sledded it over the ice, put it together in a tunnel, and switched it on.
+  13.23  Water was the next problem, which sounds strange when you're standing inside the biggest block of fresh water for a thousand miles.
+  20.98  An Army engineer named Raúl Rodríguez worked out the answer.
+  25.26  Send heat down a shaft, melt a hollow deep in the ice, and pump the water up.
+  30.33  The idea came from the camp's sewage, which had been quietly melting a pocket of its own.
+  35.81  Keep that sewage in mind.
+  38.29  It comes back.
+SCENE 05 (length 43s)
+  0.40  There was a second problem, and it was in Copenhagen.
+  3.93  Greenland belonged to Denmark, and for a camp outside the agreed zones, the Army needed permission.
+  10.08  It hadn't waited for an answer.
+  12.63  In the summer of 1959, at a cocktail party, the American ambassador had to tell the Danish foreign minister that the work had already begun.
+  21.46  He called it "a dreadful blunder".
+  24.15  For the Danes it was worse than rude.
+  27.23  They'd told their own people there would be no nuclear weapons in the country.
+  31.76  A reactor was not a weapon.
+  34.23  But people might start asking questions.
+  37.38  So the government accepted it, and asked everyone to talk about the science.
+SCENE 06 (length 42.2s)
+  0.40  But there was one thing the Army hadn't told Denmark at all.
+  4.12  It came out in the nineteen nineties, when a Danish inquiry got hold of papers that had been secret for thirty years.
+  11.19  The camp was a test.
+  13.31  If you could live under the ice, you could hide under it.
+  16.80  The plan was called Project Iceworm: two and a half thousand miles of tunnels, under an area about three times the size of Denmark.
+  25.27  In them, up to six hundred nuclear missiles, moving from one firing point to another, close enough to reach the Soviet Union.
+  33.25  Nobody would ever know which hole was full.
+  36.43  Even the missile had a name.
+  38.97  They wanted to call it Iceman.
+SCENE 07 (length 42.4s)
+  0.40  The missiles never came, and it wasn't the Russians who stopped it.
+  4.58  It was the ice.
+  6.37  We think of ice as something solid.
+  9.22  Under its own weight, it flows, like very cold honey.
+  13.31  Inside the camp, you could measure it.
+  16.16  The trenches grew narrower.
+  18.58  The ceilings came down.
+  20.91  Crews shaved the walls, hauled out the snow, and then did it again.
+  25.56  And the reactor made everything worse, because it was warm.
+  29.57  By the middle of 1962, the roof of the reactor room had sunk so far that they had to lift it by five feet.
+  36.91  Within four years of digging, many of the tunnels had already reached their limit.
+SCENE 08 (length 42.2s)
+  0.40  Then there was that sewage.
+  2.47  It went into a hole a hundred and fifty feet from the nearest building, and for the first year, nobody had thought to give it an air vent.
+  9.96  In the closest sleeping quarters, the smell became almost unbearable.
+  14.90  When they drilled nearby, they found the liquid had crept a hundred and seventy feet sideways through the snow.
+  21.15  So picture it.
+  22.89  You're asleep under the Greenland ice, next to a nuclear reactor.
+  27.33  The ceiling is a little lower than it was last month.
+  30.82  And you can't open a window.
+  33.16  The reactor ran for about three years.
+  36.45  In 1963 they shut it down, and the next summer they took it home.
+SCENE 09 (length 45.9s)
+  0.40  For a few summers more, people came and went.
+  3.80  By 1967 it was over.
+  6.77  They took the reactor, and left almost everything else.
+  10.55  The buildings, the rails, the diesel fuel, the sewage.
+  14.94  And water that had been used to cool the reactor, still slightly radioactive.
+  19.99  Why carry it out?
+  22.02  It snows here every year, and the snow never leaves.
+  26.03  They believed it would be, in their own words, "preserved for eternity".
+  30.68  And for a while the ice did its job.
+  33.61  It closed the tunnels, crushed the houses, and grew another seventy feet or so on top.
+  39.36  If you go there today, it looks like everywhere else.
+  43.23  Flat and white.
+SCENE 10 (length 44.7s)
+  0.40  But one thing from Camp Century did get out.
+  3.76  While the Army worried about ceilings, a small team was drilling.
+  8.14  In 1966 they reached the bottom of the ice, nearly a mile down, and kept going.
+  14.04  They brought up some of the first deep records of the Earth's climate, and under it, fifteen feet of frozen mud.
+  20.61  Everyone wanted the ice.
+  22.98  Nobody cared much about the mud.
+  25.65  It went to an Army freezer, then to a university in Buffalo, and then to Copenhagen.
+  31.51  And somewhere along the way, it was forgotten.
+  34.80  Until 2017, when someone was moving old boxes to a new freezer, and found it.
+  40.85  It had been sitting there for half a century.
+SCENE 11 (length 42.4s)
+  0.40  In 2019, a scientist in Vermont named Andrew Christ washed a little of that mud and looked through a microscope.
+  7.76  He expected sand.
+  9.97  He saw twigs.
+  11.85  And leaves.
+  13.52  They're fossils," he said, "but they look like they died yesterday.
+  18.02  Think about where that came from.
+  20.69  Under a mile of ice, under a secret missile base, there had once been a green place, with small plants in the sun.
+  28.10  The mud says this spot was free of ice about four hundred thousand years ago, and that's not long at all for an ice sheet.
+  35.05  It means the ice we think of as forever has already gone once.
+  39.30  Without any help from us.
+SCENE 12 (length 44.5s)
+  0.40  Which brings us back to everything they left behind.
+  3.96  In 2016, a team led by William Colgan did the sums, and the result went around the world.
+  10.56  In a warming climate, the snow could start to lose, perhaps as early as 2090.
+  16.15  Later on, the waste might reach the surface.
+  19.61  So they put instruments on the site, to watch.
+  23.15  Five years later came a calmer answer.
+  26.30  For now it's still snowing more than it melts.
+  29.61  The old camp is sinking deeper, and nothing should come up before 2100.
+  35.08  After that, it depends on how warm we make it.
+  38.71  The Army's "eternity" turned out to be a number somebody has to keep checking.
+SCENE 13 (length 39s)
+  0.40  So that's what the radar saw that day in 2024.
+  4.58  Not a city any more, really.
+  7.21  Flattened tunnels, a crushed cinema, a street with a name.
+  11.45  An army went there to hide the biggest weapons on Earth, and the ice quietly threw it out in under ten years.
+  17.94  What lasted was a box of mud that nobody wanted.
+  21.58  It told us something no missile could: this place was green once.
+  26.16  And it could be green again.
+  28.40  If you were up there on the snow tonight, you'd never guess any of it.
+  32.62  You'd hear the wind.
+  34.60  And a hundred feet under your boots would be Main Street.
