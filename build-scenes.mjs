@@ -21,6 +21,8 @@ export function buildScenes(slug, only = []) {
   for (const d of [out, path.join(assets, "photo")]) mkdirSync(d, { recursive: true });
   const plan = readJson(path.join(proj, "vo/plan.json"));
   const edit = readJson(path.join(proj, "edit.json"));
+  // the counting animation rounds to whole numbers: "8.4 billion" must stand still, not end on 8
+  for (const b of Object.values(edit.scenes || {}).flat()) if (b.num && b.num.to !== undefined && !Number.isInteger(+b.num.to)) delete b.num.to;
   if (!plan || !edit) throw new Error("needs vo/plan.json and edit.json");
   const index = readJson(path.join(proj, "footage/index.json"), []);
   const credits = readJson(path.join(proj, "footage/credits.json"), []);
