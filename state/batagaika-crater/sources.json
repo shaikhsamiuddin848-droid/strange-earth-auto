@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Batagaika crater",
+  "url": "https://en.wikipedia.org/wiki/Batagaika_crater",
+  "file": "more-1.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Permafrost",
+  "url": "https://en.wikipedia.org/wiki/Permafrost",
+  "file": "more-2.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Thermokarst",
+  "url": "https://en.wikipedia.org/wiki/Thermokarst",
+  "file": "more-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Retrogressive thaw slump",
+  "url": "https://en.wikipedia.org/wiki/Retrogressive_thaw_slump",
+  "file": "more-7.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Earth from Space: Batagaika Crater",
+  "url": "https://www.esa.int/media/earth-from-space-batagaika-crater",
+  "file": "more-14.md"
+ }
+]
