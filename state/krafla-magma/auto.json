@@ -67,10 +67,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T10:16:15.285Z",
+   "at": "2027-01-01T10:48:24.712Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-krafla-magma/draft-preview.mp4",
+    "realPct": 69,
+    "aiPct": 0,
+    "warnings": 9,
+    "summary": "real place 69% (photos 363s + maps 5s) · context 123s · own graphics 42s · AI 0% · 58 photos used · 16 video clips · 16 mood shots"
+   },
+   "seconds": 1929
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T10:48:24.713Z"
   },
   "delivery": {
    "status": "todo"
@@ -164,5 +176,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 68% (photos 359s + maps 5s) · context 126s · own graphics 42s · AI 0% · 57 photos used · 17 video clips"
   }
  ],
- "updated": "2027-01-01T09:40:26.659Z"
+ "updated": "2027-01-01T10:48:24.713Z"
 }
