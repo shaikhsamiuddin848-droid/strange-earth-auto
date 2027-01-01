@@ -731,5 +731,15 @@
   "url": "",
   "at": "2027-01-01T13:15:41.532Z",
   "from": "network-hq"
+ },
+ {
+  "id": "d626c388-4b2d-48ed-9e40-942120347801",
+  "type": "approve",
+  "slug": "camp-century",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T14:49:23.958Z",
+  "from": "network-hq"
  }
 ]
