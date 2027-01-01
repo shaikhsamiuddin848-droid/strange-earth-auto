@@ -85,28 +85,46 @@
    "seconds": 1343
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:11:24.198Z"
+   "at": "2027-01-01T20:22:15.168Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:28:14.757Z"
+   "at": "2027-01-01T20:30:57.017Z",
+   "started": "2027-01-01T20:22:15.210Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/53194463276"
+   },
+   "seconds": 522
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:28:14.758Z"
+   "at": "2027-01-01T20:30:57.017Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/batagaika-crater.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T19:28:14.759Z"
+   "at": "2027-01-01T20:31:02.359Z",
+   "started": "2027-01-01T20:30:57.018Z",
+   "result": {
+    "descriptionChars": 3982,
+    "thumbs": 3,
+    "newsThumbs": 3
+   },
+   "seconds": 5
   },
   "renders": {
    "status": "done",
@@ -195,7 +213,17 @@
    "at": "2027-01-01T14:12:26.289Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.7-flash), not Claude: real place 64% (photos 341s + maps 3s) · context 150s · own graphics 40s · AI 0% · 29 photos used · 10 video clips"
+  },
+  {
+   "at": "2027-01-01T20:22:15.168Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T20:30:57.017Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T20:11:24.198Z"
+ "updated": "2027-01-01T20:31:02.359Z"
 }

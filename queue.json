@@ -306,7 +306,8 @@
   {
    "slug": "batagaika-crater",
    "topic": "The Hole in Siberia That Keeps Growing (Batagaika crater, permafrost)",
-   "status": "active"
+   "status": "done",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "veryovkina-cave",
