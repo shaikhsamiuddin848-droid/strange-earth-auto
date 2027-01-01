@@ -712,5 +712,15 @@
   "url": "https://youtu.be/vC5JrUetngI",
   "at": "2026-12-31T22:48:11.299Z",
   "from": "network-hq"
+ },
+ {
+  "id": "e1125ca1-cada-4b37-9ec7-8e957ecfee24",
+  "type": "approve",
+  "slug": "krafla-magma",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T12:54:58.215Z",
+  "from": "network-hq"
  }
 ]
