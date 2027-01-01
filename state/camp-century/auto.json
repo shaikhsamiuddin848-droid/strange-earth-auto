@@ -25,73 +25,85 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T07:57:28.804Z",
+   "at": "2027-01-01T11:05:45.179Z",
    "request": null,
    "note": "written from the sources",
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2027-01-01T07:57:28.805Z",
+   "at": "2027-01-01T11:05:45.184Z",
    "error": null,
-   "note": "read and approved"
+   "note": "read and approved",
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T08:03:14.388Z",
-   "at": "2027-01-01T08:10:07.576Z",
+   "at": "2027-01-01T11:05:45.188Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 9.4
    },
-   "seconds": 413
+   "seconds": 413,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T08:10:07.611Z",
-   "at": "2027-01-01T08:31:36.166Z",
+   "at": "2027-01-01T11:05:45.192Z",
    "result": {
     "photos": 79,
     "sheets": 4
    },
-   "seconds": 1289
+   "seconds": 1289,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T08:51:35.079Z",
+   "at": "2027-01-01T11:05:45.198Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 57% (photos 317s + maps 6s) · context 82s · own graphics 159s · AI 0% · 22 photos used · 6 video clips",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2027-01-01T09:13:51.104Z",
-   "at": "2027-01-01T09:36:23.122Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-camp-century/draft-preview.mp4",
-    "realPct": 68,
-    "aiPct": 0,
-    "warnings": 13,
-    "summary": "real place 68% (photos 376s + maps 6s) · context 50s · own graphics 132s · AI 0% · 19 photos used · 3 video clips · 8 mood shots"
-   },
-   "seconds": 1352
+   "request": null,
+   "at": "2027-01-01T11:05:45.201Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T09:36:23.123Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T11:05:45.204Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T11:05:45.207Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T11:05:45.209Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T11:05:45.213Z"
+  },
+  "renders": {
+   "status": "done",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T11:05:45.195Z"
   }
  },
  "log": [
@@ -166,5 +178,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 57% (photos 317s + maps 6s) · context 82s · own graphics 159s · AI 0% · 22 photos used · 6 video clips"
   }
  ],
- "updated": "2027-01-01T09:36:23.123Z"
+ "updated": "2027-01-01T11:05:45.213Z"
 }
