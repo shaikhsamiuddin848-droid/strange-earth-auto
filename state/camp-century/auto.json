@@ -60,8 +60,11 @@
    "seconds": 1289
   },
   "plan": {
-   "status": "waiting",
-   "at": "2027-01-01T08:31:36.170Z"
+   "status": "done",
+   "at": "2027-01-01T08:51:35.079Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 57% (photos 317s + maps 6s) · context 82s · own graphics 159s · AI 0% · 22 photos used · 6 video clips",
+   "request": null,
+   "error": null
   },
   "draft": {
    "status": "todo"
@@ -124,7 +127,32 @@
    "at": "2027-01-01T08:03:13.346Z",
    "stage": "voice",
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2027-01-01T08:50:57.099Z",
+   "stage": "plan",
+   "note": "free Claude: real place 61% (photos 337s + maps 6s) · context 63s · own graphics 159s · AI 0% · 19 photos used · 3 video clips · 21 warnings"
+  },
+  {
+   "at": "2027-01-01T08:51:05.236Z",
+   "stage": "plan",
+   "note": "free Claude: real place 57% (photos 317s + maps 6s) · context 82s · own graphics 159s · AI 0% · 22 photos used · 6 video clips · 21 warnings"
+  },
+  {
+   "at": "2027-01-01T08:51:15.819Z",
+   "stage": "plan",
+   "note": "free Claude: real place 66% (photos 365s + maps 6s) · context 62s · own graphics 132s · AI 0% · 21 photos used · 6 video clips · 13 warnings"
+  },
+  {
+   "at": "2027-01-01T08:51:31.390Z",
+   "stage": "plan",
+   "note": "free Claude: real place 68% (photos 376s + maps 6s) · context 50s · own graphics 132s · AI 0% · 19 photos used · 3 video clips · 13 warnings"
+  },
+  {
+   "at": "2027-01-01T08:51:35.079Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 57% (photos 317s + maps 6s) · context 82s · own graphics 159s · AI 0% · 22 photos used · 6 video clips"
   }
  ],
- "updated": "2027-01-01T08:31:36.170Z"
+ "updated": "2027-01-01T08:51:35.079Z"
 }
