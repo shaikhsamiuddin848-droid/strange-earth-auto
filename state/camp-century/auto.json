@@ -85,28 +85,46 @@
    "seconds": 1640
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T14:46:35.084Z"
+   "at": "2027-01-01T14:50:06.772Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T13:35:29.188Z"
+   "at": "2027-01-01T15:00:27.153Z",
+   "started": "2027-01-01T14:50:06.833Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/53154454450"
+   },
+   "seconds": 620
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T13:35:29.189Z"
+   "at": "2027-01-01T15:00:27.153Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/camp-century.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T13:35:29.191Z"
+   "at": "2027-01-01T15:00:30.082Z",
+   "started": "2027-01-01T15:00:27.154Z",
+   "result": {
+    "descriptionChars": 3338,
+    "thumbs": 1,
+    "newsThumbs": 1
+   },
+   "seconds": 3
   },
   "renders": {
    "status": "done",
@@ -185,7 +203,17 @@
    "at": "2027-01-01T08:51:35.079Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 57% (photos 317s + maps 6s) · context 82s · own graphics 159s · AI 0% · 22 photos used · 6 video clips"
+  },
+  {
+   "at": "2027-01-01T14:50:06.772Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T15:00:27.153Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T14:46:35.084Z"
+ "updated": "2027-01-01T15:00:30.082Z"
 }
