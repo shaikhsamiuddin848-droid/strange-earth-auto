@@ -1,37 +1,72 @@
 [
  {
   "id": "S1",
-  "kind": "wikipedia",
-  "title": "Batagaika crater",
-  "url": "https://en.wikipedia.org/wiki/Batagaika_crater",
-  "file": "more-1.txt"
+  "kind": "web",
+  "title": "Batagay megaslump: a review, Murton et al., Permafrost and Periglacial Processes, 2023",
+  "url": "https://epic.awi.de/id/eprint/59653/1/Murton_2023_PPP_Batagay%20megaslump_A%20review.pdf",
+  "file": "web-26.md"
  },
  {
   "id": "S2",
-  "kind": "wikipedia",
-  "title": "Permafrost",
-  "url": "https://en.wikipedia.org/wiki/Permafrost",
-  "file": "more-2.txt"
+  "kind": "web",
+  "title": "Characterizing Batagay megaslump topography dynamics, Kizyakov et al., Geomorphology, 2024",
+  "url": "https://epic.awi.de/58947/1/Kizyakov%20et%20al_2024_Characterizing%20Batagay%20megaslump%20topography%20dynamics%20and%20matter%20fluxes.pdf",
+  "file": "web-20.md"
  },
  {
   "id": "S3",
-  "kind": "wikipedia",
-  "title": "Thermokarst",
-  "url": "https://en.wikipedia.org/wiki/Thermokarst",
-  "file": "more-3.txt"
+  "kind": "web",
+  "title": "Oldest permafrost in Eurasia, University of Sussex",
+  "url": "https://www.sussex.ac.uk/broadcast/read/55581",
+  "file": "web-21.md"
  },
  {
   "id": "S4",
-  "kind": "wikipedia",
-  "title": "Retrogressive thaw slump",
-  "url": "https://en.wikipedia.org/wiki/Retrogressive_thaw_slump",
-  "file": "more-7.txt"
+  "kind": "web",
+  "title": "Oldest permafrost of Siberia, Alfred Wegener Institute",
+  "url": "https://www.awi.de/en/about-us/service/press/single-view/aeltester-permafrostboden-von-sibirien-entdeckt.html",
+  "file": "web-22.md"
  },
  {
   "id": "S5",
   "kind": "web",
-  "title": "Earth from Space: Batagaika Crater",
-  "url": "https://www.esa.int/media/earth-from-space-batagaika-crater",
-  "file": "more-14.md"
+  "title": "World's biggest permafrost crater thaws, Reuters via VOA, 2023",
+  "url": "https://www.voanews.com/a/world-s-biggest-permafrost-crater-in-russia-s-far-east-thaws-as-planet-warms-/7191669.html",
+  "file": "web-24.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "42,000-year-old foal had liquid blood, Live Science, 2019",
+  "url": "https://www.livescience.com/65268-oldest-liquid-blood-siberian-foal.html",
+  "file": "web-30.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Discovery of a 50,000-year-old baby mammoth, NBC News, 2024",
+  "url": "https://www.nbcnews.com/news/world/mammoth-baby-50000-years-siberia-permafrost-rcna184325",
+  "file": "web-31.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Rare baby mammoth in Siberia, The Moscow Times, 2024",
+  "url": "https://www.themoscowtimes.com/2024/12/23/scientists-discover-extremely-rare-baby-mammoth-in-siberia-a87436",
+  "file": "web-29.md"
+ },
+ {
+  "id": "S9",
+  "kind": "wikipedia",
+  "title": "Batagaika crater, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Batagaika_crater",
+  "file": "more-1.txt"
+ },
+ {
+  "id": "S10",
+  "kind": "wikipedia",
+  "title": "Retrogressive thaw slump, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Retrogressive_thaw_slump",
+  "file": "more-7.txt"
  }
 ]

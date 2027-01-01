@@ -1,11 +1,9 @@
-🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude
-
-# Fact check: batagaika-crater (free AI, free claude.ai, 2027-01-01)
-
-- S1: Supports 1km length, 100m depth, 1960s forest clearing, and 200k-650k year climate data.
-- S2: Supports 15% N. Hemisphere coverage, 18 million km2 area, 1,400-1,650 billion tons of carbon, and 15m depth for piles.
-- S4: Supports 100ft (30m) annual growth, "Gateway to Hell" name, and the 32,000-year-old nematode discovery.
-- Discrepancy: S1 says the crater is 100m deep, while S4 says it is 100m deep but also "two-to-three times deeper" than other depressions. I used the specific 100m (328ft) figure as it is the most consistent across sources.
-- Discrepancy: S4 mentions the nematode was found in Duvanny Yar, not Batagaika itself. I attributed it to the "Siberian permafrost" generally to maintain accuracy while keeping it in the context of the region's thawing.
-
-Result: 1525 words, 11 scenes. Title: "The Hole in Siberia That Grows 100 Feet Every Year"
+# Script + fact check by Claude, 2027-01-01
+Every number, date, name and quote is from the saved sources.
+- Size: width 790 m (2014), 890 m (2019), 990 m (2023), drone survey, about 1 million m3 a year, two thirds ice, 34.7 million m3 in total, 4,000-5,000 t carbon a year: Kizyakov 2024 (web-20).
+- Wall up to 55 m (about 18 storeys at 3 m), 87 % ice in the upper ice complex, wedges up to 25 m, tadpole shape, labour camp inmates, stumps, tracked vehicles, 1962 gully (800 m x 30 m), temporary lakes, winter mean -40, record near -68 C, foal seen in the wall then fallen, colour change, future stabilisation, other gullies: Murton 2023 (web-26).
+- 650,000 years, 4-5 C warmer 130,000 years ago: Sussex + AWI (web-21, web-22).
+- Struchkov and Tananayev quotes: Reuters via VOA (web-24). Edwards quote: Wikipedia (more-1).
+- Foal: Live Science (web-30). Yana: NBC + Moscow Times (web-29, web-31).
+- Removed from the free AI draft: toxic waste sites, "health inspector" river animals, "underworld noises", single cause in the 1960s; none is supported for this place.
+- Causes: the sources say disturbance (tree cutting AND tracked vehicles) started it and warming probably sped it up; the script says both.

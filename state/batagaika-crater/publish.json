@@ -1,23 +1,36 @@
 {
- "title": "The Hole in Siberia That Grows 100 Feet Every Year",
- "hook": "Deep in the Siberian taiga, a massive gash in the earth is expanding so fast it is swallowing the landscape. Local residents call it the Gateway to Hell, and scientists say it is revealing secrets frozen for over half a million years.",
+ "title": "They Cut Down a Forest. Then the Ground Opened.",
+ "hook": "In the 1940s, prisoners cut the trees off a hillside in Siberia. Today there's a hole there more than half a mile wide, and it's still growing. What's coming out of its walls hasn't seen daylight for up to 650,000 years.",
  "tags": [
-  "Batagaika crater",
-  "Siberia",
+  "batagaika crater",
+  "batagay megaslump",
+  "siberia",
   "permafrost",
-  "climate change",
-  "geology",
-  "Gateway to Hell",
-  "Sakha Republic",
-  "thermokarst",
-  "Arctic",
-  "frozen ground",
-  "ancient fossils",
-  "methane",
-  "Russia",
-  "geology documentary",
+  "gateway to the underworld",
+  "yakutia",
+  "baby mammoth yana",
+  "lena horse foal",
+  "ice age",
+  "gulag",
+  "sakha republic",
   "strange places on earth",
   "Strange Earth"
  ],
- "titleIdeas": []
+ "titleIdeas": [
+  "The Hole in Siberia That Won't Stop Growing",
+  "Prisoners Cut These Trees. Then the Ground Fell In.",
+  "What's Coming Out of Siberia's Biggest Hole"
+ ],
+ "sources": [
+  "Batagay megaslump: a review, Murton et al., Permafrost and Periglacial Processes, 2023: https://epic.awi.de/id/eprint/59653/1/Murton_2023_PPP_Batagay%20megaslump_A%20review.pdf",
+  "Characterizing Batagay megaslump topography dynamics, Kizyakov et al., Geomorphology, 2024: https://epic.awi.de/58947/1/Kizyakov%20et%20al_2024_Characterizing%20Batagay%20megaslump%20topography%20dynamics%20and%20matter%20fluxes.pdf",
+  "Oldest permafrost in Eurasia, University of Sussex: https://www.sussex.ac.uk/broadcast/read/55581",
+  "Oldest permafrost of Siberia, Alfred Wegener Institute: https://www.awi.de/en/about-us/service/press/single-view/aeltester-permafrostboden-von-sibirien-entdeckt.html",
+  "World's biggest permafrost crater thaws, Reuters via VOA, 2023: https://www.voanews.com/a/world-s-biggest-permafrost-crater-in-russia-s-far-east-thaws-as-planet-warms-/7191669.html",
+  "42,000-year-old foal had liquid blood, Live Science, 2019: https://www.livescience.com/65268-oldest-liquid-blood-siberian-foal.html",
+  "Discovery of a 50,000-year-old baby mammoth, NBC News, 2024: https://www.nbcnews.com/news/world/mammoth-baby-50000-years-siberia-permafrost-rcna184325",
+  "Rare baby mammoth in Siberia, The Moscow Times, 2024: https://www.themoscowtimes.com/2024/12/23/scientists-discover-extremely-rare-baby-mammoth-in-siberia-a87436",
+  "Batagaika crater, Wikipedia: https://en.wikipedia.org/wiki/Batagaika_crater",
+  "Retrogressive thaw slump, Wikipedia: https://en.wikipedia.org/wiki/Retrogressive_thaw_slump"
+ ]
 }

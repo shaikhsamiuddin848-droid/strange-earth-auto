@@ -1,68 +1,84 @@
 # batagaika-crater
 
-Channel: Strange Earth (strange-earth) · style: footage · 9–11 min (~1,500 words)
+Channel: Strange Earth (strange-earth) · style: footage · 9–11 min · English
 Rules: channels/strange-earth/rules.md
-Title: The Hole in Siberia That Grows 100 Feet Every Year
-Format: one place, deep · draft by the free LLM, fact-checked + rewritten by Claude (free claude.ai, see factcheck.md)
+Title: They Cut Down a Forest. Then the Ground Opened.
+Alt titles: "The Hole in Siberia That Won't Stop Growing" · "Prisoners Cut These Trees. Then the Ground Fell In." · "What's Coming Out of Siberia's Biggest Hole"
+Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
 
-## Scene 1: The Growing Gash
-**VISUAL:** Batagaika crater aerial view · Siberian taiga forest · Batagaika crater rim
+## Scene 1: The cave-in
+**VISUAL:** real: Batagaika crater · Batagay megaslump · Batagaika crater satellite · Batagay
 
-**VO:** In the remote Chersky Range of Eastern Siberia, a massive gash in the earth is growing so rapidly that it can be seen from space. This is the Batagaika crater, a jagged, horseshoe-shaped canyon that stretches over zero point six miles, or one kilometer, in length. It plunges three hundred twenty-eight feet, or one hundred meters, into the frozen ground, and it is not stopping. Every year, as the summer sun hits the exposed cliffs, the rim retreats by as much as one hundred feet, or thirty meters. Locals in the Sakha Republic avoid the area, calling it the Gateway to Hell because of the thunderous cracks and groans that echo from the pit as the earth collapses inward. But how did a solid forest floor transform into a massive, growing abyss in just a few decades? The answer lies in a delicate balance of ice and soil that has been frozen since the last Ice Age.
+**VO:** There's a hillside in Siberia that's falling into itself. From above, it looks like a giant tadpole pressed into the forest. The head of it is more than half a mile wide. Along the top edge, trees are leaning out over a wall of mud and ice as high as an eighteen-story building. Every summer that wall moves back, and the trees go over. On the map it's called the Batagaika crater. Some people here call it the gateway to the underworld. But no meteor made this, and no volcano. In the 1940s it was an ordinary slope with trees on it. Then somebody cut the trees down.
 
-## Scene 2: The Human Spark
-**VISUAL:** Deforestation Siberia 1960s · logging in taiga · mud erosion hills
+## Scene 2: Forty below
+**VISUAL:** real: Verkhoyansk winter · Yana river Yakutia · larch taiga Yakutia · Batagay town
 
-**VO:** This destruction was not caused by a meteor or a volcanic eruption, but by a human decision made in the nineteen-sixties. At that time, a section of the surrounding forest was clear-cut. In most parts of the world, removing trees might lead to simple erosion, but in the Siberian taiga, the forest acts as a vital thermal blanket. The thick canopy and the layer of moss on the floor shade the ground, keeping the temperature of the soil below freezing year-round. Once the trees were gone, the summer warmth began to bake the exposed dirt. The heat penetrated deep into the earth, reaching layers of soil that had remained hidden from the sun for hundreds of thousands of years. As the ice within the ground began to turn to water, the very foundation of the landscape started to liquefy, triggering the collapse that continues to this day.
+**VO:** The nearest town is Batagay, six miles away, on a river called the Yana. This is one of the coldest places where people live anywhere on Earth. The average winter day is forty below. In this region it's been known to drop close to minus ninety Fahrenheit. And then summer comes, and it can feel almost mild. But only on the surface. If you dig here in July, you get through a foot or so of soft soil, and then your shovel stops. You've hit ground that never thaws. It's called permafrost, and about two-thirds of Russia is sitting on it.
 
-## Scene 3: The Yedoma Collapse
-**VISUAL:** Permafrost ice wedges · frozen ground cross section · thermokarst landscape
+## Scene 3: A hill made of ice
+**VISUAL:** real: ice wedge permafrost · yedoma ice complex · permafrost exposure Siberia · ice wedge polygons
 
-**VO:** The ground here is basically a frozen sponge, packed with a mix of dirt and thick ice. In some spots, that ice makes up almost the entire volume of the earth. When the summer sun hits it, the ice melts away, leaving behind big, empty gaps deep underground. The heavy soil on top suddenly has nothing to hold it up. It loses its support and collapses into the hole. As those cliffs slump and slide, they expose even more fresh ice to the warm air. This creates a never-ending cycle of destruction. Every time a chunk of the cliff falls, it opens up a new layer of ice to the heat. It is a massive, growing wound in the landscape. Scientists call this a megaslump, and it is the largest one on the planet. It is chewing through the hillside with no sign of stopping.
+**VO:** Now, permafrost can be dry and solid, like frozen gravel. This hill isn't like that. Over thousands of winters, the ground cracked in the cold. In spring, meltwater ran into the cracks and froze. The next year they cracked again, in the same place. Slowly those thin threads of ice grew into wedges, several feet across, and up to eighty feet tall. In the top layers of this hill, as much as eighty-seven percent of the ground is ice. So picture it. You're standing in a forest, on moss, among trees. And underneath you there's very little that's actually earth. All that protects it is the shade, and the moss.
 
-## Scene 4: The Gateway to Hell
-**VISUAL:** Yakutian people Siberia · Batagay village Russia · Ese-Khayya settlement
+## Scene 4: The prisoners
+**VISUAL:** real: Dalstroy Gulag · Gulag prisoners logging · Gulag camp Yakutia ruins · Kolyma Gulag
 
-**VO:** For those living in the nearby settlements of Batagay and Ese-Khayya, this expanding void is far more than a geological curiosity; it is a source of deep-seated dread. The Yakutian people have long held a cosmology comprising three realms: the upper, middle, and under worlds. To many locals, the sudden emergence of this dark, gaping pit represents a literal doorway to the world below. The persistent, unsettling noises emanating from the crater—the constant thud of collapsing earth and the sharp snapping of ancient roots—are frequently interpreted as the sounds of the underworld itself. Beyond this folklore, the physical reality is hazardous. The rim remains extremely unstable, with regular landslides creating a treacherous environment for any creature or person that wanders too close. Watching the familiar forest vanish into an ever-widening void has left a profound and lasting mark on the community, as the landscape they once knew continues to disappear.
+**VO:** In the 1940s and 50s, this region belonged to a Soviet trust called Dalstroy. It wanted tin and gold, and much of its work was done by prisoners. There was a labor camp on the Yana, and its inmates were sent to this slope to cut timber for the settlements nearby. The scientific papers don't give any names. But we know they were here, because their tree stumps still are. Around the same time, heavy tracked vehicles began driving up and down the hill, looking for metal. They crushed the moss. Nobody thought about it. Why would you? It was moss. But the ground had lost its blanket.
 
-## Scene 5: Treasures in the Mud
-**VISUAL:** Woolly mammoth fossil · musk ox skeleton · Lena horse fossil
+## Scene 5: The gully
+**VISUAL:** real: CORONA satellite image · thermokarst gully permafrost · permafrost erosion gully · thermokarst Siberia
 
-**VO:** As the crater tears the earth apart, it is acting as a giant, unintended archaeological dig. The retreating walls are revealing a graveyard of the Pleistocene epoch, unearthing fossils that have been preserved in the deep freeze for millennia. Paleontologists have found the remains of woolly mammoths, musk oxen, and the Lena horse buried in the mud around the rim of the crater. These fossils, along with ancient forests and preserved pollen, are providing a vivid picture of what Siberia looked like when giants roamed the earth. Every foot the crater grows, it peels back another page of a history book that was supposed to remain sealed forever. This frozen record offers a rare glimpse into the distant past, allowing scientists to study climate data spanning hundreds of thousands of years, documenting how the environment responded to shifts long before our time.
+**VO:** At first, all you'd have seen was a ditch. The bare ground let more rain run off, and the water found the tracks and cut into them. In 1962, a satellite took a picture of this hillside. There's a line on it, half a mile long and about a hundred feet wide. And for twenty years, that's nearly all it did. It sat there. It got a little wider. If you'd walked past it in 1975, you'd have called it a ravine, and that's what people did call it. What nobody could see was how deep it had gone. Some time in the 1980s, the bottom of that ditch reached the ice.
 
-## Scene 6: The 32,000-Year-Old Resident
-**VISUAL:** Nematode microscope · Pleistocene squirrel burrow · frozen soil sample
+## Scene 6: How a hill eats itself
+**VISUAL:** real: retrogressive thaw slump · thaw slump headwall ice · thaw slump Canada · permafrost thaw slump mud
 
-**VO:** Beyond this geological history, the crater is also exposing what has been sequestered within the ice for ages. Far from being pristine, the ground contains significant reserves of organic carbon, naturally occurring mercury, and between thirteen thousand and twenty thousand sites contaminated with toxic waste. As the permafrost degrades, these materials are no longer sealed off from the surrounding environment. Scientific research into permafrost regions globally indicates that thawing ground can release these ancient deposits and pollutants that have remained dormant for immense spans of time. This process is part of a broader, concerning trend where the stability of the frozen landscape is compromised. As the ground collapses, it exposes layers that have been isolated from the surface for countless generations, turning a once-stable foundation into a dynamic, shifting terrain and highlighting the risks associated with the loss of our planet's ancient subterranean layers.
+**VO:** Here's what happens when sun touches ice like that. It melts, and there's so much of it that nothing's left to hold up the mud. So the mud slides off. Normally, a landslide buries its own wound, and then it stops. But here the meltwater washes the mud away down the slope, into the river. And behind it there's a fresh wall of clean ice, in the sun. That melts too. And so on, all summer, every summer. By the 1990s the ditch had turned into a bowl. Scientists have a word for it, and it's a good one. They call it a megaslump.
 
-## Scene 7: A Half-Million Year Record
-**VISUAL:** Julian Murton geologist · permafrost drilling core · ancient ice layers
+## Scene 7: A million cubic meters
+**VISUAL:** real: Batagaika crater growth satellite · Batagaika NASA · Batagay river · Batagaika crater aerial
 
-**VO:** In twenty-sixteen, Professor Julian Murton led an expedition to the bottom of the crater to see just how far back this frozen record goes. By drilling deep into the sediment and using specialized dating techniques, his team determined that the oldest layers at the base are at least six hundred fifty thousand years old. This makes it the oldest known permafrost in Eurasia. This discovery was a shock to the scientific community because it meant this ground had survived multiple interglacial periods—times in Earth's history when the climate was even warmer than it is today. The fact that this ancient ice is finally melting now suggests that the current rate of warming is pushing the environment past a threshold it has maintained for over half a million years. The crater is essentially a time machine, showing us how the planet responded to climate shifts in the distant past.
+**VO:** In 2014 it was 790 meters across. In 2019, 890. In 2023, 990. That last measurement was done with a small drone, the kind you can buy in a shop. The team worked out that the hole now loses about a million cubic meters a year. Two-thirds of that isn't even soil. It's water, frozen since the Ice Age, running off down a gully. Sometimes so much mud comes out of the bottom that it blocks the river. A lake builds up behind it. Then the dam gives way, and the whole lake goes at once. Altogether, almost thirty-five million cubic meters of this hill has gone.
 
-## Scene 8: The Global Frozen Shield
-**VISUAL:** Map of permafrost Northern Hemisphere · Arctic tundra landscape · frozen soil active layer
+## Scene 8: The man on the rim
+**VISUAL:** real: Batagay Yakutia village · Yakut people Sakha · Sakha Republic landscape summer · Batagaika crater rim
 
-**VO:** The damage isn't just happening on land. As the crater grows, it dumps massive loads of mud and dirt into the nearby streams and lakes. This does more than just turn the water cloudy. It changes the water’s chemistry, too. This creates a really tough environment for the tiny creatures that live on the riverbed. These little animals are like the health inspectors of the river. When the water gets too muddy or its makeup shifts, they can’t survive. By burying their homes in silt and making the water hostile, the crater is actively killing off these small but essential parts of the ecosystem. It’s a quiet, invisible change, but it’s reshaping the entire life of these waterways. The crater isn't just opening up the past; it’s making it harder for life to thrive in the present.
+**VO:** So what's it like to have this next door? Erel Struchkov comes from Batagay, and he's been exploring the hole for years. He doesn't use the dramatic name. "We locals call it the cave-in," he told Reuters in 2023. He was standing on the edge, next to a path. Two years earlier, he said, the edge had been twenty or thirty meters away from that path. Now it was much closer. The ground at the rim isn't safe, because there's nothing under it you can trust. But people from the town keep going in. And one reason is what falls out of the walls.
 
-## Scene 9: Sinking Cities
-**VISUAL:** Sinking building Yakutsk · Norilsk infrastructure damage · Trans-Siberian Railway old
+## Scene 9: The foal
+**VISUAL:** real: Lena horse foal permafrost · Equus lenensis · Yakutian horse foal · Mammoth Museum Yakutsk
 
-**VO:** This hole isn't just another patch of melting ground; it is in a league of its own. While you can find similar messy spots across the Arctic, this one is truly massive. It plunges two to three times deeper than any other scar like it. That extreme depth is the real problem. It exposes ancient layers of earth that have stayed frozen for hundreds of thousands of years. Because it is so deep, it shows us exactly how fragile the ground becomes when the climate warms. It acts like a giant, gaping tear that refuses to heal. Every time the sun warms the air, the edges retreat further, carving out more of the hillside. It is a clear, terrifying warning of what happens when the frozen foundation of our world starts to give way to the heat.
+**VO:** In 2018, researchers saw something dark sticking out of the cliff. Soon after, it dropped onto the floor. It was a foal. It'd been one or two weeks old, and it had drowned in mud, about forty-two thousand years ago. It still had its skin and its hair. Within hours, in the open air, its coat changed color in front of them. Later, in the laboratory, they found liquid blood in it, the oldest anybody had ever seen. There was even urine in its bladder. It's an animal of a kind that no longer exists, and it looked as if it'd died last week.
 
-## Scene 10: The Methane Bomb
-**VISUAL:** Methane bubbles in ice · carbon cycle diagram · melting permafrost mud
+## Scene 10: Yana
+**VISUAL:** real: mammoth calf permafrost · baby mammoth Lyuba · Yana mammoth · woolly mammoth calf museum
 
-**VO:** The ground here isn't just dirt. It is actually packed with ancient plants that have been frozen solid for thousands of years. Because it was so cold, these plants never fully rotted away. They just sat there, trapped in a deep freeze. Now, as the crater opens up, the air hits this old material for the first time in ages. The plants start to break down and rot. As they decay, they release gases into the air. These gases act like a blanket, trapping heat and making the planet warmer. It is a bit like a cycle that feeds itself. The warmer it gets, the more the ground thaws, and the more gas escapes. While this adds to the warming, it is not going to cause a runaway disaster. It is more like the impact of cutting down forests around the world.
+**VO:** Then, in June 2024, some local people were down there at the right moment. About a hundred and thirty feet below the surface, something was coming out of the wall. It was a baby mammoth. She'd been about a year old, and she'd been in there for something like fifty thousand years. She weighed around four hundred pounds. She still had her trunk, and her ears, and her mouth. They named her Yana, after the river. Only six others like her had ever been found in the world. And think about the timing. A few weeks later, and she could have been lying in the mud, rotting in the sun.
 
-## Scene 11: The Endless Growth
-**VISUAL:** Drone view Batagaika crater · retreating headwall · Siberian wilderness
+## Scene 11: The bottom of the wall
+**VISUAL:** real: permafrost sediment sampling · luminescence dating laboratory · permafrost layers cliff · ice core permafrost scientist
 
-**VO:** Today, the Batagaika crater continues its relentless march across the Siberian taiga. Drone footage taken in twenty-twenty-three shows a landscape that looks more like a scarred alien world than a forest. Scientists believe the crater will likely eat through the entire hillslope before it ever slows down. It stands as a stark, growing monument to the fragility of our planet’s frozen frontiers and a warning of the secrets still waiting to be unearthed.
+**VO:** The deeper you go in that wall, the older it gets. Scientists from Britain, Germany and Russia wanted to know how old. So they took grains of sand from it, which hold a faint trace of the last time they saw light. They tested the ice as well. The answer, near the bottom, was at least six hundred and fifty thousand years. Nothing else in Siberia has been frozen that long, as far as we know. And here's the strange part. A hundred and thirty thousand years ago, Arctic summers were four or five degrees Celsius warmer than they've been since the Ice Age ended. This ice got through that. It got through warm periods before that one, too. What it couldn't get through was a few years of people.
+
+## Scene 12: Will it stop?
+**VISUAL:** real: permafrost thaw Siberia · permafrost damage building Yakutsk · thermokarst lakes Siberia · Batagaika crater landscape
+
+**VO:** Will it ever stop? Probably, one day. The scientists who know it best think it'll settle in the end, into a strange country of sandy ridges. But one of them, Mary Edwards, put it like this. "Once you've exposed something like this, it's very hard to stop it." Meanwhile, every year, it lets out four or five thousand tons of carbon that had been locked in the ice. That's small, for a whole planet. But there are other gullies near Batagay, and other slopes like this one all over the north, and the summers are getting warmer. One researcher in Yakutsk called this place "a sign of danger."
+
+## Scene 13: The stumps
+**VISUAL:** real: larch stump · Batagaika crater · larch forest Yakutia autumn · Batagaika crater satellite
+
+**VO:** On the hill above the hole, there are still old tree stumps in the moss. The people who made them were prisoners, doing what they'd been told. They can't have had any idea what was under their feet. The thing they uncovered had been lying in the dark since long before there were people like us. And if you stood there quietly next summer, on a warm afternoon, you'd see it happening. A bit of the edge lets go. And something that's been frozen for longer than we've existed feels the sun.
 
 ## Sources
-- Batagaika crater: https://en.wikipedia.org/wiki/Batagaika_crater
-- Permafrost: https://en.wikipedia.org/wiki/Permafrost
-- Thermokarst: https://en.wikipedia.org/wiki/Thermokarst
-- Retrogressive thaw slump: https://en.wikipedia.org/wiki/Retrogressive_thaw_slump
-- Earth from Space: Batagaika Crater: https://www.esa.int/media/earth-from-space-batagaika-crater
+- Batagay megaslump: a review, Murton et al., Permafrost and Periglacial Processes, 2023: https://epic.awi.de/id/eprint/59653/1/Murton_2023_PPP_Batagay%20megaslump_A%20review.pdf
+- Characterizing Batagay megaslump topography dynamics, Kizyakov et al., Geomorphology, 2024: https://epic.awi.de/58947/1/Kizyakov%20et%20al_2024_Characterizing%20Batagay%20megaslump%20topography%20dynamics%20and%20matter%20fluxes.pdf
+- Oldest permafrost in Eurasia, University of Sussex: https://www.sussex.ac.uk/broadcast/read/55581
+- Oldest permafrost of Siberia, Alfred Wegener Institute: https://www.awi.de/en/about-us/service/press/single-view/aeltester-permafrostboden-von-sibirien-entdeckt.html
+- World's biggest permafrost crater thaws, Reuters via VOA, 2023: https://www.voanews.com/a/world-s-biggest-permafrost-crater-in-russia-s-far-east-thaws-as-planet-warms-/7191669.html
+- 42,000-year-old foal had liquid blood, Live Science, 2019: https://www.livescience.com/65268-oldest-liquid-blood-siberian-foal.html
+- Discovery of a 50,000-year-old baby mammoth, NBC News, 2024: https://www.nbcnews.com/news/world/mammoth-baby-50000-years-siberia-permafrost-rcna184325
+- Rare baby mammoth in Siberia, The Moscow Times, 2024: https://www.themoscowtimes.com/2024/12/23/scientists-discover-extremely-rare-baby-mammoth-in-siberia-a87436
+- Batagaika crater, Wikipedia: https://en.wikipedia.org/wiki/Batagaika_crater
+- Retrogressive thaw slump, Wikipedia: https://en.wikipedia.org/wiki/Retrogressive_thaw_slump
