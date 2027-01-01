@@ -67,10 +67,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T09:13:51.104Z",
+   "at": "2027-01-01T09:36:23.122Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-camp-century/draft-preview.mp4",
+    "realPct": 68,
+    "aiPct": 0,
+    "warnings": 13,
+    "summary": "real place 68% (photos 376s + maps 6s) · context 50s · own graphics 132s · AI 0% · 19 photos used · 3 video clips · 8 mood shots"
+   },
+   "seconds": 1352
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T09:36:23.123Z"
   },
   "delivery": {
    "status": "todo"
@@ -154,5 +166,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 57% (photos 317s + maps 6s) · context 82s · own graphics 159s · AI 0% · 22 photos used · 6 video clips"
   }
  ],
- "updated": "2027-01-01T08:51:35.079Z"
+ "updated": "2027-01-01T09:36:23.123Z"
 }
