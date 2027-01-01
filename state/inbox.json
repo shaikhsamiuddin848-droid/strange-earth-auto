@@ -722,5 +722,14 @@
   "url": "",
   "at": "2027-01-01T12:54:58.215Z",
   "from": "network-hq"
+ },
+ {
+  "id": "db6854a1-96e1-4df4-81ee-830044103c01",
+  "type": "start",
+  "slug": "batagaika-crater",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T13:15:41.532Z",
+  "from": "network-hq"
  }
 ]
