@@ -2,36 +2,22 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "2023–2025 Sundhnúkur eruptions",
-  "url": "https://en.wikipedia.org/wiki/2023%E2%80%932025_Sundhn%C3%BAkur_eruptions",
-  "file": "wiki-2023_2025_Sundhn_kur_eruptions.txt"
+  "title": "Krafla",
+  "url": "https://en.wikipedia.org/wiki/Krafla",
+  "file": "more-41.txt"
  },
  {
   "id": "S2",
-  "kind": "web",
-  "title": "Iceland declares state of emergency over volcanic eruption threat",
-  "url": "https://www.theguardian.com/world/2023/nov/10/iceland-declares-state-of-emergency-over-volcanic-eruption-threat",
-  "file": "web-2.md"
+  "kind": "wikipedia",
+  "title": "Iceland Deep Drilling Project",
+  "url": "https://en.wikipedia.org/wiki/Iceland_Deep_Drilling_Project",
+  "file": "more-42.txt"
  },
  {
   "id": "S3",
   "kind": "web",
-  "title": "Iceland’s Blue Lagoon closed as 1,000 earthquakes hit in 24 hours",
-  "url": "https://www.cnn.com/travel/article/iceland-earthquakes-eruption-blue-lagoon/index.html",
-  "file": "web-3.md"
- },
- {
-  "id": "S4",
-  "kind": "web",
-  "title": "Iceland volcano: Emergency declared over volcano Fagradalsfjall eruption concerns",
-  "url": "https://www.bbc.com/news/world-europe-67387827",
-  "file": "web-4.md"
- },
- {
-  "id": "S5",
-  "kind": "web",
-  "title": "Geothermal spa closes in Iceland as guests flee after series of earthquakes",
-  "url": "https://www.theguardian.com/world/2023/nov/09/iceland-blue-lagoon-geothermal-resort-closes-seismic-storm-volcanic-eruption-fears",
-  "file": "web-5.md"
+  "title": "How Iceland Turned a 900°C Magma Borehole Into ... - Engineerine",
+  "url": "https://engineerine.com/iceland-magma-geothermal-well/",
+  "file": "more-52.md"
  }
 ]
