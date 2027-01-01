@@ -85,28 +85,46 @@
    "seconds": 1513
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T12:53:09.172Z"
+   "at": "2027-01-01T12:55:32.906Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T11:49:28.736Z"
+   "at": "2027-01-01T13:06:35.350Z",
+   "started": "2027-01-01T12:55:32.960Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/actions/runs/53141527891"
+   },
+   "seconds": 662
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T11:49:28.739Z"
+   "at": "2027-01-01T13:06:35.350Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/strange-earth/krafla-magma.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T11:49:28.742Z"
+   "at": "2027-01-01T13:06:37.920Z",
+   "started": "2027-01-01T13:06:35.351Z",
+   "result": {
+    "descriptionChars": 3444,
+    "thumbs": 1,
+    "newsThumbs": 1
+   },
+   "seconds": 3
   },
   "renders": {
    "status": "done",
@@ -195,7 +213,17 @@
    "at": "2027-01-01T09:40:26.659Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: real place 68% (photos 359s + maps 5s) · context 126s · own graphics 42s · AI 0% · 57 photos used · 17 video clips"
+  },
+  {
+   "at": "2027-01-01T12:55:32.906Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T13:06:35.350Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T12:53:09.172Z"
+ "updated": "2027-01-01T13:06:37.920Z"
 }

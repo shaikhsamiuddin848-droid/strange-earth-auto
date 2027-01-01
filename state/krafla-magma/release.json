@@ -1,5 +1,8 @@
 {
  "draftPreview": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-krafla-magma/draft-preview.mp4",
  "repo": "shaikhsamiuddin848-droid/strange-earth-auto",
- "tag": "se-krafla-magma"
+ "tag": "se-krafla-magma",
+ "renderStarted": "2027-01-01T12:55:56.462Z",
+ "quality": "delivery",
+ "final": "https://github.com/shaikhsamiuddin848-droid/strange-earth-auto/releases/download/se-krafla-magma/krafla-magma.mp4"
 }

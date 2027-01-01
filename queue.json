@@ -297,7 +297,8 @@
   {
    "slug": "krafla-magma",
    "topic": "They Drilled Into Magma by Accident (Krafla, Iceland, 2009 well)",
-   "status": "active"
+   "status": "done",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "batagaika-crater",
