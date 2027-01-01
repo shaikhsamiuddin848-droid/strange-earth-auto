@@ -750,5 +750,15 @@
   "url": "https://youtu.be/jGx817UMVq4",
   "at": "2027-01-01T18:48:23.618Z",
   "from": "network-hq"
+ },
+ {
+  "id": "68f65b89-3493-4546-b384-f97f2c1efecb",
+  "type": "approve",
+  "slug": "batagaika-crater",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T20:21:46.717Z",
+  "from": "network-hq"
  }
 ]
