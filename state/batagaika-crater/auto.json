@@ -1,0 +1,59 @@
+{
+ "slug": "batagaika-crater",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T13:16:08.079Z",
+   "at": "2027-01-01T13:16:08.334Z",
+   "result": {
+    "sources": 0,
+    "facts": false
+   },
+   "seconds": 0
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T13:16:08.335Z",
+   "at": "2027-01-01T13:16:08.336Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-01T13:16:08.337Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-01T13:16:08.337Z"
+}
