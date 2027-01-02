@@ -1,0 +1,44 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Veryovkina Cave",
+  "url": "https://en.wikipedia.org/wiki/Veryovkina_Cave",
+  "file": "wiki-Veryovkina_Cave.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Krubera Cave",
+  "url": "https://en.wikipedia.org/wiki/Krubera_Cave",
+  "file": "wiki-Krubera_Cave.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Cave",
+  "url": "https://en.wikipedia.org/wiki/Cave",
+  "file": "wiki-Cave.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "The daring journey inside the world's deepest cave",
+  "url": "https://www.bbc.com/reel/video/p07p40y7/the-daring-journey-inside-the-world-s-deepest-cave",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Epic flood sends cavers scrambling for their lives",
+  "url": "https://www.nationalgeographic.com/adventure/2018/10/flood-escape-deepest-cave-veryovkina-abkhazia/",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "A photographer climbs for his life—out of the world’s deepest known cave",
+  "url": "https://www.nationalgeographic.com/magazine/2020/08/photographer-robbie-shone-climbs-for-his-life-out-of-flooded-veryovkina-cave/",
+  "file": "web-6.md"
+ }
+]

@@ -1,0 +1,59 @@
+{
+ "slug": "veryovkina-cave",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T01:51:05.262Z",
+   "at": "2027-01-02T01:51:23.045Z",
+   "result": {
+    "sources": 6,
+    "facts": false
+   },
+   "seconds": 18
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T01:51:23.045Z",
+   "at": "2027-01-02T01:51:23.047Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T01:51:23.048Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T01:51:23.048Z"
+}
