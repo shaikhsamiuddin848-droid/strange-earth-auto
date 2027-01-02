@@ -1,0 +1,23 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Kidd Mine",
+  "url": "https://en.wikipedia.org/wiki/Kidd_Mine",
+  "file": "wiki-Kidd_Mine.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Geomicrobiology",
+  "url": "https://en.wikipedia.org/wiki/Geomicrobiology",
+  "file": "wiki-Geomicrobiology.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Australia",
+  "url": "https://en.wikipedia.org/wiki/Australia",
+  "file": "wiki-Australia.txt"
+ }
+]
