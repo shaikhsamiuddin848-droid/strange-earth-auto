@@ -10,7 +10,7 @@
 // items on a beat: quote: { text, by } (big centred quote, on g:paper) · note: "TEXT" · num: { big: '<span class="num">5,000</span>', unit, to } · big: { text, sub, color } · pin: true · chapter: "TITLE"
 //                  timeline: [[label, text], ...] (on g:paper) · cam: [{scale,x,y},{...}] · pos: "50% 10%" (portrait crop) · tr: "fade"|"cut"
 // Photo kinds come from footage/index.json: "place" (the real place, any year) · "context" (related, not the place) · "ai" (AI reconstruction, tagged on screen).
-import { writeFileSync, mkdirSync, readFileSync, existsSync, copyFileSync, readdirSync } from "node:fs";
+import { writeFileSync, mkdirSync, readFileSync, existsSync, copyFileSync, readdirSync, rmSync } from "node:fs";
 import path from "node:path";
 import { ROOT, dirOf, readJson } from "./lib.mjs";
 import { moodShots } from "./stages/moods-core.mjs";
@@ -141,6 +141,7 @@ ${shots.map(shotJs).join(",\n")}
   </body>
 </html>
 `;
+  if (!only.length && Object.keys(plan).length) for (const f of readdirSync(out)) if (/^scene-\d\d\.html$/.test(f) && !plan[f.slice(6, 8)]) rmSync(path.join(out, f)); // scenes no longer in the plan: else they are rendered after the ending
   for (const n of Object.keys(plan).sort()) {
     const b = build(n);
     if (only.length && !only.includes(n)) continue;
