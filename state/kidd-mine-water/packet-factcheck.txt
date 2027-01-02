@@ -1,0 +1,654 @@
+You are the fact checker and editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Below are: the channel rules, a DRAFT narration written by a free AI model (it often invents dates and numbers), and the RAW SOURCES.
+
+YOUR JOB
+1. Check every number, date, name and claim in the narration against the RAW SOURCES only. Fix anything the sources do not support, soften what is unsettled ("by some estimates", "scientists think"), cut invented details. Attribute disputed claims ("South Korea says…").
+2. Fix rule breaks: hook in the first 15 seconds (strangest concrete fact + a question), no "This Is Real" / "Welcome to Strange Earth" / "in this video", no hype words, American spelling, miles/feet/°F first with metric after, no repeated content between scenes, a strong ending.
+3. Keep it about 1,500 words in total (9–11 minutes, always UNDER 12): 11 scenes, each one paragraph of spoken narration (about 136 words; the last scene shorter). Write numbers so they read well aloud.
+4. Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
+5. THE CHANNEL OWNER ASKED FOR THESE CHANGES: Rewrite before voicing. 1) It repeats itself: 'time capsule', 'two billion years', 'secrets', 'weeping rock' come back in almost every chapter. Say each idea once; every chapter must add a new fact. 2) 'The 2016 sample' is used without being introduced: tell the order clearly, 2013 first water at 2.4 km about 1.5 billion years, then the deeper second find and its date, then the dating. 3) Too strong: 'proves the planet can preserve liquid oceans', 'proving that living organisms', 'thriving colonies', 'it could just as easily survive in the galaxy'. Say exactly what the sources say, and what is still uncertain. 4) Name the place early: Timmins, Ontario. 5) Use the human side if the sources have it: what the water smelled, looked or tasted like, what sampling was like. 6) Drop 'shattered', 'stunned', 'profound', 'abyss'. About 1400 words, under 12 minutes.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, no other text before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (all 11 scenes)
+<<<FACTCHECK>>>
+- short list of what you changed and why
+
+========== CHANNEL RULES ==========
+# Strange Earth: channel rules
+
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
+The user's own existing channel (@StrangeEarth99, 50 videos before it joined this system on 2026-11-24). Keep its name, badge and topic family; fix what kept views at 1–30 per video.
+
+## What went wrong before (don't repeat)
+- **Footage didn't show the real place.** The Devil's Kettle video ran a random dark stock waterfall and a forest stream. The thumbnail promises a spectacular place, the video shows something generic → viewers leave.
+- **Videos got shorter** (8–10 min → 4–6 min) while the two best ones were 8+ min.
+- **"Pretty place" topics** (pink lake, chocolate hills, salt mirror) got 1–3 views. Danger / human story / insane scale got the views (jungle cave 231, catacombs 127).
+- **Titles**: "This Is Real" on half of them, some read like keyword lists ("The Chocolate Hills Hundreds of Matching Hills").
+- **Thumbnails**: all one formula, text repeats the title, fantasy AI picture.
+- **No chapters, no sources** in descriptions; 50 videos in 2 months (quantity over quality).
+
+## Look (what makes it a Strange Earth video)
+- 1920×1080, natural rich colour. Feel: an explorer's field journal — wonder first, then the danger.
+- **At least half of every video is the real place**: archive photos (`npm run archive`), NASA/Landsat/Sentinel satellite views, maps, licensed footage of that exact place. Every still gets a slow push/pan.
+- AI stills (`npm run kaggle`) only for what no camera can show: under the ground, cut-aways, the past, the "what would happen" moments. Never present an AI image as a photo of the place.
+- Never stock footage of a *different* place pretending to be this one. If a generic clip is used (e.g. lava, fog), the narration must be general at that moment.
+- First 30 s: globe/map zoom down to the place + a **location pin tag** (name, country, coordinates, Bebas Neue + DM Mono, sulphur yellow on dark soil).
+- **Big numbers** on 5–8 key facts (sulphur yellow Bebas count-up + parchment unit).
+- **Cut-away diagrams** when the mystery is about how it works (where the water goes, why the lake explodes): simple field-journal style drawings on parchment.
+- Cut every 4–6 s; vary shot types (map, photo, satellite, diagram, number, AI cut-away) — no two alike in a row.
+- Look must stay distinct from Decoded Planet (dark news cards), Last Light (cold teal film), Mega Machines (warm gold), Impact Desk (paper case file). See `channels/STYLES.md`.
+
+## Script
+- **Length: aim for 20–30 min (~3,000–4,500 words)**; the hard floor stays 12 min (~2,000 words). Top Earth-discovery channels (New Nature, Astrum Earth, Mr. Science: ~1M+ median views, research in `channels/_research/discovery-niche.md`) run 18–40 min. Only go long when the topic really has the story; never pad.
+- **Discovery structure (default for one-place videos):**
+  1. **Cold open (0:00–0:30)**: straight onto the real place (globe zoom + pin tag) and ONE "impossible" fact that makes the viewer ask how ("a lake under 2 miles of ice that never froze", "a hole so deep the rock flowed like plastic"). End on the question the video answers. No "Welcome to Strange Earth".
+  2. **The story of how we found out**: the history/expedition thread in order, with real people and dates (e.g. HMS Challenger 1875 → Trieste 1960 → Cameron 2012) — **or a layer-by-layer descent** (surface → 1 mile → the bottom), each layer a new strange fact and a new danger.
+  3. **Today's risk / race**: what is happening there now — who is drilling, mining, racing, what could go wrong, what the newest evidence says. End with one last strange thought, not a subscribe request.
+- Other format options still fine: **One place, deep** (mystery → people it affected → theories → answer → what next) and **Compilation** "N places where …" (5–7 places, each with its own pin tag) — good for pretty-place topics that would be thin alone.
+- Keep the danger / human-story angle in every video: someone died, nearly died, risked everything, or lives there now.
+- Every claim true and sourced; list sources in the description. Say "scientists think" where it's not settled. A discovery must be a real published finding, never "NASA confirmed" hype.
+- Narration: ai33 ElevenLabs **Adam** voice (profile.json; since video #2), calm documentary tone, second person sometimes ("If you stood here…"). Fallback edge-tts `en-GB-RyanNeural` -4%.
+
+## Titles
+- A concrete claim, number or contradiction + tension. Under ~60 characters.
+- **Discovery formats that win (use when they fit, rotate them):**
+  - "What They Found Under ___" / "What They Found at the Bottom of ___"
+  - "The ___ That Shouldn't Exist"
+  - "We Were Wrong About ___"
+  - "Why Scientists Are Drilling Into ___"
+  - plus the existing claim/number style ("This Lake Killed 1,746 People in One Night").
+- **Honest-title rule:** the title and thumbnail must be true to what the video shows. Never "NASA CONFIRMED", "SHOCKING", "BREAKING", "UNREAL", "WATCH NOW", ALL-CAPS hype, fake news bars, fake LIVE tags or other organisations' logos (NASA, CNN…). Channels doing that sit at 1–3K views; the honest-curiosity ones get millions.
+- Never "This Is Real", "Mystery No One Agrees", or the place name dumped at the end.
+- Good: "Scientists Threw Dye Into This Waterfall. Nothing Came Out." · "This Lake Killed 1,746 People in One Night" · "A Cave So Big It Makes Its Own Clouds" · "The Lakes Under Antarctica That Shouldn't Exist".
+
+## Thumbnails
+- Keep the gold STRANGE EARTH badge top-right.
+- 2–4 heavy words in yellow/white that add to the title, never repeat it ("WHERE DOES IT GO?" is OK, "THE CHOCOLATE HILLS" is not).
+- One focal object, big. Prefer a real photo pushed in colour + red circle/arrow; AI scene allowed only if it shows something that really exists there.
+- Premium look: one big cinematic visual of the real place (or a true cut-away of it). No fake news bars, LIVE tags or other organisations' logos.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Publishing
+- Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
+- 1–2 videos a week, better ones, instead of one a day.
+
+
+========== DRAFT (title: What They Found Under 2 Miles of Solid Rock) ==========
+<<<SCENE 1: The Trapped Ocean>>>
+Nearly two miles beneath the forest floor of northern Canada, a clear stream of water is trickling out of solid rock, and it has been isolated from the rest of the planet for two billion years. That makes it the oldest flowing liquid water ever discovered anywhere on Earth. When this liquid first seeped into underground fractures, the atmosphere above had barely any free oxygen, and multicellular life did not even exist. For two billion years, while supercontinents broke apart, asteroid impacts reshaped the crust, and ice ages came and went, this subterranean pocket of moisture stayed entirely locked away in total blackness. Yet when scientists finally uncorked the rock, they found that it was not just a static pool of moisture, but a moving, pressurized current escaping from the deep crust. How could liquid water survive untouched for nearly half the age of the Earth, and what secrets remained preserved inside it?
+<<<SCENE 2: The Deepest Chasm>>>
+To uncover these secrets, you must journey into the Kidd Mine, the world’s deepest base metal mine. Descending three kilometers into the Canadian bedrock, you move far below sea level into a realm of crushing intensity. Down here, the rock walls are not static; the immense weight of the continent above presses down on them with relentless force. This creates a subterranean environment of extreme heat and pressure, a place of absolute isolation cut off from the sun and sky. In this dark, intense world, the earth is squeezed so tightly that the rock itself feels like it is closing in on you. It is a hostile, alien landscape, yet this is exactly where that ancient water was hiding, trapped within the fractures of the deep crust, waiting to be discovered by those willing to venture into the abyss.
+<<<SCENE 3: A Billion-Dollar Secret>>>
+The story of this discovery began long before modern science reached these depths. When the first crews arrived in the late 1950s and early 1960s, they were not looking for history; they were chasing the promise of copper, zinc, and silver hidden deep in the earth. They drilled down, expecting to find valuable rock to haul to the surface. But those early efforts were nowhere near the depths where the true secrets lay. It was only decades later, as researchers bored deeper into the crust, that they pierced a hidden, ancient reservoir. They realized the fluid seeping from the cracks was not just simple groundwater. It was a time capsule, a liquid trapped in the dark, cut off from the surface for eons. While the miners focused on the riches of the stone, scientists stumbled upon a profound, untouched relic of Earth’s past.
+<<<SCENE 4: The Plunge Underground>>>
+As the operation expanded into a vast labyrinth of tunnels, workers began to notice salty water leaking from cracks in the rock walls. It was a puzzling sight. They were working deep underground, surrounded by the ancient, complex geology of the Abitibi greenstone belt, a massive volcanogenic sulfide deposit. To maintain the facility, they had to excavate enormous paths and install powerful ventilation systems just to keep the air breathable. The environment was unforgiving; the immense pressure made the rock feel as though it were constricting the space around them. While crews drilled for metal, they repeatedly encountered these wet spots. It defied logic, as they were in a zone where water should not exist. Yet, as they pushed further, they realized these were not mere puddles. The rock was weeping, revealing a hidden, pressurized reservoir concealed within the deep crust.
+<<<SCENE 5: The 2013 Discovery>>>
+Those strange leaks drew the attention of Canadian geochemist Barbara Sherwood Lollar from the University of Toronto. Sherwood Lollar had spent decades investigating deep subsurface fluids and gas chemistry in deep mines across the globe. In 2013, her team descended to a depth of 1.5 miles, or 2.4 kilometers, below the surface of Kidd Mine to sample the weeping fracture water. They captured the pressurized brine directly from boreholes in airtight steel containers to ensure it never made contact with modern surface air. When the laboratory analyzed the fluids, the results stunned the scientific community. The geochemical signatures revealed that the water had been isolated underground for roughly 1.5 billion years, establishing a new world record for the oldest water ever found. It shattered the long-held assumption that groundwater at such great depths was completely stagnant or constantly flushed out by surface weather cycles over millions of years.
+<<<SCENE 6: Piercing Deeper Strata>>>
+To be sure this new water was actually older than the first batch, the team needed a way to tell time. They looked at tiny amounts of gas trapped inside the water. These are called noble gases, like helium and neon. Think of them as a clock made of atoms. Deep underground, the rock around the water contains radioactive elements. Over millions of years, these elements slowly break down and release these gases. Because these gases do not react with anything else, they just sit there and build up at a very steady rate. By measuring the specific mix of these gases in the water, the scientists could calculate exactly how long the liquid had been cut off from the surface. It was the perfect proof. The 2016 sample was definitely a separate, much older body of water, isolated in the dark for an even longer time.
+<<<SCENE 7: Reading the Atomic Clock>>>
+The results were clear. By reading the gas ratios in the water, the scientists could pinpoint exactly how long it had been hidden away. This testing showed the water had been trapped for two billion years, long before any plants or animals existed on the surface. It was a massive discovery. It meant that while the world above changed completely, this pocket of water stayed the same. It was like a time capsule from an era when Earth was barely recognizable. This proved that deep underground, the planet was holding onto secrets from its very beginning. It changed everything we thought we knew about how old water could be and where it could hide. It wasn't just a puddle; it was a window into a time long before our own. This ancient fluid was a silent witness to the planet's earliest chapters, preserved perfectly in the dark.
+<<<SCENE 8: The Fingerprint of Life>>>
+The next critical question was whether this ancient water was completely sterile, or if anything had managed to survive inside it. In December 2016, Sherwood Lollar presented new findings at the Fall Meeting of the American Geophysical Union. When the research team analyzed the sulfate compounds dissolved inside the deep liquid, they discovered a distinctive chemical signature. The sulfate molecules showed isotopic fractionation that could only be produced by biological activity. As Sherwood Lollar explained, by looking at the sulfate in the water, the team observed a clear fingerprint indicative of life, proving that living organisms had been present in these fluids across geological timescales. In 2019, further laboratory analyses confirmed that the deep brine was not just a historic tomb of long-dead cells. Even at a depth of 7,900 feet, thriving colonies of living microorganisms were actively inhabiting the pitch-black fracture water.
+<<<SCENE 9: Eating Fool's Gold>>>
+These thriving colonies are not merely isolated anomalies; they represent the foundation of a vast, hidden "underground Galapagos." Thriving within these ancient, high-salinity brines, these chemolithotrophic microbes have evolved to flourish in total darkness, completely independent of the surface world. Their survival mechanisms offer a profound new understanding of the "Deep Biosphere," challenging previous assumptions about the absolute limits of life. By studying how these organisms adapt to such extreme, high-pressure, and saline conditions, researchers are gaining critical insights into the fundamental requirements for biological existence. This work carries significant implications for planetary science, suggesting that similar subsurface ecosystems could potentially exist on other worlds, such as Mars or the icy moons of our solar system. The discovery of this self-sustaining biosphere fundamentally shifts our perspective on where life can thrive, proving that the deep crust is not a barren void, but a complex, habitable frontier.
+<<<SCENE 10: Earth, Mars, and Beyond>>>
+Because this discovery changes how we view life, we have to protect these samples. Researchers now keep the water in safe storage, treating it like a precious library of biological history. This is about more than just our own planet. By carefully studying these tiny organisms, scientists can learn how life might exist on other worlds. Think of these fluids as a map for space exploration. If life can thrive in the crushing, dark depths of a mine, it could just as easily survive in the hidden corners of the galaxy. We are saving these samples so that researchers can test new ideas for years to come. This work gives us a vital way to understand the limits of life. It turns our own deep crust into a laboratory for the rest of the universe.
+<<<SCENE 11: The Ocean Beneath Our Feet>>>
+What seemed like solid, barren bedrock two miles beneath the Canadian wilderness turned out to be an active, breathing world. The water flowing through Kidd Mine proves that our planet can preserve liquid oceans and sustain life across billions of years in complete darkness. It reminds us that Earth’s surface is only a thin shell, and the deep crust beneath still holds answers to where life began, and where else it might survive.
+
+========== RAW SOURCES ==========
+### SOURCE S1: Kidd Mine
+https://en.wikipedia.org/wiki/Kidd_Mine
+
+Kidd Mine
+https://en.wikipedia.org/wiki/Kidd_Mine
+
+Kidd Mine or Kidd Creek Mine is an underground base metal (copper-zinc-silver) mine in Timmins, Ontario, Canada. It is owned and operated by Swiss multinational Glencore Inc. The ore deposit was discovered in 1959 by Texas Gulf Sulfur Company. Exploration drilling at the Kidd site began in November 1963. In 1981, it was sold to Canada Development Corporation, then sold in 1986 to Falconbridge Ltd., which in 2006 was acquired by Xstrata, which in turn merged with Glencore in 2013. Ore from the Kidd Mine is processed into concentrate at the Kidd Metallurgical Site, located 27 km (17 mi) southeast of the mine, which until 2010 also smelted the ore and refined the metal produced. Following the closure of most of the Met Site, concentrate is now shipped to Quebec for processing. Kidd Mine is the world's deepest mine below sea level (2,733 m (8,967 ft) below sea level) as well as the deepest copper-zinc mine (3,014 m (9,888 ft) below the surface).
+
+
+== History ==
+An aerial geophysical survey, conducted by Texas Gulf Sulphur Company in March 1959, indicated an anomaly in the Kidd-55 segment warranting ground investigation.  A ground electromagnetic survey was conducted in October 1963 and a drill rig started drilling a 600-foot core sample in November.  The core, later confirmed by the Union Assay Office in Salt Lake City, showed an average copper content of 1.15%, an average zinc content of 8.64%, and 3.94 ounces of silver per ton.  A second hole was drilled in March 1964, followed by two more in early April.  The copper-zinc-silver ore deposit at Kidd Mine discovery was announced in a press release after the board of directors meeting on 16 April 1964.  Seven drill holes indicated an ore body 800 feet long, 300 feet wide, and a vertical depth of 800 feet.
+During the initial exploration of the site, then known as Kidd-55, officers of the company engaged in insider trading in Texas Gulf shares.  The ensuing lawsuit by the Securities and Exchange Commission resulted in a landmark decision that established the right of all market participants to have "relatively equal access to material information."
+The mine began ore production in 1966, as an open pit mine and eventually evolved into an underground mine. The mine produces copper, zinc, and several other metals.
+The mine has the oldest-known flowing water on Earth. A billion-year-old water sample collected from the mine was added to the collection at Ingenium in Ottawa on November 25, 2020.
+
+
+== Geology ==
+
+The Kidd deposit is one of the largest volcanogenic massive sulfide ore deposits in the world and one of the world's largest base metal deposits. It lies within the Abitibi greenstone belt.
+
+
+== Current operation ==
+Kidd Mine and Met Site collectively employ approximately 850 employees and contractors. In 2008, the company committed to investing $120 million to extend the production to 2017, and deepen the mine to 9,600 feet (2,900 m). The investment would add 3.4 million tonnes of ore into the mine plan. The expansion included the development of three additional production levels and deepening the ramp from the 9100 level to the 9600 level, where the loading pocket is located. This included an extension of the ventilation and backfill systems to the new sections of the mine. The mine's expected production life has since been extended to 2021. In 2019, exploration drills were set up on the 9,800 level to search out and define the new ore zone.
+
+
+== Depth ==
+Kidd is the deepest base metal mine in the world. The bottom of N° 4 shaft at Kidd Creek Mine D is 3,014.3 metres (9,889 ft) below the surface, 2,735 metres (8,973 ft) below sea level, the deepest accessible non-marine point on Earth.
+
+
+
+### SOURCE S2: Barbara Sherwood Lollar
+https://en.wikipedia.org/wiki/Barbara_Sherwood_Lollar
+
+Barbara Sherwood Lollar
+https://en.wikipedia.org/wiki/Barbara_Sherwood_Lollar
+
+Barbara Sherwood Lollar,  (born February 19, 1963) is a Canadian geologist and academic known for her research into billion-year-old water and discoveries on the interface of the carbon cycle and hydrogeology, including the origin and fate H2, He, CO2, and CH4, deep subsurface microbiology, and the remediation of surface drinking water supplies. She is currently a University Professor in the Department of Earth Sciences at the University of Toronto. In 2007, she was made a Canada Research Chair in Isotope Geochemistry of the Earth and the Environment. It was renewed in 2014. In 2018 she was appointed the Dr. Norman Keevil Chair at the University of Toronto, and Science Chair at Massey College
+
+
+== Early life and education ==
+Sherwood Lollar was born in Kingston, Ontario, the daughter of John M Sherwood and Joan Sherwood, historians and academics at Queen's University, Kingston, she joined the University of Toronto in 1992 after receiving a Bachelor of Arts degree in Geological Sciences from Harvard University, a Ph.D. in Earth Sciences from University of Waterloo in 1990, and a postdoctoral fellow at University of Cambridge.
+
+
+== Career ==
+She has published over 240 peer-reviewed papers in geochemistry, Earth and planetary sciences and supervised over 125 students, postdoctoral fellows and research associates around the world.
+She is co-director of the Canadian Institute for Advanced Research (CIFAR) "Earth 4D - Subsurface Science and Exploration" research program, a multi-million dollar project integrating international researchers to target questions related to understanding water resources and sustainability, the link between global resources, climate change and the green energy transition, subsurface gases/fluids and subsurface life, planetary habitability, and the implications for planetary geosciences and exploration. She has frequently collaborated with Tullis Onstott and Lisa Pratt on large multi-national research projects.
+
+
+== Honours ==
+In 2004, she was made a Fellow of Royal Society of Canada. In 2010, she was made a Senior Fellow of Massey College. In 2012, she was awarded the ENI award. In 2015, she was made a Fellow of the American Geophysical Union. In 2016, she was awarded the Natural Sciences and Engineering Research Council's John C. Polanyi Award. In 2016, she was invested as a Companion of the Order of Canada "for her revolutionary contributions to geochemistry, notably in the development of innovative mechanisms for groundwater remediation, and for her discovery of ancient fluids that hold implications for life on other planets". Also in 2016, she was awarded the Bancroft Award by the Royal Society of Canada. She received the Logan Medal in 2018.
+She was elected a fellow of the Royal Society in 2019. In 2021, she was elected a member of the National Academy of Engineering for contributions to understanding of the evolution of Earth's groundwater and atmosphere. In 2022 she was elected to the National Academy of Sciences as an International Fellow.
+On 6 May 2019, Sherwood Lollar received the Gerhard Herzberg Canada Gold Medal for Science and Engineering from the Natural Sciences and Engineering Research Council of Canada.
+She received the 2024 Nemmers Prize in Earth science for her "groundbreaking discoveries across several fields of Earth and environmental sciences, illuminating fundamental aspects of Earth's life-sustaining water and carbon cycles". She received the 2025 Wollaston Medal by the Geological Society of London. In 2024 a novel subsurface chemilithotrophic genus Sherwoodlollariibacterium and species Sherwoodlollariibacterium unditelluris ("of the water from the earth") were named in honour of Sherwood Lollar's contributions to subsurface science and microbiology.
+
+
+=== Other honours ===
+NASA Agency Group Achievement Award (2025)
+Geological Society of London Wollaston Medal (2025)
+Nemmers Prize in Earth Sciences (2024)
+Visiting Lecturer Cambridge University Leverhulme Centre for Life in the Universe (2024)
+American Geophysical Union Carl Sagan Lecturer (2023)
+United States National Academy of Sciences (NAS) International Fellow (2022)
+United States National Academy of Engineering (NAE) International Fellow (2021)
+Royal Canadian Geographic Society Massey Medal (2021)
+Canada Council for the Arts - Killam Prize for Natural Sciences (2020)
+Royal Society of Canada Willet G. Miller Medal in Earth Sciences (2020)
+NSERC Gerhard Herzberg Gold Medal (2019)
+Fellow of the Royal Society London (2019)
+C.C. Patterson Award in Environmental Geochemistry (2019)
+Fellow of the Royal Canadian Geographical Society (2019)
+Fellow of the Geochemical Society and the European Association of Geochemistry (2019)
+Advisory Council to the Governor-General for the Order of Canada (2018–2021)
+Geological Association of Canada Logan Medal (2018)
+Appointed Companion of the Order of Canada (2016)
+NSERC John C. Polanyi Award (2016)
+Royal Society of Canada Bancroft Medal (2016)
+Fellow, American Geophysical Union (2015)
+President of the Geochemical Society (2014–2015)
+Helmholtz International Fellow Award for research excellence (2014)
+Eni Award in Protection of the Environment (2012)
+Geological Society of America Geobiology and Geomicrobiology Division Award (2012)
+NSERC E.W.R. Steacie Fellowship University of Toronto (1999–2001)
+Henry Darcy Distinguished Lecturer U.S. National Groundwater Association (1998)
+Governor-General's gold medal for PhD University of Waterloo (1990–1991)
+W.B. Pearson Medal in Earth Sciences for PhD University of Waterloo (1990–1991)
+
+
+== References ==
+
+
+== External links ==
+Official website
+Sherwood Lollar Research Group
+Oral History Interview with Barbara Sherwood Lollar conducted by Patrick McCray on July 15 and October 2, 2025, Niels Bohr Library & Archives, American Institute of Physics
+
+### SOURCE S3: thescienceexplorer.com/nature/oldest-water-earth-found-deep-within-canadian-shield
+http://thescienceexplorer.com/nature/oldest-water-earth-found-deep-within-canadian-shield
+
+thescienceexplorer.com/nature/oldest-water-earth-found-deep-within-canadian-shield
+http://thescienceexplorer.com/nature/oldest-water-earth-found-deep-within-canadian-shield
+
+Title: Oldest Water on Earth Found Deep Within the Canadian Shield
+
+URL Source: http://thescienceexplorer.com/nature/oldest-water-earth-found-deep-within-canadian-shield
+
+Final URL: https://www.thescienceexplorer.com/oldest-water-on-earth-found-deep-within-the-canadian-shield-3204
+
+Published Time: 2016-12-14T16:14:52
+
+Markdown Content:
+[![Image 1: The Science Explorer Logo](https://www.thescienceexplorer.com/assets/logos/main-logo.svg)](https://www.thescienceexplorer.com/)
+
+[](https://www.facebook.com/TheScienceExplorer)[](https://twitter.com/tsexplorer)
+
+*   [Technology](https://www.thescienceexplorer.com/category/science/technology)
+*   [Brain and Body](https://www.thescienceexplorer.com/category/science/brain-and-body)
+*   [Nature](https://www.thescienceexplorer.com/category/science/nature)
+*   [Humanity](https://www.thescienceexplorer.com/category/science/humanity)
+*   [Universe](https://www.thescienceexplorer.com/category/science/universe)
+
+*   [Technology](https://www.thescienceexplorer.com/category/science/technology)
+*   [Brain and Body](https://www.thescienceexplorer.com/category/science/brain-and-body)
+*   [Nature](https://www.thescienceexplorer.com/category/science/nature)
+*   [Humanity](https://www.thescienceexplorer.com/category/science/humanity)
+*   [Universe](https://www.thescienceexplorer.com/category/science/universe)
+
+[![Image 2: The Science Explorer Logo](https://www.thescienceexplorer.com/assets/logos/main-logo.svg)](https://www.thescienceexplorer.com/)
+
+![Image 3: The Science Explorer Logo](https://www.thescienceexplorer.com/assets/logos/main-logo.svg)
+*   [Technology](https://www.thescienceexplorer.com/category/science/technology)
+*   [Brain and Body](https://www.thescienceexplorer.com/category/science/brain-and-body)
+*   [Nature](https://www.thescienceexplorer.com/category/science/nature)
+*   [Humanity](https://www.thescienceexplorer.com/category/science/humanity)
+*   [Universe](https://www.thescienceexplorer.com/category/science/universe)
+
+*   [Technology](https://www.thescienceexplorer.com/category/science/technology)
+*   [Brain and Body](https://www.thescienceexplorer.com/category/science/brain-and-body)
+*   [Nature](https://www.thescienceexplorer.com/category/science/nature)
+*   [Humanity](https://www.thescienceexplorer.com/category/science/humanity)
+*   [Universe](https://www.thescienceexplorer.com/category/science/universe)
+
+[Home](https://www.thescienceexplorer.com/) / 
+
+![Image 4](https://cdn.thescienceexplorer.com/assets/image/3223/oldest-water-on-earth-found-deep-within-the-canadian-shield-s.webp)
+
+A scientist takes a sample of water from a mine deep underground in Ontario, Canada (2013)
+
+B. Sherwood Lollar et al.
+
+# Oldest Water on Earth Found Deep Within the Canadian Shield
+
+## University of Toronto scientists one up themselves by finding 2 billion-year-old water, half a kilometer deeper than the 1.5 billion-year-old stuff.
+
+by Maggie Romuld
+
+[Maggie Romuld](https://www.thescienceexplorer.com/author/maggie-romuld)
+
+[](https://www.facebook.com/TheScienceExplorer)[](https://twitter.com/tsexplorer)
+
+Maggie Romuld
+
+View[Full Profile](https://www.thescienceexplorer.com/author/maggie-romuld).
+
+* * *
+
+|  2 min read
+
+## University of Toronto scientists one up themselves by finding 2 billion-year-old water, half a kilometer deeper than the 1.5 billion-year-old stuff.
+
+In 2013, researchers from the University of Toronto discovered water that was about 1.5 billion years old. At that time, it was the oldest water found on Earth. Some members of the original team working in the same Canadian copper, zinc, and silver mine, near Timmins, Ontario, have now found a deeper source of water—and it’s at least 500,000 years older than the previous find.
+
+On December 13, geoscientist Barbara Sherwood Lollar presented “_[New Frontiers for Deep Fluids and Geobiology Research in the World's Oldest Rocks](https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/162783)_” at the Fall Meeting of the American Geophysical Union. Sherwood Lollar and her colleagues have studied the deep hydrosphere for several decades in mines around the world, and in her presentation, she referred to the Kidd Creek mine, on the Canadian Shield, as an “iconic site.”
+
+### **_SEE ALSO:[Ancient Discovery Suggests “Hobbit” Relatives Lived on This Isolated Island](https://thescienceexplorer.com/humanity/ancient-discovery-suggests-hobbit-relatives-lived-isolated-island)_**
+
+The fracture water discovered in 2013 was found at a depth of 2.4 kilometers (1.5 miles) below the surface, and Sherwood Lollar[told _BBC News_](https://www.bbc.com/news/science-environment-38311781) that “It really pushed back our understanding of how old flowing water could be, so it really drove us to explore further.”
+
+The newest investigation was led by Dr. Oliver Warr, also from the University of Toronto. The study took advantage of the fact that mine exploration was drilling deeper into the Precambrian rocks of the Canadian Shield, and the most recently discovered water was found at a depth of 3 kilometers (1.9 miles).
+
+The scientists derived the resident time, or “age,” of the water through an analysis of gasses dissolved in the fluid. Previous research of air trapped within ancient rocks found that noble gasses such as helium, neon, argon, and xenon[occur in distinct ratios](https://www.livescience.com/32028-oldest-water-found-underground.html) linked with certain eras of Earth’s history. Ancient water flowing through fractured rock can become trapped deep in the crust, preserving evidence of the conditions present when it was isolated.
+
+BBC News reported that the scientists also found chemical traces left behind by single-celled organisms that once lived in the fluid. Sherwood Lollar said that “By looking at the sulphate in the water, we were able to see a fingerprint that’s indicative of life.” Adding that “This has to be an indication that organisms have been present in these fluids on a geological time scale.”
+
+The researchers believe that a better understanding of Earth’s geobiology would help us understand how life adapts to extreme conditions on Earth. It could also help us identify potential limits to life on this planet—and others.
+
+You might also like:_[New Discovery Shatters Previous Beliefs About Earth’s Origin](https://thescienceexplorer.com/nature/new-discovery-shatters-previous-beliefs-about-earth-s-origin)_
+
+## Related Content
+
+[![Image 5](https://cdn.thescienceexplorer.com/assets/image/3452/flash-freezing-bacteria-provides-a-clear-picture-of-structures-t.webp)](https://www.thescienceexplorer.com/flash-freezing-bacteria-provides-a-clear-picture-of-structures-3453)
+
+### [Flash-Freezing Bacteria Provides a Clear Picture of Structures](https://www.thescienceexplorer.com/flash-freezing-bacteria-provides-a-clear-picture-of-structures-3453)
+
+[![Image 6](https://cdn.thescienceexplorer.com/assets/image/3453/climate-change-could-kill-off-parasites-destabilizing-ecosystems-t.webp)](https://www.thescienceexplorer.com/climate-change-could-kill-off-parasites-destabilizing-ecosystems-3451)
+
+### [Climate Change Could Kill off Parasites, Destabilizing Ecosystems](https://www.thescienceexplorer.com/climate-change-could-kill-off-parasites-destabilizing-ecosystems-3451)
+
+[![Image 7](https://cdn.thescienceexplorer.com/assets/image/3470/researchers-capture-first-glimpse-of-ruby-seadragons-in-the-wild-t.webp)](https://www.thescienceexplorer.com/researchers-capture-first-glimpse-of-ruby-seadragons-in-the-wild-3450)
+
+### [Researchers Capture First Glimpse of Ruby Seadragons in the Wild](https://www.thescienceexplorer.com/researchers-capture-first-glimpse-of-ruby-seadragons-in-the-wild-3450)
+
+[![Image 8](https://cdn.thescienceexplorer.com/assets/image/3447/nasa-plans-another-busy-year-for-earth-science-fieldwork-t.webp)](https://www
+
+### SOURCE S4: nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
+https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
+
+nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
+https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
+
+Title: Strange life forms found deep in a mine point to vast 'underground Galapagos'
+
+URL Source: https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
+
+Published Time: 2019-09-07T08:30:00.000Z
+
+Markdown Content:
+IE 11 is not supported. For an optimal experience visit our site on another browser.
+
+Skip to Content
+
+*   [News](https://www.nbcnews.com/)
+*   [NBC News NOW](https://www.nbcnews.com/now)
+*   [Nightly News](https://www.nbcnews.com/nightly-news)
+*   [Meet the Press](https://www.nbcnews.com/meet-the-press)
+*   [Dateline](https://www.nbcnews.com/dateline)
+*   [MSNBC](https://www.msnbc.com/)
+*   [TODAY](https://www.today.com/)
+
+[](https://mach.nbcnews.com/)
+
+Sponsored By
+
+*   [Space](https://nbcnews.com/mach/space)
+*   [Science](https://www.nbcnews.com/mach/science)
+*   [Technology](https://nbcnews.com/mach/technology)
+*   [Environment](https://nbcnews.com/mach/environment)
+*   [Innovation](https://www.nbcnews.com/mach/innovation)
+*   [Powering the Future](https://www.nbcnews.com/mach/poweringthefuture)
+
+Strange life forms found deep in a mine point to vast 'underground Galapagos'
+
+*   Share this—
+*   [](https://www.facebook.com/sharer/sharer.php?u=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_facebook)
+*   [](https://twitter.com/intent/tweet?text=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&via=nbcnews&url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&original_referer=URL&cid=article_share_twitter)
+*   [](mailto:?subject=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20'underground%20Galapagos'&body=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906)
+*   [](sms:?body=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20'underground%20Galapagos'%20via%20nbcnews%20-%20https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906)
+
+[](https://mach.nbcnews.com/)
+
+*   [SIGN UP FOR THE MACH NEWSLETTER](https://link.nbcnews.com/join/5cj/mach-signup)
+*   [ENVIRONMENT](https://www.nbcnews.com/mach/environment)
+*   [INNOVATION](https://www.nbcnews.com/mach/innovation)
+*   [MAKING OF AN ASTRONAUT](https://www.nbcnews.com/mach/making-of-an-astronaut)
+*   [MAKING OF AN OLYMPIAN](https://www.nbcnews.com/mach/making-of-an-olympian)
+*   [POWERING THE FUTURE](https://www.nbcnews.com/mach/powering-the-future)
+*   [SCIENCE](https://www.nbcnews.com/mach/science)
+*   [SPACE](https://www.nbcnews.com/mach/space)
+*   [TECHNOLOGY](https://www.nbcnews.com/mach/technology)
+*   [THE BIG QUESTIONS](https://www.nbcnews.com/mach/the-big-questions)
+*   [THE FUTURE OF TRAVEL](https://www.nbcnews.com/mach/the-future-of-travel)
+
+More from NBC
+
+*   [News](https://www.nbcnews.com/)
+*   [Better](https://better.nbcnews.com/)
+*   [Think](https://think.nbcnews.com/)
+
+*   [About](https://www.nbcnews.com/pages/about-nbc-news-digital)
+*   [Help](https://nbcnews.zendesk.com/hc/en-us)
+*   [Careers](https://www.nbcunicareers.com/)
+*   [Ad Choices](https://www.nbcuniversal.com/privacy/cookies#accordionheader2)
+*   [Privacy policy](https://www.nbcuniversal.com/privacy/?intake=NBC_News)
+*   [Do Not Sell My Personal Information](https://www.nbcuniversal.com/privacy/notrtoo/?intake=NBC_News)
+*   [CA Notice](https://www.nbcuniversal.com/privacy/california-consumer-privacy-act?intake=NBC_News)
+*   [Terms of Service](https://www.nbcnews.com/pages/terms-of-service)
+*   [NBC NEWS SITEMAP](https://www.nbcnews.com/archive)
+*   [Advertise](https://together.nbcuni.com/)
+
+© 2022 NBCNEWS.COM
+
+Search 
+
+*   [Facebook](https://www.facebook.com/sharer/sharer.php?u=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_facebook)
+*   [Twitter](https://twitter.com/intent/tweet?text=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&via=nbcnews&url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&original_referer=URL&cid=article_share_twitter)
+*   [Email](mailto:?subject=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20'underground%20Galapagos'&body=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906)
+*   [SMS](sms:?body=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20'underground%20Galapagos'%20via%20nbcnews%20-%20https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906)
+*   [Print](javascript:if%28window.print%29window.print%28%29)
+*   [Whatsapp](https://api.whatsapp.com/send?phone=&text=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27%20https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_whatsapp)
+*   [Reddit](http://www.reddit.com/submit?url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&title=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&cid=article_share_reddit)
+*   [Pocket](https://getpocket.com/save?url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&title=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&cid=article_share_pocket)
+*   [Flipboard](https://share.flipboard.com/bookmarklet/popout?v=2&title=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_flipboard)
+*   [Pinterest](http://pinterest.com/pin/create/link/?url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_pinterest)
+*   [Linkedin](https://www.linkedin.com/shareArticle?mini=true&url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&title=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&cid=article_share_linkedin)
+
+[Science](https://www.nbcnews.com/mach/science)
+
+# Strange life forms found deep in a mine point to vast 'underground Galapagos'
+
+The rock-eating, sulfur-breathing microbes have scientists wondering what other strange creatures dwell deep below Earth's surface.
+
+![Image 1: Image: Nematode](https://media-cldnry.s-nbcnews.com/image/upload/t_fit-560w,f_avif,q_auto:best/newscms/2019_36/2995711/190903-nematode-ac-1024p.jpg)
+
+A nematode in a biofilm of microorganisms. This unidentified species from Kopanang gold mine in South Africa lives 4,600 feet below the surface.Courtesy Gaetan Borgonie / Extreme Life Isyensya
+
+Sept. 7, 2019, 4:30 AM EDT
+
+By Corey S. Powell
+
+Something odd is stirring in the depths of Canada's Kidd Mine. The zinc and copper mine, 350 miles northwest of Toronto, is the deepest spot ever explored on land and the reservoir of the oldest known water. And yet 7,900 feet below the surface, in perpetual darkness and in waters that have remained undisturbed for up to two billion years, the mine is teem
+
+### SOURCE S5: bbc.com/earth/story/20151124-meet-the-strange-creatures-that-live-in-solid-rock-deep-underground
+http://www.bbc.com/earth/story/20151124-meet-the-strange-creatures-that-live-in-solid-rock-deep-underground
+
+bbc.com/earth/story/20151124-meet-the-strange-creatures-that-live-in-solid-rock-deep-underground
+http://www.bbc.com/earth/story/20151124-meet-the-strange-creatures-that-live-in-solid-rock-deep-underground
+
+Title: BBC Earth | Environment, Climate Change, AI, Food, Health, Social, & Technology
+
+URL Source: http://www.bbc.com/earth/story/20151124-meet-the-strange-creatures-that-live-in-solid-rock-deep-underground
+
+Final URL: https://www.bbc.com/future-planet
+
+Markdown Content:
+[Skip to content](https://www.bbc.com/future-planet#bbc-main)
+
+[Watch Live](https://www.bbc.com/watch-live-news/)
+
+[](https://www.bbc.com/)
+
+*   [Home](https://www.bbc.com/) 
+*   [News](https://www.bbc.com/news) 
+*   [Sport](https://www.bbc.com/sport) 
+*   [Business](https://www.bbc.com/business) 
+*   [Technology](https://www.bbc.com/technology) 
+*   [Health](https://www.bbc.com/health) 
+*   [Culture](https://www.bbc.com/culture) 
+*   [Arts](https://www.bbc.com/arts) 
+*   [Travel](https://www.bbc.com/travel) 
+*   [Earth](https://www.bbc.com/future-planet) 
+*   [Audio](https://www.bbc.com/audio) 
+*   [Video](https://www.bbc.com/video) 
+*   [Live](https://www.bbc.com/live) 
+*   [Documentaries](https://www.bbc.com/video/docs) 
+
+*   [Watch Documentaries](https://www.bbc.com/video/docs/category/earth) 
+*   [Science](https://www.bbc.com/innovation/science) 
+*   [Natural Wonders](https://www.bbc.com/future-planet/natural-wonders) 
+*   [Climate Solutions](https://www.bbc.com/future-planet/solutions) 
+*   [Sustainable Business](https://www.bbc.com/future-planet/sustainable-business) 
+*   [Green Living](https://www.bbc.com/future-planet/green-living) 
+
+Site search 
+
+[Home](https://www.bbc.com/)
+
+News
+
+[Sport](https://www.bbc.com/sport)
+
+Business
+
+Technology
+
+[Health](https://www.bbc.com/health)
+
+Culture
+
+Arts
+
+Travel
+
+Earth
+
+Audio
+
+Video
+
+Live
+
+Documentaries
+
+[Weather](https://www.bbc.com/weather)
+
+[Newsletters](https://www.bbc.com/newsletters)
+
+[Watch Live](https://www.bbc.com/watch-live-news/)
+
+# Earth
+
+[![Image 1](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 2: An older man in a blue t shirt and black rucksack leans against a concrete white pillar in the shade drinking from a bottle of water. The background is blurred but appears sunny with buses, cyclists and pedestrians visible](https://ichef.bbci.co.uk/news/480/cpsprodpb/3d2f/live/6a0eb340-f4f1-11f1-a11e-7d1d67700488.jpg.webp) ## Why scientists 'truly shocked' by record 2027 heat forecast El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.](https://www.bbc.com/news/articles/cmp3v6yr055no)
+
+[![Image 3](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 4: An aerial view of the huge Wallis Annenberg Wildlife Crossing in Southern California, which covers 10 lanes of traffic and is covered in green vegetation (Credit: Getty images)](https://ichef.bbci.co.uk/images/ic/480x270/p0pv0h8b.jpg.webp) ## 10 quiet climate and nature wins in 2026](https://www.bbc.com/future/article/20261218-10-quiet-climate-and-nature-wins-in-2026)
+
+[![Image 5](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 6: The Moon's surface, marked with craters, fills half of this image taken from space. The Earth appears as a crescent behind the Moon, as most of the planet is cast in shadow. The rest of the photo is black.](https://ichef.bbci.co.uk/news/480/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg.webp) ## Seven of the biggest scientific discoveries this year - and an exclusive reveal](https://www.bbc.com/news/articles/cwlym70y08n7o)
+
+[![Image 7](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 8: A southern elephant seal pup explores a rock pool (Credit: Matty Smith/ Ocean Photographer of the Year)](https://ichef.bbci.co.uk/images/ic/raw/p0pbf3jp.jpg.webp) ## 10 of the most striking ocean images of 2026](https://www.bbc.com/future/article/20260911-10-of-the-most-striking-ocean-images-of-2026)
+
+* * *
+
+## [Documentaries](https://www.bbc.com/video/docs)
+
+[![Image 9](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 10: Wonders of the World I Can't See](https://ichef.bbci.co.uk/images/ic/480x270/p0ppy751.jpg.webp) ### Wonders of the World I Can't See](https://www.bbc.com/video/docs/series/10372050)
+
+[![Image 11](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 12: Wilderness with Simon Reeve](https://ichef.bbci.co.uk/images/ic/480x270/p0pnjfg8.jpg.webp) ### Wilderness with Simon Reeve](https://www.bbc.com/video/docs/series/10299211)
+
+[![Image 13](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 14: Lost Gods of Easter Island](https://ichef.bbci.co.uk/images/ic/480x270/p0pnj6kb.jpg.webp) ### Lost Gods of Easter Island](https://www.bbc.com/video/docs/series/10372043)
+
+[![Image 15](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 16: Snow Bears](https://ichef.bbci.co.uk/images/ic/480x270/p0pjc3dr.jpg.webp) ### Snow Bears](https://www.bbc.com/video/docs/series/10345377)
+
+[![Image 17](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 18: Human](https://ichef.bbci.co.uk/images/ic/480x270/p0p9s2xv.jpg.webp) ### Human](https://www.bbc.com/video/docs/series/10334556)
+
+[![Image 19](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 20: The Secret Life of Trees](https://ichef.bbci.co.uk/images/ic/480x270/p0m2bl9j.jpg.webp) ### The Secret Life of Trees](https://www.bbc.com/video/docs/series/10240204)
+
+[![Image 21](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 22: The Mystery of Dark Energy](https://ichef.bbci.co.uk/images/ic/480x270/p0p3yz4w.jpg.webp) ### The Mystery of Dark Energy](https://www.bbc.com/video/docs/series/10331965)
+
+[![Image 23](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 24: The Secret Life of Rockpools](https://ichef.bbci.co.uk/images/ic/480x270/p0p3xcqf.jpg.webp) ### The Secret Life of Rockpools](https://www.bbc.com/video/docs/series/10331962)
+
+* * *
+
+## More climate news
+
+## [Four new year wildlife walks in Lincolnshire](https://www.bbc.com/news/articles/cm36grrpd6l1o)
+
+## [Why plans for a huge solar farm have become so divisive](https://www.bbc.com/news/articles/cmzxj94z2050o)
+
+## [Storm Eric brings snow and ice for parts of the UK](https://www.bbc.com/news/articles/c9vgg7l80jjdo)
+
+## [Turbulent times for farming and environment - but what's ahead?](https://www.bbc.com/news/articles/c6d011gn00njo)
+
+* * *
+
+## [Future Planet](https://www.bbc.com/future/tags/future-planet)
+
+[![Image 25](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 26: Three hoatzins sit on a tree branch, their backs to the camer and their head turned to look at it. They have orange heads with upright feathers, red eyes and blue faces (Credit: Arturo Bullard)](https://ichef.bbci.co.uk/images/ic/480x270/p0psrhwb.jpg.webp) ## The Amazonian 'stinkbird': The bizarre bird that eats like a cow The hoatzin hatches with claws on its wings, crawls up trees, swims before it can fly – and digests food like a cow. Its evolution still stumps scientists.](https://www.bbc.com/future/article/20261211-the-amazonian-stinkbird-the-bizarre-bird-that-eats-like-a-cow)
+
+[![Image 27](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 28
+
+### SOURCE S6: northernontariobusiness.com/regional-news/timmins/is-there-new-life-for-kidd-mine-1510179
+https://www.northernontariobusiness.com/regional-news/timmins/is-there-new-life-for-kidd-mine-1510179
+
+northernontariobusiness.com/regional-news/timmins/is-there-new-life-for-kidd-mine-1510179
+https://www.northernontariobusiness.com/regional-news/timmins/is-there-new-life-for-kidd-mine-1510179
+
+Title: Is there new life for Kidd Mine?
+
+URL Source: https://www.northernontariobusiness.com/regional-news/timmins/is-there-new-life-for-kidd-mine-1510179
+
+Published Time: 2019-06-17T16:05:00Z
+
+Markdown Content:
+[Skip to content](https://www.northernontariobusiness.com/regional-news/timmins/is-there-new-life-for-kidd-mine-1510179#body-container)
+
+×
+
+[![Image 2: Northern Ontario Business](https://www.vmcdn.ca/files/nob/images/site/_logo_northernontariobusiness_.svg)](https://www.northernontariobusiness.com/)
+
+[Sign in or register for your free account](https://www.northernontariobusiness.com/account)
+
+[About](https://www.northernontariobusiness.com/about-nob/about-us) | [Contact](https://www.northernontariobusiness.com/about-nob/contact-us) | [Advertise](https://www.northernontariobusiness.com/about-nob/advertise) | [Manage Subscriptions](https://www.northernontariobusiness.com/about-nob/subscribe)
+
+*   [Home](https://www.northernontariobusiness.com/)
+*   [Industry News](https://www.northernontariobusiness.com/industry-news)
+
+    *   [Mining](https://www.northernontariobusiness.com/industry-news/mining)
+    *   [Design-Build](https://www.northernontariobusiness.com/industry-news/design-build)
+    *   [Indigenous Business](https://www.northernontariobusiness.com/industry-news/aboriginal-businesses)
+    *   [Forestry](https://www.northernontariobusiness.com/industry-news/forestry)
+    *   [Tourism](https://www.northernontariobusiness.com/industry-news/tourism)
+    *   [Transportation](https://www.northernontariobusiness.com/industry-news/transportation)
+    *   [Economic Development](https://www.northernontariobusiness.com/industry-news/economic-development)
+    *   [Environment](https://www.northernontariobusiness.com/industry-news/green)
+    *   [Training & Education](https://www.northernontariobusiness.com/industry-news/training-education)
+    *   [Small Business](https://www.northernontariobusiness.com/industry-news/small-business)
+    *   [Agriculture](https://www.northernontariobusiness.com/industry-news/agriculture)
+    *   [Technology](https://www.northernontariobusiness.com/industry-news/technology)
+    *   [Manufacturing](https://www.northernontariobusiness.com/industry-news/manufacturing)
+    *   [Innovation & Research](https://www.northernontariobusiness.com/industry-news/innovation-research)
+
+*   [Regional](https://www.northernontariobusiness.com/regional-news)
+
+    *   [Far North - Ring of Fire](https://www.northernontariobusiness.com/regional-news/far-north-ring-of-fire)
+    *   [North Bay](https://www.northernontariobusiness.com/regional-news/north-bay)
+    *   [Sault Ste. Marie](https://www.northernontariobusiness.com/regional-news/sault-ste-marie)
+    *   [Sudbury](https://www.northernontariobusiness.com/regional-news/sudbury)
+    *   [Timmins](https://www.northernontariobusiness.com/regional-news/timmins)
+    *   [Thunder Bay](https://www.northernontariobusiness.com/regional-news/thunder-bay)
+    *   [Northeastern Ontario](https://www.northernontariobusiness.com/regional-news/northeastern-ontario)
+    *   [Northwestern Ontario](https://www.northernontariobusiness.com/regional-news/northwestern-ontario)
+
+*   [Features](https://www.northernontariobusiness.com/about-nob/advertise)
+
+    *   [Business of the Month](https://www.northernontariobusiness.com/business-of-the-month)
+    *   [Spotlight](https://www.northernontariobusiness.com/spotlight)
+    *   [Communities on the Move](https://www.northernontariobusiness.com/communities-on-the-move)
+    *   [Generational Business](https://www.northernontariobusiness.com/generational-business)
+    *   [Indigenous Leaders](https://www.northernontariobusiness.com/indigenous-leaders)
+    *   [Jobs of the Future](https://www.northernontariobusiness.com/jobs-of-the-future)
+    *   [Mining the Northwest](https://www.northernontariobusiness.com/mining-the-northwest)
+    *   [Mining the Northeast](https://www.northernontariobusiness.com/mining-the-northeast)
+    *   [Women in the Trades](https://www.northernontariobusiness.com/women-in-the-trades)
+
+*   [Classifieds](https://www.northernontariobusiness.com/classifieds)
+
+    *   [All Listings](https://www.northernontariobusiness.com/classifieds)
+    *   [Post an Ad](https://www.northernontariobusiness.com/classifieds/create)
+    *   [Your Ads](https://www.northernontariobusiness.com/classifieds/your)
+    *   [Gold Mine: local deals & promotions](https://www.northernontariobusiness.com/classifieds/buy-sell-and-services/look-local-sales-offers-more)
+    *   [Business Announcements](https://www.northernontariobusiness.com/classifieds/business-ads/business-announcements)
+    *   [Job Listings](https://www.northernontariobusiness.com/classifieds/job-listings)
+
+*   [Directory](https://www.northernontariobusiness.com/directory)
+
+    *   [Local Business Directory](https://www.northernontariobusiness.com/directory)
+    *   [Business Leaders Program](https://www.northernontariobusiness.com/directory/business-leaders-program)
+    *   [Business Services](https://www.northernontariobusiness.com/directory/business-services-channel)
+    *   [Economic Development](https://www.northernontariobusiness.com/directory/economic-development)
+    *   [Financial Services](https://www.northernontariobusiness.com/directory/financial-services)
+    *   [Government and Education](https://www.northernontariobusiness.com/directory/government-and-education)
+    *   [Manufacturing and Industrial](https://www.northernontariobusiness.com/directory/manufacturing-industrial)
+    *   [Mining Services](https://www.northernontariobusiness.com/directory/mining-services)
+    *   [Public Notices and Tenders](https://www.northernontariobusiness.com/directory/public-notices-and-tenders)
+    *   [Travel and Tourism](https://www.northernontariobusiness.com/directory/travel-tourism)
+
+*   [Notices](https://www.northernontariobusiness.com/directory/public-notices-and-tenders)
+*   [Newsletter](https://www.northernontariobusiness.com/account/mailinglist)
+
+Search 
+
+1.   [Home](https://www.northernontariobusiness.com/)
+2.   [Regional News](https://www.northernontariobusiness.com/regional-news)
+3.   [Timmins](https://www.northernontariobusiness.com/regional-news/timmins)
+
+# Is there new life for Kidd Mine?
+
+Scheduled for 2022 closure, new ore discovery spurs Glencore to drill deep at legendary Timmins mine
+
+[![Image 3: Len Gillis](https://www.vmcdn.ca/f/files/sudbury/uploadedImages/news/localNews/2023/05/gillis-len.JPG;w=90;h=90;mode=crop)](https://www.northernontariobusiness.com/writers/len%20gillis)
+
+[Len Gillis](https://www.northernontariobusiness.com/writers/len%20gillis)  
+Jun 17, 2019 12:05 PM
+
+*   [Share by Email](mailto:?subject=Shared%20from%20Northern%20Ontario%20Business%3A%20Is%20there%20new%20life%20for%20Kidd%20Mine%3F&body=https%3A%2F%2Fwww.northernontariobusiness.com%2Fregional-news%2Ftimmins%2Fis-there-new-life-for-kidd-mine-1510179%3Futm_source%3DEmail_Share%26utm_medium%3DEmail_Share%26utm_campaign%3DEmail_Share%0D%0A%0D%0AAlso%3A%20be%20sure%20to%20check%20out%20all%20of%20today%27s%20latest%20news%20at%20https%3A%2F%2Fwww.northernontariobusiness.com%0D%0A%0D%0ALike%20getting%20your%20news%20by%20email%3F%20Sign%20up%20for%20our%20newsletter%20at%20https%3A%2F%2Fwww.northernontariobusiness.com%2Fdaily)
+*   [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.northernontariobusiness.com%2fregional-news%2ftimmins%2fis-there-new-life-for-kidd-mine-1510179)
+*   [Share on X](https://x.com/share?text=Is+there+new+life+for+Kidd+Mine%3f&url=https%3a%2f%2fwww.northernontariobusiness.com%2fregional-news%2ftimmins%2fis-there-new-life-for-kidd-mine-1510179&via=NorthOntarioBiz)
+*   [Share on LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fwww.northernontar
