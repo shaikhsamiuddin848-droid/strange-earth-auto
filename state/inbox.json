@@ -806,5 +806,15 @@
   "url": "",
   "at": "2027-01-02T07:15:41.989Z",
   "from": "network-hq"
+ },
+ {
+  "id": "91d80600-f71f-4cc9-a689-83193f1360d6",
+  "type": "reject",
+  "slug": "kidd-mine-water",
+  "gate": "approve_script",
+  "note": "Rewrite before voicing. 1) It repeats itself: 'time capsule', 'two billion years', 'secrets', 'weeping rock' come back in almost every chapter. Say each idea once; every chapter must add a new fact. 2) 'The 2016 sample' is used without being introduced: tell the order clearly, 2013 first water at 2.4 km about 1.5 billion years, then the deeper second find and its date, then the dating. 3) Too strong: 'proves the planet can preserve liquid oceans', 'proving that living organisms', 'thriving colonies', 'it could just as easily survive in the galaxy'. Say exactly what the sources say, and what is still uncertain. 4) Name the place early: Timmins, Ontario. 5) Use the human side if the sources have it: what the water smelled, looked or tasted like, what sampling was like. 6) Drop 'shattered', 'stunned', 'profound', 'abyss'. About 1400 words, under 12 minutes.",
+  "url": "",
+  "at": "2027-01-02T08:27:10.576Z",
+  "from": "network-hq"
  }
 ]
