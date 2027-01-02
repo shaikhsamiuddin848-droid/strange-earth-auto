@@ -2,51 +2,78 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Kidd Mine",
+  "title": "Kidd Mine, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Kidd_Mine",
   "file": "wiki-Kidd_Mine.txt"
  },
  {
   "id": "S2",
-  "kind": "wikipedia",
-  "title": "Barbara Sherwood Lollar",
-  "url": "https://en.wikipedia.org/wiki/Barbara_Sherwood_Lollar",
-  "file": "more-82.txt"
+  "kind": "web",
+  "title": "World's oldest water gets even older, BBC News, 2016",
+  "url": "https://www.bbc.com/news/science-environment-38311781",
+  "file": "w-bbc.txt"
  },
  {
   "id": "S3",
   "kind": "web",
-  "title": "thescienceexplorer.com/nature/oldest-water-earth-found-deep-within-canadian-shield",
-  "url": "http://thescienceexplorer.com/nature/oldest-water-earth-found-deep-within-canadian-shield",
-  "file": "more-95.md"
- },
- {
-  "id": "S4",
-  "kind": "web",
-  "title": "nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906",
+  "title": "Strange life forms found deep in a mine, NBC News, 2019",
   "url": "https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906",
   "file": "more-98.md"
  },
  {
+  "id": "S4",
+  "kind": "web",
+  "title": "World's Oldest Water, and This Scientist Tasted It, ZME Science",
+  "url": "https://www.zmescience.com/science/news-science/oldest-water-in-the-world/",
+  "file": "w-zme.txt"
+ },
+ {
   "id": "S5",
   "kind": "web",
-  "title": "bbc.com/earth/story/20151124-meet-the-strange-creatures-that-live-in-solid-rock-deep-underground",
-  "url": "http://www.bbc.com/earth/story/20151124-meet-the-strange-creatures-that-live-in-solid-rock-deep-underground",
-  "file": "more-99.md"
+  "title": "Geologist discovers the world's oldest water, then she tasted it, Green Matters",
+  "url": "https://www.greenmatters.com/pn/geologist-discovers-the-worlds-oldest-water-2-miles-below-earths-surface-then-she-tasted-it",
+  "file": "w-green.txt"
  },
  {
   "id": "S6",
   "kind": "web",
-  "title": "northernontariobusiness.com/regional-news/timmins/is-there-new-life-for-kidd-mine-1510179",
-  "url": "https://www.northernontariobusiness.com/regional-news/timmins/is-there-new-life-for-kidd-mine-1510179",
-  "file": "more-100.md"
+  "title": "World's oldest water even older, Radio Canada International, 2016",
+  "url": "https://www.rcinet.ca/en/2016/12/19/worlds-oldest-water-even-older",
+  "file": "w-rci.txt"
  },
  {
   "id": "S7",
+  "kind": "web",
+  "title": "Energy source sustaining microbial life deep beneath Earth's surface, University of Toronto, 2016",
+  "url": "https://utoronto.ca/news/team-led-u-t-researchers-discovers-energy-source-sustaining-microbial-life-deep-beneath-earth-s",
+  "file": "w-uoft.txt"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Deep fracture fluids isolated in the crust since the Precambrian era, Nature, 2013",
+  "url": "https://www.nature.com/articles/nature12127",
+  "file": "w-nature.txt"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Radioactivity May Fuel Life Deep Underground, Quanta Magazine, 2021",
+  "url": "https://www.quantamagazine.org/radioactivity-may-fuel-life-deep-underground-and-inside-other-worlds-20210524/",
+  "file": "w-quanta.txt"
+ },
+ {
+  "id": "S10",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Lithotroph",
-  "url": "https://en.wikipedia.org/wiki/Lithotroph",
-  "file": "answer-7.txt"
+  "title": "SEC v. Texas Gulf Sulphur Co., Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/SEC_v._Texas_Gulf_Sulphur_Co.",
+  "file": "w-sec.txt"
+ },
+ {
+  "id": "S11",
+  "kind": "web",
+  "title": "Is there new life for Kidd Mine?, Northern Ontario Business, 2019",
+  "url": "https://www.northernontariobusiness.com/regional-news/timmins/is-there-new-life-for-kidd-mine-1510179",
+  "file": "more-27.md"
  }
 ]
