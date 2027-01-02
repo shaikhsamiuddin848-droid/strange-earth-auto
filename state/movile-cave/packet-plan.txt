@@ -1,0 +1,349 @@
+You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Video: "The Cave Sealed for 5 Million Years" about Movile Cave (Constanța County · Romania; lat 43.825694, lon 28.560556).
+I am attaching 8 CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …; vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return an edit plan.
+Rules (the channel's view count depends on them):
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. If the video visits SEVERAL places, "this place" is the place that scene talks about: match every photo to the scene's own place, and give "pins" (see the answer shape) for every scene about another place than the one above, else the globe shows the wrong country. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
+- VIDEO CLIPS (vNN, written "ph:v01") bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+- 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\"num\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
+- "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
+- "pos": "50% 10%" on portrait photos so heads/tops are not cut.
+- music: 5–8 sections, each [track, first scene] with tracks: night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
+- thumbs: 3 options {"img": "cNNN", "l1": "2-4 HEAVY", "l2": "WORDS", "pos": "50% 50%", "zoom": "130%", "size": "170", "tag": "REAL PHOTO · PLACE", "news": {"tag": "RED LABEL, 2-4 WORDS", "head": "2-3 BIG WORDS!", "glow": "x,y,r", "arrow": "x,y,rot"}}; the words must NOT repeat the title; one big focal object; sharp photo. "news" is the second, news-style set (red label + white headline bar on the same photo, 1280x720 frame): glow = red hot-spot on the focal object, arrow points at it (optional ring "x,y,r" = green circle, optional "b": "cNNN" for a split second photo); the headline must still be true to the video (no "BREAKING", no "LIVE", no NASA/CNN or other logos).
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
+```json
+{
+ "kinds": { "c001": "place", "c002": "context", "c003": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
+  "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
+ },
+ "pins": { "07": { "name": "MOUNT SINABUNG", "country": "NORTH SUMATRA · INDONESIA", "lat": 3.17, "lon": 98.392 } },
+ "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
+ "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
+}
+```
+pins: only when the video visits several places; leave it out for one place. kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PHOTOS (id | title | description | date) ==========
+c001 | Movile Cave schematic illustration.jpg | Schematic illustration of Movile Cave. Numbers in green indicate sampling sites from Aerts et al. (2023), while letters  | 2025-04-08
+c002 | Žiglovica Cave Hammer Brake Rope Descent 1961.jpg | Janez Ileršič - Ile is descending on a single rope with a hammer brake to 82 m deep Žiglovica cave shaft, near Ribnica,  | 1961-12-18
+c003 | Spring Salamander Larval form, cave location.jpg | Spring Salamander in its larval form in Buckeye Creek Cave West Virginia, inside a small viewing container, found in str | 2026-10-25
+c004 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 7 (3059 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c005 | Cave Centipedes (Cryptops sp.) - Mississauga, Ontario 2019-04-24.jpg | Cave Centipedes (Cryptops sp.) at Riverwood Park in Mississauga, Ontario, Canada. | 2019-04-24
+c006 | Lava River Cave Entrance - 20145428313.jpg | The entrance to Lava River Cave. The short, steep descent into the cave is rocky. A short distance past the entrance the | 2015-08-19
+c007 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 1 (3025 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c008 | At Tenerife 2026 566 - Musaceae flower.jpg | Musaceae (banana plant) flower at the Palmetum de Santa Cruz de Tenerife, Canary Islands | 2026-03-23
+c009 | Mexico-6729B - Balankanché Caves (4738730346).jpg | The first man of modern times to see the treasure of Balankanche was a tour guide from Chichen Itza. In 1959, while expl | 2010-05-06
+c010 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 4 (3085 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c011 | At La Palma 2023 097 - Salinas de Fuencaliente.jpg | Salinas de Fuencaliente salt extraction pans with the old and new Fuencaliente lighthouses in background, La Palma, Cana | 2023-10-01
+c012 | Redmond Caves (32470275792).jpg | Sagebrush in snow at Redmond Caves, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring five cave | Taken on 3
+c013 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 8 (3077 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c014 | Redmond Caves (32501036681).jpg | Redmond Caves covered in snow, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring five caves for | Taken on 3
+c015 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 3 (3077 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c016 | Salinas del Carmen 01.jpg | Evaporation ponds, Salinas del Carmen, Fuerteventura, Canary Islands | 2015-03-11
+c017 | Redmond Caves (32470776652).jpg | Redmond Caves covered in snow, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring five caves for | Taken on 3
+c018 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 6 (3085 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c019 | Redmond Caves (32583694716).jpg | Redmond Caves covered in snow, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring five caves for | Taken on 3
+c020 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 5 (3089 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c021 | Dromaius novaehollandiae - Maroparque 02.jpg | Dromaius novaehollandiae (Latham, 1790), Emu; Maroparque, Breña Alta, La Palma, Canary Islands, Spain. | 2019-03-18
+c022 | Redmond Caves (32501213131).jpg | Dried sagebrush flowers at Redmond Caves, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring fiv | Taken on 3
+c023 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 9 (3059 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c024 | Roques de García - pāhoehoe cascade.jpg | pāhoehoe lava cascade flowing over the Roques de García. | Taken on 2
+c025 | Redmond Caves (32623113285).jpg | Redmond Caves covered in snow, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring five caves for | Taken on 3
+c026 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 2 (3025 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c027 | Of the Canary and Madera Islands. (IA dr of-the-canary-and-madera-islands-143470 | Zoomable full resolution image available at davidrumsey.com.This image 14347.013 is a part of image group 14347.000.Nine | 
+c028 | Redmond Caves (32244177960).jpg | Sagebrush in snow at Redmond Caves, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring five cave | Taken on 3
+c029 | Gypsum speleothem (Cleaveland Avenue, Mammoth Cave.jpg | Western Kentucky's Mammoth Cave is the longest cave system in the world. As of fall 2017, 412 miles worth of passages ar | 2007-07-07
+c030 | Atlantic spotted dolphin (Stenella frontalis), La Palma, Canary Islands.jpg | Atlantic spotted dolphin (Stenella frontalis), juvenile, La Palma, Canary Islands | 2017-03-20
+c031 | Redmond Caves (28213184211).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c032 | Gypsum speleothem (Cleaveland Avenue, Mammoth Cave, KY.jpg | Western Kentucky's Mammoth Cave is the longest cave system in the world. As of fall 2017, 412 miles worth of passages ar | 2007-07-07
+c033 | Map by the US Army Map Service - West - canary islands 400k - txu-pclmaps-oclc-6 | West - 1:400,000 (5.4 MB) - Canary Islands, Series 4121, 1:400,000, U.S. Army Map Service, 1941 | 
+c034 | Redmond Caves (28291616885).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c035 | Cave boxwork (Wind Cave, Black Hills, South Dakota, USA) 104.jpg | Cave boxwork in South Dakota, USA. Boxwork is a scarce cave feature characterized by a network of intersecting veins pro | 2010-08-17
+c036 | Movile Cave schematic illustration.jpg | Schematic illustration of Movile Cave. Numbers in green indicate sampling sites from Aerts et al. (2023), while letters  | 2025-04-08
+c037 | Žiglovica Cave Hammer Brake Rope Descent 1961.jpg | Janez Ileršič - Ile is descending on a single rope with a hammer brake to 82 m deep Žiglovica cave shaft, near Ribnica,  | 1961-12-18
+c038 | Spring Salamander Larval form, cave location.jpg | Spring Salamander in its larval form in Buckeye Creek Cave West Virginia, inside a small viewing container, found in str | 2026-10-25
+c039 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 7 (3059 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c040 | Cave Centipedes (Cryptops sp.) - Mississauga, Ontario 2019-04-24.jpg | Cave Centipedes (Cryptops sp.) at Riverwood Park in Mississauga, Ontario, Canada. | 2019-04-24
+c041 | Lava River Cave Entrance - 20145428313.jpg | The entrance to Lava River Cave. The short, steep descent into the cave is rocky. A short distance past the entrance the | 2015-08-19
+c042 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 1 (3025 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c043 | At Tenerife 2026 566 - Musaceae flower.jpg | Musaceae (banana plant) flower at the Palmetum de Santa Cruz de Tenerife, Canary Islands | 2026-03-23
+c044 | Mexico-6729B - Balankanché Caves (4738730346).jpg | The first man of modern times to see the treasure of Balankanche was a tour guide from Chichen Itza. In 1959, while expl | 2010-05-06
+c045 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 4 (3085 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c046 | At La Palma 2023 097 - Salinas de Fuencaliente.jpg | Salinas de Fuencaliente salt extraction pans with the old and new Fuencaliente lighthouses in background, La Palma, Cana | 2023-10-01
+c047 | Redmond Caves (32470275792).jpg | Sagebrush in snow at Redmond Caves, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring five cave | Taken on 3
+c048 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 8 (3077 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c049 | Redmond Caves (32501036681).jpg | Redmond Caves covered in snow, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring five caves for | Taken on 3
+c050 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 3 (3077 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c051 | Salinas del Carmen 01.jpg | Evaporation ponds, Salinas del Carmen, Fuerteventura, Canary Islands | 2015-03-11
+c052 | Redmond Caves (32470776652).jpg | Redmond Caves covered in snow, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring five caves for | Taken on 3
+c053 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 6 (3085 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c054 | Redmond Caves (32583694716).jpg | Redmond Caves covered in snow, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring five caves for | Taken on 3
+c055 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 5 (3089 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c056 | Dromaius novaehollandiae - Maroparque 02.jpg | Dromaius novaehollandiae (Latham, 1790), Emu; Maroparque, Breña Alta, La Palma, Canary Islands, Spain. | 2019-03-18
+c057 | Redmond Caves (32501213131).jpg | Dried sagebrush flowers at Redmond Caves, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring fiv | Taken on 3
+c058 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 9 (3059 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c059 | Roques de García - pāhoehoe cascade.jpg | pāhoehoe lava cascade flowing over the Roques de García. | Taken on 2
+c060 | Redmond Caves (32623113285).jpg | Redmond Caves covered in snow, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring five caves for | Taken on 3
+c061 | Iron-oxide stained limestone cave wall (Ohio Caverns, western Ohio, USA) 2 (3025 | Ohio Caverns is the largest cave system in Ohio. It is located in a bedrock knob called Mt. Tabor on the southern side o | 2016-10-23
+c062 | Of the Canary and Madera Islands. (IA dr of-the-canary-and-madera-islands-143470 | Zoomable full resolution image available at davidrumsey.com.This image 14347.013 is a part of image group 14347.000.Nine | 
+c063 | Redmond Caves (32244177960).jpg | Sagebrush in snow at Redmond Caves, Jan. 30, 2017. Photo by Greg Shine, BLM. Redmond Caves is a site featuring five cave | Taken on 3
+c064 | Gypsum speleothem (Cleaveland Avenue, Mammoth Cave.jpg | Western Kentucky's Mammoth Cave is the longest cave system in the world. As of fall 2017, 412 miles worth of passages ar | 2007-07-07
+c065 | Atlantic spotted dolphin (Stenella frontalis), La Palma, Canary Islands.jpg | Atlantic spotted dolphin (Stenella frontalis), juvenile, La Palma, Canary Islands | 2017-03-20
+c066 | Redmond Caves (28213184211).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c067 | Gypsum speleothem (Cleaveland Avenue, Mammoth Cave, KY.jpg | Western Kentucky's Mammoth Cave is the longest cave system in the world. As of fall 2017, 412 miles worth of passages ar | 2007-07-07
+c068 | Map by the US Army Map Service - West - canary islands 400k - txu-pclmaps-oclc-6 | West - 1:400,000 (5.4 MB) - Canary Islands, Series 4121, 1:400,000, U.S. Army Map Service, 1941 | 
+c069 | Redmond Caves (28291616885).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c070 | Cave boxwork (Wind Cave, Black Hills, South Dakota, USA) 104.jpg | Cave boxwork in South Dakota, USA. Boxwork is a scarce cave feature characterized by a network of intersecting veins pro | 2010-08-17
+c071 | Redmond Caves (27675547264).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c072 | Cave boxwork (Wind Cave, Black Hills, South Dakota, USA) 110.jpg | Cave boxwork in South Dakota, USA. Boxwork is a scarce cave feature characterized by a network of intersecting veins pro | 2010-08-17
+c073 | Map by the US Army Map Service - East - canary islands 400k - txu-pclmaps-oclc-6 | East - 1:400,000 (4.8 MB) - Canary Islands, Series 4121, 1:400,000, U.S. Army Map Service, 1941 | 
+c074 | Redmond Caves (28257508966).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c075 | Cave boxwork (Wind Cave, Black Hills, South Dakota, USA) 7.jpg | Cave boxwork in South Dakota, USA. Boxwork is a scarce cave feature characterized by a network of intersecting veins pro | 2012-07-27
+c076 | Redmond Caves (28187683052).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c077 | Cave boxwork (Wind Cave, Black Hills, South Dakota, USA) 84.jpg | Cave boxwork in South Dakota, USA. Boxwork is a scarce cave feature characterized by a network of intersecting veins pro | 2010-08-17
+c078 | Redmond Caves (27675543644).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c079 | Cave boxwork (Wind Cave, Black Hills, South Dakota, USA) 131.jpg | Cave boxwork in South Dakota, USA. Boxwork is a scarce cave feature characterized by a network of intersecting veins pro | 2012-07-27
+c080 | Redmond Caves (27676063193).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c081 | Cave boxwork (Wind Cave, Black Hills, South Dakota, USA) 102.jpg | Cave boxwork in South Dakota, USA. Boxwork is a scarce cave feature characterized by a network of intersecting veins pro | 2010-08-17
+c082 | AFR V3 D080-081 The Canary islands- in colour.jpg | The Canary islands- in colour | 1892-06-12
+c083 | Redmond Caves (28187656782).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c084 | Cave boxwork (Wind Cave, Black Hills, South Dakota, USA) 48.jpg | Cave boxwork in South Dakota, USA. Boxwork is a scarce cave feature characterized by a network of intersecting veins pro | 2010-08-17
+c085 | Redmond Caves (28187682022).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c086 | Cave boxwork (Wind Cave, Black Hills, South Dakota, USA) 132.jpg | Cave boxwork in South Dakota, USA. Boxwork is a scarce cave feature characterized by a network of intersecting veins pro | 2012-07-27
+c087 | AFR V3 D106 Hierro - Canary Islands.jpg | Hierro - Canary Islands | 1892-06-12
+c088 | Redmond Caves (28187677122).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 2
+c089 | Cave boxwork (Wind Cave, Black Hills, South Dakota, USA) 115.jpg | Cave boxwork in South Dakota, USA. Boxwork is a scarce cave feature characterized by a network of intersecting veins pro | 2010-08-17
+c090 | Dust over the Canary Islands (13758).jpg | On August 25, 2004, the Moderate Resolution Imaging Spectroradiometer (MODIS) aboard NASA’s Terra satellite observed a l | Taken on 2
+c091 | Redmond Caves (28291623145).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c092 | Cave boxwork (Wind Cave, Black Hills, South Dakota, USA) 17.jpg | Cave boxwork in South Dakota, USA. Boxwork is a scarce cave feature characterized by a network of intersecting veins pro | 2012-07-27
+c093 | Redmond Caves (28187685192).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c094 | Redmond Caves (28187673962).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 2
+c095 | Redmond Caves (28187680672).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c096 | Redmond Caves (28291625955).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c097 | Redmond Caves (28257515356).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c098 | Redmond Caves (28213180821).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c099 | Redmond Caves (28257513436).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c100 | Image of the troglofaunal water scorpion, Nepa anophthalma.jpg | Nepa anophthalma, a cave adapted water scorpion from Romania. | 2021-03-17
+c101 | Redmond Caves (28187684272).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c102 | Redmond Caves (28213196391).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c103 | Bulgaria-Romania border from air.jpg | Bulgarian-Romanian border from air with a clearly visible difference in the size and shape of fields in both countries. | 2010-08-21
+c104 | Tartarocreagris infernalis IMG 4067.jpg | Tooth Cave pseudoscorpion | 2011-01-28
+c105 | Redmond Caves (28291619885).jpg | Photo by Greg Shine, BLM Redmond Caves is a site featuring five caves formed by volcanic flows of molten lava from the N | Taken on 1
+c106 | Trojan Footprint 21 in the Black Sea (6639301).jpg | Romanian Special Forces board a vessel during a visit, board, search and seizure (VBSS) evolution as a part of Trojan Fo | Taken on 7
+c107 | Black Sea Air Show 2025 (9238751).jpg | Three ICP Savannah S aircraft from the Aeroclub of Romania perform aerial maneuvers during the Black Sea Air Show at Mih | Taken on 1
+c108 | Poiana Uzului Dam in construction crop.jpg | Barajul Poiana Uzului în construcție. | before 197
+c109 | Marjan Baričič in Jama na meji 2004.jpg | Marjan Baričič during the descent (Single-rope technique) in the entrance shaft of the cave Jama na meji, near Laze, Slo | 2004-02-28
+c110 | Neobisium spelaeum by Slavko Polak 2010.jpg | Drawing of Neobisium spelaeum, giant cave pseudoscorpion, by Slavko Polak in 2010. | 2010
+c111 | Trojan Footprint 21 in the Black Sea (6639310).jpg | Special warfare operators from Georgia, Romania, Spain and the United States prepare to board a vessel during a visit, b | Taken on 7
+c112 | Black Sea Air Show 2025 (9238794).jpg | A Romanian Air Force YAK-52 performs aerial maneuvers during the Black Sea Air Show at Mihail Kogălniceanu Constanța Int | Taken on 1
+c113 | Poiana Uzului Dam construction in 1969.jpg | Construcția barajului Poiana Uzului în anul 1969. | before 20 
+c114 | Endemic Pseudoscorpion (10334441834).jpg | Endemic Pseudoscorpion | 2006-08-18
+c115 | Trojan Footprint 21 in the Black Sea (6639305).jpg | Special warfare operators from Georgia, Romania, Spain and the United States prepare to board a vessel during a visit, b | Taken on 7
+c116 | Black Sea Air Show 2025 (9238790).jpg | Four Romanian Extra 330 aircraft perform aerial maneuvers during the Black Sea Air Show at Mihail Kogălniceanu Constanța | Taken on 1
+c117 | Volunteers Standing in Mud in Crystal Lake (52f51332-b543-4886-9134-13b0b699e570 | People wearing blue overalls, caving helmets, and headlamps stand in knee high to waist deep mud inside a dark cave. Nat | 2023
+c118 | Trojan Footprint 21 in the Black Sea (6639311).jpg | A member of the Spanish Special Forces boards a vessel during a visit, board, search and seizure (VBSS) evolution as a p | Taken on 7
+c119 | Black Sea Air Show 2025 (9238711).jpg | A Romanian Air Force IAR 99 Șoim performs aerial maneuvers during the Black Sea Air Show at Mihail Kogălniceanu Constanț | Taken on 1
+c120 | Tunel aductiune Bicaz.jpg | Construcția tunelului de aducțiune a apei din lacul Bicaz spre hidrocentrala de la Stejarul. Luarea probelor de beton. | 50sdate QS
+c121 | Mexico-6734B (4738740566).jpg | Dr. E. Wyllys Andrews, leader of the National Geographic Society Expedition working nearby, was immediately summoned to  | 2010-05-06
+c122 | Trojan Footprint 21 in the Black Sea (6639309).jpg | Special warfare operators from Georgia, Romania, Spain and the United States prepare to board a vessel during a visit, b | Taken on 7
+c123 | Black Sea Air Show 2025 (9238801).jpg | Three Romanian Air Force IAR 330 Puma helicopters perform aerial maneuvers during the Black Sea Air Show at Mihail Kogăl | Taken on 1
+c124 | Mexico-6731 - Ceiba Tree (4738103493).jpg | Dr. E. Wyllys Andrews, leader of the National Geographic Society Expedition working nearby, was immediately summoned to  | 2010-05-06
+c125 | Dust storm over the eastern Mediterranean Sea (MODIS 2018-03-29).jpg | In late March 2018, the people of Eastern Europe and Russia found their snow cover had a distinctly orange tint. The col | Taken on 2
+c126 | Black Sea Air Show at Mihail Kogălniceanu Air Base 2024 (8568935).jpg | A pilot with the Romanian Air Force awes the audience with aerial acrobatics for the Black Sea Air Show at Mihail Kogăln | Taken on 3
+c127 | Special warfare operators from Georgia, Romania, Spain and the United States con | BLACK SEA (May 7, 2021) Special warfare operators from Georgia, Romania, Spain and the United States prepare to board a  | 2021-05-07
+c128 | Black Sea Air Show at Mihail Kogălniceanu Air Base 2024 (8568932).jpg | The Romanian Air Force puts on an impressive aerial display for the Black Sea Air Show at Mihail Kogălniceanu Air Base,  | Taken on 3
+c129 | 09.09.21 Constanța 640944 (51490334346).jpg | The peak summer timetable in Romania which is largely centred around additional trains from all parts of the country to  | 2021-09-09
+c130 | Black Sea Air Show 2025 (9238756).jpg | A German Eurofighter Typhoon performs aerial maneuvers during the Black Sea Air Show at Mihail Kogălniceanu Constanța In | Taken on 1
+c131 | Special warfare operators prepare to board a vessel during Trojan Footprint 21.j | Special warfare operators from Georgia, Romania, Spain and the United States prepare to board a vessel during a visit, b | 2021-05-06
+c132 | 1st Armored Division Participates in 2025 Black Sea Air Show (9236660).jpg | Andreea Banesaru, a member of the Hawks of Romania Aerobatic Team, conducts an aerial maneuver with the Extra 300SC (YR- | Taken on 2
+c133 | Limes5.png | Map of Limes in Serbia, Romania and Bulgaria (Donaulimes/system of fortifications representing the boundary of Roman con | 2010-12-08
+c134 | 1st Armored Division Participates in 2025 Black Sea Air Show (9236622).jpg | Andreea Banesaru, a member of the Hawks of Romania Aerobatic Team, walks off the flight line to greet the crowd after di | Taken on 2
+c135 | Black Sea Air Show at Mihail Kogălniceanu Air Base 2024 (8568933).jpg | The Romanian Military Brass Band performs for the Black Sea Air Show at Mihail Kogălniceanu Air Base, Romania August 3,  | Taken on 3
+c136 | U S Marines participate in exercise Sea Breeze 26 opening ceremony in Romania (9 | An unmanned aerial vehicle carries the exercise flag during the opening ceremony of exercise Sea Breeze 26 at Babadag Tr | Taken on 1
+c137 | 1st Armored Division Participates in 2025 Black Sea Air Show (9238355).jpg | Soldiers from the 1st Armored Division’s Combat Aviation Brigade (CAB) conduct aerial maneuvers in a CH-47F Chinook duri | Taken on 2
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Radioactive Young Pioneer camp nestled in Chernobyl's "Red Forest".w | Nestled in the beautiful pine forest south of Pripyat (and about a mile due west of Chernobyl Nuclear Power Plant reacto | 
+v02 | VIDEO CLIP 5s, STOCK | VIDEO CLIP: Green mountain ridge and alpine peaks Video | Green mountain ridge and dramatic alpine peaks shrouded in clouds. mountain, nature, landscape, snow, forest, travel, ou | 
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Limestone formations in a cave Video | Impressive limestone formations with stalactites and stalagmites inside an underground cave. cave, limestone, stalactite | 
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Underwater cave exploration Video | Scuba divers explore a rocky underwater cave in clear blue water. scuba diving, scuba diver, cave diving, underwater cav | 
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sea cave and sunlit beach video | Golden sunlight shines through a sea cave onto a sandy beach as waves meet the shore. cave, beach, ocean, wave, sun, hor | 
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Drone flight over a golden field Video | Aerial drone footage over a golden grain field at sunset. field, nature, sunlight, grass, vegetation, landscape, country | 
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Blooming Poppy Meadow Video | A blooming meadow filled with red poppies in warm golden light. poppy-field, poppy, field, red-flower, flower, plant, su | 
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Couple embracing by the sea at sunset Video | A couple embraces on Lanzarote’s rocky shore beneath a vivid sunset. couple, silhouette, sunset, ocean, sea, beach, coas | 
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Ancient Qumran Caves Video | Aerial view moves toward ancient cave openings in the limestone cliffs of Qumran. cave, Qumran, desert, limestone, cliff | 
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Dark blue ocean waves Video | Dark blue sea surface ripples gently, creating a calm moving water background. water, dark, background, sea, deep, blue, | 
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 45.5s)
+  0.40  Romania, 1986.
+  3.31  A flat, empty field, a few kilometers from the Black Sea.
+  7.80  Workers are testing the ground, because the government wants to build a power plant here.
+  13.03  They dig a shaft, straight down.
+  15.94  And at the bottom, the ground opens.
+  18.96  There's a cave.
+  20.70  It has no entrance.
+  22.81  It never had one that anybody knew of.
+  25.83  The air inside has been shut in for around five and a half million years, and it's poisonous.
+  31.97  Nothing should be alive down there.
+  34.58  Then somebody shines a light on the wall.
+  37.63  And the wall is moving.
+  39.79  So what was in there?
+  41.71  And what had it been eating all that time?
+SCENE 02 (length 43.8s)
+  0.40  The first to go down was a Romanian geologist, Cristian Lascu.
+  5.08  It's about twenty meters on a rope, sixty-five feet, down a shaft not much wider than he was.
+  11.52  At the bottom he squeezed through low tunnels of limestone, smeared with orange clay.
+  16.95  And he noticed that something was missing.
+  19.88  There were no stalactites.
+  22.27  Not one.
+  23.83  In a normal cave, water drips from the ceiling for thousands of years, and the stone grows.
+  29.92  Here, nothing had ever dripped.
+  32.47  A thick layer of clay lay over the whole place like a lid on a jar.
+  36.85  Not a drop of rain had been getting in.
+  39.75  So where did the water in the cave come from?
+SCENE 03 (length 46s)
+  0.40  The answer came from a disaster.
+  3.01  In April of that same year, the reactor at Chernobyl blew up.
+  7.24  Its fallout drifted over much of Europe, and it settled in the soil and the lakes around this field.
+  13.22  So scientists had an idea.
+  15.99  If any water was leaking in from above, it would carry those radioactive traces with it.
+  21.72  They tested the cave.
+  23.89  In 1996 they published the result.
+  27.41  There was nothing.
+  29.18  Not a trace.
+  30.94  The water wasn't coming from above at all.
+  34.06  It was coming from below, warm, out of deep rock where it had been lying for about twenty-five thousand years.
+  40.96  The cave was sealed so well that even Chernobyl couldn't get in.
+SCENE 04 (length 44.2s)
+  0.40  And what's it like in there?
+  2.55  Warm, for a start.
+  4.87  About seventy degrees, every day of the year, and so damp that it feels hotter.
+  10.21  Then there's the smell.
+  12.16  A scientist called Rich Boden, who went down in 2010, said the water stinks of "rotting eggs or burnt rubber.
+  19.44  That's hydrogen sulfide, and it's poison.
+  22.84  There's ammonia and methane too.
+  25.60  There's about a hundred times more carbon dioxide than in normal air, and only half the oxygen.
+  31.52  Without breathing gear, you'd soon have a headache.
+  35.13  After five or six hours, Boden said, your kidneys would start to give up.
+  40.35  So you'd expect to find the place empty.
+SCENE 05 (length 51.8s)
+  0.40  It's the opposite.
+  2.13  The worse the air gets, the more animals there are.
+  5.64  Woodlice.
+  7.24  Millipedes.
+  8.92  Spiders.
+  10.53  Snails, leeches, worms.
+  13.56  Fifty-seven kinds of animal have been found in a cave about as long as two football fields.
+  19.44  Thirty-seven of them live nowhere else on Earth.
+  22.75  Almost all of them are pale.
+  25.29  You can see right through them," Boden said.
+  28.50  Most have no eyes, because there's never been anything to see.
+  32.64  What they have instead is longer legs and longer feelers.
+  36.50  They touch their way through life.
+  39.14  But all these mouths leave you with a problem.
+  42.21  There's no sun down here.
+  44.53  No plants.
+  46.29  No rain washing in leaves.
+  48.88  So what's feeding them?
+SCENE 06 (length 46.9s)
+  0.40  It's floating on the water.
+  2.68  A thin, pale skin that looks like wet tissue paper.
+  6.63  You can even tear it like paper.
+  9.19  And it's alive.
+  11.00  It's made of millions upon millions of bacteria.
+  14.61  On the surface, everything starts with sunlight.
+  18.16  Plants catch it, animals eat plants, and other animals eat them.
+  22.58  Down here, the bacteria do the job of the plants.
+  26.48  But they don't use light.
+  28.65  They take the gas that smells of rotten eggs, and they get their energy from that.
+  33.54  Others live on methane.
+  35.81  The poison isn't the thing these animals have to survive.
+  39.60  The poison is the start of their food.
+  42.59  Take it away, and the whole cave would starve.
+SCENE 07 (length 41s)
+  0.40  There's a price, though.
+  2.55  When the bacteria use that gas, they make acid.
+  6.38  Real sulfuric acid.
+  8.75  It eats into the limestone, and the cave gets slowly bigger.
+  12.79  That's part of how it was made in the first place.
+  16.18  And as the stone dissolves, it gives off carbon dioxide, which makes the air worse.
+  21.69  So think about what that means.
+  24.43  The life in this cave is carving its own home, and it's poisoning its own air.
+  29.35  And it's all been running by itself, in the dark, since before there were any humans.
+  34.73  So with that much food lying around, of course something came along to eat the eaters.
+SCENE 08 (length 44.6s)
+  0.40  In the water there's a water scorpion.
+  3.19  It has cousins in ponds all over Europe, and they can see.
+  7.32  This one can't.
+  9.25  It's the only water scorpion in the world that's adapted to living in a cave.
+  14.02  It waits, and it feels for movement.
+  17.08  Leeches swim past it, hunting for worms.
+  20.65  And up on the walls, the spiders spin webs.
+  24.34  That puzzled Boden.
+  26.30  Why make a web in a place with no flies?
+  29.62  Then came the answer.
+  31.64  Tiny insects called springtails jump in the dark, and now and then, one of them jumps the wrong way.
+  38.01  The spiders never stopped making webs.
+  41.18  They just changed what they catch.
+SCENE 09 (length 43.7s)
+  0.40  But the biggest hunter took the longest to get its name.
+  3.97  For years, people had seen a centipede running along the walls and taken it for a common kind.
+  10.01  Then a team looked at its DNA.
+  12.72  It wasn't common at all.
+  14.95  Its family had split from its closest relatives on the surface, and it had been changing alone in the dark for millions of years.
+  22.46  In December 2020 it got a name of its own.
+  26.04  Cryptops speleorex.
+  28.41  It means the king of the cave.
+  30.95  So how big is the king?
+  33.25  About two inches.
+  35.39  And that tells you something about this world.
+  38.50  Two inches, and there's nothing down there that it needs to be afraid of.
+SCENE 10 (length 43.5s)
+  0.40  So how did they get in?
+  2.53  Nobody knows for sure.
+  4.77  Here's one idea.
+  6.80  About five and a half million years ago, Africa pushed north and cut off the Mediterranean from the ocean.
+  13.48  The sea began to dry out.
+  15.99  The climate changed.
+  18.11  Small animals would have looked for somewhere warm and wet, and here was a hole in the ground with food in it.
+  24.13  Or maybe they simply fell in, and the way out closed behind them.
+  28.36  They didn't all come at once, either.
+  31.11  The snail has only been there for about two million years.
+  35.30  And one of the spiders has a close relative in the Canary Islands.
+  39.70  That's four thousand kilometers away.
+SCENE 11 (length 41.7s)
+  0.40  And some of the cave is harder to reach.
+  3.32  At the end of the lake room, the tunnel goes under water.
+  7.23  To get further, you have to dive, in the dark, and feel your way through gaps hardly wider than your body.
+  13.83  Then you come up inside a pocket of air, closed in by rock on every side.
+  18.65  They call them air bells.
+  20.85  This is where the bacteria grow thickest on the walls.
+  24.52  If you lose your way here, nobody can quickly come and get you.
+  28.84  When Boden first went to Movile, two other scientists were meant to go down as well.
+  34.43  One turned out to be afraid of spiders.
+  37.75  The other was afraid of small spaces.
+SCENE 12 (length 38.5s)
+  0.40  By 2015, fewer than a hundred people had ever been inside.
+  5.00  And that's on purpose.
+  7.06  The shaft is closed with an airtight door, because for this cave, the danger is us.
+  12.77  Our air could upset it.
+  14.91  So could the dirt on our boots, or a leaking sewer pipe from the towns nearby.
+  20.29  Only a few visits are allowed each year, in clean clothes, for a short time.
+  25.72  NASA has been interested as well.
+  28.49  If a whole world can live on chemicals, in the dark, sealed under a field in Romania, then a planet with a dead surface might not be dead all the way down.
+SCENE 13 (length 40.5s)
+  0.40  And it was so nearly missed.
+  2.68  If that shaft had gone down a few meters to one side, the workers would have found clay and rock, and gone home.
+  9.66  The field is still there.
+  11.81  If you walked across it today, you'd see grass, and maybe a small locked cover in the ground.
+  17.87  You wouldn't smell anything.
+  20.07  You wouldn't hear anything.
+  22.15  But under your feet, something blind and pale is feeling its way along a wall, as its family has done since before there were people.
+  29.96  It doesn't know about the sun.
+  32.34  It has never needed it.
+  34.49  Which makes you wonder how many other fields like this one we've already walked across.
