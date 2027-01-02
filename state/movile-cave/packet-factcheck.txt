@@ -1,0 +1,952 @@
+You are the fact checker and editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Below are: the channel rules, a DRAFT narration written by a free AI model (it often invents dates and numbers), and the RAW SOURCES.
+
+YOUR JOB
+1. Check every number, date, name and claim in the narration against the RAW SOURCES only. Fix anything the sources do not support, soften what is unsettled ("by some estimates", "scientists think"), cut invented details. Attribute disputed claims ("South Korea says…").
+2. Fix rule breaks: hook in the first 15 seconds (strangest concrete fact + a question), no "This Is Real" / "Welcome to Strange Earth" / "in this video", no hype words, American spelling, miles/feet/°F first with metric after, no repeated content between scenes, a strong ending.
+3. Keep it about 1,500 words in total (9–11 minutes, always UNDER 12): 11 scenes, each one paragraph of spoken narration (about 136 words; the last scene shorter). Write numbers so they read well aloud.
+4. Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
+5. THE CHANNEL OWNER ASKED FOR THESE CHANGES: Rewrite as a spoken story. Too many measurements and Latin names in scenes 3 and 6: keep at most one number per sentence, and one Latin name in the whole script (the centipede, king of the cave). Introduce Cristian Lascu and the year 1986 before using the name Lascu. Keep the order: how workers broke in, what the air does to a visitor, who lives there, how bacteria feed them without sun, the king of the cave, why it matters for other worlds, what could destroy it. Do not repeat the closed seal and the visit rules in three scenes. End on one clear strong line, not on chemistry.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, no other text before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (all 11 scenes)
+<<<FACTCHECK>>>
+- short list of what you changed and why
+
+========== CHANNEL RULES ==========
+# Strange Earth: channel rules
+
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
+The user's own existing channel (@StrangeEarth99, 50 videos before it joined this system on 2026-11-24). Keep its name, badge and topic family; fix what kept views at 1–30 per video.
+
+## What went wrong before (don't repeat)
+- **Footage didn't show the real place.** The Devil's Kettle video ran a random dark stock waterfall and a forest stream. The thumbnail promises a spectacular place, the video shows something generic → viewers leave.
+- **Videos got shorter** (8–10 min → 4–6 min) while the two best ones were 8+ min.
+- **"Pretty place" topics** (pink lake, chocolate hills, salt mirror) got 1–3 views. Danger / human story / insane scale got the views (jungle cave 231, catacombs 127).
+- **Titles**: "This Is Real" on half of them, some read like keyword lists ("The Chocolate Hills Hundreds of Matching Hills").
+- **Thumbnails**: all one formula, text repeats the title, fantasy AI picture.
+- **No chapters, no sources** in descriptions; 50 videos in 2 months (quantity over quality).
+
+## Look (what makes it a Strange Earth video)
+- 1920×1080, natural rich colour. Feel: an explorer's field journal — wonder first, then the danger.
+- **At least half of every video is the real place**: archive photos (`npm run archive`), NASA/Landsat/Sentinel satellite views, maps, licensed footage of that exact place. Every still gets a slow push/pan.
+- AI stills (`npm run kaggle`) only for what no camera can show: under the ground, cut-aways, the past, the "what would happen" moments. Never present an AI image as a photo of the place.
+- Never stock footage of a *different* place pretending to be this one. If a generic clip is used (e.g. lava, fog), the narration must be general at that moment.
+- First 30 s: globe/map zoom down to the place + a **location pin tag** (name, country, coordinates, Bebas Neue + DM Mono, sulphur yellow on dark soil).
+- **Big numbers** on 5–8 key facts (sulphur yellow Bebas count-up + parchment unit).
+- **Cut-away diagrams** when the mystery is about how it works (where the water goes, why the lake explodes): simple field-journal style drawings on parchment.
+- Cut every 4–6 s; vary shot types (map, photo, satellite, diagram, number, AI cut-away) — no two alike in a row.
+- Look must stay distinct from Decoded Planet (dark news cards), Last Light (cold teal film), Mega Machines (warm gold), Impact Desk (paper case file). See `channels/STYLES.md`.
+
+## Script
+- **Length: aim for 20–30 min (~3,000–4,500 words)**; the hard floor stays 12 min (~2,000 words). Top Earth-discovery channels (New Nature, Astrum Earth, Mr. Science: ~1M+ median views, research in `channels/_research/discovery-niche.md`) run 18–40 min. Only go long when the topic really has the story; never pad.
+- **Discovery structure (default for one-place videos):**
+  1. **Cold open (0:00–0:30)**: straight onto the real place (globe zoom + pin tag) and ONE "impossible" fact that makes the viewer ask how ("a lake under 2 miles of ice that never froze", "a hole so deep the rock flowed like plastic"). End on the question the video answers. No "Welcome to Strange Earth".
+  2. **The story of how we found out**: the history/expedition thread in order, with real people and dates (e.g. HMS Challenger 1875 → Trieste 1960 → Cameron 2012) — **or a layer-by-layer descent** (surface → 1 mile → the bottom), each layer a new strange fact and a new danger.
+  3. **Today's risk / race**: what is happening there now — who is drilling, mining, racing, what could go wrong, what the newest evidence says. End with one last strange thought, not a subscribe request.
+- Other format options still fine: **One place, deep** (mystery → people it affected → theories → answer → what next) and **Compilation** "N places where …" (5–7 places, each with its own pin tag) — good for pretty-place topics that would be thin alone.
+- Keep the danger / human-story angle in every video: someone died, nearly died, risked everything, or lives there now.
+- Every claim true and sourced; list sources in the description. Say "scientists think" where it's not settled. A discovery must be a real published finding, never "NASA confirmed" hype.
+- Narration: ai33 ElevenLabs **Adam** voice (profile.json; since video #2), calm documentary tone, second person sometimes ("If you stood here…"). Fallback edge-tts `en-GB-RyanNeural` -4%.
+
+## Titles
+- A concrete claim, number or contradiction + tension. Under ~60 characters.
+- **Discovery formats that win (use when they fit, rotate them):**
+  - "What They Found Under ___" / "What They Found at the Bottom of ___"
+  - "The ___ That Shouldn't Exist"
+  - "We Were Wrong About ___"
+  - "Why Scientists Are Drilling Into ___"
+  - plus the existing claim/number style ("This Lake Killed 1,746 People in One Night").
+- **Honest-title rule:** the title and thumbnail must be true to what the video shows. Never "NASA CONFIRMED", "SHOCKING", "BREAKING", "UNREAL", "WATCH NOW", ALL-CAPS hype, fake news bars, fake LIVE tags or other organisations' logos (NASA, CNN…). Channels doing that sit at 1–3K views; the honest-curiosity ones get millions.
+- Never "This Is Real", "Mystery No One Agrees", or the place name dumped at the end.
+- Good: "Scientists Threw Dye Into This Waterfall. Nothing Came Out." · "This Lake Killed 1,746 People in One Night" · "A Cave So Big It Makes Its Own Clouds" · "The Lakes Under Antarctica That Shouldn't Exist".
+
+## Thumbnails
+- Keep the gold STRANGE EARTH badge top-right.
+- 2–4 heavy words in yellow/white that add to the title, never repeat it ("WHERE DOES IT GO?" is OK, "THE CHOCOLATE HILLS" is not).
+- One focal object, big. Prefer a real photo pushed in colour + red circle/arrow; AI scene allowed only if it shows something that really exists there.
+- Premium look: one big cinematic visual of the real place (or a true cut-away of it). No fake news bars, LIVE tags or other organisations' logos.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Publishing
+- Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
+- 1–2 videos a week, better ones, instead of one a day.
+
+
+========== DRAFT (title: The Cave Sealed for 5 Million Years) ==========
+<<<SCENE 1: The Impossible Air>>>
+A single small snail inches slowly across a sticky wall of mud. How did it arrive here during an ice age, after the cave had already been sealed off from the surface during the Quaternary? Dozens of other unique animals share this quiet, pitch-black space with it. They live completely blind and colorless, without ever seeing a single ray of sunlight. Every creature down here depends on sticky mats of bacteria that feed on sulfur and methane instead of light. Small crustaceans and worms graze on those slimy films, while venomous centipedes hunt them in the dark. Without eyes or warmth from above, life persists in this sealed, toxic air. How do creatures survive where most life suffocates?
+<<<SCENE 2: The Accidental Discovery>>>
+Lascu uncovered the horizontal maze near the Black Sea coast in 1986 when a construction crew drilling for geological surveys broke through into a void at the base of an artificial shaft. Descending into darkness, he felt warm, sulfidic water flooding the limestone corridors, and an atmosphere heavy with toxic gases pressed against him like a physical barrier. He realized instantly that no outside air had circulated here for millions of years in complete isolation. That drilled borehole became the sole entrance to the hidden underground network. Today a hermetic seal caps the shaft, preserving the pristine state Lascu found. The Mangalia research laboratory now controls entry, allowing only a few permitted visits annually. Every scientist enters in decontaminated clothing and boots, working within rigorous duration limits to protect this cave's ancient balance.
+<<<SCENE 3: The Descent>>>
+To enter the cave today, you squeeze through tight passages half-flooded with warm water and sticky mud. Your headlamp cuts through absolute darkness as you reach the first air-bell, a pocket of trapped atmosphere resting above the partially submerged pathways. The gas concentrations shift as you move deeper into the dark, where lake water dissolved oxygen measures only nine to sixteen micromolar at the surface, dropping below one micromolar underneath three to four centimeters before becoming entirely anoxic. Sulfide concentrations reach five hundred micromolar in the water. The surrounding air composition ranges from seven to ten percent oxygen, two to three point five percent carbon dioxide, and one to two percent methane, alongside high levels of hydrogen sulfide and ammonia. Researchers can work for only a few hours at a time before the toxic environment forces them back to the surface.
+<<<SCENE 4: The Chemistry of Isolation>>>
+Warm water pushes up from deep below, rising through cracks too narrow for any person. It carries the smell of rotten eggs and the stuff of ancient air — sulfur, methane, ammonia. This water has been cooking underground for millions of years. When it reaches the lower chambers, it spreads across the walls and pools. There, slimy mats of bacteria wait. They don't need sunlight. They eat the chemicals in the water, turning poison into food. Each chamber has its own mix of microbes, shaped by the gases trapped above the water. Some mats float like wet paper on the surface. Others cling to the walls, yellow and thick. Still others coat rocks underwater. The water keeps rising, slow and steady, and the mats keep growing. This is how the cave feeds itself, sealed away from the world above.
+<<<SCENE 5: Life Without Light>>>
+The water carries methane and sulfur down into the mud. There, microbes go to work. Some eat the methane. Others breathe the sulfur. They pass energy back and forth, like a bucket line. This builds the slimy mats coating the walls and floor. Tiny crustaceans and worms come to graze on that living carpet. Leeches and spiders wait in the dark for the grazers. The biggest hunter is a centipede, pale and blind, as long as your thumb. It all starts with those invisible workers in the sediment.
+<<<SCENE 6: The Blind Grazer and the Water Scorpion>>>
+These primary consumers include various rotifers, nematodes, and crustaceans like copepods, ostracods, amphipods, and isopods that browse the bacterial mats, alongside earthworms, flatworms, and the cave's only snail, Heleobia dobrogica, which arrived slightly over two million years ago during an ice age. Aquatic predators hunt in the black water, including Haemopis caeca leeches and Nepa anophthalma, the only cave-adapted water scorpion in the world that hunts by touch. On land, springtails, millipedes, and isopods graze the wall biofilms, while pseudoscorpions, spiders, beetles, and other centipedes pick off the grazers. The largest invertebrate predator and animal in the cave is a troglobitic, venomous centipede measuring forty-six to fifty-two millimeters. Described by scientists in 2020 as Cryptops speleorex, meaning king of the cave, it was confirmed by DNA analysis to have evolved into a distinct lineage over millions of years.
+<<<SCENE 7: The King of the Cave>>>
+That find went out to the world. Scientists from several countries published the discovery of the cave's top predator. Then they gave him a name to match his rank. Nothing down here outranks him, so the choice was easy: the king of the cave. The title is his by right. Some of the cave's animals also live in the world above, but he has never been found anywhere else. His whole kingdom is this one cave, every last corner of it. With his naming, the count of animals living only here rose to thirty-five. A realm of his own, and a crown to go with it. For now, the crown stays with the centipede.
+<<<SCENE 8: Partners in the Dark>>>
+Down here, nothing survives alone. A little amphipod — think of a tiny shrimp — wears a coat of bacteria on its legs and feelers. It's a special strain, not the same ones floating in the mats. Those bacteria might scrub the water clean around it, or help it catch energy in the dark. Leeches and cave isopods carry helpers in their guts, bacteria that break down food. Even the microbes trade work. One kind turns sulfur into sulfate, feeding others. Another eats methane and leaves carbon for the rest. It's all give and take. Fungi grow on dead things, on wet walls, in isopod droppings. A couple of species show up only in one air pocket, Air-bell Two. We don't know if they're natives or came on a researcher's boot.
+<<<SCENE 9: A Window to Early Earth>>>
+The air down here feels like a time machine. It holds seven to ten percent oxygen, along with carbon dioxide, methane, and that rotten-egg smell of hydrogen sulfide. Scientists say the conditions resemble primordial Earth and serve as an analogue for extraterrestrial ecosystems. Tiny creatures swim and crawl through this poisonous soup, and they have cells with nuclei, like ours. Figuring out how they survive teaches us how complex life got its start. This cave is also a stand-in for alien worlds. Jupiter's moon Europa and Saturn's Enceladus hide oceans under ice, cut off from the sun. If anything lives there, it probably works the same way — feeding on chemicals, not light. Movile gives us a map for that search.
+<<<SCENE 10: The Fragile Seal>>>
+That delicate seal faces rising threats from above as expanding human settlements near the coast bring sewage lines and septic tanks that could alter water chemistry and disrupt the microbial base. Human visitors also introduce risks, since every breath a researcher takes releases oxygen and foreign microbes into the subterranean air. To safeguard this fragile balance, access is tightly managed by the GESS Lab in Mangalia and local authorities, permitting only a few entries each year with sterilized gear and strict time limits. Conservation is an urgent necessity rather than an abstract concept, because a single contamination event could wipe out millions of years of unique evolutionary history in days.
+<<<SCENE 11: What Waits Deeper>>>
+Hydrothermal water rises through fractures too narrow for human passage, feeding chambers where bacterial communities shift from room to room, hinting at further gradients and niches yet to be mapped. The fractures admit only fluid, not explorers. Microbial assemblages reorganize across subtle thresholds of chemistry, each chamber a distinct ecosystem. Each expedition adds species unknown to science, extending a catalogue still incomplete. Protection falls to the GESS Lab, which mandates sterilized equipment and sharply limited visit durations to safeguard the cave's ancient equilibrium. Downward, the water still rises, driving reactions no sunlight touches, and the cave keeps its secrets, revealing them only to those who wait.
+
+========== RAW SOURCES ==========
+### SOURCE S1: Movile Cave
+https://en.wikipedia.org/wiki/Movile_Cave
+
+Movile Cave
+https://en.wikipedia.org/wiki/Movile_Cave
+
+Movile Cave (Romanian: Peștera Movile) is a cave near Mangalia, Constanța County, Romania discovered in 1986 by Cristian Lascu during construction work a few kilometers from the Black Sea coast. It is notable for its unique subterranean groundwater ecosystem abundant in hydrogen sulfide and carbon dioxide, but low in oxygen. Life in the cave has been separated from the outside for the past 5.5 million years and it is based completely on chemosynthesis. Due to its extreme environment, access to Movile Cave is strictly controlled, and a limited number of researchers have permission to study its conditions.
+
+Similar caves where life partly or fully depends on chemosynthesis have been found in Ein-Nur Cave and Ayalon Cave (Israel), Frasassi Caves (Italy), Melissotrypa Cave (Elassona municipality, Greece), Tashan Cave (Iran), caves in the Sharo-Argun Valley in the Caucasus Mountains, Lower Kane Cave and Cesspool Cave (Wyoming and Alleghany County, VA, USA), and Villa Luz Cave (Mexico).
+
+
+== Description ==
+Movile Cave is a network of paths in limestone that are approximately 200 metres (660 ft) long, with portions that are partially or fully submerged by hydrothermal waters. The temperature of the air and water is a constant 21 °C (70 °F) and the relative humidity is about 100%. Access to the cave is limited to a few researchers per year, to minimize external impact on the delicate ecosystem.
+The air in the cave is extremely different from the outer atmosphere. The level of oxygen is only a third to half of the concentration found in open air (7–10% O2 in the cave atmosphere, compared to 21% O2 in air), and about 100 times more carbon dioxide (2–3.5% CO2 in the cave atmosphere, versus 0.04% CO2 in air). It also contains 1–2% methane (CH4) and both the air and waters of the cave contain high concentrations of hydrogen sulfide (H2S) and ammonia (NH3). The lake waters only contain as little as 9–16 μM dissolved oxygen at the surface; <1 μM below 3–4 cm. As depth increases in the lake, the water becomes completely anoxic.
+
+
+== Biogeochemical cycling ==
+Movile Cave is chemically characterized by high concentrations of sulfide, with levels reaching up to 500 μM. This highly anaerobic, sulfur-rich environment shares several similarities with deep-sea hydrothermal vents, where sulfur oxidation plays a central role in energy production. The cave's biochemical processes are driven by aerobic elemental sulfur-oxidizing bacteria, which serve as the primary producers of biomass for the ecosystem.
+Though they are less abundant, methylotrophs and diazotrophs are also important primary producers that feed on methane and contribute to the cave's carbon and nitrogen cycling.
+
+
+== Geology ==
+Movile Cave is classified as a karst cave that formed through weathering and dissolution of carbonate rocks in view of acidic groundwater over millennia. A term for this is hypogene speleogenesis, which would allow the formation of an entire system of caves isolated from surface influences for about 5.5 million years. Most caves have at least some surface exposure, but Movile Cave is sealed, establishing an extreme but stable ecosystem. Such geological isolation is what sustains a chemosynthesis-based ecosystem, which is unique.
+
+
+== Biology ==
+Movile Cave supports a complex ecosystem built upon chemosynthetic bacteria. These bacteria derive energy from oxidizing hydrogen sulfide and methane, forming the base of the food web. This makes the cave one of the few known ecosystems that do not rely on sunlight as a source of primary production. Similar chemosynthetic ecosystems have been found in Ayalon Cave and Villa Luz Cave.
+The cave is known to contain 57 animal species, among them leeches, spiders, pseudoscorpions, woodlice, centipedes (Cryptops speleorex), water scorpions (Nepa anophthalma), and a single species of snail. Of these, 37 are endemic. While animals have lived in the cave for 5.5 million years, not all of them arrived simultaneously. One of the most recent animals recorded is the cave's only species of snail, Heleobia dobrogica, which has inhabited the cave for slightly more than 2 million years.
+
+
+=== Adaptations to extreme environment ===
+The organisms within Movile Cave have gained unique adaptations in order to survive its extreme chemosynthetic environment. Many of these species lack functional eyes, as vision is not necessary in complete darkness. As a replacement, many species develop enhanced mechanosensory and chemosensory awareness that enables species to detect food and move in the darkness.
+Due to the high concentration of toxic gases, many organisms have developed physiological mechanisms in order to tolerate the elevated carbon dioxide and hydrogen sulfide levels. Some species exhibit specialized respiratory adaptations that increase the efficiency of oxygen extraction from the cave's low oxygen atmosphere.
+
+
+=== Key species and food web ===
+Among the key species found in Movile Cave are leeches, troglobitic (species that only live in caves and have fully adapted to it) centipedes, and cave-adapted spiders. Many of these organisms are reliant on the microbial production of chemosynthetic bacteria, with grazers feeding on bacterial biofilms and higher level consumers preying on the primary consumers.
+
+
+==== Aquatic fauna ====
+
+Aquatic invertebrates in Movile Cave include:
+
+Meiofauna species: rotifers, nematodes, polychaetes.
+Crustaceans: copepods, ostracods, amphipods, and isopods.
+Gastropods: Heleobia dobrogica from family Moitessieriidae.
+True bugs: Nepa anophthalma from family Nepidae (water scorpions) – the only cave-adapted water scorpion in the world.
+Leeches: Haemopis caeca.
+Earthworms: Helodrilus sp.
+Flatworms: Dendrocoelum obstinatum
+Due to the sealed environment of the cave, trophic chains present are extremely simple in comparison to comparable food webs aboveground. Its base is made up of bacterial biofilms, which are taken up by
+
+Terrestrial – Archiboreoiulus serbansarbui, Trachelipus troglobius, Armadillidium tabacarui,
+Aquatic – Helodrilus sp., Niphargus racovitzai, Niphargus dancaui.
+These primary consumers are then predated on by secondary consumers and top predators, including:
+
+Terrestrial – Medon dobrogicus, Agraecina cristiani, Cryptops speleorex
+Aquatic – Nepa anophthalma, Haemopis caeca
+
+
+==== Terrestrial fauna ====
+The terrestrial ecosystem present within the cave is composed of a variety of isopod, spider, pseudoscorpions, acarian, chilopods, millipedes, springtails, dipluran, and beetle species. The largest invertebrate and top predator in the cave is the centipede Cryptops speleorex, which constantly roams the cave for prey, from collembolan or coleoptera species to isopods. Other centipedes (Geophilus sp., Clinopodes carinthiacus) are also amongst the top predators in the cave.
+The largest species diversity and density within the cave is found within the "Lake Room", containing many species of millipedes (Archiboreoiulus serbansarbui, Strongylosoma jaqueti), isopods (Trachelipus troglobius), and water scorpions (Nepa anophthalma), likely due to the presence of O2 in the chamber. In contrast, primarily isopods (Caucasonethes vandeli pygmaeus, Armadillidium tabacarui) are found in oxygen absent chambers.
+
+
+== Microbiology ==
+The Movile Cave represents a distinct habitat that shelters a multidisciplinary community of microbial eukaryotes adapted to very specific low-oxygen, high-sulfide, and methane-saturated environments. Their significance in ecosystem stability is as a result of their communities and association with chemosynthetic bacteria and archaea.
+
+
+=== Prokaryotes ===
+The Movile Cave's unique groundwater system supports a complex community of chemoautotrophic primary producers. The different "rooms" of the cave have distinctive chemo-physiological conditions, allowing for the cultivation of unique bacterial genera in each environment.
+
+
+==== Biofilm-associated bacterial community ====
+The surface waters and most of the cave walls are covered in varying sizes of bacterial biofilms ranging from small, white floating patches in the Lake Room and Air-bell I to yellowish biofilms up to 2 cm (3⁄4 in) thick found in Air-bell II.
+Because of differing atmospheric conditions throughout the cave, the sizes and community compositions of biofilms differ significantly by location, resulting in metabolically related microbial communities forming at specific cave sites. Preliminary studies of cave microbial mats revealed metabolically active methylotrophs and sulfur oxidizers, suggesting a lithotrophy-dominated ecosystem.
+Kumaseran et al. discovered the representative species Ca. Methylomas sp. LWB in microbial mats, presenting evidence for aerobic methylotrophy in the cave.
+Similar studies by Aerts et al. found complex groups of unique genera in biofilm samples collected at 3 sub-locations:
+
+(1) from floating (surface) biofilms in Air-bell II
+(2) from wall biofilms in Air-bell II
+(3) from submerged biofilms on rocks below Air-Bell I
+The identified microbial community from those samples are dominated by unique chemoautotrophic genera:
+
+(1) Air-bell II surface (floating) biofilm:
+Aquimonas – promotes denitrification, keystone genus to determine biofilm stability
+Methylophilaceae – methanol and methylamine reducer
+Rhodomicrobium – iron oxidizing purple non-sulfur bacteria, using HS- as an alternate electron acceptor
+(2) Air-bell II wall biofilm:
+Woodsholea – halophilic bacteria, unclear metabolism
+(3) Air-bell I submerged biofilm:
+Nitrospiraceae – genus of ammonia and nitrite oxidizers
+
+
+==== Cave water-associated bacterial community ====
+Cave lake water samples reveal an equally complex microbial ecosystem of methanotrophs and sulfur-oxidizers, providing substrates to support life for microbes and invertebrates. Methanotrophic strains belonging to genera Methylomonas, Methylococcus, Methylocystis/Methylosinus were found to be dominant methanotrophs in water samples and encode key methane monooxygenase genes, pmoA and mmoX. Members of the sulfur-oxidizer genera Thiovulum were much more abundant and more metabolically active in Air-bell II than the Lake Room, but are dominant in both hypoxic and normoxic cave lake waters. The newly proposed species Ca. Thiovulum stygium is found to possess nitrate reduction operons (nar and nap) as well as polysulfide reductase and sulfite exporter genes (nrfD and tauE respectively), suggesting its multifunctionality as an aerobic and anaerobic sulfide oxidation. Surface waters in the Lake Room had a diverse community of genera Sphingobacterium, Stenotrophomonas and Thiovirga, while deep waters between Air-bell I and II had a high concentration of acidophilic species, mostly related to the genus Acinetobacter.
+
+
+==== Sediment-associated bacterial community ====
+Although Movile Cave sediments were initially thought to be mostly anoxic, recent metagenomic analyses reveal potential for microoxic sedimentary environments, primarily driven by chemolithoautotrophic processes and microbial commensalism. High abundances of microorganisms belonging to the aerobic iron-oxidizing bacterial family Gallionellaceae were found in sediment samples, specifically members of the genera Sideroxydans and Gallionella. This discovery, along with the detection of methane monooxygenase genes, suggested the possibility of proteobacterial aerobic methylotrophy as a relevant metabolic pathway for sedimentary bacterial communities.
+Sedimentary microbial communities can differ depending on their proximity to Movile Cave lakewater and cultivates microniches with varying metabolic relationships. Sulfur oxidation is found to be dominant processes in lakeside sediments, evidenced by complete pathways present in the order Thiohalomonadales and family Arcobateraceae.
+Products of sulfur respiration coupled with hydrogen sulfide were found in lake-distant samples, however a full oxidation pathway could not be metagenomically assembled. Nitrogen respiration and denitrification are also key metabolic drivers in Movile Cave sediments, though most pathways are incomplete. In lake-proximal samples, genes encoding ammonia monooxygenase subunits were related to the order Methylococcales. Genes for the first and second steps of dissimilatory nitrogen reduction to ammonia (DNRA) were found in lake-proximal and -distal samples, and closely associated with phyla Acidobacteriota, Planctomycetota, and Gammaproteobacteria.
+Genes associated with methane (CH4) and carbon dioxide (CO2) fixation have been found at both lake-distal and lake-proximal sediments. All subunits of particulate methane monooxygenase (pMMO) could be encoded from genes related to the family Methylococcales, thus suggesting the potential of methanotrophy occurring in the cave.
+Predictive gene associations have also linked CO2 fixation processes with several taxonomic classes:
+
+Chloroflexota – phylum comprising mainly thermophiles
+Micrarchaeota – phylum of acidophilic archaea (Kadnikov et al., 2020)
+Methylocella – genus of class Alphaproteobacteria comprising facultative acidophilic methanotrophs (Dedysh et al., 2005)
+Order Dongiales, formerly known as family Rhodospirillaceae, a group of non-sulfur purple bacteria(Baldani et al., 2014)
+Thiohalomonadales – order of class Gammaproteobacteria comprising mainly moderate halophiles (Sorokin et al., 2007)
+
+
+=== Eukaryotes ===
+Movile Cave hosts a wide range of eukaryotic organisms such as fungi and protists, which are the key eukaryotic groups within microbial mats. Protists are mainly involved as decomposers and oxygen producers within the Movile cave. The most dominant eukaryotic supergroups in Movile cave include alveolates (e.  ciliates, stramenopiles (e. g. bicosoecids) and Excavata (e. g. jakobids). Within these groups, Alveolata and Strameophiles is revealed to be more abundant in microbial mats, while Excavata primarily dominated the plankton fraction of the oxygen-depleted water column.
+
+
+==== Alveolata ====
+Alveolata are abundant in the microbial mats and plankton as keystone grazers in Movile cave, regulating bacterial populations and promoting organic matter turnover. Alveolate sequences found in the cave were mostly associated with ciliates, with few that belonged to phylum Apicomplexa. Within Apicomplexa, the most dominant group found were gregarines, namely Ancora spp. Dinoflagellates and a small number of parasitic perkinsids were present, but not as abundant. Interestingly, some sequences were related to photosynthetic species, but considering the anoxic conditions within the cave, they may be feeding on bacteria instead. The majority of the alveolate sequences were spread across different classes of ciliates, with three abundant classes—Armophorea, Phyllopharyngea and Oligohymenophorea. Armophorea mainly includes ciliates that thrive in anaerobic or microaerophilic environments, with sequences linked to anaerobic metopids and some may have parasitic lifestyles. A novel clade under class Phyllopharyngea was the most abundant in cave ecosystems, and represents a new possible ciliate group. The class Oligohymenophorea had the greatest diversity, having numerous genetic sequences resembling anoxic or suboxic species.
+
+
+==== Stramenopiles ====
+Stramenopiles (also known as heterokonts) are another dominant group that include primary bicosoecids associated mainly with microbial mats and are crucial to organic matter decomposition and nutrient recycling. Stramenophiles found in the Movile Cave were also very diverse, and clustered into three abundant groups—Bicosoecids, Labyrinthulids, and Chrysophytes. Most abundant and diverse clades found within these groups were Bicosoecids, including 156 sequences while also sharing similarities with another environmental sequence from a shallow subtropical lake. Consistent with the cave's low-oxygen conditions, the environmental sequences most closely related to the Movile OTUs were sourced from oxygen-deprived habitats or species that thrive in microaerophilic or anaerobic conditions. Furthermore, diatom clades such as MOV-ST-4 and MOV-ST-5 that were found along Chrysophytes, are depicted to be heterotrophic lineages that are adapted to the cave ecosystem. Additional heterotrophic groups identified include Opalomonadea and MAST-3 clades, along with saprophytic Labyrinthulids and bicosoecids all adapted to the nutrient-poor and anoxic cave environment.
+
+
+==== Excavata ====
+Excavates in the Movile Cave were very diverse, with gene sequence similarities that averaged around 70-75%. Most sequences were related to the Stygiellidae family, including the genera Stygiella and Velundella, mainly inhabiting anoxic, sulfide- and ammonium-rich marine environments. However, the most abundant and diverse clade, MOV-EX-3 formed a distinct lineage to jakobids, and some raised a possibility of a new jakobid family.
+
+
+==== Fungi ====
+A total of 123 microfungal species have been identified within the Movile Cave ecosystem, with a notably high occurrence of microfungal spores. Of these, 96 species were detected exclusively inside the cave. 90 species were found in the dry sections, including 51 from cave air, 42 from cave sediments, and 41 from various substrates such as dead invertebrates, corroded cave walls, and isopod feces. Airbell II contained 28 fungal species in which 23 species were present in sediments and 9 in the floating microbial mat. While most fungal species were widely distributed across the cave's underground habitats, two species including an undescribed species of Aspergillus sect. Candidisa and Talaromyces ruber were found exclusively in the sediments of Airbell II, while one species was found exclusively in the microbial mat in Airbell II. Due to a lack of fungal surveys following the cave's initial discovery in 1986, it remains uncertain whether these fungi are native or were introduced through contamination by researchers.
+
+
+== Symbiotic relationships ==
+Some organisms in Movile Cave, including some invertebrate species, are dependent on symbiotic associates with chemosynthetic microorganisms. Some species, including cave-adapted isopods and leeches directly feed on microbial biofilms via their mouths, while others host endosymbiotic bacteria in their guts which aid both digestion and nutrient absorption.
+
+
+=== Microbe-microbe symbiosis ===
+Resident microorganisms of Movile Cave have both mutualistic and competitive interactions that balance the ecosystem equilibrium. Mutualism is evident between certain microbial populations, mainly the chemosynthetic bacteria, with these organisms being primarily involved in nutrient cycling. For example, the sulfur-oxidizing bacteria such as Beggiatoa and Thiobacillus oxidize hydrogen sulfide to sulfate, providing materials needed by other microbial communities. Similarly, Methanotrophic bacteria like Methylomonas oxidize methane and contribute organic carbon to heterotrophic microorganisms. These cooperative interactions create stable microbial mats, the high-energy foundation of the cave food web.
+
+
+=== Microbe-invertebrate symbiosis ===
+Two species of the groundwater amphipod genus Niphargus have been observed in Movile Cave. One specimen of the species Niphargus cf. stygius found in Movile Cave was observed in an ectosymbiotic relationship with sulfur-oxidizing Thiothrix bacteria, a genus of bacteria known to thrive in inverse sulfur-oxygen gradients, and have been observed in ectosymbiotic relationships with invertebrates in hydrothermal vent locations. Thiothrix was found primarily attached to the hairs and spines on the amphipods' legs and antennae. These epibionts were discovered through genetic sequencing to be genetically different from the free-living Thiothrix found in microbial mats within Movile Cave, suggesting the epibionts have adapted to living on Niphargus cf. stygius. This association suggests an ecological interaction, where the bacteria may play a role in nutrient acquisition or protection against pathogens in the nutrient-poor, sulfur-rich cave environment.
+
+
+== Evolutionary significance ==
+The long-term isolation of Movile Cave has led to unique evolutionary adaptations of its microorganisms and eukaryotic communities. They have undergone genetic divergence in small isolated populations and established novel symbioses, such as those between invertebrates and sulphur-oxidizing bacteria. Studying these systems provides insights into the early evolution of eukaryotes with an interest in protists adapted to anoxic conditions. In this respect, Movile Cave also provides an excellent terrestrial analogue for deep-sea hydrothermal vents and extraterrestrial ecosystems, favouring the scenario of life existing subsurface beneath moons like Europa or Enceladus.
+
+
+
+### SOURCE S2: BBC Earth | Environment, Climate Change, AI, Food, Health, Social, & Technology
+http://www.bbc.com/earth/story/20150904-the-bizarre-beasts-living-in-romanias-poison-cave
+
+BBC Earth | Environment, Climate Change, AI, Food, Health, Social, & Technology
+http://www.bbc.com/earth/story/20150904-the-bizarre-beasts-living-in-romanias-poison-cave
+
+Title: BBC Earth | Environment, Climate Change, AI, Food, Health, Social, & Technology
+
+URL Source: http://www.bbc.com/earth/story/20150904-the-bizarre-beasts-living-in-romanias-poison-cave
+
+Final URL: https://www.bbc.com/future-planet
+
+Markdown Content:
+[Skip to content](https://www.bbc.com/future-planet#bbc-main)
+
+[Watch Live](https://www.bbc.com/watch-live-news/)
+
+[](https://www.bbc.com/)
+
+*   [Home](https://www.bbc.com/) 
+*   [News](https://www.bbc.com/news) 
+*   [Sport](https://www.bbc.com/sport) 
+*   [Business](https://www.bbc.com/business) 
+*   [Technology](https://www.bbc.com/technology) 
+*   [Health](https://www.bbc.com/health) 
+*   [Culture](https://www.bbc.com/culture) 
+*   [Arts](https://www.bbc.com/arts) 
+*   [Travel](https://www.bbc.com/travel) 
+*   [Earth](https://www.bbc.com/future-planet) 
+*   [Audio](https://www.bbc.com/audio) 
+*   [Video](https://www.bbc.com/video) 
+*   [Live](https://www.bbc.com/live) 
+*   [Documentaries](https://www.bbc.com/video/docs) 
+
+*   [Watch Documentaries](https://www.bbc.com/video/docs/category/earth) 
+*   [Science](https://www.bbc.com/innovation/science) 
+*   [Natural Wonders](https://www.bbc.com/future-planet/natural-wonders) 
+*   [Climate Solutions](https://www.bbc.com/future-planet/solutions) 
+*   [Sustainable Business](https://www.bbc.com/future-planet/sustainable-business) 
+*   [Green Living](https://www.bbc.com/future-planet/green-living) 
+
+Site search 
+
+[Home](https://www.bbc.com/)
+
+News
+
+[Sport](https://www.bbc.com/sport)
+
+Business
+
+Technology
+
+[Health](https://www.bbc.com/health)
+
+Culture
+
+Arts
+
+Travel
+
+Earth
+
+Audio
+
+Video
+
+Live
+
+Documentaries
+
+[Weather](https://www.bbc.com/weather)
+
+[Newsletters](https://www.bbc.com/newsletters)
+
+[Watch Live](https://www.bbc.com/watch-live-news/)
+
+# Earth
+
+[![Image 1](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 2: An older man in a blue t shirt and black rucksack leans against a concrete white pillar in the shade drinking from a bottle of water. The background is blurred but appears sunny with buses, cyclists and pedestrians visible](https://ichef.bbci.co.uk/news/480/cpsprodpb/3d2f/live/6a0eb340-f4f1-11f1-a11e-7d1d67700488.jpg.webp) ## Why scientists 'truly shocked' by record 2027 heat forecast El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.](https://www.bbc.com/news/articles/cmp3v6yr055no)
+
+[![Image 3](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 4: An aerial view of the huge Wallis Annenberg Wildlife Crossing in Southern California, which covers 10 lanes of traffic and is covered in green vegetation (Credit: Getty images)](https://ichef.bbci.co.uk/images/ic/480x270/p0pv0h8b.jpg.webp) ## 10 quiet climate and nature wins in 2026](https://www.bbc.com/future/article/20261218-10-quiet-climate-and-nature-wins-in-2026)
+
+[![Image 5](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 6: The Moon's surface, marked with craters, fills half of this image taken from space. The Earth appears as a crescent behind the Moon, as most of the planet is cast in shadow. The rest of the photo is black.](https://ichef.bbci.co.uk/news/480/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg.webp) ## Seven of the biggest scientific discoveries this year - and an exclusive reveal](https://www.bbc.com/news/articles/cwlym70y08n7o)
+
+[![Image 7](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 8: A southern elephant seal pup explores a rock pool (Credit: Matty Smith/ Ocean Photographer of the Year)](https://ichef.bbci.co.uk/images/ic/raw/p0pbf3jp.jpg.webp) ## 10 of the most striking ocean images of 2026](https://www.bbc.com/future/article/20260911-10-of-the-most-striking-ocean-images-of-2026)
+
+* * *
+
+## [Documentaries](https://www.bbc.com/video/docs)
+
+[![Image 9](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 10: Wonders of the World I Can't See](https://ichef.bbci.co.uk/images/ic/480x270/p0ppy751.jpg.webp) ### Wonders of the World I Can't See](https://www.bbc.com/video/docs/series/10372050)
+
+[![Image 11](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 12: Wilderness with Simon Reeve](https://ichef.bbci.co.uk/images/ic/480x270/p0pnjfg8.jpg.webp) ### Wilderness with Simon Reeve](https://www.bbc.com/video/docs/series/10299211)
+
+[![Image 13](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 14: Lost Gods of Easter Island](https://ichef.bbci.co.uk/images/ic/480x270/p0pnj6kb.jpg.webp) ### Lost Gods of Easter Island](https://www.bbc.com/video/docs/series/10372043)
+
+[![Image 15](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 16: Snow Bears](https://ichef.bbci.co.uk/images/ic/480x270/p0pjc3dr.jpg.webp) ### Snow Bears](https://www.bbc.com/video/docs/series/10345377)
+
+[![Image 17](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 18: Human](https://ichef.bbci.co.uk/images/ic/480x270/p0p9s2xv.jpg.webp) ### Human](https://www.bbc.com/video/docs/series/10334556)
+
+[![Image 19](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 20: The Secret Life of Trees](https://ichef.bbci.co.uk/images/ic/480x270/p0m2bl9j.jpg.webp) ### The Secret Life of Trees](https://www.bbc.com/video/docs/series/10240204)
+
+[![Image 21](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 22: The Mystery of Dark Energy](https://ichef.bbci.co.uk/images/ic/480x270/p0p3yz4w.jpg.webp) ### The Mystery of Dark Energy](https://www.bbc.com/video/docs/series/10331965)
+
+[![Image 23](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 24: The Secret Life of Rockpools](https://ichef.bbci.co.uk/images/ic/480x270/p0p3xcqf.jpg.webp) ### The Secret Life of Rockpools](https://www.bbc.com/video/docs/series/10331962)
+
+* * *
+
+## More climate news
+
+## [Storm Eric brings snow and ice for parts of the UK](https://www.bbc.com/news/articles/c9vgg7l80jjdo)
+
+## [Kashmir's locals become lifeline for tourists stranded in snowfall](https://www.bbc.com/news/articles/c5x220xz21k4o)
+
+## [Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles](https://www.bbc.com/news/articles/cw622g1xkmn2o)
+
+## [Kashmir avalanches kill at least 72 people](https://www.bbc.com/news/articles/cw0778394981o)
+
+* * *
+
+## [Future Planet](https://www.bbc.com/future/tags/future-planet)
+
+[![Image 25](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 26: Three hoatzins sit on a tree branch, their backs to the camer and their head turned to look at it. They have orange heads with upright feathers, red eyes and blue faces (Credit: Arturo Bullard)](https://ichef.bbci.co.uk/images/ic/480x270/p0psrhwb.jpg.webp) ## The Amazonian 'stinkbird': The bizarre bird that eats like a cow The hoatzin hatches with claws on its wings, crawls up trees, swims before it can fly – and digests food like a cow. Its evolution still stumps scientists.](https://www.bbc.com/future/article/20261211-the-amazonian-stinkbird-the-bizarre-bird-that-eats-like-a-cow)
+
+[![Image 27](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 28: Aerial view of a sinkhole 
+
+### SOURCE S3: scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/
+https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/
+
+scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/
+https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/
+
+Title: New Centipede Discovered on Top of Food Chain in Hellish Ecosystem of a Sulfur-Soaked Romanian Cave
+
+URL Source: https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/
+
+Published Time: 2020-12-16T16:45:22+00:00
+
+Markdown Content:
+[Close Menu](https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/#)
+
+[Facebook](https://www.facebook.com/scitechdaily)[X (Twitter)](https://twitter.com/SciTechDaily1)[Instagram](https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/#)
+
+[![Image 1: SciTechDaily](https://scitechdaily.com/images/scitechdaily-logo-flat-40.png)](https://scitechdaily.com/ "SciTechDaily")
+
+*   [Biology](https://scitechdaily.com/news/biology/)
+*   [Chemistry](https://scitechdaily.com/news/chemistry/)
+*   [Earth](https://scitechdaily.com/news/earth/)
+*   [Health](https://scitechdaily.com/news/health/)
+*   [Physics](https://scitechdaily.com/news/physics/)
+*   [Science](https://scitechdaily.com/news/science/)
+*   [Space](https://scitechdaily.com/news/space/)
+*   [Technology](https://scitechdaily.com/news/technology/)
+
+[Facebook](https://www.facebook.com/scitechdaily)[X (Twitter)](https://twitter.com/SciTechDaily1)[Pinterest](https://www.pinterest.com/scitechdaily/)[YouTube](https://www.youtube.com/@SciTechDaily)[RSS](https://scitechdaily.com/feed/)
+
+[](https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/# "Switch to Dark Design - easier on eyes.")[](https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/# "Switch to Light Design.")
+
+[](https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/# "Search")
+
+[![Image 2: SciTechDaily](https://scitechdaily.com/images/scitechdaily-logo-flat-40.png)](https://scitechdaily.com/ "SciTechDaily")
+
+[](https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/# "Switch to Dark Design - easier on eyes.")[](https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/# "Switch to Light Design.")
+
+[](https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/# "Search")
+
+[Home](https://scitechdaily.com/)»[Biology](https://scitechdaily.com/news/biology/)»New Centipede Discovered on Top of Food Chain in Hellish Ecosystem of a Sulfur-Soaked Romanian Cave
+
+[Biology](https://scitechdaily.com/news/biology/)
+
+# New Centipede Discovered on Top of Food Chain in Hellish Ecosystem of a Sulfur-Soaked Romanian Cave
+
+By Pensoft Publishers December 16, 2020[14 Comments](https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/#comments)3 Mins Read
+
+[Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F "Share on Facebook")[Twitter](https://twitter.com/intent/tweet?url=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F&text=New%20Centipede%20Discovered%20on%20Top%20of%20Food%20Chain%20in%20Hellish%20Ecosystem%20of%20a%20Sulfur-Soaked%20Romanian%20Cave "Share on X (Twitter)")[Pinterest](https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F&media=https%3A%2F%2Fscitechdaily.com%2Fimages%2FCryptops-speleorex.jpg&description=New%20Centipede%20Discovered%20on%20Top%20of%20Food%20Chain%20in%20Hellish%20Ecosystem%20of%20a%20Sulfur-Soaked%20Romanian%20Cave "Share on Pinterest")[Telegram](https://t.me/share/url?url=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F&title=New%20Centipede%20Discovered%20on%20Top%20of%20Food%20Chain%20in%20Hellish%20Ecosystem%20of%20a%20Sulfur-Soaked%20Romanian%20Cave "Share on Telegram")[LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F "Share on LinkedIn")[WhatsApp](https://wa.me/?text=New%20Centipede%20Discovered%20on%20Top%20of%20Food%20Chain%20in%20Hellish%20Ecosystem%20of%20a%20Sulfur-Soaked%20Romanian%20Cave%20https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F "Share on WhatsApp")[Email](mailto:?subject=New%20Centipede%20Discovered%20on%20Top%20of%20Food%20Chain%20in%20Hellish%20Ecosystem%20of%20a%20Sulfur-Soaked%20Romanian%20Cave&body=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F "Share via Email")[Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F&title=New%20Centipede%20Discovered%20on%20Top%20of%20Food%20Chain%20in%20Hellish%20Ecosystem%20of%20a%20Sulfur-Soaked%20Romanian%20Cave "Share on Reddit")[](https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/# "Show More Social Sharing")
+
+Share
+
+[Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F "Facebook")[Twitter](https://twitter.com/intent/tweet?url=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F&text=New%20Centipede%20Discovered%20on%20Top%20of%20Food%20Chain%20in%20Hellish%20Ecosystem%20of%20a%20Sulfur-Soaked%20Romanian%20Cave "Twitter")[LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F "LinkedIn")[Pinterest](https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F&media=https%3A%2F%2Fscitechdaily.com%2Fimages%2FCryptops-speleorex.jpg&description=New%20Centipede%20Discovered%20on%20Top%20of%20Food%20Chain%20in%20Hellish%20Ecosystem%20of%20a%20Sulfur-Soaked%20Romanian%20Cave "Pinterest")[Telegram](https://t.me/share/url?url=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F&title=New%20Centipede%20Discovered%20on%20Top%20of%20Food%20Chain%20in%20Hellish%20Ecosystem%20of%20a%20Sulfur-Soaked%20Romanian%20Cave "Telegram")[Email](mailto:?subject=New%20Centipede%20Discovered%20on%20Top%20of%20Food%20Chain%20in%20Hellish%20Ecosystem%20of%20a%20Sulfur-Soaked%20Romanian%20Cave&body=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F "Email")[Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fscitechdaily.com%2Fnew-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave%2F&title=New%20Centipede%20Discovered%20on%20
+
+### SOURCE S4: digitaljournal.com/science/movile-cave-in-romania-has-an-ecosystem-unlike-any-other-on-earth/article/466274
+http://www.digitaljournal.com/science/movile-cave-in-romania-has-an-ecosystem-unlike-any-other-on-earth/article/466274
+
+digitaljournal.com/science/movile-cave-in-romania-has-an-ecosystem-unlike-any-other-on-earth/article/466274
+http://www.digitaljournal.com/science/movile-cave-in-romania-has-an-ecosystem-unlike-any-other-on-earth/article/466274
+
+Title: Page not found - Digital Journal
+
+URL Source: http://www.digitaljournal.com/science/movile-cave-in-romania-has-an-ecosystem-unlike-any-other-on-earth/article/466274
+
+Final URL: https://www.digitaljournal.com/science/movile-cave-in-romania-has-an-ecosystem-unlike-any-other-on-earth/article/466274
+
+Warning: Target URL returned error 404: Not Found
+
+Markdown Content:
+[Skip to content](https://www.digitaljournal.com/science/movile-cave-in-romania-has-an-ecosystem-unlike-any-other-on-earth/article/466274#wp--skip-link--target)
+
+*   [Facebook](https://www.facebook.com/digitaljournal)
+*   [Instagram](https://www.instagram.com/digitaljournal)
+*   [X](https://x.com/digitaljournal)
+*   [LinkedIn](https://www.linkedin.com/company/digital-journal/)
+
+Search 
+
+[![Image 1: Digital Journal](https://www.digitaljournal.com/wp-content/uploads/2025/05/Digital-Journal-Logo-e1745859786345.png)](https://www.digitaljournal.com/)
+
+*   [Innovation](https://www.digitaljournal.com/hub/innovation/)
+
+**Dive deeper**
+
+    *   [People](https://www.digitaljournal.com/hub/innovation/people/)
+    *   [Strategy](https://www.digitaljournal.com/hub/innovation/strategy/)
+
+**Latest news**
+
+    *   [Canada in 2027: AI, economic uncertainty and the race to build a digital future](https://www.digitaljournal.com/article/canada-in-2027-ai-economic-uncertainty-and-the-race-to-build-a-digital-future/)
+
+    *   [Letterboxd goes mainstream as cinema force](https://www.digitaljournal.com/article/letterboxd-goes-mainstream-as-cinema-force/)
+
+    *   [Autonomous AI cyberattacks are moving from warning to operational reality](https://www.digitaljournal.com/article/autonomous-ai-cyberattacks-are-moving-from-warning-to-operational-reality/)
+
+    *   [ISS astronauts undertake second spacewalk to replace cooling pump](https://www.digitaljournal.com/article/iss-astronauts-undertake-second-spacewalk-to-replace-cooling-pump/)
+
+    *   [Is a university degree losing its value in Canada? The changing rules of employment](https://www.digitaljournal.com/article/is-a-university-degree-losing-its-value-in-canada-the-changing-rules-of-employment/)
+
+**Guides**
+
+    *   [Your complete guide to sparking innovation in a digital age](https://www.digitaljournal.com/guides/your-complete-guide-to-sparking-innovation-in-a-digital-age/)
+
+    *   [This secret sauce to successful innovation may not be your first guess](https://www.digitaljournal.com/guides/this-secret-sauce-to-successful-innovation-may-not-be-your-first-guess/)
+
+    *   [Want to keep customers at the heart of your innovation project?](https://www.digitaljournal.com/guides/want-to-keep-customers-at-the-heart-of-your-innovation-project-try-design-thinking-and-user-centric-approaches/)
+
+    *   [You can’t innovate successfully without the right company culture and mindset](https://www.digitaljournal.com/guides/you-cant-innovate-successfully-without-the-right-company-culture-and-mindset/)
+
+    *   [Charting a successful future with an innovation-driven vision and strategy](https://www.digitaljournal.com/guides/chart-your-course-for-a-successful-future-with-an-innovation-driven-vision-and-strategy/)
+
+*   [Technology](https://www.digitaljournal.com/hub/technology/)
+
+**Dive deeper**
+
+    *   [Artificial Intelligence](https://www.digitaljournal.com/hub/technology/artificial-intelligence/)
+    *   [Cybersecurity](https://www.digitaljournal.com/hub/technology/cybersecurity/)
+    *   [Emerging Tech](https://www.digitaljournal.com/hub/technology/emerging-tech/)
+    *   [Infrastructure](https://www.digitaljournal.com/hub/technology/infrastructure/)
+
+**Latest news**
+
+    *   [The $6 trillion race: How artificial intelligence is reshaping the world’s most valuable companies](https://www.digitaljournal.com/article/the-6-trillion-race-how-artificial-intelligence-is-reshaping-the-worlds-most-valuable-companies/)
+
+    *   [Op-Ed: Let’s not be naïve about the Gemini theft: AI is fundamentally insecure](https://www.digitaljournal.com/article/op-ed-lets-not-be-naive-about-the-gemini-theft-ai-is-fundamentally-insecure/)
+
+    *   [AI agents are creating a new cybersecurity problem: Who controls their digital identities?](https://www.digitaljournal.com/article/ai-agents-are-creating-a-new-cybersecurity-problem-who-controls-their-digital-identities/)
+
+    *   [AI dreams take stage at CES exhibit but fears lurk in background](https://www.digitaljournal.com/article/ai-dreams-take-stage-at-ces-exhibit-but-fears-lurk-in-background/)
+
+    *   [France prosecutors say suspect same hacker behind holiday cyberattacks](https://www.digitaljournal.com/article/france-prosecutors-say-suspect-same-hacker-behind-holiday-cyberattacks/)
+
+**Guides**
+
+    *   [The key technologies innovators use to drive digital transformation](https://www.digitaljournal.com/guides/the-key-technologies-innovators-use-to-drive-digital-transformation/)
+
+    *   [How to wow your customers throughout your digital transformation](https://www.digitaljournal.com/guides/how-to-wow-your-customers-throughout-your-digital-transformation/)
+
+    *   [Dialing into the future: How digital innovation is reshaping telecom](https://www.digitaljournal.com/guides/dialing-into-the-future-how-digital-innovation-is-reshaping-telecom/)
+
+    *   [How digital transformation is revolutionizing manufacturing](https://www.digitaljournal.com/guides/meet-the-modern-factory-how-digital-transformation-is-revolutionizing-manufacturing/)
+
+    *   [The digital doctor is in, as tech transforms the healthcare landscape](https://www.digitaljournal.com/guides/the-digital-doctor-is-in-as-tech-transforms-the-healthcare-landscape/)
+
+*   [Industry Insights](https://www.digitaljournal.com/hub/industry-insights/)
+
+**Dive deeper**
+
+    *   [Agriculture](https://www.digitaljournal.com/hub/industry-insights/agriculture/)
+    *   [Energy](https://www.digitaljournal.com/hub/industry-insights/energy/)
+    *   [Financial Services](https://www.digitaljournal.com/hub/industry-insights/financial-services/)
+    *   [Health](https://www.digitaljournal.com/hub/industry-insights/health/)
+    *   [Transportation](https://www.digitaljournal.com/hub/industry-insights/transportation/)
+
+**Latest news**
+
+    *   [The $6 trillion race: How artificial intelligence is reshaping the world’s most valuable companies](https://www.digitaljournal.com/article/the-6-trillion-race-how-artificial-intelligence-is-reshaping-the-worlds-most-valuable-companies/)
+
+    *   [Handheld 3D bioprinting pen could transform bone repair and regenerative medicine](https://www.digitaljournal.com/article/handheld-3d-bioprinting-pen-could-transform-bone-repair-and-regenerative-medicine/)
+
+    *   [US says tariffs on Canadian vehicles and auto parts to rise to 35%](https://www.digitaljournal.com/article/us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35/)
+
+    *   [AI agents are creating a new cybersecurity problem: Who controls their digital identities?](https://www.digitaljournal.com/article/ai-agents-are-creating-a-new-cybersecurity-problem-who-controls-their-digital-identities/)
+
+    *   [Insurers expect AI to take the lead on more of their work](https://www.digitaljournal.com/article/insurers-expect-ai-to-take-the-lead-on-more-of-their-work/)
+
+**Guides**
+
+    *   [Elevate your business transformation from start to success by investing in operational excellence](https://www.digitaljournal.com/guides/elevate-your-digital-transformation-from-start-to-success-by-investing-in-operational-excellence/)
+
+    *   [How digital transformation is driving the future of transportation](https://www.digitaljournal.com/guides/the-road-ahead-how-digital-transformation-is-driving-the-future-of-transportation/)
+
+    *   [Professional services in the digital transformation era](https://w
+
+### SOURCE S5: worldatlas.com/articles/movile-cave-an-oddity-of-romania.html
+https://www.worldatlas.com/articles/movile-cave-an-oddity-of-romania.html
+
+worldatlas.com/articles/movile-cave-an-oddity-of-romania.html
+https://www.worldatlas.com/articles/movile-cave-an-oddity-of-romania.html
+
+Title: Movile Cave - An Oddity Of Romania
+
+URL Source: https://www.worldatlas.com/articles/movile-cave-an-oddity-of-romania.html
+
+Published Time: 2016-05-24T13:25:21-04:00
+
+Markdown Content:
+# Movile Cave - An Oddity Of Romania
+
+![Image 1: Pseudoscorpions, such as the one pictured above, are among the unique species that call Movile Cave their home.](https://www.worldatlas.com/r/w1200/upload/c2/e6/ca/movile.jpeg)
+
+Pseudoscorpions, such as the one pictured above, are among the unique species that call Movile Cave their home.
+
+## 5. Description
+
+An alien land within our own human-inhabited planet, the Movile Cave of [Romania](https://www.worldatlas.com/maps/romania), discovered in 1986, is surely a treasure to be conserved. Lying below a vast stretch of barren, featureless plain in Constanta Country in Romania, this cave and its inhabitants are unique in every possible way. Here evolution of life has taken place in a manner completely different from the rest of the world since for 5.5 million years, the cave has remained in an isolated state. Though conditions inside the cave is unsuitable for most modern forms of life that we know today, the cave is full of creeping and crawling inhabitants that have adapted to survive in the unique cave habitat.
+
+## 4. Natural History of Movile
+
+Various theories have been provided to explain the arrival of the inhabitants to the Movile Cave. One theory suggests that the northward movement of the African landmass during the Miocene period that resulted in the cutting off of the [Mediterranean](https://www.worldatlas.com/aatlas/infopage/medsea.htm) from the [Atlantic Ocean](https://www.worldatlas.com/articles/where-is-the-atlantic-ocean.html) could have dried out the former, leading to the migration of animals towards underground water reserves like those in the Movile Cave. Being free of predators and with plenty of food and warmth, the cave could have acted like a haven for these newly colonizing species. However, the bacterial species discovered in the cave appear to have been derived from ancestors well before 5.5 million years ago even though these insects are believed to have approached the cave during the [Miocene Epoch](https://www.worldatlas.com/articles/epochs-in-world-history-since-the-extinction-of-the-dinosaurs.html). There is also a possibility that the insects simply entered the cave by accidental falls and then continued to breed and thrive in its habitat. Another theory suggests that animals arrived in the Movile Cave in various stages of time. This belief stems from the fact that a species of snail living in the cave has been found to inhabit the cave for slightly more than 2 million years. This timeline coincided with the an ice age period and it could be that the snail found the warm environment of the cave as a safe haven for living.
+
+## 3. Modern Significance
+
+The Movile Cave's inhabitants could answer our many questions on how life formed in primordial Earth and how the first primordial life forms evolved. The conditions of the cave and that of the geothermal vents of the world today appear to represent the conditions of primordial Earth whose atmosphere and oceans were a cocktail of carbon-dioxide, sulphides, methane, and ammonia, a lethal combination of toxic compounds that would kill off most modern forms of life today. However, life forms still survive in the Movile Cave and could give us an idea of life on primordial Earth. Also, since global warming is loading our atmosphere with methane and carbon-dioxide, the discovery of the microbes in the cave that metabolize these compounds for their survival, could provide us a clue to solve the environmental crisis using these bacteria for [bioremediation](https://www.worldatlas.com/articles/is-bioremediation-an-effective-way-to-decontaminate-our-planet.html) purposes.
+
+## 2. Unique Habitat and Biodiversity
+
+The environment inside the Movile Cave is completely different from the outside world. While atmospheric air contains 21% oxygen and 0.03% of carbon-dioxide, the cave air contains only 7-10% oxygen and 2 to 3.5% carbon-dioxide! The air also has a 1-2% content of methane. The water and air of the Movile Cave is also rich in ammonia and sulphides. Though the above air and water conditions would repel life in the outside world, around 48 species, including 33 endemic ones have been discovered in the cave. The food chain here behaves in a unique manner with bacteria utilizing chemosynthesis to oxidize sulphur and methane, producing nutrients for other microbes which then multiply rapidly to form a microbial mat over the walls of the cave and floor of the water bodies. Small insects and other invertebrates feed on these microbial mats and are in turn the prey of the larger predators. Spiders, scorpions, snails, insects, and leeches are some of the larger species inhabiting the Movile Cave.
+
+## 1. Environmental Threats and Dangers
+
+Though the Movile Cave and its unique species have survived for so many years, the ever growing human settlements threaten to disturb its delicate balance in the near future. It is quite possible that the leakage from septic tanks and sewage lines of nearby urban centers could change the water composition of the cave and harm its species. The entry of humans into the cave for exploration also poses a threat to the unique habitat. Although the explorations of the cave are strictly regulated and the explorers wear sterilized gear and footwear, the breath of these explorers release some amount of oxygen and microbes into the air of the cave which could again harm the delicate balance of the fragile ecosystem. It is extremely important that we conserve this habitat as it is a treasure that might help us solve many mysteries about our planet and the possibility of alien life on other planets.
+
+**Share**
+
+*     
+*    
+
+[Oishimaya Sen Nag](https://www.worldatlas.com/contributor/oishimaya-sen-nag)April 25 2017 in [Travel](https://www.worldatlas.com/travel/)
+
+1.   [Home](https://www.worldatlas.com/)
+2.   [Travel](https://www.worldatlas.com/travel/)
+3.   Movile Cave - An Oddity Of Romania
+
+## Related
+
+[![Image 2: Robin Hood statue in Nottingham. Image credit: Bryan Dearsley ](https://www.worldatlas.com/r/w1200/upload/4c/7c/2b/robin-hood-statue-in-nottingham-image-credit-bryan-dearsley-s3cdn.jpeg)](https://www.worldatlas.com/travel-stories/nottingham-has-europe-s-largest-cave-network-step-inside.html)
+
+### [Nottingham Has Europe’s Largest Cave Network, Step Inside](https://www.worldatlas.com/travel-stories/nottingham-has-europe-s-largest-cave-network-step-inside.html)
+
+[![Image 3: View from inside the Eisriesenwelt. ](https://www.worldatlas.com/r/w1200/upload/09/7c/61/shutterstock-654939286.jpg)](https://www.worldatlas.com/articles/which-country-has-the-world-s-largest-ice-cave.html)
+
+### [Eisriesenwelt – The World's Largest Ice Cave](https://www.worldatlas.com/articles/which-country-has-the-world-s-largest-ice-cave.html)
+
+[![Image 4: Jewel Cave was named for the calcite crystals that line the cave. ](https://www.worldatlas.com/r/w1200/upload/98/06/13/shutterstock-743508028.jpg)](https://www.worldatlas.com/articles/jewel-cave-national-monument-unique-places-in-north-america.html)
+
+### [Jewel Cave National Monument - Unique Places in North America](https://www.worldatlas.com/articles/jewel-cave-national-monument-unique-places-in-north-america.html)
+
+[![Image 5: The Pendejo Cave is located in the desert of New Mexico.](https://www.worldatlas.com/r/w1200/upload/36/b6/59/untitled-design-423.jpg)](https://www.worldatlas.com/articles/where-is-the-pendejo-cave-located.html)
+
+### [Where Is the Pendejo Cave Located?](https://www.worldatlas.com/articles/where-is-the-pendejo-cave-located.html)
+
+## More in [Travel](https://www.worldatlas.com/travel/)
+
+[![Image 6: Downtown Mineola, Texas. Image credit: mivod / 
+
+### SOURCE S6: sciencealert.com/this-toxic-underground-ecosystem-is-like-nothing-else-on-earth-today-and-we-just-found-its-largest-inha
+https://www.sciencealert.com/this-toxic-underground-ecosystem-is-like-nothing-else-on-earth-today-and-we-just-found-its-largest-inhabitant
+
+sciencealert.com/this-toxic-underground-ecosystem-is-like-nothing-else-on-earth-today-and-we-just-found-its-largest-inha
+https://www.sciencealert.com/this-toxic-underground-ecosystem-is-like-nothing-else-on-earth-today-and-we-just-found-its-largest-inhabitant
+
+Title: Meet The 'King' of a Toxic Underground Ecosystem Unlike Anywhere Else on Earth
+
+URL Source: https://www.sciencealert.com/this-toxic-underground-ecosystem-is-like-nothing-else-on-earth-today-and-we-just-found-its-largest-inhabitant
+
+Published Time: 2020-12-19T01:27:29+00:00
+
+Markdown Content:
+[](https://www.sciencealert.com/)
+
+[](https://www.sciencealert.com/)
+
+*   [Space](https://www.sciencealert.com/space)
+*   [Health](https://www.sciencealert.com/health)
+*   [Environment](https://www.sciencealert.com/environment)
+*   [Humans](https://www.sciencealert.com/humans)
+*   [Tech](https://www.sciencealert.com/tech)
+*   [Nature](https://www.sciencealert.com/nature)
+*   [Physics](https://www.sciencealert.com/physics)
+
+*   [About Us](https://www.sciencealert.com/about-sciencealert)
+*   [Our Team](https://www.sciencealert.com/our-team)
+
+ Follow Us 
+
+*   [](https://www.facebook.com/ScienceAlert)
+*   [](https://twitter.com/ScienceAlert)
+*   [](https://www.instagram.com/sciencealert/)
+*   [](https://www.sciencealert.com/feed)
+
+ Big breakthroughs. Bold ideas. Straight to your inbox. 
+
+- [x] Daily roundup - [x] Spark: Our top stories 
+
+ Does Pineapple belong on a burger?  
+
+*   [Contact](https://www.sciencealert.com/contact-us)
+*   [Privacy](https://www.sciencealert.com/privacy-policy)
+*   [Privacy Manager](https://www.sciencealert.com/this-toxic-underground-ecosystem-is-like-nothing-else-on-earth-today-and-we-just-found-its-largest-inhabitant#)
+*   [Accessibility](https://www.sciencealert.com/accessibility)
+*   [Terms](https://www.sciencealert.com/terms-and-conditions)
+
+© 2026 ScienceAlert Pty Ltd 
+
+# Meet The 'King' of a Toxic Underground Ecosystem Unlike Anywhere Else on Earth
+
+[Nature](https://www.sciencealert.com/nature)19 December 2020
+
+By [David Nield](https://www.sciencealert.com/david-nield)
+
+![Image 1: Meet The 'King' of a Toxic Underground Ecosystem Unlike Anywhere Else on Earth](https://www.sciencealert.com/images/2020-12/processed/KingOfCaveCentipede2_600.jpg)(Vahtera et al., ZooKeys, 2020)
+
+The [Movile cave](https://en.wikipedia.org/wiki/Movile_Cave) in southeast Romania wouldn't be top of your holiday destination list: no light gets down to it, the air is thick with poisonous gases, and it was cut off from the outside world for around 5.5 million years before its accidental discovery in 1986.
+
+Life does exist in the Movile though, and scientists have identified the largest creature they've found there yet. It's a [troglobiont](https://en.wikipedia.org/wiki/List_of_troglobites) (or underground) centipede that has been given the name _Cryptops speleorex_, and it grows up to 52 mm (2 inches) in length.
+
+The discovery takes the number of [endemic species](https://en.wikipedia.org/wiki/Endemism) unique to the cave to 35, and it's likely that there are many more to be found in this fascinating underground network – even if explorers can only handle about 5-6 hours in the caverns each time.
+
+![Image 2: cent 2](https://www.sciencealert.com/images/2020-12/cent-2.jpg)The 'king of the cave' surveys its domain. (Mihai Baciu, GESS LAB, Mangalia)
+
+"The centipede we described is a venomous predator, by far the largest of the previously described animals from this cave," [say the researchers](https://www.eurekalert.org/pub_releases/2020-12/pp-kot121420.php). "Thinking of its top rank in this subterranean system, we decided to name the species _Cryptops speleorex_, which can be translated to the 'king of the cave'."
+
+Other creatures so far found in the depths of the Movile include water scorpions, leeches, and tiny spiders. They all rely on the nutrients provided by the oxidation of gases, including methane and sulfur by bacteria.
+
+It's the only ecosystem in the world to rely on this type of chemosynthesis, but the cave is unusual in other ways, too. Having been in complete darkness for millions of years, many of the creatures down here are blind and completely colourless.
+
+Some of the species inside the Movile cave can be found outside its boundaries too, but _C. speleorex_ is not one of them. The international team of scientists used DNA analysis to confirm that the centipede was indeed one that had never been seen before.
+
+"Our results confirmed our doubts and revealed that the Movile centipede is morphologically and genetically different, suggesting that it has been evolving from its closest surface-dwelling relative over the course of millions of years into an entirely new taxon that is better adapted to life in the never-ending darkness," [say the researchers](https://www.eurekalert.org/pub_releases/2020-12/pp-kot121420.php).
+
+![Image 3: cent 3](https://www.sciencealert.com/images/2020-12/cent-3.jpg)Exploring the cave. (Mihai Baciu, GESS LAB, Mangalia)
+
+With about half the normal level of oxygen in the air and plenty of hydrogen sulfide, methane, ammonia, and carbon dioxide, trips down into the Movile cave have to be brief for researchers. It's also extremely humid in the cave.
+
+Only a small number of researchers ever visit the underground network – it involves a 20-metre (66-foot) rope descent, and then plenty of clambering through tight spaces to reach the central cavern and swimming along submerged channels to see anything beyond.
+
+The journey is undoubtedly worth it from a scientific point of view though. The organisms that call the cave home can teach us a lot about how life survives in the harshest conditions, how it evolves in isolation, and even how it started on Earth to begin with.
+
+For now, _C. speleorex_ is the king of the cave – but it might not be too long before a larger creature is spotted deep in the darkness.
+
+After all, there's always a bigger centipede.
+
+The research has been published in [_ZooKeys_](https://zookeys.pensoft.net/article/58537/element/8/5352//).
+
+ Big breakthroughs. Bold ideas. Straight to your inbox.  
+
+Big breakthroughs. Bold ideas. Straight to your inbox. 
+
+- [x] Daily roundup - [x] Spark: Our top stories 
+
+ Does Pineapple belong on a burger?  
+
+#### Get the latest science first
+
+- [x] Daily roundup - [x] Spark: Our top stories 
+
+ Does Pineapple belong on a burger?  
+
+Trending News
+
+[Mouse Study Hints at a Surprising Link Between Nose-Picking And Alzheimer's](https://www.sciencealert.com/mouse-study-hints-at-a-surprising-link-between-nose-picking-and-alzheimers)[Health](https://www.sciencealert.com/health)4 days ago
+
+[A Common Vitamin Has a Complex Link to Cancer, Experts Reveal](https://www.sciencealert.com/a-common-vitamin-has-a-complex-link-to-cancer-experts-reveal)[Health](https://www.sciencealert.com/health)2 days ago
+
+[A Physicist Has Built a Quantum Guitar – And He's Using It to Play Metal](https://www.sciencealert.com/a-physicist-has-built-a-quantum-guitar-and-hes-using-it-to-play-metal)[Physics](https://www.sciencealert.com/physics)4 days ago
+
+
+### SOURCE S7: gesslab.org/movile-cave
+https://www.gesslab.org/movile-cave
+
+gesslab.org/movile-cave
+https://www.gesslab.org/movile-cave
+
+Title: Movile Cave - a unique ecosystem
+
+URL Source: https://www.gesslab.org/movile-cave
+
+Markdown Content:
+top of page
+
+Skip to Main Content
+
+[![Image 1](https://static.wixstatic.com/media/1e4de5_2a3d8339c6c84a09b7e5a09b9c557592~mv2.jpg/v1/fill/w_96,h_85,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1e4de5_2a3d8339c6c84a09b7e5a09b9c557592~mv2.jpg)](https://www.gesslab.org/)
+
+# [GESS LAB](https://www.gesslab.org/)
+
+# Mangalia
+
+*   [About us](https://www.gesslab.org/about-us)
+*   [Team](https://www.gesslab.org/team)
+*   [Movile Cave](https://www.gesslab.org/movile-cave)
+*   [Conservation](https://www.gesslab.org/conservation)
+*   [Education](https://www.gesslab.org/education)
+*   [Projects](https://www.gesslab.org/projects)
+*   [Publications](https://www.gesslab.org/publications)
+*   [Facilities](https://www.gesslab.org/facilities)
+*   [Contact](https://www.gesslab.org/)
+*   More   
+
+Use tab to navigate through the menu items.
+
+## MOVILE CAVE
+
+[![Image 2](https://static.wixstatic.com/media/1e4de5_31a3cf1389d94c91b110c9ba44b1aa75~mv2.jpg/v1/crop/x_0,y_24,w_779,h_178/fill/w_499,h_131,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1e4de5_31a3cf1389d94c91b110c9ba44b1aa75~mv2.jpg)](http://patricklandmann.com/Patrick_Landmann/Micro_Movile_insects.html)
+
+[![Image 3](https://static.wixstatic.com/media/1e4de5_7ff76a606ea940c482e52b2ebf43a2a3~mv2.jpg/v1/fill/w_481,h_131,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1e4de5_7ff76a606ea940c482e52b2ebf43a2a3~mv2.jpg)](http://patricklandmann.com/Patrick_Landmann/Micro_Movile_insects.html)
+
+© Patrick Landmann - photographs used with the express permission of the author
+
+Movile Cave([Romanian](https://en.wikipedia.org/wiki/Romanian_language):Peștera Movile) is a cave near[Mangalia](https://en.wikipedia.org/wiki/Mangalia),[Constanța County](https://en.wikipedia.org/wiki/Constan%C8%9Ba_County), South-Eastern[Romania,](https://en.wikipedia.org/wiki/Romania)a few kilometers from the[Black Sea](https://en.wikipedia.org/wiki/Black_Sea)coast.It was discovered by Cristian Lascu in 1986 at the bottom of an artificial shaft dug for geological investigations.It is notable for its unique groundwater ecosystem rich in[hydrogen sulfide, methane and ammonia](https://en.wikipedia.org/wiki/Hydrogen_sulfide)but very poor in[oxygen](https://en.wikipedia.org/wiki/Oxygen). Speleogenesis in this area was initiated in the late Miocene (5.5 million years ago) and continues today by the action of the sulfuric acid resulted from the oxidation of sulfide in the lower part of the cave. Movile Cave was the first ever discovered subterranean chemosysthesis-based ecosystem.
+
+​
+
+​
+
+Movile Cave is a 240 m long horizontal maze that has no natural entrance, having been sealed off from the surface during the Quaternary (2.5 million years ago) by thick and impermeable layers of clays and loess. The air in the cave differs significantly from the outer atmosphere in that the level of oxygen in the lower part of the cave and in the air-bells is only
+
+7–16% O 2 as opposed to 21% at the surface; there is a level of 1.5–3.5% CO 2 in the cave, versus 0.03%in air. It also contains
+
+1–2%[methane](https://en.wikipedia.org/wiki/Methane)(CH 4) and both the air and waters of the cave contain high concentrations of hydrogen sulfide (H 2 S) and[ammonia](https://en.wikipedia.org/wiki/Ammonia)(NH₄⁺). Temperature inside the cave is 21°C
+
+and relative humidity is approximately 100% with no detectable air movement.
+
+##### Environment
+
+![Image 4](https://static.wixstatic.com/media/1e4de5_f0f6bcd988c94cf784fbc1903010c4b3~mv2.jpg/v1/fill/w_450,h_310,al_c,q_80,enc_avif,quality_auto/1e4de5_f0f6bcd988c94cf784fbc1903010c4b3~mv2.jpg)
+
+##### Ecosystem
+
+The Movile Cave groundwater ecosystem is abundant and diverse. More than 50 species of cave adapted invertebrates, among them[leeches](https://en.wikipedia.org/wiki/Leech), spiders and[water scorpions](https://en.wikipedia.org/wiki/Water_scorpion)have been found inside the cave, of which 37 are[endemic (are found nowhere else)](https://en.wikipedia.org/wiki/Endemism). They evolved separately from the outside world since the cave was sealed off during the Quaternary. The subterranean[food web](https://en.wikipedia.org/wiki/Food_chain)is based on[chemosynthesis](https://en.wikipedia.org/wiki/Chemosynthesis)performed in situ by methane- and sulfur-oxidizing bacteria, as well as nitrifying microorganisms. These form[microbial mats](https://en.wikipedia.org/wiki/Microbial_mat)that cover the water and the cave walls adjacent to the water. Large numbers of aquatic and terrestrial invertebrates graze on the rich microbial mats present in the lower sections of the cave, while others predate on protozoa and smaller invertebrates.
+
+​
+
+A full list of species found in Movile Cave
+
+can be accessed by clicking [here](https://www.gesslab.org/_files/ugd/1e4de5_ebb50699a75848bbb0c3f12a65da4c5d.pdf)
+
+![Image 5](https://static.wixstatic.com/media/1e4de5_94c0f190076c4a6bb44056b27e7e5ea2~mv2.jpg/v1/fill/w_449,h_297,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1e4de5_94c0f190076c4a6bb44056b27e7e5ea2~mv2.jpg)
+
+Research has been ongoing in Movile Cave since its discovery in 1986. Today, researchers still discover new species unique to this ecosystem. The cave is only accessed through an 18 m deep shaft that is closed off from the outside atmosphere by an air-tight gate. This has ensured that the underground environment has remained undisturbed since its discovery. While we encourage visiting scientists to apply for permission to conduct research, the access into the cave is drastically limited to only a few entries a year in order to minimize the visitors’ impact and to preserve the integrity of the cave environment.
+
+​
+
+A comprehensive list of scientific research papers and articles published by our scholars about Movile
+
+and its ecosystem can be found on the [Publications](https://www.gesslab.org/publications) page.
+
+​
+
+To view some of the documentaries made about Movile Cave click [here](https://www.gesslab.org/movile-cave#moviledocumentaries)
+
+​
+
+For scheduling of research related projects please[contact](https://www.gesslab.org/)us for available dates and for additional information.
+
+![Image 6: Movile map](https://static.wixstatic.com/media/1e4de5_3c930ca5d0a3474d9a7dadd1affb66b0~mv2.jpg/v1/fill/w_135,h_97,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1e4de5_3c930ca5d0a3474d9a7dadd1affb66b0~mv2.jpg)
+
+Movile map
+
+press to zoom
+
+![Image 7: Entrance to Movile Cave](https://static.wixstatic.com/media/1e4de5_6aa08c47da7a4490ae0f2af9af801d92~mv2.jpg/v1/fill/w_135,h_97,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1e4de5_6aa08c47da7a4490ae0f2af9af801d92~mv2.jpg)
+
+Entrance to Movile Cave
+
+press to zoom
+
+![Image 8: Getting ready](https://static.wixstatic.com/media/1e4de5_66579ca164a54b07b80a693b70c822c3~mv2_d_4032_3024_s_4_2.jpg/v1/fill/w_135,h_97,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1e4de5_66579ca164a54b07b80a693b70c822c3~mv2_d_4032_3024_s_4_2.jpg)
+
+Getting ready
+
+press to zoom
+
+![Image 9: Serban Sarbu](https://static.wixstatic.com/media/1e4de5_267893afaf0a4b9cac2f628733b90df0~mv2_d_2918_3227_s_4_2.jpg/v1/fill/w_135,h_97,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1e4de5_267893afaf0a4b9cac2f628733b90df0~mv2_d_2918_3227_s_4_2.jpg)
+
+Serban Sarbu
+
+press to zoom
+
+![Image 10: At the top of the shaft](https://static.wixstatic.com/media/1e4de5_6873e2a95cea46d39f39782d6b2eaaac~mv2_d_4032_3024_s_4_2.jpg/v1/fill/w_135,h_97,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1e4de5_6873e2a95cea46d39f39782d6b2eaaac~mv2_d_4032_3024_s_4_2.jpg)
+
+At the top of the shaft
+
+press to zoom
+
+![Image 11: Jean-Francois descending the shaft](https://static.wixstatic.com/media/1e4de5_380d6f36841049ed914b776cb7622216~mv2_d_4032_3024_s_4_2.jpg/v1/fill/w_135,h_97,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1e4de5_380d6f36841049ed914b776cb7622216~mv2_d_4032_3024_s_4_2.jpg)
+
+
+### SOURCE S8: geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark_region:RO-CT_source:
+https://geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark_region:RO-CT_source:enwiki
+
+geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark_region:RO-CT_source:
+https://geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark_region:RO-CT_source:enwiki
+
+Title: GeoHack - Movile Cave
+
+URL Source: https://geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark_region:RO-CT_source:enwiki
+
+Markdown Content:
+# GeoHack - Movile Cave
+
+| DMS Decimal | 43°49′32.5″N, 28°33′38″E 43.825694, 28.560556 | ![Image 1](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Earthmap1000x500.jpg/500px-Earthmap1000x500.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) ![Image 2](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Location_dot_darkred.svg/20px-Location_dot_darkred.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) |
+| --- |
+| [Geo URI](https://en.wikipedia.org/wiki/Geo_URI "Geo URI") | [geo:43.825694,28.560556](geo:43.825694,28.560556) |
+| [UTM](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system "Universal Transverse Mercator coordinate system") | 35T 625483 4853697 |
+| [Type](https://en.wikipedia.org/wiki/Wikipedia:GEO#type:T "Wikipedia:GEO") | landmark | [Region](https://en.wikipedia.org/wiki/Wikipedia:GEO#region:R "Wikipedia:GEO") | [RO-CT](https://en.wikipedia.org/wiki/ISO_3166-2:RO-CT) |
+| Article | [Movile Cave](https://en.wikipedia.org/wiki/Movile_Cave) ([Edit](https://en.wikipedia.org/w/index.php?title=Movile_Cave&action=edit) | [Report inaccuracies](https://en.wikipedia.org/w/index.php?title=Talk:Movile_Cave&action=edit&section=new&editintro=Template:Geodata-check/report_editintro&preloadtitle=Coordinate+error&preload=Template:Geodata-check/preload)) |
+
+## Popular
+
+  
+
+[![Image 3](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bing_Fluent_Logo.svg/60px-Bing_Fluent_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) Bing Maps](https://www.bing.com/maps/?v=2&cp=43.825694~28.560556&style=r&lvl=15&sp=Point.43.825694_28.560556_Movile%20Cave___)[![Image 4](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Google_Maps_icon_%282026%29.svg/120px-Google_Maps_icon_%282026%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) Google Maps](https://www.google.com/maps?ll=43.825694,28.560556&q=43.825694,28.560556&hl=en&t=m&z=15)
+
+[![Image 5](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Google_Earth_icon.svg/120px-Google_Earth_icon.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) Google Earth](https://wp-world.toolforge.org/earth.php?long=28.560556&lat=43.825694&name=Movile_Cave)[![Image 6](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Openstreetmap_logo.svg/120px-Openstreetmap_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) OpenStreetMap](https://www.openstreetmap.org/?mlat=43.825694&mlon=28.560556&zoom=15&layers=M)
+
+## Global/Trans-national services
+
+| Service | Map | Satellite | More |
+| --- | --- | --- | --- |
+| ACME Mapper | [Map](https://mapper.acme.com/?ll=43.825694,28.560556&z=15&t=M&marker0=43.825694,28.560556,Movile%20Cave) | [Satellite](https://mapper.acme.com/?ll=43.825694,28.560556&z=15&t=SL&marker0=43.825694,28.560556,Movile%20Cave) | [Topo](https://mapper.acme.com/?ll=43.825694,28.560556&z=15&t=T&marker0=43.825694,28.560556,Movile%20Cave), [Terrain](https://mapper.acme.com/?ll=43.825694,28.560556&z=15&t=R&marker0=43.825694,28.560556,Movile%20Cave),[Mapnik](https://mapper.acme.com/?ll=43.825694,28.560556&z=15&t=K&marker0=43.825694,28.560556,Movile%20Cave) |
+| ![Image 7](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Apple_Maps_%28WatchOS%29.svg/20px-Apple_Maps_%28WatchOS%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)[Apple Maps](https://en.wikipedia.org/wiki/Apple_Maps "Apple Maps") | [Map](https://maps.apple.com/?ll=43.825694,28.560556&t=m) | [Satellite](https://maps.apple.com/?ll=43.825694,28.560556&t=k) | [Web](https://maps.apple.com/place?q=43.825694,28.560556&ll=43.825694,28.560556), [via DuckDuckGo](https://duckduckgo.com/?q=43.825694,28.560556&iaxm=maps) |
+| ![Image 8](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bing_Fluent_Logo.svg/20px-Bing_Fluent_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)**[Bing Maps](https://en.wikipedia.org/wiki/Bing_Maps "Bing Maps")** | [Map](https://www.bing.com/maps?cp=43.825694~28.560556&style=r&lvl=15&sp=Point.43.825694_28.560556_Movile%20Cave___) | [Aerial](https://www.bing.com/maps?cp=43.825694~28.560556&style=h&lvl=15&sp=Point.43.825694_28.560556_Movile%20Cave___) | [3D](https://www.bing.com/maps?cp=43.825694~28.560556&style=3d&lvl=15&sp=Point.43.825694_28.560556_Movile%20Cave___&pi=45) |
+| Blue Marble Navigator |  | [Satellite](https://blue-marble.de/?lon=28.560556&nlat=43.825694&borders&geonames&townnames&zoom&overlay=14&base=7) | [Night Lights](https://blue-marble.de/nightlights?ll=43.825694,28.560556) |
+| Esri World Imagery Wayback |  | [Satellite](https://livingatlas.arcgis.com/wayback/#mapCenter=28.560556,43.825694,15) |  |
+| [Fourmilab](https://en.wikipedia.org/wiki/John_Walker_%28programmer%29#Fourmilab "John Walker (programmer)") |  | [Satellite](https://www.fourmilab.ch/cgi-bin/uncgi/Earth?imgsize=320&opt=-l&lat=43.825694&ns=North&lon=-28.560556&ew=West&alt=1&img=nasa.evif) |  |
+| [GeaBios](https://en.wikipedia.org/wiki/GeaBios "GeaBios") |  | [Satellite](http://www.geabios.com/html/services/maps/PublicMap.htm?lat=43.825694&lon=28.560556&fov=0.01&title=Movile%20Cave) |  |
+| [GeoNames](https://en.wikipedia.org/wiki/GeoNames "GeoNames") |  | [Satellite](http://www.geonames.org/maps/google_43.825694_28.560556.html) | [Text (XML)](http://sws.geonames.org/extendedFindNearby?lat=43.825694&lng=28.560556) |
+| ![Image 9](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Google_Earth_icon.svg/20px-Google_Earth_icon.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)[Google Earth](https://en.wikipedia.org/wiki/Google_Earth "Google Earth")[note](https://en.wikipedia.org/wiki/Template_talk:GeoTemplate/FAQ#Google "Template talk:GeoTemplate/FAQ") |  | [Open](https://wp-world.toolforge.org/earth.php?long=28.560556&lat=43.825694&name=Movile_Cave) | [w/ meta data](https://geocommons.toolforge.org/earth.kml?latdegdec=43.825694&londegdec=28.560556&scale=10000&title=Movile%20Cave), [Web](https://earth.google.com/web/@43.825694,28.560556,0a,10000d,1y,0h,60t,0r) |
+| ![Image 10](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Google_Maps_icon_%282026%29.svg/20px-Google_Maps_icon_%282026%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)**[Google Maps](https://en.wikipedia.org/wiki/Google_Maps "Google Maps")** | [Map](https://www.google.com/maps?ll=43.825694,28.560556&q=43.825694,28.560556&hl=en&t=m&z=15) | [Satellite](https://www.google.com/maps?ll=43.825694,28.560556&q=43.825694,28.560556&hl=en&t=h&z=15) | [Terrain](https://www.google.com/maps/place//@43.825694,28.560556,15z/data=!4m2!3m1!1s0x0:0x0!5m1!1e4?hl=en), [Street View](https://www.google.com/maps?ll=43.825694,28.560556&q=43.825694,28.560556&hl=en&t=h&z=15&layer=c&cbll=43.825694,28.560556), [Earth Timelapse](https://earthengine.google.com/timelapse/#v=43.825694,28.560556,15,latLng&t=3.04) |
+| ![Image 11](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/HERE_logo.svg/20px-HERE_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)[HERE WeGo](https://en.wikipedia.org/wiki/HERE_WeGo "HERE WeGo") | [Map](https://wego.here.com/location/?map=43.825694,28.560556,15&t=normal&msg=Movile%20Cave) | [Satellite](https://wego.here.com/location/?map=43.825694,28.560556,15&t=satellite&msg=Movile%20Cave) | [Terrain](https://wego.here.com/location/?map=43.825694,28.560556,15&t=terra
+
+### SOURCE S9: geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark
+https://geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark
+
+geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark
+https://geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark
+
+Title: GeoHack - Movile Cave
+
+URL Source: https://geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark
+
+Markdown Content:
+# GeoHack - Movile Cave
+
+| DMS Decimal | 43°49′32.5″N, 28°33′38″E 43.825694, 28.560556 | ![Image 1](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Earthmap1000x500.jpg/500px-Earthmap1000x500.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) ![Image 2](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Location_dot_darkred.svg/20px-Location_dot_darkred.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) |
+| --- |
+| [Geo URI](https://en.wikipedia.org/wiki/Geo_URI "Geo URI") | [geo:43.825694,28.560556](geo:43.825694,28.560556) |
+| [UTM](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system "Universal Transverse Mercator coordinate system") | 35T 625483 4853697 |
+| [Type](https://en.wikipedia.org/wiki/Wikipedia:GEO#type:T "Wikipedia:GEO") | landmark | [Region](https://en.wikipedia.org/wiki/Wikipedia:GEO#region:R "Wikipedia:GEO") | [](https://en.wikipedia.org/wiki/ISO_3166-2:) |
+| Article | [Movile Cave](https://en.wikipedia.org/wiki/Movile_Cave) ([Edit](https://en.wikipedia.org/w/index.php?title=Movile_Cave&action=edit) | [Report inaccuracies](https://en.wikipedia.org/w/index.php?title=Talk:Movile_Cave&action=edit&section=new&editintro=Template:Geodata-check/report_editintro&preloadtitle=Coordinate+error&preload=Template:Geodata-check/preload)) |
+
+## Popular
+
+  
+
+[![Image 3](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bing_Fluent_Logo.svg/60px-Bing_Fluent_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) Bing Maps](https://www.bing.com/maps/?v=2&cp=43.825694~28.560556&style=r&lvl=15&sp=Point.43.825694_28.560556_Movile%20Cave___)[![Image 4](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Google_Maps_icon_%282026%29.svg/120px-Google_Maps_icon_%282026%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) Google Maps](https://www.google.com/maps?ll=43.825694,28.560556&q=43.825694,28.560556&hl=en&t=m&z=15)
+
+[![Image 5](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Google_Earth_icon.svg/120px-Google_Earth_icon.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) Google Earth](https://wp-world.toolforge.org/earth.php?long=28.560556&lat=43.825694&name=Movile_Cave)[![Image 6](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Openstreetmap_logo.svg/120px-Openstreetmap_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) OpenStreetMap](https://www.openstreetmap.org/?mlat=43.825694&mlon=28.560556&zoom=15&layers=M)
+
+## Global/Trans-national services
+
+| Service | Map | Satellite | More |
+| --- | --- | --- | --- |
+| ACME Mapper | [Map](https://mapper.acme.com/?ll=43.825694,28.560556&z=15&t=M&marker0=43.825694,28.560556,Movile%20Cave) | [Satellite](https://mapper.acme.com/?ll=43.825694,28.560556&z=15&t=SL&marker0=43.825694,28.560556,Movile%20Cave) | [Topo](https://mapper.acme.com/?ll=43.825694,28.560556&z=15&t=T&marker0=43.825694,28.560556,Movile%20Cave), [Terrain](https://mapper.acme.com/?ll=43.825694,28.560556&z=15&t=R&marker0=43.825694,28.560556,Movile%20Cave),[Mapnik](https://mapper.acme.com/?ll=43.825694,28.560556&z=15&t=K&marker0=43.825694,28.560556,Movile%20Cave) |
+| ![Image 7](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Apple_Maps_%28WatchOS%29.svg/20px-Apple_Maps_%28WatchOS%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)[Apple Maps](https://en.wikipedia.org/wiki/Apple_Maps "Apple Maps") | [Map](https://maps.apple.com/?ll=43.825694,28.560556&t=m) | [Satellite](https://maps.apple.com/?ll=43.825694,28.560556&t=k) | [Web](https://maps.apple.com/place?q=43.825694,28.560556&ll=43.825694,28.560556), [via DuckDuckGo](https://duckduckgo.com/?q=43.825694,28.560556&iaxm=maps) |
+| ![Image 8](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bing_Fluent_Logo.svg/20px-Bing_Fluent_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)**[Bing Maps](https://en.wikipedia.org/wiki/Bing_Maps "Bing Maps")** | [Map](https://www.bing.com/maps?cp=43.825694~28.560556&style=r&lvl=15&sp=Point.43.825694_28.560556_Movile%20Cave___) | [Aerial](https://www.bing.com/maps?cp=43.825694~28.560556&style=h&lvl=15&sp=Point.43.825694_28.560556_Movile%20Cave___) | [3D](https://www.bing.com/maps?cp=43.825694~28.560556&style=3d&lvl=15&sp=Point.43.825694_28.560556_Movile%20Cave___&pi=45) |
+| Blue Marble Navigator |  | [Satellite](https://blue-marble.de/?lon=28.560556&nlat=43.825694&borders&geonames&townnames&zoom&overlay=14&base=7) | [Night Lights](https://blue-marble.de/nightlights?ll=43.825694,28.560556) |
+| Esri World Imagery Wayback |  | [Satellite](https://livingatlas.arcgis.com/wayback/#mapCenter=28.560556,43.825694,15) |  |
+| [Fourmilab](https://en.wikipedia.org/wiki/John_Walker_%28programmer%29#Fourmilab "John Walker (programmer)") |  | [Satellite](https://www.fourmilab.ch/cgi-bin/uncgi/Earth?imgsize=320&opt=-l&lat=43.825694&ns=North&lon=-28.560556&ew=West&alt=1&img=nasa.evif) |  |
+| [GeaBios](https://en.wikipedia.org/wiki/GeaBios "GeaBios") |  | [Satellite](http://www.geabios.com/html/services/maps/PublicMap.htm?lat=43.825694&lon=28.560556&fov=0.01&title=Movile%20Cave) |  |
+| [GeoNames](https://en.wikipedia.org/wiki/GeoNames "GeoNames") |  | [Satellite](http://www.geonames.org/maps/google_43.825694_28.560556.html) | [Text (XML)](http://sws.geonames.org/extendedFindNearby?lat=43.825694&lng=28.560556) |
+| ![Image 9](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Google_Earth_icon.svg/20px-Google_Earth_icon.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)[Google Earth](https://en.wikipedia.org/wiki/Google_Earth "Google Earth")[note](https://en.wikipedia.org/wiki/Template_talk:GeoTemplate/FAQ#Google "Template talk:GeoTemplate/FAQ") |  | [Open](https://wp-world.toolforge.org/earth.php?long=28.560556&lat=43.825694&name=Movile_Cave) | [w/ meta data](https://geocommons.toolforge.org/earth.kml?latdegdec=43.825694&londegdec=28.560556&scale=10000&title=Movile%20Cave), [Web](https://earth.google.com/web/@43.825694,28.560556,0a,10000d,1y,0h,60t,0r) |
+| ![Image 10](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Google_Maps_icon_%282026%29.svg/20px-Google_Maps_icon_%282026%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)**[Google Maps](https://en.wikipedia.org/wiki/Google_Maps "Google Maps")** | [Map](https://www.google.com/maps?ll=43.825694,28.560556&q=43.825694,28.560556&hl=en&t=m&z=15) | [Satellite](https://www.google.com/maps?ll=43.825694,28.560556&q=43.825694,28.560556&hl=en&t=h&z=15) | [Terrain](https://www.google.com/maps/place//@43.825694,28.560556,15z/data=!4m2!3m1!1s0x0:0x0!5m1!1e4?hl=en), [Street View](https://www.google.com/maps?ll=43.825694,28.560556&q=43.825694,28.560556&hl=en&t=h&z=15&layer=c&cbll=43.825694,28.560556), [Earth Timelapse](https://earthengine.google.com/timelapse/#v=43.825694,28.560556,15,latLng&t=3.04) |
+| ![Image 11](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/HERE_logo.svg/20px-HERE_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)[HERE WeGo](https://en.wikipedia.org/wiki/HERE_WeGo "HERE WeGo") | [Map](https://wego.here.com/location/?map=43.825694,28.560556,15&t=normal&msg=Movile%20Cave) | [Satellite](https://wego.here.com/location/?map=43.825694,28.560556,15&t=satellite&msg=Movile%20Cave) | [Terrain](https://wego.here.com/location/?map=43.825694,28.560556,15&t=terrain&msg=Movile%20Cave) |
+| [MapQuest](https://en.wikipedia.org/wiki/MapQuest "MapQuest

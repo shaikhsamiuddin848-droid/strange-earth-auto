@@ -24,15 +24,16 @@
    "note": "written by Claude (free claude.ai)"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2027-01-02T03:57:53.305Z",
-   "request": null,
+   "status": "waiting",
+   "at": "2027-01-02T06:38:43.141Z",
+   "request": "Rewrite as a spoken story. Too many measurements and Latin names in scenes 3 and 6: keep at most one number per sentence, and one Latin name in the whole script (the centipede, king of the cave). Introduce Cristian Lascu and the year 1986 before using the name Lascu. Keep the order: how workers broke in, what the air does to a visitor, who lives there, how bacteria feed them without sun, the king of the cave, why it matters for other worlds, what could destroy it. Do not repeat the closed seal and the visit rules in three scenes. End on one clear strong line, not on chemistry.",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 1335 words",
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2027-01-02T03:58:37.051Z"
+   "status": "rejected",
+   "at": "2027-01-02T06:38:43.086Z",
+   "note": "Rewrite as a spoken story. Too many measurements and Latin names in scenes 3 and 6: keep at most one number per sentence, and one Latin name in the whole script (the centipede, king of the cave). Introduce Cristian Lascu and the year 1986 before using the name Lascu. Keep the order: how workers broke in, what the air does to a visitor, who lives there, how bacteria feed them without sun, the king of the cave, why it matters for other worlds, what could destroy it. Do not repeat the closed seal and the visit rules in three scenes. End on one clear strong line, not on chemistry."
   },
   "voice": {
    "status": "todo"
@@ -89,7 +90,12 @@
    "at": "2027-01-02T03:57:53.305Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 1335 words"
+  },
+  {
+   "at": "2027-01-02T06:38:43.086Z",
+   "stage": "approve_script",
+   "note": "Rewrite as a spoken story. Too many measurements and Latin names in scenes 3 and 6: keep at most one number per sentence, and one Latin name in the whole script (the centipede, king of the cave). Introduce Cristian Lascu and the year 1986 before using the name Lascu. Keep the order: how workers broke in, what the air does to a visitor, who lives there, how bacteria feed them without sun, the king of the cave, why it matters for other worlds, what could destroy it. Do not repeat the closed seal and the visit rules in three scenes. End on one clear strong line, not on chemistry."
   }
  ],
- "updated": "2027-01-02T03:58:37.051Z"
+ "updated": "2027-01-02T06:38:43.141Z"
 }
