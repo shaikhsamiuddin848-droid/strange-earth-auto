@@ -1,34 +1,24 @@
-You are the writer and fact checker for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
-TOPIC: What They Found 2 Miles Under Africa (Mponeng gold mine, radiation-eating bacteria)
-Below are the channel rules and the RAW SOURCES (Wikipedia articles and the news/science pages they cite).
+You are the fact checker and editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Below are: the channel rules, a DRAFT narration written by a free AI model (it often invents dates and numbers), and the RAW SOURCES.
 
-YOUR JOB: write the full narration of a 9–11 minute documentary, using ONLY facts from the RAW SOURCES.
-- 10 or 11 scenes. Each scene is ONE paragraph of spoken narration, about 130–160 words; the last scene about 70 words. Total 1,380–1,640 words: the video must stay UNDER 12 minutes.
-- Format "one place, deep": the strangest concrete fact as the hook (first 15 seconds) + a question → how it formed / works → the people it affected (deaths, accidents, rescues, human stories) → the science → what it is like today → what happens next.
-- Every number, date and name must be in the sources. Say "scientists think" / "by some estimates" where it is not settled. Attribute disputed claims. No invented quotes, people or details.
-- No "This Is Real", "Welcome to Strange Earth", "in this video", no hype words; American spelling; miles/feet/°F first, metric after; numbers written so they read well aloud; no lists, headings or stage directions inside the narration.
-- Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
+YOUR JOB
+1. Check every number, date, name and claim in the narration against the RAW SOURCES only. Fix anything the sources do not support, soften what is unsettled ("by some estimates", "scientists think"), cut invented details. Attribute disputed claims ("South Korea says…").
+2. Fix rule breaks: hook in the first 15 seconds (strangest concrete fact + a question), no "This Is Real" / "Welcome to Strange Earth" / "in this video", no hype words, American spelling, miles/feet/°F first with metric after, no repeated content between scenes, a strong ending.
+3. Keep it about 1,500 words in total (9–11 minutes, always UNDER 12): 11 scenes, each one paragraph of spoken narration (about 136 words; the last scene shorter). Write numbers so they read well aloud.
+4. Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
 
-ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+ANSWER IN EXACTLY THIS FORMAT (plain text, no other text before or after, keep the <<< >>> markers):
 <<<TITLE>>>
 the title
 <<<HOOK>>>
 two sentences
-<<<PIN>>>
-PLACE NAME | REGION · COUNTRY | latitude (decimal, e.g. 44.4280) | longitude (decimal, e.g. -110.5885)
-<<<TAGS>>>
-10–14 YouTube search tags, comma separated
-<<<PHOTOS>>>
-1: 3 short Wikimedia Commons search phrases for REAL photos of what scene 1 shows, separated by ;
-2: …
-(one line per scene)
 <<<SCENE 1: short scene title>>>
 narration paragraph
 <<<SCENE 2: short scene title>>>
 narration paragraph
-… (every scene)
+… (all 11 scenes)
 <<<FACTCHECK>>>
-- which source supports the key numbers (e.g. "S1: 1,000 hot springs"), and anything you left out because the sources disagree
+- short list of what you changed and why
 
 ========== CHANNEL RULES ==========
 # Strange Earth: channel rules
@@ -90,6 +80,30 @@ The user's own existing channel (@StrangeEarth99, 50 videos before it joined thi
 - Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
 - 1–2 videos a week, better ones, instead of one a day.
 
+
+========== DRAFT (title: What They Found 2 Miles Under Africa) ==========
+<<<SCENE 1: The Boiling Depth>>>
+Two and a half miles (4 kilometers) beneath the surface of South Africa, the rock is so hot it reaches one hundred and fifty-one degrees Fahrenheit (66 degrees Celsius). This is the Mponeng gold mine, the deepest gold mine on the planet. While the Kola Superdeep Borehole holds the record as the deepest artificial point on Earth, Mponeng remains the deepest place where people actually work every day. Down here, the vertical stress on the stone is so intense it is equivalent to being six miles (10 kilometers) under the ocean. If you stood in an uncooled tunnel, the heat would be fatal within minutes. Yet, in the cracks of this crushing, boiling darkness, scientists discovered a form of life that should not exist. It is a world where the sun has never reached and the air is a manufactured miracle. How can anything survive in a place where the rock itself flows like plastic and the only source of energy is the slow decay of radioactive uranium?
+<<<SCENE 2: The Descent into Ice>>>
+While those tiny bacteria thrive in the heat, the humans working alongside them need a different approach to survive. To keep the air breathable, the mine pumps a constant stream of ice slush deep underground. As this frozen mixture melts, it chills the air, bringing the temperature down to a manageable 86 degrees Fahrenheit. But the heat isn’t the only danger. The earth here is under such immense pressure that it constantly tries to crush the tunnels shut. To fight this, engineers coat the walls with a flexible concrete. They reinforce it with steel fibers and metal netting, creating a shield that keeps the rock from snapping inward. It is a never-ending battle against the crushing weight of the planet. Every day, the mine consumes massive amounts of energy just to keep these tunnels from becoming a tomb, ensuring the miners can safely reach the gold hidden in the dark.
+<<<SCENE 3: A Basin of Gold>>>
+Long before humans arrived to carve out these tunnels, the planet was a very different place. Billions of years ago, the earth was constantly shifting and restless. Deep underground, superheated fluids rich in minerals pushed through cracks in the rock. As these fluids cooled, they left behind thin, precious layers of gold trapped in the stone. This process happened over vast stretches of time, creating a hidden treasure buried deep within the crust. It is why this specific area holds such a massive portion of the world's gold. Miners today are simply following the path of those ancient, mineral-filled fractures. They are chasing veins that are often only a few feet thick, hidden in the dark. It took a century of engineering to reach these narrow ribbons of wealth, turning the earth into the most productive mining operation on the planet.
+<<<SCENE 4: The Human Cost>>>
+As the miners pushed deeper into the dark, chasing those ribbons of gold, they were unknowingly breaking into a hidden world. Scientists had been studying the rock, expecting to find nothing but cold, dead stone. But when they analyzed the water trapped in the deepest cracks, they saw something that stopped them in their tracks. It was a tiny, living creature. It shouldn't have been there. This was a place with no sunlight, no oxygen, and absolutely no organic food to eat. By all logic, this environment should have been a sterile tomb. Yet, there it was, thriving in total isolation. The realization hit them hard: they had stumbled upon a biological frontier that had been sealed away for eons. It wasn't just a single accident, either. They soon realized this life was far more widespread than anyone had ever dared to imagine. A whole hidden world was living right beneath our feet.
+<<<SCENE 5: The Bold Traveler>>>
+In 2008, researchers sampling groundwater from a fracture 1.7 miles (2.8 kilometers) deep discovered a rod-shaped bacterium about four micrometers long. They named it Desulforudis audaxviator, a title derived from a Latin passage in Jules Verne’s Journey to the Center of the Earth that translates to "Descend, bold traveler, and you will attain the center of the Earth." While this organism was the only species identified in those specific water samples, the scientific community remains cautious. Researchers are still investigating whether other microbial life exists in the surrounding rock matrix that current sampling methods might miss. Unlike surface environments that rely on complex webs of different species, this "bold traveler" appears to possess a self-contained genetic toolkit, allowing it to survive in total isolation, buried in the dark for millions of years.
+<<<SCENE 6: Eating Radiation>>>
+The most incredible fact about this bacterium is how it gets its energy. Because it lives miles below the reach of the sun, it cannot use photosynthesis. Instead, it survives on a process called radiolysis. The surrounding rocks contain trace amounts of radioactive uranium and thorium. As these elements decay, they release radiation that hits water molecules in the cracks of the rock, splitting them apart and releasing hydrogen gas. The bacteria then use this hydrogen to reduce sulfate and produce the energy they need to live. Essentially, they are eating the byproduct of nuclear decay. This makes them one of the few known organisms on our planet that is completely independent of sunlight. They have genes to extract carbon from carbon dioxide and can even fix nitrogen from ammonia released by the rocks, making them a self-contained biological miracle in a radioactive tomb.
+<<<SCENE 7: A Window into the Past>>>
+Scientists believe the water inhabited by these bacteria has been isolated from the surface for several million years. Because the environment at these depths is so similar to the conditions of the early Earth, these organisms might be living fossils of the planet's first inhabitants. Billions of years ago, before Earth had an oxygen atmosphere, life may have looked exactly like this. The bacteria have evolved at an incredibly slow rate because their environment is so stable. If conditions ever become too harsh, they can transform into a tough endospore, safeguarding their DNA from heat and lack of water for vast stretches of time. This discovery has changed how we look at the limits of life, suggesting that organisms don't just survive in extreme conditions—they can thrive in them for eons without ever seeing the sky.
+<<<SCENE 8: The Deep Biosphere>>>
+But this home for the tiny travelers is far from peaceful. The rock here is actually a volatile, shifting mess. When miners dig out massive amounts of stone to reach the gold, they upset the balance deep underground. The earth reacts to this loss of support by constantly groaning, moving, and cracking. It’s a dangerous place to work. The ground is always under immense pressure, and the rock can snap or shift without warning. These tremors happen constantly, as the earth tries to settle into a new shape. For the people working in these tunnels, it is a high-stakes environment. They are walking through a landscape that is literally restless. While the bacteria thrive in this chaos, for any human down there, the moving, unstable earth is a constant reminder of how fragile their safety really is.
+<<<SCENE 9: The Environmental Shadow>>>
+The discovery of this organism revealed an unexpected connection to the surface world. This bacterium belongs to the genus Desulfotomaculum, a group of microbes commonly found in soil, water, and even insect intestines. Unlike their deep-dwelling cousin that thrives in radioactive isolation, these surface-dwelling relatives are notorious for causing food spoilage in poorly processed canned goods. Their presence is often identified by the distinct, pungent odor of hydrogen sulfide—the classic "rotten egg" smell—released when a can is first opened. This stark contrast highlights the incredible evolutionary versatility of the genus. While the Mponeng strain has adapted to thrive in this unique subterranean niche, its relatives have evolved to exploit organic environments closer to the surface. It is a biological paradox that the same genetic family can thrive in both the extreme conditions of a gold mine and the mundane confines of a kitchen pantry.
+<<<SCENE 10: A Thousand Quakes a Day>>>
+The discovery of Desulforudis audaxviator has implications that extend far beyond the depths of the mine. By studying how this organism persists in such extreme isolation, scientists are gaining critical insights into the limits of life on Earth, which helps map the potential for life in extraterrestrial environments. This research is particularly valuable for astrobiology, as the conditions in the deep subsurface may mirror those on other planets or moons within our solar system. Furthermore, the specialized physiological mechanisms that allow this bacterium to thrive—such as its unique gas vesicles, which enable its spores to disperse through fluid—are of significant interest to biotechnology. Researchers are exploring how such extremophiles might be utilized for the bioremediation of hazardous waste, turning our understanding of this subterranean anomaly into a tool for environmental cleanup and a guide for searching for life among the stars.
+<<<SCENE 11: The Final Frontier>>>
+The future of Mponeng is a race against time and depth. Harmony Gold, the current owner, plans to push the tunnels even deeper than two and a half miles (4 kilometers) to reach the remaining gold. By some estimates, the mine will run out of reserves by 2029. When the pumps finally stop and the ice slurry vanishes, the deep traveler will be left alone again in the boiling, radioactive dark, continuing its million-year journey.
 
 ========== RAW SOURCES ==========
 ### SOURCE S1: Mponeng Gold Mine
@@ -190,663 +204,509 @@ Acid mine drainage
 
 == References ==
 
-### SOURCE S2: Radiotrophic fungus
-https://en.wikipedia.org/wiki/Radiotrophic_fungus
+### SOURCE S2: Desulforudis
+https://en.wikipedia.org/wiki/Desulforudis
 
-Radiotrophic fungus
-https://en.wikipedia.org/wiki/Radiotrophic_fungus
+Desulforudis
+https://en.wikipedia.org/wiki/Desulforudis
 
-Radiotrophic fungi are fungi that can perform the biological process called radiosynthesis, which means using ionizing radiation as a main energy source to drive metabolization. It has been claimed that radiotrophic fungi have been found in extreme environments such as in the Chernobyl Nuclear Power Plant.
-Most radiotrophic fungi use melanin in some capacity to survive. The process of using radiation and melanin for energy has been termed radiosynthesis, and is thought to be analogous to anaerobic respiration. However, it is not known if multi-step processes such as photosynthesis or chemosynthesis are used in radiosynthesis. 
-
-
-== Discovery ==
-
-Many fungi have been isolated from the area around the destroyed Chernobyl Nuclear Power Plant, some of which have been observed directing their growth of hyphae toward radioactive graphite from the disaster, a phenomenon called "radiotropism". Study has ruled out the presence of carbon as the resource attracting the fungal colonies, and in fact concluded that some fungi will preferentially grow in the direction of the source of beta and gamma ionizing radiation, but were not able to identify the biological mechanism behind this effect. It has also been observed that other melanin-rich fungi were discovered in the cooling water from some other working nuclear reactors. The light-absorbing compound in the fungus cell membranes had the effect of turning the water black. While there are many cases of extremophiles (organisms that can live in severe conditions such as that of the radioactive power plant), a hypothetical radiotrophic fungus would grow because of the radiation, rather than in spite of it. 
-Further research conducted at the Albert Einstein College of Medicine showed that three melanin-containing fungi—Cladosporium sphaerospermum, Wangiella dermatitidis, and Cryptococcus neoformans—increased in biomass and accumulated acetate faster in an environment in which the radiation level was 500 times higher than in the normal environment. C. sphaerospermum in particular was chosen due to this species being found in the reactor at Chernobyl. Dadachova et al found that by exposing C. neoformans cells to these radiation levels, the organisms rapidly (within 20–40 minutes of exposure) altered the chemical properties of their melanin, and increased melanin-mediated rates of electron transfer (measured as reduction of ferricyanide by NADH) three- to four-fold compared with unexposed organisms. However, each culture was performed with at least limited nutrients provided to each fungus. The increase in biomass and other effects could be caused either by the cells directly deriving energy from ionizing radiation, or by the radiation allowing the cells to utilize traditional nutrients either more efficiently or more rapidly.
-Outside of the laboratory studies, similar effects on melanin electron-transport capability were observed by the authors after organism exposure to non-ionizing radiation. The authors did not conclude whether light or heat radiation would have a similar effect on the fungi.
+Candidatus Desulforudis is a monotypic taxon including the species Ca. Desulforudis audaxviator. It is a species of autotrophic bacterium that lives in groundwater at depths from 1.5–3 kilometres (0.93–1.86 mi) below the Earth's surface.
 
 
-== Role of melanin ==
-Melanins are a family of dark-colored, naturally occurring pigments with radiation-shielding properties. These pigments can absorb electromagnetic radiation due to their molecular structure, which results in their dark color; this quality suggests that melanin could help protect radiotropic fungi from ionizing radiation. It has been suggested that melanin's radiation-shielding properties are due to its ability to trap free radicals formed during radiolysis of water. Melanin production is also advantageous to the fungus in that it can aid survival in many extreme environments. Examples of these environments include the Chernobyl Nuclear Power Plant, the International Space Station, and the Transantarctic Mountains. Melanin may also be able to help the fungus metabolize radiation, but more evidence and research is still needed.
+== Etymology ==
+The name comes from a quotation from Jules Verne's novel Journey to the Center of the Earth, where the hero, Professor Lidenbrock, finds a secret inscription in Latin: Descende, audax viator, et terrestre centrum attinges (Descend, bold traveller, and you will attain the center of the Earth).
 
 
-== Comparisons with non-melanized fungi ==
-Melanization may come at some metabolic cost to the fungal cells. In the absence of radiation, some non-melanized fungi (that had been mutated in the melanin pathway) grew faster than their melanized counterparts. Limited uptake of nutrients due to the melanin molecules in the fungal cell wall or toxic intermediates formed in melanin biosynthesis have been suggested to contribute to this phenomenon. It is consistent with the observation that despite being capable of producing melanin, many fungi do not synthesize melanin constitutively (i.e., all the time), but often only in response to external stimuli or at different stages of their development. The exact biochemical processes in the suggested melanin-based synthesis of organic compounds or other metabolites for fungal growth, including the chemical intermediates (such as native electron donor and acceptor molecules) in the fungal cell and the location and chemical products of this process, are unknown. 
+== Biology ==
 
-
-== Use in human spaceflight ==
-
-It is hypothesized that radiotrophic fungi could potentially be used as a biological shield to attenuate ionizing radiation, specifically for the protection of astronauts in deep space. To test the potential of biotechnology for in situ resource utilization (ISRU) and radioprotection, an experiment was conducted aboard the International Space Station (ISS) from December 2018 through January 2019. The experiment cultivated the dematiaceous fungus Cladosporium sphaerospermum to observe its growth and attenuation capabilities over a period of approximately 26 days (622.5 hours). 
-The on-orbit results indicated a qualitative and quantitative growth advantage in the space environment compared to Earth-based ground controls, suggesting a possible radioadaptive response. Radiation levels measured directly beneath the approximately 1.67 mm-thick fungal growth layer were found to be lower than those beneath a no-growth negative control. In the initial phase of the experiment, before significant biomass had formed, there was no measurable difference in radiation counts between the two groups; however, a more significant reduction in recorded ionizing events correlated with the later stages of the experiment once the fungal biomass and melanin content had matured.
-Due to the limitations of the experimental hardware, specifically the use of photodiode sensors highly sensitive to low-energy wave radiation (X and gamma rays) rather than the highly energetic Galactic Cosmic Rays (GCR) dominant in deep space, macroscopic dosimetric extrapolations require further validation. Nonetheless, the study concluded that melanized biological compounds represent a promising passive shielding material against energized particles. Because natural melanin can be produced biotechnologically, it could be readily available through ISRU. To increase density for structural and shielding purposes, fungal biomass or melanin can be integrated with abundant in situ resources like Martian regolith, analogous to the concept of Martian "biolith". Additionally, layers of melanin can be incorporated into textiles, resins, or fibrous composites for application on EVA suits and inflatable spacecraft infrastructure to protect against surface damage from ultraviolet light.
+Ca. D. audaxviator is the only bacterium found in water samples obtained 2.8 kilometres (1.7 mi) underground in the Mponeng Gold Mine in South Africa. Approximately four micrometres in length, it survives on chemical food sources derived from the radioactive decay of minerals in the surrounding rock. This makes it one of the few known organisms that does not depend on sunlight for nourishment, and the only species known to be alone in its ecosystem. It has genes for extracting carbon from carbon dioxide, carbon monoxide, and other sources, and for fixing elemental nitrogen, though it normally gets its nitrogen from ammonia released from rocks. It may also have acquired genes from a species of archaea by horizontal gene transfer.
+Analyses of water from the bacterium's habitat show that the water is very old and has not been diluted by surface water, indicating the bacteria have been isolated from the earth's surface for several million years. As the environment at that depth is so much like the early Earth, it may indicate what types of organisms existed before there was an oxygen atmosphere. Billions of years ago, some of the planet's first bacteria may have thrived in similar conditions.
+Ca. D. audaxviator (CDA) populations have a slow evolution rate which results in high genetic similarities as they underwent minimal evolution since their physical separation from their ancestral population. A striking morphological feature of the organism is the presence of gas vesicles (provide cells the ability to flow in fluid enabling the CDA spores with this feature to spread to large distances), firstly distinguished from an early study of the closest relative of Desulforudis, Desulfotomaculum, which reported spores associated with gas vesicles and follow-up research showing that Desulfotomaculum spores could survive harsh temperature conditions and spread to the cold marine sediments.
+Ca. D. audaxviator is a gram-positive, chemolithoautotrophic, sulfate-reducing microorganism. Hydrogen for this reduction comes from the radiolysis of water caused by radiation from the decay chain of uranium and thorium. The radiation allows for the production of sulfur compounds. The genome contains an unusual transposon and possesses many sites of insertion. It is equipped with a flagellum allowing it to swim.
+Ca. D. audaxviator lives in a complete absence of organic compounds, light, and oxygen, in temperatures exceeding 60 °C (140 °F) and a pH of 9.3. The physiology that enables it to live in these extreme conditions is a tribute to its unusually large genome, consisting of 2157 genes instead of the 1500 of "streamlined" bacteria found in very stable environments. If conditions become unfavorable for normal life, Ca. D. audaxviator forms a bacterial endospore, safeguarding its DNA from heat, extreme pH, and the lack of water.
+A 2021 study reported further findings in West Siberia, as well as in Death Valley, California.
 
 
 == See also ==
 
-Chernobyl disaster § Flora, fauna, and funga
-Radioresistance, the ability of an organism to withstand ionizing radiation
-Extremophile, an organism able to live in an extreme environment
-Nylon-eating bacteria
-Plastivore
-Project Hail Mary - a sci-fi novel where a fictional astrophage feeds on electromagnetic radiation
+Chemolithotrophy
+Extremophile
+Deep biosphere
+Radiolysis
+List of bacteria genera
+List of bacterial orders
+List of sequenced archaeal genomes
+
+
+== References ==
+
+### SOURCE S3: Deep biosphere
+https://en.wikipedia.org/wiki/Deep_biosphere
+
+Deep biosphere
+https://en.wikipedia.org/wiki/Deep_biosphere
+
+The deep biosphere is the part of the biosphere that resides below the first few meters of the land surface and seafloor. It extends 10 km (6.2 mi) below the continental surface and 21 km (13 mi) below the sea surface, at temperatures that may reach beyond 120 °C (248 °F) which is comparable to the maximum temperature where a metabolically active organism has been found. It includes all three domains of life and the genetic diversity rivals that on the surface.
+The first indications of deep life came from studies of oil fields in the 1920s, but it was not certain that the organisms were indigenous until methods were developed in the 1980s to prevent contamination from the surface. Samples are now collected in deep mines and scientific drilling programs in the ocean and on land. Deep observatories have been established for more extended studies. 
+Near the surface, living organisms primarily consume organic matter and breathe oxygen (heterotrophs) or photosynthesize energy from sunlight (autotrophs). Lower down, these resources are not available, so organisms make use of "edibles" (electron donors) such as hydrogen (released from rocks by various chemical processes), methane (CH4), reduced sulfur compounds, and ammonium (NH4). They "breathe" electron acceptors such as nitrates and nitrites, manganese and iron oxides, oxidized sulfur compounds and carbon dioxide (CO2). There is very little energy available at greater depths, so metabolisms are up to a million times slower than at the surface. Cells may live for thousands of years before dividing and there is no known limit to their age.
+The subsurface accounts for about 90% of the biomass across two domains of life, Archaea and Bacteria, and approximately 15% of the Earth's total biosphere. Estimates of the exact mass vary significantly depending on the samples and measurement methods used, but the "15 to 23 billion tons" figure is cited very often. Eukarya are also found, including some multicellular life - fungi and animals (nematodes, flatworms, rotifers, annelids, and arthropods). Viruses are also present and infect the microbes.
+
+
+== Definition ==
+The deep biosphere is an ecosystem of organisms and their living space in the deep subsurface. For the seafloor, an operational definition of deep subsurface is the region that is not bioturbated by animals; this is generally about a meter or more below the surface. On continents, it is below a few meters, not including soils. The organisms in this zone are sometimes referred to as intraterrestrials. A subset of the deep biosphere found at depths where pressure and heat greatly exceed that survivable by surface life was delineated and named by Thomas Gold in a 1992 paper titled, "The Deep, Hot Biosphere."
+
+
+== Early discoveries and ideas ==
+At the University of Chicago in the 1920s, geologist Edson Bastin enlisted the help of microbiologist Frank Greer in an effort to explain why water extracted from oil fields contained hydrogen sulfide and bicarbonates. These chemicals are normally created by bacteria, but the water came from a depth where the heat and pressure were considered too great to support life. They were able to culture anaerobic sulfate-reducing bacteria from the water, demonstrating that the chemicals had a bacterial origin.
+Also in the 1920s, Charles Lipman, a microbiologist at the University of California, Berkeley, noticed that bacteria that had been sealed in bottles for 40 years could be reanimated – a phenomenon now known as anhydrobiosis. He wondered whether the same was true of bacteria in coal seams. He sterilized samples of coal, wetted them, crushed them and then succeeded in culturing bacteria from the coal dust. One sterilization procedure, baking the coal at 160 °C (320 °F) for up to 50 hours, actually encouraged their growth. He published the results in 1931.
+The first studies of subsurface life were conducted by Claude E. Zobell, the "father of marine microbiology", in the late 1930s to the 1950s. Although the coring depth was limited, microbes were found wherever the sediments were sampled. With increasing depth, aerobes gave way to anaerobes.
+
+Most biologists dismissed the subsurface microbes as contamination, especially after the submersible Alvin sank in 1968 and the scientists escaped, leaving their lunches behind. When Alvin was recovered, the lunches showed no sign of microbial decay. This reinforced a view of the deep sea (and by extension the subsurface) as a lifeless desert. The study of the deep biosphere, like many bacteria, was dormant for decades; an exception is a group of Soviet microbiologists who began to refer to themselves as geomicrobiologists.
+Interest in subsurface life was renewed when the United States Department of Energy was looking for a safe way of burying nuclear waste, and Frank J. Wobber realized that microbes below the surface could either help by degrading the buried waste or hinder by breaching the sealed containers. He formed the Subsurface Science Program to study deep life. To address the problem of contamination, special equipment was designed to minimize contact between a core sample and the drilling fluid that lubricates the drill bit. In addition, tracers were added to the fluid to indicate whether it penetrated the core. In 1987, several boreholes were drilled near the Savannah River Site, and microorganisms were found to be plentiful and diverse at least 500 metres below the surface.
+From 1983 until now, microbiologists have analyzed cell abundances in drill cores from the International Ocean Discovery Program (originally the Ocean Drilling Program). A group led by John Parkes of the University of Bristol reported concentrations of 104 to 108 cells per gram of sediment down to depths of 500 metres (agricultural soils contain about 109 cells per gram). This was initially met with skepticism, and it took them four years to publish their results.
+In 1992, Thomas Gold published a paper titled "The Deep, Hot Biosphere" suggesting that microbial life was widespread throughout the subsurface, existing in pore spaces between grains of rocks. He also published a book similarly titled The Deep Hot Biosphere. According to one paper, he "pioneered" the idea that hydrocarbons could sustain life to "known depths of 10km and possibly down to 300km", if the temperature was not over a hypothetical maximum of 150 °C. Gold also suggested that the deep biosphere is sustained by hydrocarbons geologically produced by the subsurface, or their derivatives. According to the paper, Gold's proposals helped to inspire later generations of scientists.
+In 1998, William Whitman and colleagues published a summary of twelve years of data in the Proceedings of the National Academy of Sciences. They estimated that up to 95% of all prokaryotes (archaea and bacteria) live in the deep subsurface, with 55% in the marine subsurface and 39% in the terrestrial subsurface. In 2002, Ocean Drilling Program Leg 201 was the first to be motivated by a search for deep life. Most of the previous exploration was on continental margins, so the goal was to drill in the open ocean for comparison. In 2016, International Ocean Discovery Program Leg 370 drilled into the marine sediment of the Nankai Accretionary Prism and observed 102 vegetative cells per cm3 at 118 °C.
+
+
+== Scientific methods ==
+The present understanding of subsurface biology was made possible by numerous advances in technology for sample collection, field analysis, molecular science, cultivation, imaging and computation.
+
+
+=== Sample collection ===
+
+Microbes from the ocean floor can be sampled by drilling boreholes and collecting cores. The methods must be adapted to different types of rock, and the cost of drilling limits the number of holes that can be drilled. Microbiologists have made use of scientific drilling programs: the Ocean Drilling Program (ODP), which used the JOIDES Resolution drilling platform, and the Integrated Ocean Drilling Program (IODP), which used the Japanese ship Chikyū.
+Deep underground mines, for example South African gold mines and the Pyhäsalmi copper and zinc mine in Finland, have also provided opportunities to sample the deep biosphere, as have chosen or proposed nuclear waste repository sites (e.g., Yucca Mountain and the Waste Isolation Pilot Plant in the United States, Äspö and surrounding areas in Sweden, Onkalo and surrounding areas in Finland, and Mont Terri in Switzerland). Scientific drilling of the continental deep subsurface has been promoted by the International Continental Scientific Drilling Program (ICDP).
+To allow continuous underground sampling, various kinds of observatories have been developed. On the ocean floor, the Circulation Obviation Retrofit Kit (CORK) seals a borehole to cut off the influx of seawater. An advanced version of CORK is able to seal off multiple sections of a drill hole using "packers", rubber tubes that inflate to seal the space between the drill string and the wall of the borehole.
+In sediments, the Simple Cabled Instrument for Measuring Parameters In-Situ (SCIMPI) is designed to remain and take measurements after a borehole has collapsed. Packers are also used in the continental subsurface, along with devices such as the flow-through in situ reactor (FTISR). Various methods are used to extract fluids from these sites, including passive and osmotic gas samplers and U-tube systems. In narrow (less than 50 mm) holes, polyamide tubes with a back-pressure valve can be lowered to sample an entire column of fluid.
+
+
+=== Field analysis and manipulation ===
+Some methods analyze microbes in situ rather than extracting them from the subsurface. In biogeophysics, the effects of microbes on properties of geological materials are remotely probed using electrical signals. Microbes can be tagged using a stable isotope, such as carbon-13, and then re-injected in the ground to see where they go. A "push-pull" method involves injection of a fluid into an aquifer and extraction of a mixture of injected fluid with the ground water; the latter can then be analyzed to determine what chemical reactions occurred.
+
+
+=== Molecular methods and cultivation ===
+Methods from modern molecular biology allow the extraction of nucleic acids, lipids and proteins from cells, DNA sequencing, and the physical and chemical analysis of molecules using mass spectrometry and flow cytometry. Even when individual microbes cannot be cultivated, a lot can be learned about microbial communities using these methods. For example, at the Richmond Mine in California, scientists used shotgun sequencing to identify four new species of bacteria, three new species of archaea (known as the Archaeal Richmond Mine acidophilic nanoorganisms), and 572 proteins unique to the bacteria.
+
+
+=== Geochemical methods ===
+Deep microorganisms change the chemistry of their surroundings through the nutrients they consume and the wastes they produce from metabolic activity. Therefore scientists can estimate the activities of the deep microorganisms by measuring the chemical compositions of subsurface samples. Complementary techniques include measuring the isotope compositions of the chemicals or the related minerals.
+
+
+== Conditions for life ==
+For life to have metabolic activity, it must be able to take advantage of a thermodynamic disequilibrium in the environment. This can occur when rocks from the mantle that are rich in the mineral olivine are exposed to seawater and react with it to form serpentine minerals and magnetite. Non-equilibrium conditions are also associated with hydrothermal vents, volcanism, and geothermal activity. Other processes that might provide habitats for life include roll front development in ore bodies, subduction, methane clathrate formation and decomposition, permafrost thawing, infrared radiation and seismic activity. Humans also create new habitats for life, particularly through remediation of contaminants in the subsurface.
+
+
+=== Energy sources ===
+Life requires enough energy to construct adenosine triphosphate (ATP). Where there is sunlight, the main processes for capturing energy are photosynthesis (which harnesses the energy in sunlight by converting carbon dioxide into organic molecules) and respiration (which consumes those molecules and releases carbon dioxide). Below the surface, the main source of energy is from chemical redox (reduction-oxidation) reactions. This requires electron donors (compounds that can be oxidized) and electron acceptors (compounds that can be reduced). An example of such a reaction is methane oxidation:
+
+CH4 + 2 O2 → CO2 + 2 H2O
+Here CH4 is the donor and O2 is the acceptor. Donors can be considered "edibles" and acceptors "breathables".
+The amount of energy that is released in a metabolic reaction depends on the redox potential of the chemicals involved. Electron donors have negative potentials. From highest to lowest redox potential, some common donors available in the subsurface are organic matter, hydrogen, methane, reduced sulfur compounds, reduced iron compounds and ammonium. From most negative to least, some acceptors are oxygen, nitrates and nitrites, manganese and iron oxides, oxidized sulfur compounds, and carbon dioxide.
+Of electron donors, organic matter has the most negative redox potential. It can consist of deposits from regions where sunlight is available or produced by local organisms. Fresh material is more easily utilized than aged. Terrestrial organic matter (mainly from plants) is typically harder to process than marine (phytoplankton). Some organisms break down organic compounds using fermentation and hydrolysis, making it possible for others to convert it back to carbon dioxide. Hydrogen is a good energy source, but competition tends to make it scarce. It is particularly rich in hydrothermal fluids where it is produced by serpentinization. Multiple species can combine fermentation with methanogenesis and iron oxidation with hydrogen consumption. Methane is mostly found in marine sediments, in gaseous form (dissolved or free) or in methane hydrates. About 20% comes from abiotic sources (breakdown of organic matter or serpentinization) and 80% from biotic sources (which reduce organic compounds such as carbon dioxide, carbon monoxide and acetate). Over 90% of methane is oxidized by microbes before it reaches the surface; this activity is "one of the most important controls on greenhouse gas emissions and climate on Earth." Reduced sulfur compounds such as elemental sulfur, hydrogen sulfide (H2S) and pyrite (FeS2) are found in hydrothermal vents in basaltic crust, where they precipitate out when metal-rich fluids contact seawater. Reduced iron compounds in sediments are mainly deposited or produced by anaerobic reduction of iron oxides.
+The electron acceptor with the highest redox potential is oxygen. Produced by photosynthesis, it is transported to the ocean floor. There, it is quickly taken up if there is a lot of organic material, and may only be present in the top few centimeters. In organic-poor sediments it can be found at greater depths, even to the oceanic crust. Nitrate can be produced by degradation of organic matter or nitrogen fixation. Oxygen and nitrate are derived from photosynthesis, so underground communities that utilize them are not truly independent of the surface.
+
+
+=== Nutrients ===
+All life requires carbon, oxygen, nitrogen, phosphorus and some trace elements such as nickel, molybdenum and vanadium. Over 99.9% of Earth's carbon is stored in the crust and its overlying sediments, but the availability of this carbon can depend on the oxidation state of the environment. Organic carbon, nitrogen and phosphorus are primarily found in terrestrial sediments, which accumulate mainly in continental margins. Organic carbon is mainly produced at the surface of the oceans with photosynthesis or washed into oceans with terrestrial sediments. Only a small fraction is produced in the deep seas with chemosynthesis. When organic carbon sinks from the surface of the ocean to the seafloor, most of the organic carbon is consumed by organisms in seawater. Only a small fraction of this sinking organic carbon can reach the seafloor and be available to the deep biosphere. Deeper in the marine sediments, the organic content drops further. Phosphorus is taken up by iron oxyhydroxides when basalts and sulfide rocks are weathered, limiting its availability. The availability of nutrients are limiting the deep biosphere, determining where and what type of deep organisms can thrive.
+
+
+=== Pressure ===
+
+On average, atmospheric pressure at sea level is about 101 kilopascals (kPa). In the ocean, the pressure increases at a rate of 10.5 kPa per m of depth, so at a typical depth of the sea floor (3800 m) the pressure is 38 megapascals (MPa) – 380 atmospheres. At these depths, the boiling point of water is over 400 °C. At the bottom of the Mariana Trench, the pressure is 110 MPa. In the lithosphere, the pressure increases by 22.6 kPa/m. The deep biosphere withstands pressures much higher than the pressure at the surface of the Earth.
+An increased pressure compresses lipids, making membranes less fluid. In most chemical reactions, the products occupy more volume than the reactants, so the reactions are inhibited by pressure. Nevertheless, some studies claim that cells from the surface are still active at a pressure of 1 gigapascal (GPa), about 10,000 times the standard atmospheric pressure. There are also piezophiles for which optimal growth occurs at pressures over 100 MPa, and some do not grow in pressures less than 50 MPa.
+As of 2019, most sampling of organisms from the deep ocean and subsurface undergo decompression when they are removed to the surface. This can harm the cells in a variety of ways, and experiments at surface pressures produce an inaccurate picture of microbial activity in the deep biosphere. A Pressurized Underwater Sampler Handler (PUSH50) has been developed to maintain in situ pressure during sampling and afterwards in the laboratory.
+
+
+=== Temperature ===
+High temperatures stress organisms, increasing the rates of processes that damage important molecules such as DNA and amino acids. It also increases the energy requirements for repairing these molecules. However, cells can respond by changing the structure of these molecules to stabilize them.
+Microbes can survive at temperatures above 100 °C if the pressure is high enough to keep the water from boiling. The highest temperature at which an organism has been cultured in a laboratory is 122 °C, under pressures of 20 MPa and 40 MPa. Theoretical estimates for the highest temperature that can sustain life are around 150 °C. The 120 °C isotherm can be less than 10 m deep at mid-ocean ridges and seamounts, but in other environments such as deep-sea trenches it can be kilometers deep. About 39% by volume of ocean sediments are at temperatures between 40 °C and 120 °C. Thermochronology data of Precambrian cratons suggest that habitable temperature conditions of the subsurface in these settings range back to about a billion years maximum.
+The record-setting thermophile, Methanopyrus kandlerii, was isolated from a hydrothermal vent, which provide abundant energy and nutrients. Several groups of Archaea and Bacteria thrive in the shallow seafloor at temperatures between 80 °C and 105 °C. As the environment becomes more energy-limited, such as being deeper, bacteria can survive but their number decreases. Although microorganisms have been detected at temperatures up to 118 °C in cored sediments, attempts to isolate the organisms have failed. There can also be depth intervals with less cells than the deeper part of the location. Reasons for such 'low- or no-cell intervals' are still unknown but may be related to the underground flow of hot fluid. In deep oil reservoirs, no microbial activity has been seen hotter than 80 °C.
+
+
+=== Living with energy limitation ===
+In most of the subsurface, organisms live in conditions of extreme energy and nutrient limitation. This is far from the conditions in which cells are cultured in labs. A lab culture goes through a series of predictable phases. After a short lag phase, there is a period of exponential growth in which the population can double in as little as 20 minutes. A death phase follows in which almost all the cells die off. The remainder enter an extended stationary phase in which they can last for years without further input of substrate. However, each live cell has 100 to 1000 dead cells to feed on, so they still have abundant nutrients compared to the subsurface.
+In the subsurface, cells catabolize (break down molecules for energy or building materials) 10,000 to one million times slower than at the surface. Biomass may take centuries or millennia to turn over. There is no known limit to the age that cells could reach. The viruses that are present could kill cells and there may be grazing by eukaryotes, but there is no evidence of that.
+It is difficult to establish clear limits on the energy needed to keep cells alive but not growing. They need energy to perform certain basic functions like the maintenance of osmotic pressure and maintenance of macromolecules such as enzymes and RNA (e.g., proofreading and synthesis). However, laboratory estimates of the energy needed are several orders of magnitude greater than the energy supply that appears to sustain life underground.
+It was thought, at first, that most underground cells are dormant. However, some extra energy is required to come out of dormancy. This is not a good strategy in an environment where the energy sources are stable over millions of years but decreasing slowly. The available evidence suggests that most cells in the subsurface are active and viable.
+A low-energy environment favors cells with minimal self-regulation, because there are no changes in the environment that they need to respond to. Th
+
+### SOURCE S4: Extremophile
+https://en.wikipedia.org/wiki/Extremophile
+
+Extremophile
+https://en.wikipedia.org/wiki/Extremophile
+
+An extremophile (from Latin  extremus 'extreme' and Ancient Greek  φιλία (philía) 'love') is an organism that is able to live or even thrive in extreme environments, such as extreme temperature (hot or cold), pressure, radiation, salinity, or pH level. Extremophiles are mainly species of microorganisms – bacteria and chiefly archaea, but also include some eukaryotes such as some fungi, and tardigrades.
+Since the definition of an extreme environment is relative to an arbitrarily defined standard, often an anthropocentric one, these organisms can be considered ecologically dominant in the evolutionary history of the planet. Extremophiles have continued to thrive in the most extreme conditions, making them one of the most abundant lifeforms. The study of extremophiles has expanded human knowledge of the limits of life, and informs speculation about extraterrestrial life. Extremophiles are also of interest because of their potential for bioremediation of environments made hazardous to humans due to pollution or contamination.
+
+
+== Characteristics ==
+
+In the 1980s and 1990s, biologists found that microbial life can survive in extreme environments—niches that are acidic, extraordinarily hot, or with irregular air pressure for example—that would be inhospitable to complex organisms. Some scientists even concluded that life may have begun on Earth in hydrothermal vents far beneath the ocean's surface.
+According to astrophysicist Steinn Sigurdsson, "There are viable bacterial spores that have been found that are 40 million years old on Earth—and we know they're very hardened to radiation." Some bacteria were found living in the cold and dark in a lake buried a half-mile deep under the ice in Antarctica, and in the Mariana Trench, the deepest place in Earth's oceans. Expeditions of the International Ocean Discovery Program found microorganisms in 120 °C (248 °F) sediment that is 1.2 km (0.75 mi) below seafloor in the Nankai Trough subduction zone. Some microorganisms have been found thriving inside rocks up to 1,900 feet (580 m) below the sea floor under 8,500 feet (2,600 m) of ocean off the coast of the northwestern United States. According to one of the researchers, "You can find microbes everywhere—they're extremely adaptable to conditions, and survive wherever they are." A key to extremophile adaptation is their amino acid composition, affecting their protein folding ability under particular conditions. Studying extreme environments on Earth can help researchers understand the limits of habitability on other worlds.
+Tom Gheysens from Ghent University in Belgium and colleagues showed that endospores from a species of Bacillus bacteria were viable after being heated to temperatures of 420 °C (788 °F).
+
+
+== Classification ==
+
+
+=== Definitions ===
+
+Acidophile: an organism with optimal growth at high acidity – pH levels of 3.0 or below.
+Alkaliphile: an organism with optimal growth at low acidity – pH levels of 9.0 or above.
+Capnophile: an organism with optimal growth conditions in high concentrations of carbon dioxide. An example would be Mannheimia, a genus of bacteria that inhabit the digestive systems of cattle and sheep.
+Halophile: an organism with optimal growth at a concentration of dissolved salts of 50 g/L (= 5% m/v) or above (for comparison, the salinity of a coral reef is about 35 g/L (= 3.5% m/v)).
+Hyperpiezophile: an organism with optimal growth at hydrostatic pressures above 50 MPa (= 493 atm = 7,252 psi).
+Hyperthermophile: an organism with optimal growth at temperatures above 80 °C (176 °F).
+Metallotolerant: an organism capable of tolerating high levels of dissolved heavy metals in solution, such as copper, cadmium, arsenic, and zinc. Examples include Ferroplasma sp., Cupriavidus metallidurans and GFAJ-1.
+Oligotroph: an organism with optimal growth in nutritionally limited environments.
+Osmophile: an organism with optimal growth in environments with a high sugar concentration.
+Piezophile or barophile: an organism with optimal growth in hydrostatic pressures above 10 MPa (= 99 atm = 1,450 psi).
+Polyextremophile (mixed Latin/Greek compound for affection for many extremes): an omnibus category for organisms which qualify as extremophiles under more than one category.
+Psychrophile or cryophile: an organism with optimal growth at temperatures of 15 °C (59 °F) or lower.
+Radioresistant: organisms resistant to high levels of ionizing radiation, most commonly ultraviolet radiation. This category also includes organisms capable of resisting gamma rays.
+Sulphophile: an organism with optimal growth conditions in high concentrations of sulfur. An example would be Sulfurovum epsilonproteobacteria, a sulfur-oxidizing bacteria that inhabits the ocean floor.
+Thermophile: an organism with optimal growth at temperatures above 45 °C (113 °F).
+Xerophile: an organism with optimal growth at water activity below 0.8.
+
+
+=== Polyextremophiles ===
+There are many classes of extremophiles that range all around the globe; each corresponding to the way its environmental niche differs from mesophilic conditions.  These classifications are not exclusive. Many extremophiles fall under multiple categories and are classified as polyextremophiles. For example, organisms living inside hot rocks deep under Earth's surface are thermophilic and piezophilic such as Thermococcus barophilus. A polyextremophile living at the summit of a mountain in the Atacama Desert might be a radioresistant xerophile, a psychrophile, and an oligotroph. Polyextremophiles are well known for their ability to tolerate both high and low pH levels. Note that "tolerant" or "resistant" organisms are not necessarily extremophiles: tolerant or resistant organisms may survive despite harsh conditions instead of thriving in harsh conditions. For example, the tardigrade (Tardigrada spp.), despite being highly resistant to many stresses, is not an extremophile properly speaking.
+
+
+== In astrobiology ==
+Astrobiology is the multidisciplinary field that investigates how life arises, distributes, and evolves in the universe. Astrobiology makes use of physics, chemistry, astronomy, solar physics, biology, molecular biology, ecology, planetary science, geography, and geology to investigate the possibility of life on other worlds and recognize biospheres that might be different from that on Earth. Astrobiologists are interested in extremophiles, as it allows them to map what is known about the limits of life on Earth to potential extraterrestrial environments For example, analogous deserts of Antarctica are exposed to harmful UV radiation, low temperature, high salt concentration and low mineral concentration. These conditions are similar to those on Mars. Therefore, finding viable microbes in the subsurface of Antarctica suggests that there may be microbes surviving in endolithic communities and living under the Martian surface. Research indicates it is unlikely that Martian microbes exist on the surface or at shallow depths, but may be found at subsurface depths of around 100 meters.
+Recent research carried out on extremophiles in Japan involved a variety of bacteria including Escherichia coli and Paracoccus denitrificans being subject to conditions of extreme gravity. The bacteria were cultivated while being rotated in an ultracentrifuge at high speeds corresponding to 403,627 g (i.e. 403,627 times the gravity experienced on Earth). P. denitrificans was one of the bacteria which displayed not only survival but also robust cellular growth under these conditions of hyperacceleration which are usually found only in cosmic environments, such as on very massive stars or in the shock waves of supernovas. Analysis showed that the small size of prokaryotic cells is essential for successful growth under hypergravity. The research has implications on the feasibility of panspermia.
+On 26 April 2012, scientists reported that lichen survived and showed remarkable results on the adaptation capacity of photosynthetic activity within the simulation time of 34 days under some conditions similar to those on Mars in the Mars Simulation Laboratory (MSL) maintained by the German Aerospace Center (DLR).
+On 29 April 2013, scientists at Rensselaer Polytechnic Institute, funded by NASA, reported that, during spaceflight on the International Space Station, microbes seem to adapt to the space environment in ways "not observed on Earth" and in ways that "can lead to increases in growth and virulence".
+On 19 May 2014, scientists announced that some microbes, like Tersicoccus phoenicis, may be resistant to methods usually used in spacecraft assembly clean rooms, giving rise to speculation that such microbes could have withstood space travel and are present on the Curiosity rover now on the planet Mars.
+On 20 August 2014, scientists confirmed the existence of microorganisms living half a mile below the ice of Antarctica.
+In September 2015, scientists from CNR-National Research Council of Italy reported that S. soflataricus survived under Martian radiation at a wavelength that was considered lethal to most bacteria. This discovery is significant because it indicates that not only bacterial spores, but also growing cells can resist strong UV radiation.
+In June 2016, scientists from Brigham Young University reported that endospores of Bacillus subtilis were able to survive high speed impacts up to 299±28 m/s, extreme shock, and extreme deceleration. They pointed out that this feature might allow endospores to survive and to be transferred between planets by traveling within meteorites or by experiencing atmosphere disruption. Moreover, they suggested that the landing of spacecraft may also result in interplanetary spore transfer, given that spores can survive high-velocity impact while ejected from the spacecraft onto the planet surface. This is the first study which reported that bacteria can survive in such high-velocity impact. However, the lethal impact speed is unknown.
+In August 2020 scientists reported that bacteria that feed on air discovered 2017 in Antarctica are likely not limited to Antarctica after discovering the two genes previously linked to their "atmospheric chemosynthesis" in soil of two other similar cold desert sites, which provides further information on this carbon sink and further strengthens the extremophile evidence that supports the potential existence of microbial life on alien planets.
+The same month, scientists reported that bacteria from Earth, particularly Deinococcus radiodurans, were found to survive for three years in outer space, based on studies on the International Space Station. These findings support the notion of panspermia.
+
+
+== Bioremediation ==
+Extremophiles can also be useful players in the bioremediation of contaminated sites as some species are capable of biodegradation under conditions too extreme for classic bioremediation candidate species. Anthropogenic activity causes the release of pollutants that may potentially settle in extreme environments as is the case with tailings and sediment released from deep-sea mining activity. While most bacteria would be crushed by the pressure in these environments, piezophiles can tolerate these depths and can metabolize pollutants of concern if they possess bioremediation potential.
+
+
+=== Hydrocarbons ===
+There are multiple potential destinations for hydrocarbons after an oil spill has settled and currents routinely deposit them in extreme environments. Methane bubbles resulting from the Deepwater Horizon oil spill were found 1.1 kilometers below water surface level and at concentrations as high as 183 μmol per kilogram.  The combination of low temperatures and high pressures in this environment result in low microbial activity. However, bacteria that are present including species of Pseudomonas, Aeromonas and Vibrio were found to be capable of bioremediation, albeit at a tenth of the speed they would perform at sea level pressure. Polycyclic aromatic hydrocarbons increase in solubility and bioavailability with increasing temperature. Thermophilic Thermus and Bacillus species have demonstrated higher gene expression for the alkane mono-oxygenase alkB at temperatures exceeding 60 °C (140 °F). The expression of this gene is a crucial precursor to the bioremediation process. Fungi that have been genetically modified with cold-adapted enzymes to tolerate differing pH levels and temperatures have been shown to be effective at remediating hydrocarbon contamination in freezing conditions in the Antarctic.
+
+
+=== Metals ===
+Acidithiobacillus ferrooxidans has been shown to be effective in remediating mercury in acidic soil due to its merA gene making it mercury resistant. Industrial effluent contain high levels of metals that can be detrimental to both human and ecosystem health. In extreme heat environments the extremophile Geobacillus thermodenitrificans has been shown to effectively manage the concentration of these metals within twelve hours of introduction. Some acidophilic microorganisms are effective at metal remediation in acidic environments due to proteins found in their periplasm, not present in any mesophilic organisms, allowing them to protect themselves from high proton concentrations. Rice paddies are highly oxidative environments that can produce high levels of lead or cadmium. Deinococcus radiodurans are resistant to the harsh conditions of the environment and are therefore candidate species for limiting the extent of contamination of these metals.
+Some bacteria are known to also use rare earth elements on their biological processes. For example, Methylacidiphilum fumariolicum, Methylorubrum extorquens, and Methylobacterium radiotolerans are known to be able to use lanthanides as cofactors to increase their methanol dehydrogenase activity.
+
+
+=== Acid mine drainage ===
+
+Acid mine drainage is a major environmental concern associated with many metal mines. This is due to the fact that this highly acidic water can mix with groundwater, streams, and lakes. The drainage turns the pH in these water sources from a more neutral pH to a pH lower than 4. This is close to the acidity levels of battery acid or stomach acid. Exposure to the polluted water can greatly affect the health of plants, humans, and animals. However, a productive method of remediation is to introduce the extremophile, Thiobacillus ferrooxidans. This extremophile is useful for its bioleaching property. It helps to break down minerals in the waste water created by the mine. By breaking down the minerals Thiobacillus ferrooxidans start to help neutralize the acidity of the waste water. This is a way to reduce the environmental impact and help remediate the damage caused by the acid mine drainage leaks.
+
+
+=== Oil-based, hazardous pollutants in Arctic regions ===
+Psychrophilic microbes metabolize hydrocarbons which assists in the remediation of hazardous, oil-based pollutants in the Arctic and Antarctic regions. These specific microbes are used in this region due to their ability to perform their functions at extremely cold temperatures.
+
+
+=== Radioactive materials ===
+
+Any bacteria capable of inhabiting radioactive mediums can be classified as an extremophile. Radioresistant organisms are therefore critical in the bioremediation of radionuclides. Uranium is particularly challenging to contain when released into an environment and very harmful to both human and ecosystem health. The NANOBINDERS project is equipping bacteria that can survive in uranium rich environments with gene sequences that enable proteins to bind to uranium in mining effluent, making it more convenient to collect and dispose of. Some examples are Shewanella putrefaciens, Geobacter metallireducens and some strains of Burkholderia fungorum.
+Radiotrophic fungi, which use radiation as an energy source, have been found inside and around the Chernobyl Nuclear Power Plant.
+Radioresistance has also been observed in certain species of macroscopic lifeforms. The lethal dose required to kill up to 50% of a tortoise population is 40,000 roentgens, compared to only 800 roentgens needed to kill 50% of a human population. In experiments exposing lepidopteran insects to gamma radiation, significant DNA damage was detected only at 20 Gy and higher doses, in contrast with human cells that showed similar damage at only 2 Gy.
+
+
+== Examples and recent findings ==
+New sub-types of extremophiles are identified frequently and the sub-category list for extremophiles is always growing. For example, microbial life lives in the liquid asphalt lake, Pitch Lake. Research indicates that extremophiles inhabit the asphalt lake in populations ranging between 106 and 107 cells/gram. Likewise, until recently, boron tolerance was unknown, but a strong borophile was discovered in bacteria. With the recent isolation of Bacillus boroniphilus, borophiles came into discussion. Studying these borophiles may help illuminate the mechanisms of both boron toxicity and boron deficiency.
+In July 2019, a scientific study of Kidd Mine in Canada discovered sulfur-breathing organisms which live 7,900 feet (2,400 m) below the surface, and which breathe sulfur in order to survive. These organisms are also remarkable due to eating rocks such as pyrite as their regular food source.
+
+
+== Biotechnology ==
+
+The thermoalkaliphilic catalase, which initiates the breakdown of hydrogen peroxide into oxygen and water, was isolated from an organism, Thermus brockianus, found in Yellowstone National Park by Idaho National Laboratory researchers. The catalase operates over a temperature range from 30 °C to over 94 °C and a pH range from 6–10. This catalase is extremely stable compared to other catalases at high temperatures and pH. In a comparative study, the T. brockianus catalase exhibited a half-life of 15 days at 80 °C and pH 10 while a catalase derived from Aspergillus niger had a half-life of 15 seconds under the same conditions. The catalase will have applications for removal of hydrogen peroxide in industrial processes such as pulp and paper bleaching, textile bleaching, food pasteurization, and surface decontamination of food packaging.
+DNA modifying enzymes such as Taq DNA polymerase and some Bacillus enzymes used in clinical diagnostics and starch liquefaction are produced commercially by several biotechnology companies.
+
+
+== DNA transfer ==
+Over 65 prokaryotic species are known to be naturally competent for genetic transformation, the ability to transfer DNA from one cell to another cell followed by integration of the donor DNA into the recipient cell's chromosome. Several extremophiles are able to carry out species-specific DNA transfer, as described below.  However, it is not yet clear how common such a capability is among extremophiles.
+The bacterium Deinococcus radiodurans is one of the most radioresistant organisms known.  This bacterium can also survive cold, dehydration, vacuum and acid and is thus known as a polyextremophile.  D. radiodurans is competent to perform genetic transformation. Recipient cells are able to repair DNA damage in donor transforming DNA that had been UV irradiated as efficiently as they repair cellular DNA when the cells themselves are irradiated.  The extreme thermophilic bacterium Thermus thermophilus and other related Thermus species are also capable of genetic transformation.
+Halobacterium volcanii, an extreme halophilic (saline tolerant) archaeon, is capable of natural genetic transformation.  Cytoplasmic bridges are formed between cells that appear to be used for DNA transfer from one cell to another in either direction.
+Sulfolobus solfataricus and Sulfolobus acidocaldarius are hyperthermophilic archaea. Exposure of these organisms to the DNA damaging agents UV irradiation, bleomycin or mitomycin C induces species-specific cellular aggregation. UV-induced cellular aggregation of S. acidocaldarius mediates chromosomal marker exchange with high frequency. Recombination rates exceed those of uninduced cultures by up to three orders of magnitude.  Frols et al. and Ajon et al. hypothesized that cellular aggregation enhances species-specific DNA transfer between Sulfolobus cells in order to repair damaged DNA by means of homologous recombination.  Van Wolferen et al. noted that this DNA exchange process may be crucial under DNA damaging conditions such as high temperatures. It has also been suggested that DNA transfer in Sulfolobus may be an early form of sexual interaction similar to the more well-studied bacterial transformation systems that involve species-specific DNA transfer leading to homologous recombinational repair of DNA damage (and see Transformation (genetics)).
+Extracellular membrane vesicles (MVs) might be involved in DNA transfer between different hyperthermophilic archaeal species. It has been shown that both plasmids and viral genomes can be transferred via MVs. Notably, a horizontal plasmid transfer has been documented between hyperthermophilic Thermococcus and Methanocaldococcus species, respectively belonging to the orders Thermococcales and Methanococcales.
+
+
+== See also ==
+
+Earliest known life forms
+Dissimilatory metal-reducing microorganisms
+Extremotroph
+List of microorganisms tested in outer space
+Mesophile, an organism that grows best in moderate temperatures
+Neutrophile, an organism that grows best in a neutral pH level
+RISE project
 
 
 == References ==
 
 
+== Further reading ==
+
+
 == External links ==
-Einstein College of Medicine on radiotrophic fungi
-The blacker the better… especially in Chernobyl at Earthling Nature.
+Extreme Environments - Science Education Resource Center
+Extremophile Research Archived 18 October 2014 at the Wayback Machine
+Eukaryotes in extreme environments
+The Research Center of Extremophiles Archived 11 January 2016 at the Wayback Machine
+DaveDarling's Encyclopedia of Astrobiology, Astronomy, and Spaceflight
+The International Society for Extremophiles
+Idaho National Laboratory Archived 18 October 2014 at the Wayback Machine
+Polyextremophile on David Darling's Encyclopedia of Astrobiology, Astronomy, and
 
-[1] "This black fungus might be healing chernobyl by "drinking radiation" a biologist explains.
+### SOURCE S5: Geomicrobiology
+https://en.wikipedia.org/wiki/Geomicrobiology
 
-### SOURCE S3: mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/
-https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/
+Geomicrobiology
+https://en.wikipedia.org/wiki/Geomicrobiology
 
-mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/
-https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/
+Geomicrobiology is the scientific field at the intersection of geology and microbiology and is a major subfield of geobiology. It concerns the role of microbes on geological and geochemical processes and effects of minerals and metals to microbial growth, activity and survival. Such interactions occur in the geosphere (rocks, minerals, soils, and sediments), the atmosphere and the hydrosphere. Geomicrobiology studies microorganisms that are driving the Earth's biogeochemical cycles, mediating mineral precipitation and dissolution, and sorbing and concentrating metals. The applications include for example bioremediation, mining, climate change mitigation and public drinking water supplies.
 
-Title: The top ten deepest mines in the world
 
-URL Source: https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/
+== Rocks and minerals ==
 
-Final URL: https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/?cf-view
 
-Published Time: 2019-06-11T12:45:00+00:00
+=== Microbe-aquifer interactions ===
+Microorganisms are known to impact aquifers by modifying their rates of dissolution. In the karstic Edwards Aquifer, microbes colonizing the aquifer surfaces enhance the dissolution rates of the host rock.
+In the oceanic crustal aquifer, the largest aquifer on Earth,  microbial communities can impact ocean productivity, sea water chemistry as well as geochemical cycling throughout the geosphere. The mineral make-up of the rocks affects the composition and abundance of these subseafloor microbial communities present. Through bioremediation some microbes can aid in decontaminating freshwater resources in aquifers contaminated by waste products.
 
-Markdown Content:
-[Skip to site menu](https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/?cf-view#menu)[Skip to page content](https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/?cf-view#page-content)
 
-[![Image 1: MT](https://www.mining-technology.com/wp-content/uploads/sites/19/2017/09/MT.png)](https://www.mining-technology.com/)
+== Microbially precipitated minerals ==
 
-[MT](https://www.mining-technology.com/)
+Some bacteria use metal ions as their energy source. They convert (or chemically reduce) the dissolved metal ions from one electrical state to another. This reduction releases energy for the bacteria's use, and, as a side product, serves to concentrate the metals into what ultimately become ore deposits. Biohydrometallurgy or in situ mining is where low-grade ores may be attacked by well-studied microbial processes under controlled conditions to extract metals. Certain iron, copper, uranium and even gold ores are thought to have formed as the result of microbe action.
+Subsurface environments, like aquifers, are attractive locations when selecting repositories for nuclear waste, carbon dioxide (See carbon sequestration), or as artificial reservoirs for natural gas. Understanding microbial activity within the aquifer is important since it may interact with and effect the stability of the materials within the underground repository. Microbe-mineral interactions contribute to biofouling and microbially induced corrosion. Microbially induced corrosion of materials, such as carbon steel, have serious implications in the safe storage of radioactive waste within repositories and storage containers.
 
-[Login](https://www.mining-technology.com/member-login/?redirect_to=https%3A%2F%2Fwww.mining-technology.com%2Fmarketdata%2Ffeature-top-ten-deepest-mines-world-south-africa%2F)
 
-Menu
+== Environmental remediation ==
+Microbes are being studied and used to degrade organic and even nuclear waste pollution (see Deinococcus radiodurans) and assist in environmental cleanup. An application of geomicrobiology is bioleaching, the use of microbes to extract metals from mine waste.
 
-Search
 
-## Sections
+=== Soil and sediment: microbial remediation ===
 
-*   [Home](https://www.mining-technology.com/ "Home")
-*   [News](https://www.mining-technology.com/news/ "News")
-*   [Analysis](https://www.mining-technology.com/analysis/ "Analysis")- [x] 
-    *   [Features](https://www.mining-technology.com/features/ "Features")
+Microbial remediation is used in soils to remove contaminants and pollutants. Microbes play a key role in many biogeochemistry cycles and can effect a variety of soil properties, such as biotransformation of mineral and metal speciation, toxicity, mobility, mineral precipitation, and mineral dissolution. Microbes play a role in the immobilization and detoxification of a variety of elements, such as metals, radionuclides, sulfur and phosphorus, in the soil. Thirteen metals are considered priority pollutants (Sb, As, Be, Cd, Cr, Cu, Pb, Ni, Se, Ag, Tl, Zn, Hg). Soils and sediment act as sinks for metals which originate from both natural sources through rocks and minerals as well as anthropogenic sources through agriculture, industry, mining, waste disposal, among others.
+Many heavy metals, such as chromium (Cr), at low concentrations are essential micronutrients in the soil, however they can be toxic at higher concentrations. Heavy metals are added into soils through many anthropogenic sources such industry and/or fertilizers. Heavy metal interaction with microbes can increase or decrease the toxicity. Levels of chromium toxicity, mobility and bioavailability depend on oxidation states of chromium. Two of the most common chromium species are Cr(III) and Cr(VI). Cr(VI) is highly mobile, bioavailable and more toxic to flora and fauna, while Cr(III) is less toxic, more immobile and readily precipitates in soils with pH > 6.  Utilizing microbes to facilitate the transformation of Cr(VI) to Cr(III) is an environmentally friendly, low cost bioremediation technique to help mitigate toxicity in the environment.
 
-    *   [Comment & Opinion](https://www.mining-technology.com/comment/ "Comment & Opinion")
 
-    *   [Projects](https://www.mining-technology.com/projects/ "Projects")
+=== Acid mine drainage ===
 
-*   [Sectors](https://www.mining-technology.com/sector/industries/mining/ "Sectors")- [x] 
-    *   [Underground](https://www.mining-technology.com/sector/mining-services/underground/ "Underground")
+Another application of geomicrobiology is bioleaching, the use of microbes to extract metals from mine waste. For example, sulfate-reducing bacteria (SRB) produce H2S which precipitates metals as a metal sulfide. This process removed heavy metals from mine waste which is one of the major environmental issues associated with acid mine drainage (along with a low pH).
+Bioremediation techniques are also used on contaminated surface water and ground water often associated with acid mine drainage. Studies have shown that the production of bicarbonate by microbes such as sulfate-reducing bacteria adds alkalinity to neutralize the acidity of the mine drainage waters. Hydrogen ions are consumed while bicarbonate is produced which leads to an increase in pH (decrease in acidity).
 
-    *   [Surface or Open Cast](https://www.mining-technology.com/sector/mining-services/surface/ "Surface or Open Cast")
 
-    *   [Processing](https://www.mining-technology.com/sector/processing/ "Processing")
+=== Microbial degradation of hydrocarbons ===
 
-    *   [Transportation](https://www.mining-technology.com/sector/mining-services/transportation/ "Transportation")
+Microbes can affect the quality of oil and gas deposits through their metabolic processes. Microbes can influence the development of hydrocarbons by being present at the time of deposition of the source sediments or by dispersing through the rock column to colonize  reservoir or source lithologies after the generation of hydrocarbons.
 
-    *   [Health & Safety](https://www.mining-technology.com/sector/mining-services/health-safety/ "Health & Safety")
 
-    *   [Commodity](https://www.mining-technology.com/sector/commodity/ "Commodity")- [x] 
-        *   [Base Metals](https://www.mining-technology.com/sector/commodity/base-metals/ "Base Metals")
-        *   [Coal](https://www.mining-technology.com/sector/commodity/coal/ "Coal")
-        *   [Iron ore](https://www.mining-technology.com/sector/commodity/iron-ore/ "Iron ore")
-        *   [Minor metals](https://www.mining-technology.com/sector/commodity/minor-metals/ "Minor metals")
-        *   [Non-Metallic Mineral Mining and Quarrying](https://www.mining-technology.com/sector/commodity/non-metallic-minerals/ "Non-Metallic Mineral Mining and Quarrying")
-        *   [Precious Metals and Minerals](https://www.mining-technology.com/sector/commodity/precious-metals-and-minerals/ "Precious Metals and Minerals")
-        *   [Radioactive Metals](https://www.mining-technology.com/sector/commodity/radioactive-metals/ "Radioactive Metals")
-        *   [Rare Earth Metals](https://www.mining-technology.com/sector/commodity/rare-earth-metals/ "Rare Earth Metals")
+== Early Earth history and astrobiology ==
 
-*   [Themes](https://www.mining-technology.com/sector/theme/ "Themes")- [x] 
-    *   [Artificial Intelligence](https://www.mining-technology.com/sector/theme/technology/artificial-intelligence/ "Artificial Intelligence")
+A common field of study within geomicrobiology is origin of life on earth or other planets. Various rock-water interactions, such as serpentinization and water radiolysis, are possible sources of metabolic energy to support chemolithoautotrophic microbial communities on Early Earth and on other planetary bodies such as Mars, Europa and Enceladus.
+Interactions between microbes and sediment record some of the earliest evidence of life on earth. Information on the life during Archean Earth is recorded in bacterial fossils and stromatolites preserved in precipitated lithologies such as chert or carbonates. Additional evidence of early life on land around 3.5 billion years ago can be found in the Dresser Formation of Australia in a hot spring facies, indicating that some of Earth's earliest life on land occurred in hot springs. Microbially induced sedimentary structures (MISS) are found throughout the geologic record up to 3.2 billion years old. They are formed by the interaction of microbial mats and physical sediment dynamics, and record paleoenvironmental data as well as providing evidence of early life. The paleoenvironments of early life on Earth also serve as models when searching for potential fossil life on Mars.
 
-    *   [Cloud](https://www.mining-technology.com/sector/theme/technology/cloud/ "Cloud")
 
-    *   [Corporate Governance](https://www.mining-technology.com/sector/theme/macro/esg/governance/ "Corporate Governance")
+=== Extremophiles ===
 
-    *   [Cybersecurity](https://www.mining-technology.com/sector/theme/technology/cybersecurity/ "Cybersecurity")
+Another area of investigation in geomicrobiology is the study of extremophile organisms, the microorganisms that thrive in environments normally considered hostile to life. Such environments may include extremely hot (hot springs or mid-ocean ridge black smoker) environments, extremely saline environments, or even space environments such as Martian soil or comets.
+Observations and research in hyper-saline lagoon environments in Brazil and Australia as well as slightly saline, inland lake environments in northwestern China have shown that anaerobic sulfate-reducing bacteria may be directly involved in the formation of dolomite. This suggests the alteration and replacement of limestone sediments by dolomitization in ancient rocks was possibly aided by ancestors to these anaerobic bacteria.
+In July 2019, a scientific study of Kidd Mine in Canada discovered sulfur-breathing organisms which live 2,400 metres (7,900 ft) below the surface, and which breathe sulfur in order to survive. These organisms are also remarkable due to eating rocks such as pyrite as their regular food source.
 
-    *   [Environmental Sustainability](https://www.mining-technology.com/sector/theme/macro/esg/environment/ "Environmental Sustainability")
 
-    *   [Internet of Things](https://www.mining-technology.com/sector/theme/technology/internet-of-things/ "Internet of Things")
+== See also ==
+Bacterial oxidation
+Desulforudis audaxviator
+Deep biosphere
 
-    *   [Robotics](https://www.mining-technology.com/sector/theme/technology/robotics/ "Robotics")
 
-    *   [Social Responsibility](https://www.mining-technology.com/sector/theme/macro/esg/social/ "Social Responsibility")
+== References ==
 
-*   [Companies](https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/?cf-view# "Companies")- [x] 
-    *   [Company A-Z](https://www.mining-technology.com/company-a-z/ "Company A-Z")
 
-    *   [Company Categories](https://mining-technology.com/contractors/ "Company Categories")
+== Further reading ==
 
-    *   [Products & Services](https://www.mining-technology.com/products/ "Products & Services")
 
-    *   [Company Releases](https://www.mining-technology.com/pressreleases/ "Company Releases")
+== External links ==
+Gold mines may be formed by bacteria - PDF file
+Biomineralization of magnetic minerals Archived 2007-01-11 at the Wayback Machine
 
-    *   [White Papers](https://www.mining-technology.com/whitepapers/ "White Papers")
+### SOURCE S6: Desulfotomaculum
+https://en.wikipedia.org/wiki/Desulfotomaculum
 
-    *   [Videos](https://www.mining-technology.com/videos/ "Videos")
+Desulfotomaculum
+https://en.wikipedia.org/wiki/Desulfotomaculum
 
-    *   [Buyer's Guides](https://www.mining-technology.com/buyers-guide/ "Buyer's Guides")
+Desulfotomaculum is a genus of Gram-positive, obligately anaerobic soil bacteria. A type of sulfate-reducing bacteria, Desulfotomaculum can cause food spoilage in poorly processed canned foods. Their presence can be identified by the release of hydrogen sulfide gas with its rotten egg smell when the can is first opened. They are endospore-forming bacteria.
+In 2005, a new strain of Desulfotomaculum, called Desulforudis audaxviator, was discovered during drilling 2.8 km deep in the Mponeng gold mine in South Africa. The strain, found in water which has been isolated for tens of millions of years, exists completely independent of photosynthesis. The bacteria use radiolytically produced hydrogen gas, which is generated in that environment by the energy released by radioisotopes. The bacteria also use sulfates.  Sulfates may be generated both by the energy released by radioisotopes as well as by other chemical reactions. Generated hydrogen sulfide may be a continuous energy source for this organism. Some organisms can obtain energy from sources other than from the sun or other stars, which means similar lifeforms may be found on other planets in the Solar System and elsewhere.
+Desulfotomaculum present as straight or curved rods. They are highly heat resistant and free-living fixers of atmospheric nitrogen. They are motile with peritrichous flagella and are common inhabitants of soil, water, geothermal run-off, insect intestines and in rumen.  They also cause "sulphide stinker" spoilage of canned foods.
 
-    *   [Partner Content](https://www.mining-technology.com/sponsored/ "Partner Content")
 
-*   [Webinar & Events](https://www.mining-technology.com/webinar-events/ "Webinar & Events")- [x] 
-    *   [Webinar & Events](https://www.mining-technology.com/webinar-events/ "Webinar & Events")
+== Phylogeny ==
+The currently accepted taxonomy is based on the List of Prokaryotic names with Standing in Nomenclature (LPSN) and National Center for Biotechnology Information (NCBI).
 
-    *   [All Webinars & Events](https://www.mining-technology.com/events/ "All Webinars & Events")
+Unassigned species:
 
-    *   [Events](https://www.mining-technology.com/events/?post_type=events&type=arena "Events")
+D. carboxydivorans Parshina et al. 2005
+"D. copahuensis" Willis Poratti et al. 2016
+D. arcticum synonym of Desulfotruncus arcticus (Vandieken, Knoblauch & Jorgensen 2006) Watanabe, Fukui & Kuever 2021
+D. geothermicum synonym of Desulfoscipio geothermicus (Daumas, Cord-Ruwisch & Garcia 1990) Watanabe, Fukui & Kuever 2021
+D. halophilum synonym of Desulfohalotomaculum halophilum (Tardy-Jacquenod et al. 1998) Watanabe, Kojima & Fukui 2018
+D. thermoacetoxidans synonym of Desulfofundulus thermoacetoxidans (Min & Zinder 1995) Watanabe, Kojima & Fukui 2018
 
-    *   [Webinars](https://www.mining-technology.com/events/?post_type=events&type=webinar "Webinars")
 
-    *   [On-Demand Webinars](https://www.mining-technology.com/events/?post_type=events&type=webinar&is_on_demand=1 "On-Demand Webinars")
+== See also ==
+List of bacterial orders
+List of bacteria genera
 
-*   [Buy Reports](https://www.mining-technology.com/buy-reports/?utm_source=verdict&utm_medium=website&utm_campaign=gd_curve&utm_content=buy_reports_top_navigation "Buy Reports")
-*   [Magazine](https://www.mining-technology.com/magazine/ "Magazine")
-*   [Newsletters](https://www.mining-technology.com/newsletters/ "Newsletters")
-*   [Jobs](https://www.mining-technology.com/job-listings/ "Jobs")
 
-## GlobalData
+== References ==
 
-*   [About us](https://www.mining-technology.com/about-us-online/)
-*   [Advertise With Us](https://www.mining-technology.com/advertise-with-us/)
-*   [Contact Us](https://www.mining-technology.com/contact-us/)
-*   [Our Marketing Solutions](https://www.verdictmediastrategies.com/)
-*   [GlobalData Reports](https://www.globaldata.com/store/)
-*   [Visit GlobalData](https://www.globaldata.com/)
+"Gold mine holds life untouched by the Sun". New Scientist. 19 October 2006. Retrieved 6 September 2016.
+"Bacteria that use radiated water for food discovered two miles down". Phys.org. 19 October 2006. Retrieved 6 September 2016.
 
-## From Our Partners
+### SOURCE S7: The deepest hole we have ever dug
+https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug
 
-*   [Advanced Lubrication Technologies for Mining](https://www.mining-technology.com/sector/partners/advanced-lubrication-technologies-for-mining/)
-*   [Critical Minerals: Queensland’s High-Value Investment Opportunities](https://www.mining-technology.com/sector/partners/critical-minerals-queenslands-high-value-investment-opportunities/)
-*   [Navigating the carbon conundrum: solutions for a changing energy sector](https://www.mining-technology.com/sector/partners/navigating-the-carbon-conundrum-solutions-for-a-changing-energy-sector/)
-*   [Next-Generation Mining Performance](https://www.mining-technology.com/sector/partners/next-generation-mining-performance/)
-*   [Driving seamless connectivity for critical industries](https://www.power-technology.com/sector/sponsored/driving-seamless-connectivity-for-critical-industries/)
+The deepest hole we have ever dug
+https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug
 
-*   [News](https://www.mining-technology.com/news/ "News")
-*   [Analysis](https://www.mining-technology.com/analysis/ "Analysis")
+Title: The deepest hole we have ever dug
 
-## Sections
+URL Source: https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug
 
-    *   [Features](https://www.mining-technology.com/features/ "Features")
-    *   [Comment & Opinion](https://www.mining-technology.com/comment/ "Comment & Opinion")
-    *   [Projects](https://www.mining-technology.com/projects/ "Projects")
-
-## Latest
-
-    *   [Q&A: EPC MINEEX on transforming West African blasting](https://www.mining-technology.com/features/qa-epc-mineex-on-transforming-west-african-blasting/)
-    *   [Mining in 2026: the trends that shaped the sector](https://www.mining-technology.com/features/mining-in-2026-the-trends-that-shaped-the-sector/)
-    *   [Copper’s growth story will not protect every margin](https://www.mining-technology.com/analysis/coppers-growth-story-will-not-protect-every-margin/)
-
-*   [Sectors](https://www.mining-technology.com/sector/industries/mining/ "Sectors")
-
-## Sections
-
-    *   [Underground](https://www.mining-technology.com/sector/mining-services/underground/ "Underground")
-    *   [Surface or Open Cast](https://www.mining-technology.com/sector/mining-services/surface/ "Surface or Open Cast")
-    *   [Processing](https://www.mining-technology.com/sector/processing/ "Processing")
-    *   [Transportation](https://www.mining-technology.com/sector/mining-services/transportation/ "Transportation")
-    *   [Health & Safety](https://www.mining-technology.com/sector/mining-services/health-safety/ "Health
-
-### SOURCE S4: harmony.co.za/operations/south-africa/underground/mponeng/
-https://www.harmony.co.za/operations/south-africa/underground/mponeng/
-
-harmony.co.za/operations/south-africa/underground/mponeng/
-https://www.harmony.co.za/operations/south-africa/underground/mponeng/
-
-Title: Mponeng Mine | South Africa | Underground | Harmony
-
-URL Source: https://www.harmony.co.za/operations/south-africa/underground/mponeng/
-
-Final URL: https://www.harmony.co.za/operations/south-africa/mponeng/
+Published Time: 2019-05-06T10:27:24.000Z
 
 Markdown Content:
-Manage Cookie Consent
+[Skip to content](https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug#bbc-main)
 
-To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.
+[Watch Live](https://www.bbc.com/watch-live-news/)
 
-Functional- [x] Functional  Always active 
+[](https://www.bbc.com/)
 
-The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.
+Subscribe
 
-Preferences- [x] Preferences 
+[Sign In](https://session.bbc.com/session?userOrigin=BBCS_BBC&ptrt=https%3A%2F%2Fwww.bbc.com%2Ffuture%2Farticle%2F20190503-the-deepest-hole-we-have-ever-dug)
 
-The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.
+*   [Home](https://www.bbc.com/) 
+*   [News](https://www.bbc.com/news) 
+*   [Sport](https://www.bbc.com/sport) 
+*   [Business](https://www.bbc.com/business) 
+*   [Technology](https://www.bbc.com/technology) 
+*   [Health](https://www.bbc.com/health) 
+*   [Culture](https://www.bbc.com/culture) 
+*   [Arts](https://www.bbc.com/arts) 
+*   [Travel](https://www.bbc.com/travel) 
+*   [Earth](https://www.bbc.com/future-planet) 
+*   [Audio](https://www.bbc.com/audio) 
+*   [Video](https://www.bbc.com/video) 
+*   [Live](https://www.bbc.com/live) 
+*   [Documentaries](https://www.bbc.com/video/docs) 
 
-Statistics- [x] Statistics 
+Site search 
 
-The technical storage or access that is used exclusively for statistical purposes.The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.
+[Home](https://www.bbc.com/)
 
-Marketing- [x] Marketing 
+News
 
-The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.
+[Sport](https://www.bbc.com/sport)
 
-*   [Manage options](https://www.harmony.co.za/cookie-policy/#cmplz-manage-consent-container)
-*   [Manage services](https://www.harmony.co.za/cookie-policy/#cmplz-cookies-overview)
-*   [Manage {vendor_count} vendors](https://www.harmony.co.za/cookie-policy/#cmplz-tcf-wrapper)
-*   [Read more about these purposes](https://cookiedatabase.org/tcf/purposes/)
+Business
 
-Accept Deny Preferences Save preferences[Preferences](https://www.harmony.co.za/cookie-policy/#cmplz-manage-consent-container)
+Technology
 
-*   [Cookie Policy](https://www.harmony.co.za/cookie-policy/)
-*   [Privacy Policy](https://www.harmony.co.za/privacy-policy/)
-*   [{title}](https://www.harmony.co.za/operations/south-africa/mponeng/#)
+[Health](https://www.bbc.com/health)
 
-[Skip to content](https://www.harmony.co.za/operations/south-africa/mponeng/#wp--skip-link--target)
+Culture
 
-…
+Arts
 
-JSE:HAR: R255.63 ▲0.97%
+Travel
 
-NYSE:HMY: $14.06 ▲2.03%
+Earth
 
-ZAR:US$: R18.06 ▲0.11%
+Audio
 
-GOLD: $3 577.17/oz ▲0.00%
+Video
 
-GOLD: R2 077 057/kg ▲0.11%
+Live
 
-COPPER: $6.03/lb ▲0%
+Documentaries
 
-*   [Honesty Hotline](https://www.harmony.co.za/sustainability/ethics-grievances/)
-*   [ReConnect](https://www.harmony.co.za/sustainability/social/old-claims/)
-*   [Suppliers](https://www.harmonyprocure.com/)
+[Weather](https://www.bbc.com/weather)
 
-[![Image 1: Harmony Gold](https://www.harmony.co.za/wp-content/uploads/2021/11/logo.svg)](https://www.harmony.co.za/)
+[Newsletters](https://www.bbc.com/newsletters)
 
-*   [About us](https://www.harmony.co.za/about/)Open menu
+[Watch Live](https://www.bbc.com/watch-live-news/)
 
-Go back
+# The deepest hole we have ever dug
 
-## About us
+6 May 2019
 
-Harmony is a gold mining specialist with a growing copper footprint.
+Share
 
-[Explore About us](https://www.harmony.co.za/about/) 
+Save
 
-![Image 2](https://www.harmony.co.za/wp-content/uploads/2026/12/HMY-260623-1802-e1795023469215.jpg)
-    *   [Harmony at a glance](https://www.harmony.co.za/about/corporate-profile/)
-    *   [History](https://www.harmony.co.za/about/history/)
-    *   [Board](https://www.harmony.co.za/about/board/)
-    *   [Executive](https://www.harmony.co.za/about/executive/)
-    *   [Corporate governance](https://www.harmony.co.za/about/corporate-governance/)Open menu
+[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)
 
-Go back
-        *   ### [Corporate governance](https://www.harmony.co.za/about/corporate-governance/)
+Mark Piesing
 
-        *   [Board and committees](https://www.harmony.co.za/about/corporate-governance/board-committees/)
-        *   [Risk management](https://www.harmony.co.za/about/corporate-governance/risk-management/)
+![Image 1: Getty Images Oil borehole in China (Credit: Getty Images)](https://ichef.bbci.co.uk/images/ic/480xn/p0782ym2.jpg.webp)Getty Images
 
-    *   [Policies and procedures](https://www.harmony.co.za/about/policies/)
+**During the Cold War, the US and Soviets both created ambitious projects to drill deeper than ever before.**
 
-*   [What we do](https://www.harmony.co.za/what-we-do/)Open menu
+The lakes, forests, mists and snow of the Kola Peninsula, deep in the Arctic Circle, can make this corner of Russia seem like a scene from a fairy tale. Yet amidst the natural beauty stand the ruins of an abandoned Soviet scientific research station. In the middle of the crumbling building is a heavy, rusty metal cap embedded in the concrete floor, secured by a ring of thick and equally rusty metal bolts.
 
-Go back
+According to some, this is the entrance to hell.
 
-## What we do
+This is the Kola Superdeep Borehole, the deepest manmade hole on Earth and deepest artificial point on Earth. The 40,230ft-deep (12.2km) construction is so deep that locals swear you can hear the screams of souls tortured in hell. It took the Soviets almost 20 years to drill this far, but the drill bit was still only about one-third of the way through the crust to the Earth’s mantle when the project came grinding to a halt in the chaos of post-Soviet Russia.
 
-Harmony is a gold mining specialist with a growing international copper footprint.
+The Soviets’ superdeep borehole isn’t alone. During the Cold War, there was a race by the superpowers to drill as deep as possible into the Earth’s crust – and even to reach the mantle of the planet itself.
 
-[Explore What we do](https://www.harmony.co.za/what-we-do/) 
+Now the Japanese want to have a go.
 
-![Image 3](https://www.harmony.co.za/wp-content/uploads/2026/12/HMY-260618-0407-e1794918004369.jpg)
-    *   [Products](https://www.harmony.co.za/what-we-do/products/)Open menu
+_You might also like:_
 
-Go back
-        *   ### [Products](https://www.harmony.co.za/what-we-do/products/)
+*   [The ghostly radio station no-one claims to run](http://www.bbc.com/future/story/20170801-the-ghostly-radio-station-that-no-one-claims-to-run)
+*   [What was it like to work in the world's biggest building](https://www.bbc.com/future/article/20181211-what-its-like-to-work-in-the-biggest-building-in-the-world)
+*   [The giant hangar built for an Arctic airship](http://www.bbc.com/future/story/20180911-the-giant-hangar-built-for-an-arctic-airship)
 
-        *   [Gold](https://www.harmony.co.za/what-we-do/products/gold/)
-        *   [Copper](https://www.harmony.co.za/what-we-do/products/copper/)
+“It was in the time of the Iron Curtain when the drilling was started,” says Uli Harms of the International Continental Scientific Drilling Program, who as a young scientist worked on the German rival to the Kola borehole. “And there was certainly competition between us. One of the main motivations was that the Russians were simply not really open with their data.
 
-    *   [Operations](https://www.harmony.co.za/operations/)Open menu
+“When the Russians started to drill they claimed they had found free water – and that was simply not believed by most scientists. There used to be common understanding among Western scientists that the crust was so dense 5km down that water could not permeate through it.”
 
-Go back
-        *   ### [Operations](https://www.harmony.co.za/operations/)
+“The ultimate goal of the \[new\] project is to get actual living samples of the mantle as it exists right now,” says Sean Toczko, programme manager for the Japan Agency for Marine-Earth Science. “In places like Oman you can find mantle close to the surface, but that’s mantle as it was millions of years ago.
 
-        *   [Australia](https://www.harmony.co.za/operations/australia/)Open menu
+![Image 2: Getty Images The borehole is located in the wilds of Russia's northern Kola Peninsula (Credit: Getty Images)](https://ichef.bbci.co.uk/images/ic/480xn/p0782xx0.jpg.webp)Getty Images
 
-Go back
-            *   ### [Australia](https://www.harmony.co.za/operations/australia/)
+The borehole is located in the wilds of Russia's northern Kola Peninsula (Credit: Getty Images)
 
-            *   [CSA copper mine](https://www.harmony.co.za/operations/australia/csa-copper-mine/)
-            *   [Eva Copper Project](https://www.harmony.co.za/operations/australia/eva-copper-project/)
-            *   [– EPBC Act Referral](https://www.harmony.co.za/operations/australia/eva-copper-project/eva-copper-epbc-act/)
+“It’s the difference between having a live dinosaur and a fossilised dinosaur bone.”
 
-        *   [Papua New Guinea](https://www.harmony.co.za/operations/png/)Open menu
+If the Earth is like an onion, then the crust is like the thin skin of the planet. It is only 25 (40km) miles thick. Beyond this, is the 1,800-mile deep mantle and beyond that, right at the center of the Earth, is the core.
 
-Go back
-            *   ### [Papua New Guinea](https://www.harmony.co.za/operations/png/)
+Like the space race, the race to the explore this unknown “deep frontier” was a demonstration of engineering prowess, cutting-edge technology and the “right stuff”. The scientists were going where no human had gone before. The rock samples these super-deep boreholes could supply were potentially as important for science as anything Nasa brought back from the moon. The only difference was that this time the Americans didn’t win the race. In fact, no-one really did. (_Read about_[_how a switch saved the race to the Moon from disaster._](https://www.bbc.com/future/article/20191108-the-switch-that-saved-a-moon-mission-from-disaster))
 
-            *   [Hidden Valley](https://www.harmony.co.za/operations/png/hidden-valley/)
-            *   [Wafi-Golpu project](https://www.harmony.co.za/operations/png/wafi-golpu-project/)
+&nbsp;The Soviets started to drill in the Arctic Circle in 1970
 
-        *   [South Africa](https://www.harmony.co.za/operations/south-africa/)Open menu
+The US had fired up the first drill in the race to explore the deep frontier. In the late 1950s, the wonderfully named American Miscellaneous Society came up with the first serious plan to drill down to the mantle. The society-turned-drinking-club was an informal group made up of the leading lights of the US scientific community. Their crack at drilling through the Earth’s crust to the mantle was called Project Mohole, named after the [Mohorovičić discontinuity](https://en.wikipedia.org/wiki/Mohorovi%C4%8Di%C4%87_discontinuity), which separates the crust from the mantle.
 
-Go back
-            *   ### [South Africa](https://www.harmony.co.za/operations/south-africa/)
+Rather than drill a very, very deep hole, the US expedition – observed by novelist John Steinbeck – decided to take a short cut through the Pacific Ocean floor off Guadalupe, Mexico.
 
-            *   [Underground](https://www.harmony.co.za/operations/south-africa/mponeng/#)
-            *   [Doornkop](https://www.harmony.co.za/operations/south-africa/doornkop/)
-            *   [Joel](https://www.harmony.co.za/operations/south-africa/joel/)
-            *   [Kusasalethu](https://www.harmony.co.za/operations/south-africa/kusasalethu/)
-            *   [Masimong](https://www.harmony.co.za/operations/south-africa/masimong/)
-            *   [Moab Khotsong](https://www.harmony.co.za/operations/south-africa/moab-khotsong/)
-            *   [Mponeng](https://www.harmony.co.za/operations/south-africa/mponeng/)
-            *   [Target 1](https://www.harmony.co.za/operations/south-africa/target-1/)
-            *   [Tshepong North](https://www.harmony.co.za/operations/south-africa/tshepong-north/)
-            *   [Tshepong South](https://www.harmony.co.za/operations/south-africa/tshepong-south/)
-            *   [Open pit / surface](https://www.harmony.co.za/operations/south-africa/mponeng/#)
-            *   [Central Plant Reclamation](https://www.harmony.co.za/operations/south-africa/central-plant-reclamation/)
-            *   [Kalgold](https://www.harmony.co.za/operations/south-africa/kalgold/)
-            *   [Mine Waste Solutions](https://www.harmony.co.za/operations/south-africa/mine-waste-solutions/)
-            *   [Phoenix](https://www.harmony.co.za/operations/south-africa/phoenix/)
-            *   [Savuka](https://www.harmony.co.za/operations/south-africa/savuka/)
-            *   [Waste rock dumps](https://www.harmony.co.za/operations/south-africa/waste-rock-dumps/)
+The advantage of drilling through the ocean floor is that the Earth’s crust is thinner there; the disadvantage is that the thinnest areas of crust is usually where the ocean is at its deepest.
 
-    *   [Mineral Resources and Mineral Reserves](https://www.harmony.co.za/operations/mineral-resources-mineral-reserves/)
+![Image 3: Rakot13/CC BY-SA 3.0 The borehole still exists - but the entrance has been welded shut (Credit: Rakot13/CC BY-SA 3.0)](https://ichef.bbci.co.uk/images/ic/480xn/p0782xr4.jpg.webp)Rakot13/CC BY-SA 3.0
 
-*   [Sustainability](https://www.harmony.co.za/sustainability/)Open menu
+The borehole still exists - but the entrance has been welded shut (Credit: Rakot13/CC BY-SA 3.0)
 
-Go back
+The Soviets started to drill in the Arctic Circle in 1970. And finally, in 1990, the German Continental Deep Drilling Program (KTB) began in Bavaria – and eventually drilled down to 5.6 miles (9km).
 
-## Sustainability
+As with the mission to the Moon, the problem was that the technologies needed for the success of these expeditions had to be invented from scratch.
 
-Harmony cares.
+When in 1961 Project Mohole began to drill into the seabed, deep-sea drilling for oil and gas was still far off. No one had yet invented now essential technologies such as dynamic positioning, which allows a drill ship to stay in its position over the well. Instead, the engineers had to improvise. They installed a system of propellers along the sides of their drill ship to keep it steady over the hole.
 
-[Explore Sustainability](https://www.harmony.co.za/sustainability/) 
-
-![Image 4](https://www.harmony.co.za/wp-content/uploads/2022/02/Yanta-Proposed-Road-Inspection-4.jpg)
-    *   [Our approach to sustainability](https://www.harmony.co.za/sustainability/our-approach/)Open menu
-
-Go back
-        *   ### [Our approach to sustainability](https://www.harmony.co.za/sustainability/our-approach/)
-
-        *   [Sustainability framework](https://www.harmony.co.za/sustainability/our-approach/sustainability-framework/)
-        *   [Contributing to the UN SDGs](https://www.harmony.co.za/sustainability/our-approach/contributing-to-the-sdgs/)
-        *   [Our material matters](https://www.harmony.co.za/sustainability/our-approach/material-issues/)
-
-    *   [Sustainability reports](https://www.harmony.co.za/sustainability/sustainability-reporting/)
-    *   [Workplace safety](https://www.harmony.co.za/sustainability/social/safety/)
-    *   [Social](https://www.harmony.co.za/sustainability/social/)Open menu
-
-Go back
-        *   ### [Social](https://www.harmony.co.za/sustainability/social/)
-
-        *   [Health and wellness]
-
-### SOURCE S5: nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
-https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
-
-nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
-https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
-
-Title: Strange life forms found deep in a mine point to vast 'underground Galapagos'
-
-URL Source: https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
-
-Published Time: 2019-09-07T08:30:00.000Z
-
-Markdown Content:
-IE 11 is not supported. For an optimal experience visit our site on another browser.
-
-Skip to Content
-
-*   [News](https://www.nbcnews.com/)
-*   [NBC News NOW](https://www.nbcnews.com/now)
-*   [Nightly News](https://www.nbcnews.com/nightly-news)
-*   [Meet the Press](https://www.nbcnews.com/meet-the-press)
-*   [Dateline](https://www.nbcnews.com/dateline)
-*   [MSNBC](https://www.msnbc.com/)
-*   [TODAY](https://www.today.com/)
-
-[](https://mach.nbcnews.com/)
-
-Sponsored By
-
-*   [Space](https://nbcnews.com/mach/space)
-*   [Science](https://www.nbcnews.com/mach/science)
-*   [Technology](https://nbcnews.com/mach/technology)
-*   [Environment](https://nbcnews.com/mach/environment)
-*   [Innovation](https://www.nbcnews.com/mach/innovation)
-*   [Powering the Future](https://www.nbcnews.com/mach/poweringthefuture)
-
-Strange life forms found deep in a mine point to vast 'underground Galapagos'
-
-*   Share this—
-*   [](https://www.facebook.com/sharer/sharer.php?u=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_facebook)
-*   [](https://twitter.com/intent/tweet?text=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&via=nbcnews&url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&original_referer=URL&cid=article_share_twitter)
-*   [](mailto:?subject=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20'underground%20Galapagos'&body=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906)
-*   [](sms:?body=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20'underground%20Galapagos'%20via%20nbcnews%20-%20https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906)
-
-[](https://mach.nbcnews.com/)
-
-*   [SIGN UP FOR THE MACH NEWSLETTER](https://link.nbcnews.com/join/5cj/mach-signup)
-*   [ENVIRONMENT](https://www.nbcnews.com/mach/environment)
-*   [INNOVATION](https://www.nbcnews.com/mach/innovation)
-*   [MAKING OF AN ASTRONAUT](https://www.nbcnews.com/mach/making-of-an-astronaut)
-*   [MAKING OF AN OLYMPIAN](https://www.nbcnews.com/mach/making-of-an-olympian)
-*   [POWERING THE FUTURE](https://www.nbcnews.com/mach/powering-the-future)
-*   [SCIENCE](https://www.nbcnews.com/mach/science)
-*   [SPACE](https://www.nbcnews.com/mach/space)
-*   [TECHNOLOGY](https://www.nbcnews.com/mach/technology)
-*   [THE BIG QUESTIONS](https://www.nbcnews.com/mach/the-big-questions)
-*   [THE FUTURE OF TRAVEL](https://www.nbcnews.com/mach/the-future-of-travel)
-
-More from NBC
-
-*   [News](https://www.nbcnews.com/)
-*   [Better](https://better.nbcnews.com/)
-*   [Think](https://think.nbcnews.com/)
-
-*   [About](https://www.nbcnews.com/pages/about-nbc-news-digital)
-*   [Help](https://nbcnews.zendesk.com/hc/en-us)
-*   [Careers](https://www.nbcunicareers.com/)
-*   [Ad Choices](https://www.nbcuniversal.com/privacy/cookies#accordionheader2)
-*   [Privacy policy](https://www.nbcuniversal.com/privacy/?intake=NBC_News)
-*   [Do Not Sell My Personal Information](https://www.nbcuniversal.com/privacy/notrtoo/?intake=NBC_News)
-*   [CA Notice](https://www.nbcuniversal.com/privacy/california-consumer-privacy-act?intake=NBC_News)
-*   [Terms of Service](https://www.nbcnews.com/pages/terms-of-service)
-*   [NBC NEWS SITEMAP](https://www.nbcnews.com/archive)
-*   [Advertise](https://together.nbcuni.com/)
-
-© 2022 NBCNEWS.COM
-
-Search 
-
-*   [Facebook](https://www.facebook.com/sharer/sharer.php?u=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_facebook)
-*   [Twitter](https://twitter.com/intent/tweet?text=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&via=nbcnews&url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&original_referer=URL&cid=article_share_twitter)
-*   [Email](mailto:?subject=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20'underground%20Galapagos'&body=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906)
-*   [SMS](sms:?body=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20'underground%20Galapagos'%20via%20nbcnews%20-%20https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906)
-*   [Print](javascript:if%28window.print%29window.print%28%29)
-*   [Whatsapp](https://api.whatsapp.com/send?phone=&text=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27%20https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_whatsapp)
-*   [Reddit](http://www.reddit.com/submit?url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&title=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&cid=article_share_reddit)
-*   [Pocket](https://getpocket.com/save?url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&title=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&cid=article_share_pocket)
-*   [Flipboard](https://share.flipboard.com/bookmarklet/popout?v=2&title=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_flipboard)
-*   [Pinterest](http://pinterest.com/pin/create/link/?url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_pinterest)
-*   [Linkedin](https://www.linkedin.com/shareArticle?mini=true&url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&title=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&cid=article_share_linkedin)
-
-[Science](https://www.nbcnews.com/mach/science)
-
-# Strange life forms found deep in a mine point to vast 'underground Galapagos'
-
-The rock-eating, sulfur-breathing microbes have scientists wondering what other strange creatures dwell deep below Earth's surface.
-
-![Image 1: Image: Nematode](https://media-cldnry.s-nbcnews.com/image/upload/t_fit-560w,f_avif,q_auto:best/newscms/2019_36/2995711/190903-nematode-ac-1024p.jpg)
-
-A nematode in a biofilm of microorganisms. This unidentified species from Kopanang gold mine in South Africa lives 4,600 feet below the surface.Courtesy Gaetan Borgonie / Extreme Life Isyensya
-
-Sept. 7, 2019, 4:30 AM EDT
-
-By Corey S. Powell
-
-Something odd is stirring in the depths of Canada's Kidd Mine. The zinc and copper mine, 350 miles northwest of Toronto, is the deepest spot ever explored on land and the reservoir of the oldest known water. And yet 7,900 feet below the surface, in perpetual darkness and in waters that have remained undisturbed for up to two billion years, the mine is teeming with life.
-
-Many scientists had doubted that anything could live under such extreme conditions. But in July, a team led by University of Toronto geologist Barbara Sherwood Lollar reported that the [mine’s dark, deep water harbors a population of remarkable microbes](https://deepcarbon.net/worlds-oldest-groundwater-supports-life-through-water-rock-chemistry).
-
-The single-celled organisms don’t need oxygen because they breathe sulfur compounds. Nor do they need sunlight. Instead, they live off chemicals in the surrounding rock — in particular, the glittery mineral pyrite, commonly known as fool’s gold.
-
-“It's a fascinating system where the organisms are literally eating fool's gold to survive,” Sherwood Lollar said. “What we are finding is so exciting — like ‘being a kid again’ level exciting.”
-
-![Image 2: Image: Barbara Sherwood Lollar at work in the mine.](https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_avif,q_auto:best/newscms/2019_36/3000621/190906-barbara-sherwood-l
-
-### SOURCE S6: miningweekly.com/article/mponeng-mine-south-africa-2016-07-08
-https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08
-
-miningweekly.com/article/mponeng-mine-south-africa-2016-07-08
-https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08
-
-Title: Mponeng mine, South Africa
-
-URL Source: https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08
-
-Published Time: 2016-07-08T00:00:00+02:00
-
-Markdown Content:
-![Image 1](https://www.miningweekly.com/count.php?a_id=417845&rep_id=6030&)
-
-https://www.miningweekly.com
-
-Search
-
-Enter your search term
-
-*Limited to most recent 250 articles   
- Use advanced search to set an earlier date range
-
-Where?
-
-- [x]  anywhere in the article 
-
-- [x]  search headings only 
-
-- [x]  in the first paragraph 
-
-With?
-
- all these words 
-
- any of these words 
-
- this exact phrase 
-
-When?
-
--
-
-[ADVANCED SEARCH](https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08)
-
-[Clear Search](javascript:clearSearch%28%29;)SEARCH
-
-Sponsored by
-
-Saving articles
-
-Articles can be saved for quick future reference. This is a subscriber benefit. If you are already a subscriber, please log in to save this article. If you are not a subscriber, click on the View Subscription Options button to subscribe.
-
-[VIEW SUBSCRIPTION OPTIONS](https://store.creamermedia.co.za/collections/magazine-subscriptions)[LOGIN](javascript:showHideDialog%28'login'%29;)
-
-Article Saved
-
-[Go to saved articles](https://www.miningweekly.com/page/saved-articles)
-
-Article Removed
-
-[Go to saved articles](https://www.miningweekly.com/page/saved-articles)
-
-Login
-
-Username:  
-
-Password:  
-
-[Subscribe](https://store.creamermedia.co.za/collections/magazine-subscriptions)
-
-Contact us at [subscriptions@creamermedia.co.za](mailto:subscriptions@creamermedia.co.za)
-
-Forgot Password
-
-Please enter the email address that you used to subscribe on Engineering News. Your password will be sent to this address.
-
-[Forgot your username or password?](javascript:forgotPassword%28%29;)
-
-Content Restricted
-
-This content is only available to subscribers
-
-[VIEW SUBSCRIPTION OPTIONS](https://store.creamermedia.co.za/collections/magazine-subscriptions)[LOGIN](javascript:showHideDialog%28'login'%29;)
-
-Early Access Content Restricted
-
-Subscribers enjoy immediate access to the complete video series. Registered viewers will receive email access to each episode as it is released.
-
-[LOGIN](javascript:showHideDialog%28'login'%29;)[Subscribe today at a discounted rate](https://store.creamermedia.co.za/products/magazine-online-1-year-electra-mining-special-offer-copy)[Register to receive email access to upcoming episodes](https://creamer.forms-db.com/view.php?id=214905)
-
-Set Default Regional Edition
-
-Select your default regional edition of MiningWeekly.com
-
-Africa 
-
-International 
-
-Default to my location 
-
-[Set Now](javascript:void%280%29;)[Clear Saved Region](javascript:void%280%29;)
-
-Note: When you select a default region you will be directed to the MiningWeekly.com home page of your choice whenever you visit miningweekly.com. This setting is controlled by cookies and should your cookies be re-set you will then be directed to the regional edition associated with the geographic location of our IP address. Should your cookies be reset then you may again use the menu to select a default region.
-
-* * *
-
-[Cookie Policy](https://www.miningweekly.com/page/cookie-policy)
-
-[![Image 2: X](https://cisp.cachefly.net/template/en2022/includes/images/twitter1.png)](https://twitter.com/MiningWeekly)[](https://www.instagram.com/creamermedia/)[](https://www.facebook.com/miningweekly/)[](https://www.linkedin.com/company/miningweekly1/)[](https://www.youtube.com/miningweekly)[](https://www.tiktok.com/discover/creamermedia)
-
-[](javascript:showHideDialog%28'search'%29;)
-sponsored by
-
-[![Image 3](https://servedby.miningweekly.com/avw.php?zoneid=1168)](https://servedby.miningweekly.com/cl.php?zoneid=1168)
-
-[](https://www.miningweekly.com/)
-
-[NEWS](https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08#)
-*   [LATEST NEWS](https://www.miningweekly.com/page/latest-news)
-*   [MULTIMEDIA](https://www.miningweekly.com/page/multimedia)[LATEST VIDEOS](https://www.miningweekly.com/page/latest-videos)[RESOURCES WATCH](https://www.miningweekly.com/page/resources-watch)[SECOND TAKE](https://www.miningweekly.com/page/second-take)[AUDIO ARTICLES](https://www.miningweekly.com/page/audio-articles)[CREAMER MEDIA ON SAFM](https://www.miningweekly.com/page/safm)[WEBINARS](https://www.miningweekly.com/page/webinars)[YOUTUBE](https://www.youtube.com/miningweekly)   
-*   [IN FOCUS](https://www.miningweekly.com/page/in-focus)
-*   [SECTORS](https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08#)[BASE METALS](https://www.miningweekly.com/page/base-metals)[CHEMICALS](https://www.miningweekly.com/page/chemicals)[COAL](https://www.miningweekly.com/page/coal)[CORPORATE SOCIAL RESPONSIBILITY](https://www.miningweekly.com/page/csr)[CRITICAL MINERALS](https://www.miningweekly.com/page/critical-minerals)[DIAMONDS](https://www.miningweekly.com/page/diamonds)[DIVERSIFIED MINERS](https://www.miningweekly.com/page/diversified-miners) [ENVIRONMENTAL](https://www.miningweekly.com/page/environmental)[EXPLORATION](https://www.miningweekly.com/page/exploration)[FERROUS METALS](https://www.miningweekly.com/page/ferrous-metals)[FLUORSPAR](https://www.miningweekly.com/page/fluorspar)[GEMSTONES](https://www.miningweekly.com/page/gemstones)[GOLD](https://www.miningweekly.com/page/gold)[GRAPHITE](https://www.miningweekly.com/page/graphite) [HEALTH & SAFETY](https://www.miningweekly.com/page/health-safety)[HYDROGEN](https://www.miningweekly.com/page/hydrogen)[LEGISLATIVE ENVIRONMENT](https://www.miningweekly.com/page/legislative-environment)[LITHIUM](https://www.miningweekly.com/page/lithium)[MINERAL SANDS](https://www.miningweekly.com/page/mineral-sands)[MINING SERVICES](https://www.miningweekly.com/page/mining-services)[OIL & GAS](https://www.miningweekly.com/page/oil-gas-1) [PLATINUM GROUP METALS](https://www.miningweekly.com/page/platinum-group-metals)[POTASH & PHOSPHATES](https://www.miningweekly.com/page/potash-phosphates)[PROJECT MANAGEMENT](https://www.miningweekly.com/page/project-management)[RARE-EARTH MINERALS](https://www.miningweekly.com/page/rare-earth-minerals)[SILVER](https://www.miningweekly.com/page/silver)[TECHNOLOGY](https://www.miningweekly.com/page/technology)[URANIUM](https://www.miningweekly.com/page/uranium)[VANADIUM](https://www.miningweekly.com/page/vanadium)   
-*   [WORLD NEWS](https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08#)[AFRICA](https://www.miningweekly.com/page/africa)[ASIA](https://www.miningweekly.com/page/asia)[AUSTRALASIA](https://www.miningweekly.com/page/australasia)[EUROPE](https://www.miningweekly.com/page/europe)[MIDDLE EAST](https://www.miningweekly.com/page/middle-east)[NORTH AMERICA](https://www.miningweekly.com/page/north-america)[SOUTH AMERICA](https://www.miningweekly.com/page/south-america)   
-*   [SPONSORED POSTS](https://www.miningweekly.com/page/sponsored-posts)
-*   [AT TOP LEVEL](https://www.miningweekly.com/page/at-top-level)
-*   [ANNOUNCEMENTS](https://www.miningweekly.com/page/announcements)
-*   [BUSINESS THOUGHT LEADERSHIP](https://www.miningweekly.com/page/business-thought-leadership)
-*   [LOADSHEDDING](https://www.miningweekly.com/page/loadshedding)
-*   [ENGINEERING NEWS](https://www.engineeringnews.co.za/)
-*   [POLITY](https://www.polity.org.za/)
-*   [TRENDING NEWS TOPICS](https://www.miningweekly.com/topics)
-
-[PORTALS](https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08#)
-*   [AFRICA EDITION](https://www.miningweekly.com/page/africa-edition)
-*   [SHOWROOM PLUS](https://www.creamermedia.co.za/page/showroom/event:creamer-media-showroom-2020-06-10)
-*   [PRODUCT PORTAL](https://www.miningweekly.com/page/product-portal)
-*   [PRESS OFFICE](https://www.miningweekly.com/page/press-office)
-*   [WEBINAR RECORDINGS](https://www.youtube.com/@CreamerMediaWebinars)
-*   [YOUTUBE](https://www.youtube.com/miningweekly)
-*   [WHAT'S ON](https://www.miningweekly.com/page/whats-on)
-*   [TOPICS](https://www.miningweekly.com/page/topics)
-*   [COMPANY PROFILES](https://www.miningweekly.com/page/company-profiles)
-*   [ELECTRA MINING](https://www.miningweekly.com/page/electra-mining)
-*   [MINING INDABA](https://www.miningweekly.com/page/mining-indaba)
-*   [JOBS](https://www.miningweekly.com/page/jobs)
-*   [CREAMER MEDIA](https://www.creamermedia.co.za/)
-*   [MINE PROFILES](https://www.researchchannel.co.za/searchadvanced_rc_main.php?ms=mining&ss=profiles)
-
-[MAGAZINE](https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08#)
-*   [BACK COPIES](https://www.miningweekly.com/page/back-copies)
-*   [BUSINESS LEADER](https://www.miningweekly.com/page/business-leader)
-*   [OPINION](https://www.miningweekly.com/page/opinion)
-*   [CARTOON](https://www.miningweekly.com/page/cartoon)
-*   [SUPPLEMENTS](https://www.miningweekly.com/page/supplements)
-*   [FEATURES LIBRARY](https://www.miningweekly.com/page/features
+Two years before Neil Armstrong walked on the moon, US

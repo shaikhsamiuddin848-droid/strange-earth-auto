@@ -1,0 +1,328 @@
+You are the picture editor for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+Video: "The 2-Billion-Year-Old Water Under Canada" about Kidd Mine (Ontario · Canada; lat 48.6889, lon -81.3653).
+I am attaching 7 CONTACT SHEETS (images, 20 numbered photos each: c001, c002, …; vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PHOTO. Below: the photo list (title | description | date) and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return an edit plan.
+Rules (the channel's view count depends on them):
+- At least 50% of the video must show the REAL place (photos of the place, any year, plus the globe). Never show a photo of a DIFFERENT place while the narration talks about this place. If the video visits SEVERAL places, "this place" is the place that scene talks about: match every photo to the scene's own place, and give "pins" (see the answer shape) for every scene about another place than the one above, else the globe shows the wrong country. Some photos in the list are a different place with the same name, notices, or junk: mark them "junk" and never use them.
+- One shot every 3.5–7 seconds; each shot starts exactly on a sentence start time of that scene ("t" = seconds from the scene start; the first shot of every scene is t: 0). Never the same photo twice in a row; vary wide / close / detail.
+- VIDEO CLIPS (vNN, written "ph:v01") bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01: strongest real photos for the hook; one "g:globe" shot (zoom to the place) and "pin": true on the photo right after it, within the first 60 seconds.
+- 5–10 big numbers on key facts: shot "g:soil" with "num": {"big": "<span class=\"num\">5,259</span>", "unit": "people lived here in 1959", "to": 5259} (only figures the narration says). Key years/dates: "g:soil" with "big": {"text": "1974", "sub": "short line"}. Quotes said in the narration: "g:paper" with "quote": {"text": "…", "by": "WHO · WHEN"}.
+- "note": "SHORT CAPTION" on photos where it adds information (place, year, what we see); not on every shot. Notes must be TRUE for that photo.
+- "pos": "50% 10%" on portrait photos so heads/tops are not cut.
+- music: 5–8 sections, each [track, first scene] with tracks: night-vigil (danger), floating-cities (wonder), echoes-of-time (history/mystery), lost-time (endings).
+- thumbs: 3 options {"img": "cNNN", "l1": "2-4 HEAVY", "l2": "WORDS", "pos": "50% 50%", "zoom": "130%", "size": "170", "tag": "REAL PHOTO · PLACE", "news": {"tag": "RED LABEL, 2-4 WORDS", "head": "2-3 BIG WORDS!", "glow": "x,y,r", "arrow": "x,y,rot"}}; the words must NOT repeat the title; one big focal object; sharp photo. "news" is the second, news-style set (red label + white headline bar on the same photo, 1280x720 frame): glow = red hot-spot on the focal object, arrow points at it (optional ring "x,y,r" = green circle, optional "b": "cNNN" for a split second photo); the headline must still be true to the video (no "BREAKING", no "LIVE", no NASA/CNN or other logos).
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY, in this shape:
+```json
+{
+ "kinds": { "c001": "place", "c002": "context", "c003": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "ph:c094", "note": "9 MILES OFF NAGASAKI" }, { "t": 3.38, "s": "ph:c147" }, { "t": 47.83, "s": "g:globe" }, { "t": 55.18, "s": "ph:c071", "pin": true } ],
+  "02": [ { "t": 0, "s": "ph:c109" }, { "t": 2.76, "s": "g:soil", "big": { "text": "c. 1810", "sub": "coal found" } } ]
+ },
+ "pins": { "07": { "name": "MOUNT SINABUNG", "country": "NORTH SUMATRA · INDONESIA", "lat": 3.17, "lon": 98.392 } },
+ "music": [["night-vigil", "01"], ["echoes-of-time", "02"]],
+ "thumbs": [ { "img": "c147", "l1": "NO ONE", "l2": "LIVES HERE", "pos": "70% 50%", "zoom": "150%", "size": "150", "tag": "REAL PHOTO · HASHIMA" } ]
+}
+```
+pins: only when the video visits several places; leave it out for one place. kinds: "place" = the real place (any year) · "context" = related but not the place · "junk" = never use. Give a kind for EVERY photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13).
+
+========== PHOTOS (id | title | description | date) ==========
+c001 | Pyrite - Huanzala mine, Huallanca, Bolognesi, Ancash, Peru.jpg | Cubic crystals of pyrite (7.0 × 5.0 × 2.5 cm). Found from Huanzala mine, Huallanca, Bolognesi, Ancash, Peru | 2021-01-29
+c002 | Kidd Mine (Glencore - Timmins, Ontario).jpg | Aerial view of Kidd Mine near Timmins, Ontario, a copper-zinc-silver mine opened in 1966 and reaching 3,014 metres under | 2026-08-18
+c003 | Kidd Mine 2.JPG | Kidd Mine, near Timmins, Ontario, Canada | 2010-05
+c004 | Forestry and old mine, Dyffryn Castell, Ceredigion - geograph.org.uk - 2533439.j | Forestry and old mine, Dyffryn Castell, Ceredigion | 2011-07-23
+c005 | Mountain Mine site near Allihies in County Cork - geograph.org.uk - 7736727.jpg | Mountain Mine site near Allihies in County Cork | 1969-07
+c006 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Seafloor-deposited polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a copper-zinc ore  | 2012-07-14
+c007 | Tholeiitic basalt lapillistone (Middle Tholeiitic Unit, Kidd-Munro Assemblage, N | Tholeiitic basalt lapillistone in the Precambrian of Ontario, Canada. These rocks are part of the Late Archean-aged Kidd | 2012-07-14
+c008 | Mine tunnel wall.jpg | Wall of underground mine tunnel in Sterling Hill Mine | 2026-06-13
+c009 | Potter Mine headframe (east of Timmins, Ontario, Canada) 1 (47819982362).jpg | The geology in the Potter Mine area of Ontario consists of very old, Late Archean-aged Kidd-Munro Assemblage rocks (2.71 | 2012-07-14
+c010 | Former copper mine near Allihies, Co Cork - geograph.org.uk - 7735208.jpg | Former copper mine near Allihies, Co Cork | 1969-07
+c011 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rocks from the Precambrian of Ontario, Canada. These are drill core samples fr | 2012-07-14
+c012 | Tholeiitic basalt lapillistone (Middle Tholeiitic Unit, Kidd-Munro Assemblage, N | Tholeiitic basalt lapillistone in the Precambrian of Ontario, Canada. These rocks are part of the Late Archean-aged Kidd | 2012-07-14
+c013 | Mine workers of the Đông Triều coal company inside an underground tunnel support | Mine workers of the Đông Triều coal company inside an underground tunnel supported by mine props (Les charbonnages du Đô | 1942
+c014 | Potter Mine headframe (east of Timmins, Ontario, Canada) 2 (47872227671).jpg | The geology in the Potter Mine area of Ontario consists of very old, Late Archean-aged Kidd-Munro Assemblage rocks (2.71 | 2012-07-14
+c015 | Volcanogenic massive sulfide (VMS) (Flambeau VMS Deposit, Paleoproterozoic; Flam | Volcanogenic massive sulfide (VMS) from the Precambrian of Wisconsin, USA. (5.3 centimeters across at its widest) Volcan | 2008-05-11
+c016 | Massive sulfide rock (chalcopyrite-pyrrhotite-pyrite) (Otervann Volcanic Formati | Massive sulfide rock from the Ordovician of Norway. This massive sulfide rock is composed of pyrite (iron disulfide, FeS | 2024-12-18
+c017 | Towanroath Engine House at Wheal Coates Mine in Cornwall - geograph.org.uk - 769 | Towanroath Engine House at Wheal Coates Mine in Cornwall | 1990
+c018 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c019 | Tholeiitic basalt lapillistone (Middle Tholeiitic Unit, Kidd-Munro Assemblage, N | Tholeiitic basalt lapillistone in the Precambrian of Ontario, Canada. These rocks are part of the Late Archean-aged Kidd | 2012-07-14
+c020 | Pioneer Tunnel Coal Mine tour in the mountain - May 2024 - 02.jpg | While in Ashland, Pennsylvania we visited the Pioneer Tunnel Coal Mine and Steam Train. One of the tours that we took wa | 2024-05-18
+c021 | Potter Mine headframe (east of Timmins, Ontario, Canada) 3 (47872223581).jpg | The geology in the Potter Mine area of Ontario consists of very old, Late Archean-aged Kidd-Munro Assemblage rocks (2.71 | 2012-07-14
+c022 | Massive sulfide rock (chalcopyrite-pyrrhotite-pyrite) (Otervann Volcanic Formati | Massive sulfide rock from the Ordovician of Norway. This massive sulfide rock is composed of pyrite (iron disulfide, FeS | 2024-12-18
+c023 | Original engine house at Mountain Mine near Allihies, Co Cork - geograph.org.uk  | Original engine house at Mountain Mine near Allihies, Co Cork | 1969-07
+c024 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c025 | Tholeiitic basalt lapillistone (Middle Tholeiitic Unit, Kidd-Munro Assemblage, N | Tholeiitic basalt lapillistone in the Precambrian of Ontario, Canada. These rocks are part of the Late Archean-aged Kidd | 2012-07-14
+c026 | Pioneer Tunnel Coal Mine plant fossil - May 2024.jpg | While in Ashland, Pennsylvania we visited the Pioneer Tunnel Coal Mine and Steam Train. One of the tours that we took wa | 2024-05-18
+c027 | Massive sulfide (Pt-Pd-rich chalcopyrite-pyrrhotite) Stillwater mine MT.jpg | Massive sulfide (4.6 cm across) - a piece of Pt/Pd-rich massive sulfide from the Johns-Manville Reef, Lower Banded Serie | 2014-08-04
+c028 | Massive sulfide rock (chalcopyrite-pyrrhotite-pyrite) (Otervann Volcanic Formati | Massive sulfide rock from the Ordovician of Norway. This massive sulfide rock is composed of pyrite (iron disulfide, FeS | 2024-12-18
+c029 | Loose rocks by Bearhaven Mines near Allihies, Co Cork, Ireland - geograph.org.uk | Loose rocks by Bearhaven Mines near Allihies, Co Cork, Ireland | 1969-07
+c030 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rocks from the Precambrian of Ontario, Canada. These are drill core samples fr | 2012-07-14
+c031 | PJV-Dome-Mine-Super-Pit.jpg | Aerial view of the Porcupine Joint Venture "Dome" operation in Ontario. | 24 August 
+c032 | Basaltic lapillistone (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neoarchean | Basaltic lapillistone in the Precambrian of Ontario, Canada. These rocks are part of the Late Archean-aged Kidd-Munro As | 2012-07-14
+c033 | Pioneer Tunnel Coal Mine tour in the mountain - May 2024 - 03.jpg | While in Ashland, Pennsylvania we visited the Pioneer Tunnel Coal Mine and Steam Train. One of the tours that we took wa | 2024-05-18
+c034 | Homestake Mine Ross Shaft Headframe Cage.jpg | Homestake Mine Ross Shaft Headframe Cage | 2017-08-27
+c035 | Massive sulfide rock (chalcopyrite-pyrrhotite-pyrite) (Otervann Volcanic Formati | Massive sulfide rock from the Ordovician of Norway. This massive sulfide rock is composed of pyrite (iron disulfide, FeS | 2024-12-18
+c036 | Volcanogenic massive sulfide (Kidd Creek Deposit, Neoarchean, 2.711-2.717 Ga; Ki | Volcanogenic massive sulfide sample from the Precambrian of Ontario, Canada. Volcanogenic massive sulfide deposits (= "V | 2022-12-11
+c037 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c038 | Dome Mine 2.JPG | Aerial view of Dome Mine (with South Porcupine in background), Ontario, Canada | 2010-05
+c039 | Tholeiitic basalt dike & peperite (Middle Tholeiitic Unit, Kidd-Munro Assemblage | Tholeiitic basalt dike &amp; peperite in the Precambrian of Ontario, Canada. These unusual-looking rocks are part of the | 2012-07-14
+c040 | Pioneer Tunnel Coal Mine tour in the mountain - May 2024 - 01.jpg | While in Ashland, Pennsylvania we visited the Pioneer Tunnel Coal Mine and Steam Train. One of the tours that we took wa | 2024-05-18
+c041 | East Pool Mine Taylor's Shaft cage.jpg | East Pool Mine Taylor's Shaft cage | 2018-10-18
+c042 | Banded massive sulfide (silver-lead-zinc ore) (Sullivan Deposit, Aldridge Format | Banded massive sulfide (SEDEX silver-lead-zinc ore) (field of view: ~2.5 cm across) from the Sullivan Deposit with conto | 2014-08-25
+c043 | Massive sulfide rock (chalcopyrite-pyrrhotite-pyrite) (Otervann Volcanic Formati | Massive sulfide rock from the Ordovician of Norway. This massive sulfide rock is composed of pyrite (iron disulfide, FeS | 2024-12-18
+c044 | Volcanogenic massive sulfide (Kidd Creek Deposit, Neoarchean, 2.711-2.717 Ga; Ki | Volcanogenic massive sulfide sample from the Precambrian of Ontario, Canada. Volcanogenic massive sulfide deposits (= "V | 2022-12-11
+c045 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c046 | Tholeiitic basalt dike & peperite & basaltic lapillistone (Middle Tholeiitic Uni | Tholeiitic basalt dike &amp; peperite in the Precambrian of Ontario, Canada. These unusual-looking rocks are part of the | 2012-07-14
+c047 | Massive sulfide rock (chalcopyrite-pyrrhotite-pyrite) (Otervann Volcanic Formati | Massive sulfide rock from the Ordovician of Norway. This massive sulfide rock is composed of pyrite (iron disulfide, FeS | 2024-12-18
+c048 | Wheal Coates Mine near St Agnes in Cornwall - geograph.org.uk - 7692901.jpg | Wheal Coates Mine near St Agnes in Cornwall | 1990
+c049 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c050 | Multiple generations of dikes (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Ne | Multiple generations of dikes in the Precambrian of Ontario, Canada. These rocks are part of the Late Archean-aged Kidd- | 2012-07-14
+c051 | Coal mine interior in Ashland, PA - May 2024.jpg | Taken during the underground mine tour deep in the Mahanoy Mountain while at the Pioneer Tunnel and Coal Mine. | 2024-05-18
+c052 | Massive sulfide rock (chalcopyrite-pyrrhotite-pyrite) (Otervann Volcanic Formati | Massive sulfide rock from the Ordovician of Norway. This massive sulfide rock is composed of pyrite (iron disulfide, FeS | 2024-12-18
+c053 | Wheal Coates Mine near St Agnes in Cornwall - geograph.org.uk - 7693152.jpg | Wheal Coates Mine near St Agnes in Cornwall | 1990
+c054 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c055 | Tholeiitic basalt dike & peperite (Middle Tholeiitic Unit, Kidd-Munro Assemblage | Tholeiitic basalt dike &amp; peperite in the Precambrian of Ontario, Canada. These unusual-looking rocks are part of the | 2012-07-14
+c056 | Pioneer Tunnel coal mine (Ashland, Pennsylvania, USA) - December 2012.jpg | Pioneer Tunnel in Ashland, Pennsylvania is a tourist site that allows examination of an old anthracite strip mine and un | 2012-12-19
+c057 | Banded massive sulfide (silver-lead-zinc ore) (Sullivan Deposit, Aldridge Format | Banded massive sulfide (SEDEX silver-lead-zinc ore) (field of view: ~5.7 cm across) from the Sullivan Deposit with conto | 2014-08-25
+c058 | Massive sulfide rock (chalcopyrite-pyrrhotite-pyrite) (Otervann Volcanic Formati | Massive sulfide rock from the Ordovician of Norway. This massive sulfide rock is composed of pyrite (iron disulfide, FeS | 2024-12-18
+c059 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c060 | Tholeiitic basalt dike & peperite (Middle Tholeiitic Unit, Kidd-Munro Assemblage | Tholeiitic basalt dike &amp; peperite in the Precambrian of Ontario, Canada. These unusual-looking rocks are part of the | 2012-07-14
+c061 | Massive sulfide rock (chalcopyrite-pyrrhotite-pyrite) (Otervann Volcanic Formati | Massive sulfide rock with large pyrite crystal from the Ordovician of Norway. This massive sulfide rock is composed of p | 2024-12-18
+c062 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c063 | Tholeiitic basalt dike & peperite (Middle Tholeiitic Unit, Kidd-Munro Assemblage | Tholeiitic basalt dike &amp; peperite in the Precambrian of Ontario, Canada. These unusual-looking rocks are part of the | 2012-07-14
+c064 | Massive sulfide rock (chalcopyrite-pyrrhotite-pyrite) (Otervann Volcanic Formati | Massive sulfide rock with large pyrite crystal from the Ordovician of Norway. This massive sulfide rock is composed of p | 2024-12-18
+c065 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c066 | Tholeiitic basalt dike & peperite & basaltic lapillistone (Middle Tholeiitic Uni | Tholeiitic basalt dike &amp; peperite in the Precambrian of Ontario, Canada. These unusual-looking rocks are part of the | 2012-07-14
+c067 | Ruskeala. Marble scrap quarry. Underground mine.jpg | Marble scrap quarry: Embankment street, Ruskeala, Sortavalsky district, Karelia | 2020-06-19
+c068 | Massive sulfide (bornite & Pt Pd-rich chalcopyrite-pyrrhotite) (platinum-palladi | Massive sulfide from the Precambrian of Montana, USA. (4.6 cm across at its widest) Southern Montana’s Beartooth Mountai | 2014-08-04
+c069 | Massive sulfide rock (chalcopyrite-pyrrhotite-pyrite) (Otervann Volcanic Formati | Massive sulfide rock from the Ordovician of Norway. This massive sulfide rock is composed of pyrite (iron disulfide, FeS | 2024-12-18
+c070 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c071 | Phobos colour 2008.jpg | Color image of Phobos, imaged by the Mars Reconnaissance Orbiter on 23 March 2008. The High Resolution Imaging Science E | 2008-03-23
+c072 | Stromatolithe Paléoarchéen - MNHT.PAL.2009.10.1.jpg | Stromatolite Stromatolites are formed over the years by mats (1-10 mm in thickness) of microorganisms (cynobacteria amon | Taken on 3
+c073 | PIA19048 realistic color Europa mosaic edited.jpg | Uploader's notes: the original NASA TIFF image has been modified by increasing linear pixel dimensions by a factor of 1. | 2014-11-21
+c074 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c075 | Peperite (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neoarchean, 2.711-2.719 | Peperite in the Precambrian of Ontario, Canada. These unusual-looking rocks are part of the Late Archean-aged Kidd-Munro | 2012-07-14
+c076 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c077 | Peperite (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neoarchean, 2.711-2.719 | Peperite in the Precambrian of Ontario, Canada. These unusual-looking rocks are part of the Late Archean-aged Kidd-Munro | 2012-07-14
+c078 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c079 | Peperite & basaltic lapillistone (Middle Tholeiitic Unit, Kidd-Munro Assemblage, | Peperite &amp; basaltic lapillistone in the Precambrian of Ontario, Canada. These unusual-looking rocks are part of the  | 2012-07-14
+c080 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c081 | Dike & peperite & basaltic lapillistone (Middle Tholeiitic Unit, Kidd-Munro Asse | Dike &amp; peperite &amp; basaltic lapillistone in the Precambrian of Ontario, Canada. These unusual-looking rocks are p | 2012-07-14
+c082 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c083 | Dike & peperite & basaltic lapillistone (Middle Tholeiitic Unit, Kidd-Munro Asse | Dike &amp; peperite &amp; basaltic lapillistone in the Precambrian of Ontario, Canada. These unusual-looking rocks are p | 2012-07-14
+c084 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. These are drill core samples fro | 2012-07-14
+c085 | Timmins, Ontario.jpg | Aerial view of downtown Timmins, Ontario, a city of 41,145 residents known for gold mining, with the Hollinger open-pit  | 2026-08-18
+c086 | Dike & peperite & basaltic lapillistone (Middle Tholeiitic Unit, Kidd-Munro Asse | Dike &amp; peperite &amp; basaltic lapillistone in the Precambrian of Ontario, Canada. These unusual-looking rocks are p | 2012-07-14
+c087 | Pyrite on dogtooth calcite, Dundas Quarry, Ontario, Canada.jpg | Pyrite on dogtooth calcite from Ontario, Canada. Photo by Adam Kelliher / Rubble Rock and Gem. | 2026-10-18
+c088 | Pyrit 01.jpg | Pyrite (Fool's Gold). The maximum diameter of this specimen is 52 millimetres (2.0 in). | Taken on 1
+c089 | Ascaris female 200x section.jpg | section of female Ascaris photographed with Nikon 1,40 Darkfield oil condenser. 200 magnification. The large circles fil | 2017-02-02
+c090 | Dramatic plumes, both large and small, spray water ice out from many locations a | Dramatic plumes, both large and small, spray water ice out from many locations along the famed tiger stripes near the so | 28 Novembe
+c091 | Canada Science and Technology Museum Ottawa.jpg | Canada Science and Technology Museum Ottawa | 2010-06-30
+c092 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c093 | Timmins Airport aerial.JPG | Aerial view of Timmins Airport, Ontario, Canada | 2010-08
+c094 | Pluto-01 Stern 03 Pluto Color TXT.jpg | NASA's New Horizons spacecraft captured this high-resolution enhanced color view of Pluto on July 14, 2015. The image co | 2015-07-14
+c095 | Dike & peperite & basaltic lapillistone (Middle Tholeiitic Unit, Kidd-Munro Asse | Dike &amp; peperite &amp; basaltic lapillistone in the Precambrian of Ontario, Canada. These unusual-looking rocks are p | 2012-07-14
+c096 | The Plumes of Enceladus (54444409797).png | A mosaic image of water plumes emerging from the tiger stripes on Enceladus, one of Saturn's moons, with the narrow angl | Taken on 2
+c097 | Science and Technology museum Canadian Pacific 2858.jpg | Science and Technology museum Canadian Pacific 2858. The Canadian Pacific No. 2858 is a Class H1d 4-6-4 "Hudson" type st | 2019-10-09
+c098 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c099 | Dike & peperite & basaltic lapillistone (Middle Tholeiitic Unit, Kidd-Munro Asse | Dike &amp; peperite &amp; basaltic lapillistone in the Precambrian of Ontario, Canada. These unusual-looking rocks are p | 2012-07-14
+c100 | Opération de carottage avec un carottier tube (Ifremer 00558-67000).jpg | At the REGAB pockmark site, at a depth of 3,200 m, the Victor 6000 underwater vehicle photographs a core drilling operat | 8 February
+c101 | SWOT’s Sea Surface Height Anomaly (SVS31308).png | SWOT Sea Surface Height Anomaly This visualization illustrates global Sea Surface Height Anomaly (SSHA) over the oceans  | 12 Septemb
+c102 | Tokamak de Varennes-1.jpg | Tokamak de Varennes is a tokamak fusion device now in the Canada Science and Technology Museum in Ottawa. | 2025-01-25
+c103 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c104 | Ontario Northland aerial view of NS DE4.jpg | Ontario Northland's "Northlander" using rebuilt Dutch Trans European Express equipment arrives in Toronto from Timmins,  | 1984-08-01
+c105 | Vesicular metakomatiite (serpentinized) (Upper Komatiitic Unit, Kidd-Munro Assem | Vesicular metakomatiite in the Precambrian of Ontario, Canada. Komatiites are very rare, magnesium-rich, extrusive, ultr | 2012-07-14
+c106 | Spinifex metakomatiite (serpentinite) (Neoarchean, 2711-2719 Ma; near Pyke Hill, | Metakomatiite (serpentinite) with flow-aligned spinifex texture &amp; weathering rind from the Precambrian of Ontario, C | 2016-01-25
+c107 | Ion chromatograph in combination with a mass spectrometer, in CAFIA laboratory,  | Ion chromatograph in combination with a mass spectrometer used to determine polar pesticides (eg glyphosate) in food, in | 2021-01-07
+c108 | A Swirl of a Day for Phytoplankton (154086).jpg | The Gulf of Oman is a funnel-shaped body of water between Oman and Iran that connects to the Strait of Hormuz and Persia | Taken on 8
+c109 | Tokamak de Varennes-2.jpg | Tokamak de Varennes is a tokamak fusion device currently displayed at the Canada Science and Technology Museum in Ottawa | 2025-01-25
+c110 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. These are drill core samples fro | 2012-07-14
+c111 | Peperite & basaltic lapillistone (Middle Tholeiitic Unit, Kidd-Munro Assemblage, | Peperite &amp; basaltic lapillistone in the Precambrian of Ontario, Canada. These unusual-looking rocks are part of the  | 2012-07-14
+c112 | Spinifex metakomatiite (serpentinite) (Neoarchean, 2711-2719 Ma; near Pyke Hill, | Metakomatiite (serpentinite) with flow-aligned spinifex texture &amp; weathering rind from the Precambrian of Ontario, C | 2016-01-25
+c113 | Gatineau stromatolites.jpg | Stromatolites exposed on the bank of the Ottawa River. | 2020-07-10
+c114 | Cheminée hydrothermale active (Ifremer 00702-81415).jpg | This photo, which illustrates a hydrothermal chimney, also called a "Black Smoker", was taken by the Nautile, during the | 1 January 
+c115 | Pyrite Fools Gold Macro 2.jpg | Macro of Pyrite (Fools Gold). | 2007-07-24
+c116 | Agriculture Research Service (ARS) (8411846933).jpg | U.S. Department of Agriculture (USDA) Agricultural Research Service (ARS) plant pathologist Sally Stetina and technician | Taken on 1
+c117 | On the morning of July 20, 1976, roughly 40 minutes after mission controllers re | On the morning of July 20, 1976, roughly 40 minutes after mission controllers received word that the Viking 1 lander had | 20 July 20
+c118 | Enceladus Plume (Webb -NIRSpec- and Cassini Image) (2023-112).tiff | An image from NASA’s James Webb Space Telescope’s NIRSpec (Near-Infrared Spectrograph) shows a water vapor plume jetting | 30 May 202
+c119 | Polymetallic massive sulfide (Middle Tholeiitic Unit, Kidd-Munro Assemblage, Neo | Volcanogenic polymetallic massive sulfide rock from the Precambrian of Ontario, Canada. This is a drill core sample from | 2012-07-14
+c120 | Dike & peperite & basaltic lapillistone (Middle Tholeiitic Unit, Kidd-Munro Asse | Dike &amp; peperite &amp; basaltic lapillistone in the Precambrian of Ontario, Canada. These unusual-looking rocks are p | 2012-07-14
+c121 | Lower Manhattan skyline from under the Brooklyn Bridge deck, New York City.jpg | The Lower Manhattan skyline seen from beneath the deck of the Brooklyn Bridge, New York City, USA. | 2026-04-17
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Cheminée hydrothermale active (Ifremer 00701-81313).webm | The images were taken by the ROV Victor 6000 underwater vehicle. In this video, the hydrothermal chimney, also called "b | 
+v02 | VIDEO CLIP 10s, real | VIDEO CLIP: Cheminées hydrothermales sur le site Lucky Strike durant la campagne | These videos taken by the Nautile show the hydrothermal vents of the Lucky Strike site, on the Mid-Atlantic Ridge, durin | 
+v03 | VIDEO CLIP 10s, real | VIDEO CLIP: Sea Surface Water Temperatures in the Western Hemisphere (CIRA 2024- | Very warm ocean temperatures have been observed in the Atlantic Ocean, which can be viewed in this imagery going back th | 
+v04 | VIDEO CLIP 10s, real | VIDEO CLIP: Sea Surface Water Temperatures in the Western Hemisphere (CIRA 2024- | Very warm ocean temperatures have been observed in the Atlantic Ocean, which can be viewed in this imagery going back th | 
+v05 | VIDEO CLIP 10s, real | VIDEO CLIP: Eukaryotic-opportunists-dominate-the-deep-subsurface-biosphere-in-So | Supplementary Movie 7 Time lapse recording of a side piece of a 9 cm Petri dish containing Kopanang biofilm with bacteri | 
+v08 | VIDEO CLIP 9.67s, STOCK | VIDEO CLIP: Floating virus and bacterium particles video | 3D animation of green virus particles and a bacterium floating in a microscopic environment. virus, health, medical, flu | 
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Red mineral water at a Spanish mine Video | Red mineral water ripples across rust-colored rocks at a mine in Huelva, Spain. water, pool, iron, oxide, rust, mineral, | 
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial Highway Interchange Video | Aerial view of a highway interchange with traffic beside open fields and water. highway, interchange, aerial-view, drone | 
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Moraine Lake and Rocky Mountains Video | Turquoise Moraine Lake and majestic Rocky Mountains in Canada's Banff National Park. moraine lake, banff national park,  | 
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of a Martian landscape Video | Aerial view of the barren red Martian landscape, with hills and rocky formations. scientist, mars, planet, space, galaxy | 
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Autumn maple leaves over a stream Video | Yellow autumn maple leaves hang over a flowing stream. autumn, leaves, water, river, stream, fall, season, nature, yello | 
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sigiriya rock fortress from above Video | Aerial view of Sigiriya rock fortress above a misty tropical forest in Sri Lanka. Sigiriya, Sri Lanka, rock fortress, ae | 
+v13 | VIDEO CLIP 9s, STOCK | VIDEO CLIP: Aerial view of an open-pit mine Video | Aerial view of a vast open-pit mine with terraced slopes and mining equipment. open-pit mine, mining, quarry, drone, aer | 
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 47s)
+  0.40  Northern Ontario, Canada.
+  2.98  Forest and lakes, as far as you can see.
+  6.41  Now go straight down.
+  8.62  Past the roots, past the mud, into solid rock.
+  12.70  Keep going for almost two miles.
+  15.68  Down there it's completely dark, and it should be completely dry.
+  19.88  But from a crack in the stone, water is running out.
+  23.70  It bubbles.
+  25.33  And when scientists worked out how long ago this water was last in touch with the surface, the answer was about two billion years.
+  33.14  No plant had ever grown.
+  35.53  No animal had ever lived.
+  37.99  So how did water stay hidden that long?
+  41.15  And why is it still flowing?
+  43.63  And what was waiting inside it?
+SCENE 02 (length 43.4s)
+  0.40  The place is called the Kidd Mine, near the town of Timmins.
+  4.27  And it began with a different secret.
+  7.03  In March 1959, an American company called Texas Gulf Sulphur flew over this forest with instruments, and the instruments picked up something odd in the ground.
+  16.90  Four years later, in November 1963, a drill went in.
+  21.63  What came up was astonishing.
+  24.09  Copper, zinc and silver, all in one long core of rock.
+  28.39  The president of the company gave an order.
+  31.33  Tell nobody.
+  33.03  They still had to buy the land around it.
+  36.09  But a secret that big is hard to sit on, and some of the people who knew started to buy the company's shares.
+SCENE 03 (length 41.1s)
+  0.40  By April 1964 the rumor was in the newspapers.
+  4.57  The company put out a statement playing it down.
+  8.01  Then, a few days later, on the sixteenth, at ten in the morning, it told reporters the truth: a major find.
+  15.73  The news reached the stock ticker at ten fifty-four.
+  19.40  One employee had placed his order in between.
+  22.60  The government took the company and twelve of its people to court, and the ruling in 1968 became one of the most famous ever made on insider trading.
+  31.59  So that's how the mine was born.
+  34.19  Everyone was fighting over what was in the rock.
+  37.38  Nobody was asking about the water.
+SCENE 04 (length 44s)
+  0.40  The digging started in 1966 as an open pit.
+  4.38  When the pit was deep enough, they went underground, and they just kept going.
+  9.28  Today the bottom of the shaft is nine thousand, eight hundred and eighty-nine feet down.
+  14.92  That's more than three kilometers.
+  17.55  You could stack nine Eiffel Towers in it.
+  20.64  There's a road, too, a ramp that winds down through the rock.
+  24.96  To drive from the surface to the nine-thousand-six-hundred-foot level takes an hour and a quarter.
+  30.69  It's a fifteen-mile trip, and all of it is downhill.
+  34.44  No mine on Earth goes deeper below sea level.
+  38.01  And down in those tunnels, the miners had noticed something that made no sense.
+SCENE 05 (length 44.1s)
+  0.40  Salt water.
+  2.16  It was leaking into the mine, in a part of Canada that's surrounded by fresh water.
+  7.33  The story reached a geochemist at the University of Toronto, Barbara Sherwood Lollar.
+  12.96  She had first come to this mine in 1992, and she kept coming back.
+  18.16  Finding the water wasn't a job for clever machines.
+  21.97  It has a musty smell.
+  24.12  It literally is following your nose right up to the rock," she said, until you find the crack where it comes out.
+  31.04  And it wasn't a few drops.
+  33.44  It was liters every minute.
+  35.72  Her team filled their bottles one and a half miles down, and sent samples to a lab in Britain to find out how old it was.
+SCENE 06 (length 44.9s)
+  0.40  Then they waited.
+  2.21  And the results didn't come.
+  4.50  So she picked up the phone.
+  6.77  It might take a while, they told her.
+  9.79  The machine must be broken, because the numbers were clearly wrong.
+  13.97  But the machine was fine.
+  16.28  Here's what it was measuring.
+  18.57  Rock holds tiny amounts of radioactive elements, and as they break down, they give off gases like helium.
+  25.39  If water is sealed inside that rock, the gas has nowhere to go.
+  30.10  It builds up, year after year.
+  33.03  Measure the gas, and you can work out how long the door's been shut.
+  37.30  In 2013 they published the answer.
+  40.51  At least about one and a half billion years.
+SCENE 07 (length 43.8s)
+  0.40  Nobody had ever found flowing water that old.
+  4.02  And the mine was still going down.
+  6.68  So the scientists went with it.
+  9.38  In December 2016, a team led by Oliver Warr announced a second find, at nearly three kilometers.
+  16.33  This water was older again.
+  18.83  At least two billion years.
+  21.55  Try to picture the world it came from.
+  24.43  The land was bare rock.
+  26.69  Oxygen was still a fairly new thing in the air.
+  30.01  And then this water was shut in, and everything we know happened without it.
+  34.71  The first animals.
+  36.78  The dinosaurs, from beginning to end.
+  39.92  The mammoths.
+  41.56  And us.
+SCENE 08 (length 48.3s)
+  0.40  But how does water get locked in two miles down?
+  4.08  Start with the rock.
+  6.07  It's older than the water, about two point seven billion years old.
+  10.78  And back then, this wasn't a forest.
+  13.79  It was the floor of an ocean.
+  16.15  Hot water poured out of the sea bed, full of metal, the way it still does in the deep sea today.
+  22.16  That's where the copper and the zinc come from.
+  25.13  Later, that sea floor became part of a continent, one of the oldest and calmest pieces of land we have.
+  31.59  Now and then, the rock cracked.
+  34.28  Water got in.
+  36.09  And some of those cracks, the scientists think, were simply never flushed out again.
+  41.42  Small pockets, closed on every side.
+  44.78  Until a drill came through the wall.
+SCENE 09 (length 39.9s)
+  0.40  So what do you do with the oldest water on Earth?
+  3.88  If you're Barbara Sherwood Lollar, you put your finger in it and lick it.
+  8.33  Geologists do this.
+  10.61  They'll taste a rock if it tells them something.
+  13.72  Her verdict was, "very salty and bitter, much saltier than seawater.
+  18.67  About ten times saltier, by one report.
+  22.29  That salt is a clue.
+  24.41  This isn't rain that trickled down.
+  27.23  It has sat against the same rock for so long that it took on the rock's chemistry.
+  31.88  And in that chemistry was something else.
+  34.78  It was a kind of sulfur called sulfate, and it carried a fingerprint.
+SCENE 10 (length 41.6s)
+  0.40  Living things are picky.
+  2.47  When microbes use sulfate, they take the lighter kind first, and leave the heavier kind behind.
+  8.70  So if the water has too much of the heavy kind, something may have been eating.
+  13.61  The team tried to explain it without life.
+  16.78  They tested one chemical reaction after another.
+  20.27  They just didn't fit," Sherwood Lollar said.
+  23.40  Microbes did.
+  25.26  And it couldn't have happened overnight.
+  27.77  Something had been feeding in this water for a very long time.
+  31.80  But a fingerprint isn't a living thing.
+  34.66  It only tells you somebody was in the room.
+  37.71  The real question was whether they were still there.
+SCENE 11 (length 46.5s)
+  0.40  In July 2019, they had their answer.
+  4.01  Seven thousand, nine hundred feet down, in the dark, the water was alive.
+  9.56  Single cells.
+  11.51  They don't need sunlight, and they don't need oxygen.
+  15.22  What they live on starts with the rock itself.
+  18.46  Its natural radiation splits water apart, and the pieces attack a mineral called pyrite.
+  24.35  You may know it as fool's gold.
+  26.99  That makes the food.
+  29.05  The organisms are literally eating fool's gold to survive," Sherwood Lollar said.
+  34.32  It doesn't mean the cells themselves are two billion years old.
+  38.49  Nobody can say yet how long their family has been down there.
+  42.58  But it does change where you'd look for life.
+SCENE 12 (length 39.9s)
+  0.40  And it's a strange kind of life.
+  2.99  There's so little to eat down there that everything slows down, almost to a stop.
+  8.09  Karen Lloyd, who studies life like this under the sea floor, says many of these microbes may live for thousands of years without dividing even once.
+  17.08  They just replace their broken parts.
+  19.97  Think about that.
+  21.81  A single cell could have been alive when Rome was built, still quietly fixing itself in the dark.
+  27.93  And they're not a few oddities.
+  30.44  Scientists have tried to add up all the life hidden in the deep Earth, and their estimate comes to about three hundred times the weight of every person alive.
+SCENE 13 (length 43.8s)
+  0.40  Because if life can hold on here, with no sun and no air, then a dead-looking surface doesn't tell you much.
+  6.91  The surface of Mars is cold and dry.
+  10.14  But nobody has looked two miles under it.
+  13.43  The same goes for the icy moons of Jupiter and Saturn.
+  17.28  In 2020, a sample of this water went into a museum collection in Ottawa.
+  22.66  It looks like nothing.
+  24.73  A little water in a bottle.
+  27.16  You'd walk right past it.
+  29.47  And under the forest near Timmins, the rest of it is still where it was, still pushing out through the cracks.
+  35.78  We spend so much time looking up, wondering if we're alone.
+  40.03  It turns out we'd hardly looked down.
