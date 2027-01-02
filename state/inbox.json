@@ -787,5 +787,15 @@
   "url": "",
   "at": "2027-01-02T06:10:41.325Z",
   "from": "network-hq"
+ },
+ {
+  "id": "a267f8e7-03e9-4bd1-807e-2eba40e0d769",
+  "type": "reject",
+  "slug": "movile-cave",
+  "gate": "approve_script",
+  "note": "Rewrite as a spoken story. Too many measurements and Latin names in scenes 3 and 6: keep at most one number per sentence, and one Latin name in the whole script (the centipede, king of the cave). Introduce Cristian Lascu and the year 1986 before using the name Lascu. Keep the order: how workers broke in, what the air does to a visitor, who lives there, how bacteria feed them without sun, the king of the cave, why it matters for other worlds, what could destroy it. Do not repeat the closed seal and the visit rules in three scenes. End on one clear strong line, not on chemistry.",
+  "url": "",
+  "at": "2027-01-02T06:38:18.018Z",
+  "from": "network-hq"
  }
 ]
