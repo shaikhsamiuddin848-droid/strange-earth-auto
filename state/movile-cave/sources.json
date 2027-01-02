@@ -1,0 +1,30 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Movile Cave",
+  "url": "https://en.wikipedia.org/wiki/Movile_Cave",
+  "file": "wiki-Movile_Cave.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "List of World Heritage Sites in Eastern Europe",
+  "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Eastern_Europe",
+  "file": "wiki-List_of_World_Heritage_Sites_in_Eastern_Europe.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "BBC Earth | Environment, Climate Change, AI, Food, Health, Social, & Technology",
+  "url": "http://www.bbc.com/earth/story/20150904-the-bizarre-beasts-living-in-romanias-poison-cave",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Eukaryotic evolution, changes and challenges",
+  "url": "https://www.nature.com/articles/nature04546",
+  "file": "web-4.md"
+ }
+]
