@@ -816,5 +816,14 @@
   "url": "",
   "at": "2027-01-02T08:27:10.576Z",
   "from": "network-hq"
+ },
+ {
+  "id": "48b49873-7f03-41ca-8028-ab6f2e64afd3",
+  "type": "start",
+  "slug": "lake-baikal",
+  "note": "",
+  "url": "",
+  "at": "2027-01-02T08:40:41.642Z",
+  "from": "network-hq"
  }
 ]
