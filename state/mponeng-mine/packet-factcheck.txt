@@ -92,735 +92,761 @@ The user's own existing channel (@StrangeEarth99, 50 videos before it joined thi
 
 
 ========== RAW SOURCES ==========
-### SOURCE S1: Mining
-https://en.wikipedia.org/wiki/Mining
+### SOURCE S1: Mponeng Gold Mine
+https://en.wikipedia.org/wiki/Mponeng_Gold_Mine
 
-Mining
-https://en.wikipedia.org/wiki/Mining
+Mponeng Gold Mine
+https://en.wikipedia.org/wiki/Mponeng_Gold_Mine
 
-Mining is the extraction of geological materials and minerals from Earth's surface. Mining is required to obtain most materials that cannot be grown through agricultural processes, or feasibly made artificially in a laboratory or factory. Ores recovered by mining include metals, coal, oil shale, gemstones, limestone, chalk, dimension stone, rock salt, potash, gravel, and clay. The ore must be a rock or mineral that contains a valuable constituent, can be extracted or mined, and sold for profit. Mining in a wider sense includes extraction of any non-renewable resource such as petroleum, natural gas, or even water.
-Mining is also associated with a range of environmental, health, and social impacts. Mining activities contribute to land degradation, water contamination, and habitat loss. In addition to environmental impacts, mining has been linked to occupational health risks and community displacement, and has affected low-income and marginalized populations.
-Modern mining processes involve prospecting for ore bodies, analysis of the profit potential of a proposed mine, extraction of the desired materials, and final reclamation or restoration of the land after the mine is closed. Mining materials are often obtained from ore bodies, lodes, veins, seams, reefs, or placer deposits. The exploitation of these deposits for raw materials is dependent on investment, labor, energy, refining, and transportation costs.
-Mining operations can have negative environmental impacts, both during mining and after the mine closes. Hence, most of the world's nations have enacted regulations to reduce the impact; however, the outsized role of mining in generating business for often rural, remote, or economically depressed communities means that governments frequently fail to enforce them fully.
-Work safety has long been a concern as well, and where enforced, modern practices have significantly improved safety in mines. Unregulated, poorly regulated or illegal mining, especially in developing economies, frequently contributes to local human rights violations and environmental conflicts. Mining can also perpetuate political instability through resource conflicts.
+Mponeng is an ultra-deep tabular gold mine in South Africa in the Witwatersrand Basin of the Gauteng Province. Previously known as Western Deep Levels No1 Shaft, the mine began operations in 1986. It is one of the most substantial gold mines in the world in terms of both production and magnitude, reaching over 4 kilometres (2.5 mi) below the surface. Mponeng is the world's deepest mine from ground level, and there are aims to deepen the mine beyond 4km to reach more reserves. A trip from the surface to its deepest point takes over an hour. An Ecuadorian marathon runner completed a half marathon within the mine in 2017. The mine supports a very large number of people, companies and industries, including entire towns and cities.
 
 
-== History ==
+== Operations ==
 
 
-=== Prehistory ===
-Since the beginning of civilization, people have used stone, clay, and, later, metals found near the Earth's surface. These were used to make early tools and weapons; for example, high-quality flint found in northern France, southern England, and Poland was used to create flint tools. Flint mines have been found in chalk areas where seams of the stone were followed underground by shafts and galleries. The mines at Grimes Graves and Krzemionki are especially famous, and like most other flint mines, are Neolithic in origin (c. 4000–3000 BC). Other hard rocks mined or collected for axes included the greenstone of the Langdale axe industry based in the English Lake District.
-The oldest-known mine in the archaeological record is the Ngwenya Mine in Eswatini (Swaziland), which radiocarbon dating indicates is about 41,000 - 43,000 years old. At this site Paleolithic humans mined hematite to make the red pigment ochre. Mines of a similar age in Hungary are believed to be sites where Neanderthals may have mined flint for weapons and tools.
+=== History ===
+As part of the Witwatersrand, the largest gold mineralization on earth, Mponeng is the result of the discovery of the basin by Europeans. Beginning in the 1850–70s a series of mineral discoveries were made in the area, including those of Pieter Jacobus Marais panning gold from a river and Henry Lewis finding a quartz and gold vein on a farm, that led to the Witwatersrand Gold Rush in 1886. These discoveries led to many mining operations and after shaft sinking for about 5 years (1981) Mponeng officially began mining operations in 1986. Before Mponeng, the mine was known as the Western Deep Levels South Shaft or the No1 Shaft; the name Mponeng came into use in 1999.
+
+The mine has been running since 1986 and has the possibility to run for 43 years, so it is estimated to be producing until 2029, when reserves may finally run out. Current depths reach roughly 3.8 km down, in the coming years of remaining production life of the mine it will likely reach beyond 4.2 km depth. The mine has not been running continuously since the day of opening in 1986.  A seismic event in March 2020 killed three miners, causing a stoppage of operations. Like many other operations, Mponeng closed due to the COVID-19 pandemic in May 2020, but has since returned to production.
+Striking in South Africa's mining district was apparent in the 1900s, for example the South African gold mine strike in August 1946. As Mponeng did not start operations until near the turn of the century there has not been many other notable strikes since then, other than 2012. In 2012, while AngloGold Ashanti was Mponeng's owner, strikes occurred. The strikes were a combined result of gold and platinum industry-worker issues in South Africa. AngloGold's position on the matter was to maintain safety, peace, and stability. The striking action of 2012 totaled nearly 16% of the total mining workforce of South Africa, not just Mponeng. AngloGold specifically experienced nearly 35,000 workers putting down their tools in the unprotected strike. Although not at Mponeng, the strike of 2012 included a wildcat strike at a nearby platinum mine ended with 34 miners dying from police interactions.
 
 
-=== Ancient Egypt ===
+=== Operations and ownership ===
+Harmony Gold, Africa's largest gold producer, purchased Mponeng from AngloGold Ashanti (AGA) in 2020, for approximately $200 million. Harmony Gold also acquired Mine Waste Solutions as they gathered the remainder of AGA's assets in late 2020. As of 2022, all-in costs of production were US$1771/oz (US$1614/Troy oz); at then-current prices of roughly US$2080/oz (US$1900/Troy oz)., the mine was barely breaking even, although profitability situation improved with the 2024-2026 gold price surge, during which the gold price exceeded $5,000/Troy oz before settling around $4,000/Troy oz. Over 5,400 metric tons of rock are excavated from Mponeng each day.
+The most recent publication from Harmony Gold outlines their 2023-year production:
 
-Ancient Egyptians mined malachite at Maadi. At first, Egyptians used the bright green malachite stones for ornamentations and pottery. Later, between 2613 and 2494 BC, large building projects required expeditions abroad to the Wadi Maghareh region to secure minerals and other resources not available in Egypt itself. Quarries for turquoise and copper were also found at Wadi Hammamat, Tura, Aswan and various other Nubian sites, on the Sinai Peninsula, and at Timna. Quarries for gypsum were found at the Umm el-Sawwan site; gypsum was used to make funerary items for private tombs. Other minerals mined in Egypt from the Old Kingdom (2649–2134 BC) until the Roman Period (30 BC-AD 395) including granite, sandstone, limestone, basalt, travertine, gneiss, galena, and amethyst.
-Mining in Egypt occurred in the earliest dynasties. The gold mines of Nubia were among the most extensive of any in Ancient Egypt. These mines are described by the Greek author Diodorus Siculus, who mentions fire-setting as one method used to break down the hard rock holding the gold. One of the complexes is shown in one of the earliest known mining maps. The miners crushed the ore and ground it to a fine powder before washing the powder for the gold dust known as the dry and wet attachment processes.
-
-
-=== Ancient Greece and Rome ===
-
-Mining in Europe has a very long history. Examples include the silver mines of Laurium, which helped support the Greek city state of Athens. Although they had over 20,000 slaves working them, their technology was essentially identical to their Bronze Age predecessors. At other mines, such as on the island of Thassos, marble was quarried by the Parians after they arrived in the 7th century BC. The marble was shipped away and was later found by archaeologists to have been used in buildings including the tomb of Amphipolis. Philip II of Macedon, the father of Alexander the Great, captured the gold mines of Mount Pangeo in 357 BC to fund his military campaigns. He also captured gold mines in Thrace for minting coinage, eventually producing 26 tons per year.
-However, it was the Romans who developed large-scale mining methods, especially the use of large volumes of water brought to the minehead by numerous aqueducts. The water was used for a variety of purposes, including removing overburden and rock debris (a process called hydraulic mining), washing comminuted (or crushed) ores, and driving simple machinery.
-The Romans used hydraulic mining methods on a large scale to prospect for the veins of ore, especially using a now-obsolete form of mining known as hushing. They built numerous aqueducts to supply water to the minehead, where the water was stored in large reservoirs and tanks. When a full tank was opened, the flood of water sluiced away the overburden to expose the bedrock underneath and any gold-bearing veins. The rock was then worked by fire-setting, heating it and then quenching it with a stream of water. The resulting thermal shock cracked the rock, enabling it to be removed by further streams of water from the overhead tanks. The Roman miners used similar methods to work cassiterite deposits in Cornwall and lead ore in the Pennines.
-Sluicing methods were developed by the Romans in Spain in 25 AD to exploit large alluvial gold deposits, the largest site being at Las Medulas, where seven long aqueducts tapped local rivers and sluiced the deposits. The Romans also exploited the silver present in the argentiferous galena in the mines of Cartagena (Cartago Nova), Linares (Castulo), Plasenzuela and Azuaga, among many others. Spain was one of the most important mining regions, but all regions of the Roman Empire were exploited. In Great Britain the natives had mined minerals for millennia, but after the Roman conquest, the scale of the operations increased dramatically, as the Romans needed Britannia's resources, especially gold, silver, tin, and lead.
-Roman techniques were not limited to surface mining. They followed the ore veins underground once opencast mining was no longer feasible. At Dolaucothi they stoped out the veins and drove adits through bare rock to drain the stopes. The same adits were also used to ventilate the workings, especially important when fire-setting was used. At other parts of the site, they penetrated the water table and dewatered the mines using several kinds of machines, especially reverse overshot water-wheels. These were used extensively in the copper mines at Rio Tinto in Spain, where one sequence comprised 16 such wheels arranged in pairs, and lifting water about 24 metres (79 ft). They worked as treadmills with miners standing on the top slats. Many examples of such devices have been found in old Roman mines, and some examples are now preserved in the British Museum and the National Museum of Wales.
+Produced: 7,449 kg (239,490 oz) of gold, worth $468 million at the average 2023 price
+Grade: 8.43g/t
+Volume of ore milled: 884,000 tons
 
 
-=== Medieval Europe ===
+== Physical conditions ==
 
-Mining as an industry underwent dramatic changes in medieval Europe. The mining industry in the early Middle Ages was primarily focused on extracting copper and iron. Other precious metals were also used, mainly for gilding or coinage. Initially, many metals were obtained through open-pit mining, and ore was primarily extracted from shallow depths, rather than through deep mine shafts. Around the 14th century, the growing use of weapons, armour, stirrups, and horseshoes greatly increased the demand for iron. Medieval knights, for example, were often laden with up to 100 pounds (45 kg) of plate or chain link armour in addition to swords, lances and other weapons. The overwhelming dependency on iron for military purposes spurred iron production and extraction processes.
-The silver crisis of 1465 occurred when all mines had reached depths at which the shafts could no longer be pumped dry with the available technology. Although an increased use of banknotes, credit and copper coins during this period did decrease the value of, and dependence on, precious metals, gold and silver remained vital to the story of medieval mining.
-Due to differences in social structure, the increasing extraction of mineral deposits spread from central Europe to England in the mid-sixteenth century. On the continent, mineral deposits belonged to the crown, and this regalian right was stoutly maintained. But in England, royal mining rights were restricted to gold and silver (of which England had virtually no deposits) by a judicial decision of 1568 and a law in 1688. England had iron, zinc, copper, lead, and tin ores. Landlords who owned the base metals and coal under their estates had a strong incentive to extract these metals or lease the deposits and collect royalties from mine operators. English, German, and Dutch capital combined to finance extraction and refining. Hundreds of German technicians and skilled workers were brought over; in 1642, a colony of 4,000 foreigners was mining and smelting copper at Keswick in the northwestern mountains.
-Use of water power in the form of water mills was extensive. The water mills were employed to crush ore, raise ore from shafts, and ventilate galleries by powering giant bellows. Black powder was first used in mining in Selmecbánya, Kingdom of Hungary (now Banská Štiavnica, Slovakia) in 1627. Black powder allowed blasting of rock and earth to loosen and reveal ore veins. Blasting was much faster than fire-setting and allowed the mining of previously impenetrable metals and ores. In 1762, one of the world's first mining academies was established in the same town.
-The widespread adoption of agricultural innovations such as the iron plowshare, as well as the growing use of metal as a building material, was also a driving force in the tremendous growth of the iron industry during this period. The Spanish often used inventions such as the arrastra to pulverize ore after mining. This device was powered by animals and employed the same principles as grain threshing.
-Much of the knowledge of medieval mining techniques comes from books such as Biringuccio's De la pirotechnia and, probably most importantly, from Georg Agricola's De re metallica (1556). These books detail many different mining methods used in German and Saxon mines. A prime issue in medieval mines, which Agricola explains in detail, was the removal of water from mining shafts. As miners dug deeper to access new veins, flooding became a very real obstacle. The development of mechanically- and animal-driven pumps allowed mines to be drained and worked at much greater depths, and at lower cost than manual drainage.
+The temperature of the rock reaches 66 °C (151 °F), and the mine pumps slurry ice underground to cool the tunnel air to below 30 °C (86 °F). A mixture of concrete, water, and rock is packed into excavated areas, which further acts as an insulator. Tunnel walls are secured by flexible shotcrete reinforced with steel fibers, which is further held in place by diamond-mesh netting.
+In 2008, researchers looking for extremophile organisms discovered the bacterium Desulforudis audaxviator present within groundwater samples from kilometers deep in the mine. The name 'Audaxviator' comes from a Latin-language passage in the novel Journey to the Centre of the Earth by Jules Verne: "Descende, audax viator, et terrestre centrum attinges." ("Descend, bold traveller, and attain the centre of the Earth.")
 
 
-=== Africa ===
-Iron metallurgy in Africa dates back over four thousand years. Gold became an important commodity for Africa during the trans-Saharan gold trade from the 7th century to the 14th century. Gold was often traded to Mediterranean economies that demanded gold and could supply salt, even though much of Africa was abundant with salt due to the mines and resources in the Sahara. The trade of gold for salt was primarily used to promote trade between different economies. Since the Great Trek in the 19th century, after, gold and diamond mining in Southern Africa has had major political and economic impacts. The Democratic Republic of Congo is the largest producer of diamonds in Africa, with an estimated 12 million carats in 2019. Other types of mining reserves in Africa include cobalt, bauxite, iron ore, coal, and copper.
+== Geology and gold bearing fractures ==
+The mine sits in the Witwatersrand Basin and uses 2 horizons: Ventersdorp Contact Reef and Carbon Leader Reef. In the Mponeng mine the Ventersdorp Contact Reef is mainly interbedded quartzite and coarse conglomerates and constitutes only a meter or two of thickness. The Witwatersrand Basin has experienced many surges of thrusting in the past, resulting in abundant fractures. These small faults often correspond to depositional and sediment contacts. It is along these faults that mineralizing fluids flow, which lead to the precipitation or mineralisation of gold. This complicated geologic history associates with gold mineralization to a high degree, the Witwatersrand Basin holds nearly a third of gold reserves and is responsible for over 40% of all gold. Mponeng has a proven gold reserve of roughly 46 million ounces (over 1300 tons), more than 8x the second deepest gold mine 'Driefontein', also located in South Africa.
+The gold mineralization is likely related to hydrothermal activity, and occurs in varying lithology of conglomerates, known as the reefs stated above. The stratigraphy that the gold is found in ranges in thickness,  from around 10 cm to a 1-meter. Gold is found in these variable thickness layers of pebble lags, stacked fluvial deposits, and other stratigraphy. Mponeng specifically,  gold is associated with previously mentioned thrust fracturing and with the following mineralisations:
+
+Steep quartz/sulphide-bearing fractures
+Sub-horizontal quartz fractures
+Sulphide-bearing fractures
+Ultracataclastics
+Mesophased hydrocarbons
+As with most mines, Mponeng is limited to the structural control of the geology. The VCR mineralisation is governed by thrust-fracture systems discussed above, largely from the Lower Klipriviersberg age. The VCR and CLR themselves are around 2.7 billion years old, and have experienced lots of deformation and change.
 
 
-=== Oceania ===
-Gold and coal mining started in Australia and New Zealand in the 19th century. Nickel has become important in the economy of New Caledonia.
-In Fiji, in 1934, the Emperor Gold Mining Company Ltd. established operations at Vatukoula, followed in 1935 by the Loloma Gold Mines, N.L., and then by Fiji Mines Development Ltd. (aka Dolphin Mines Ltd.). These developments ushered in a "mining boom", with gold production rising more than a hundred-fold, from 931.4 oz in 1934 to 107,788.5 oz in 1939, an order of magnitude then comparable to the combined output of New Zealand and Australia's eastern states.
+== Environmental impacts ==
+South Africa has been dealing with the effects of mining-related pollution for years; the effects of mining-related environmental damage have been large given that mining is roughly 8% of the South African GDP. In 1998, mining industry contributed nearly 90% of the 533.6 million tons of waste that was produced annually. According to 1998 data, gold mining is the largest single source of pollution in South Africa. A large portion of this occurs in the Witwatersrand Basin, home to over 270 tailings storage facilities, covering 18,000 Ha.
+Mining creates two main kinds of waste: waste rock piles and tailing storage facilities (TSFs). Waste rock piles are the rock that must be removed in order to reach the ore; for Mponeng, the waste rock piles are considerable due to the mine's great depth. Tailings result from the crushing and grinding process of the ore, very fine silt sized material is produced and collected in mounds. Tailings especially come with severe environmental and health issues as they contain potentially hazardous chemicals. Long-term consequences are also of concern, whether the mine activities continue, halt, or a mine is abandoned, these TSFs can pose serious risk to the surrounding environment. Pollution has been found to persist even after 72 years of mine abandonment.
+The mine also emitted 933,205 tons of CO2 equivalent  in 2024. Gold mining operations contribute to greenhouse gas emissions primarily through the use of heavy machinery, ore processing, and energy-intensive refining methods. Diesel-powered equipment, explosives, and electricity consumption—largely derived from fossil fuels in South Africa—lead to significant carbon dioxide (CO2) and methane (CH4) emissions.
+Beyond the environment, the citizens of the Witwatersrand Basin have been complaining of windblown dust, most of which originates from partially rehabilitated TSFs. Anglo Ashanti began recording meteorological data in 2012 and Harmony Gold has since taken over monitoring after the acquisition in 2020. Citizens are concerned surrounding heavy metal content as well as silica content, as both pose serious health risks (silicosis, tuberculosis, bronchitis, chronic obstructive pulmonary disease (COPD), lung cancer). A study in 2020 found elevated value of silica and uranium in PM10 airborne pollution from TSFs of gold mines in the area.
+In South Africa, heavy metal pollution from mining industry is the leading cause of soil and water pollution. The pollution stems from a few sources:
+
+Acid mine drainage (AMD)
+Salinization
+Elevated levels of potentially toxic elements (PTE)
+Mainly heavy metals, also including arsenic (metalloid).
+Airborne dust
 
 
-=== Americas ===
+=== Environmental remediation ===
+Two actions can begin to combat South Africa's pollution issues relating to gold mining, prevention of new pollution and remediation of old. The caveats of prevention and remediation are the fact that both of which are extremely difficult and expensive, neither the mining industry or South Africa could afford a completely turn around on pollution.
+Immobilizing the PTEs in the TSFs is a main focus of pollution prevention and control.
 
-During prehistoric times, early Americans mined large quantities of copper along Lake Superior's Keweenaw Peninsula and on nearby Isle Royale; metallic copper remained near the surface into colonial times. Indigenous peoples used Lake Superior copper from at least 5,000 years ago; copper tools, arrowheads, and other artifacts that were part of an extensive native trade-network have been discovered. In addition, obsidian, flint, and other minerals were mined, worked, and traded. Early French explorers who encountered the sites made no use of the metals due to the difficulties of transporting them, but the copper was eventually traded throughout the continent along major river routes. 
-
-In the early colonial history of the Americas, "native gold and silver was quickly expropriated and sent back to Spain in fleets of gold- and silver-laden galleons", the gold and silver originating mostly from mines in Central and South America. Turquoise dated at 700 AD was mined in pre-Columbian America; in the Cerillos Mining District in New Mexico, an estimate of "about 15,000 tons of rock had been removed from Mt. Chalchihuitl using stone tools before 1700."
-In 1727 Louis Denys (Denis) (1675–1741), sieur de La Ronde – brother of Simon-Pierre Denys de Bonaventure and the son-in-law of René Chartier – took command of Fort La Pointe at Chequamegon Bay; where natives informed him of an island of copper. La Ronde obtained permission from the French crown to operate mines in 1733, becoming "the first practical miner on Lake Superior"; seven years later, mining was halted by an outbreak between Sioux and Chippewa tribes.
-Mining in the United States became widespread in the 19th century, and the United States Congress passed the General Mining Act of 1872 to encourage mining of federal lands. As with the California Gold Rush in the mid-19th century, mining for minerals and precious metals, along with ranching, became a driving factor in the U.S. Westward Expansion to the Pacific coast. With the exploration of the West, mining camps sprang up and "expressed a distinctive spirit, an enduring legacy to the new nation"; Gold Rushers would experience the same problems as the Land Rushers of the transient West that preceded them. Aided by railroads, many people traveled West for work opportunities in mining. Western cities such as Denver and Sacramento originated as mining towns.
-When new areas were explored, it was usually the gold (placer and then lode) and then silver that were taken into possession and extracted first. Other metals would often wait for railroads or canals, as coarse gold dust and nuggets do not require smelting and are easy to identify and transport.
-
-
-=== Modernity ===
- In the early 20th century, the gold and silver rush to the western United States also stimulated mining for coal as well as base metals such as copper, lead, and iron. Areas in modern Montana, Utah, Arizona, and later Alaska became major suppliers of copper to the world, which was increasingly in demand for electrical and household goods. Canada's mining industry grew more slowly than did the United States due to limitations in transportation, capital, and U.S. competition; Ontario was the major producer of the early 20th century with nickel, copper, and gold.
-Meanwhile, Australia experienced the Australian gold rushes and by the 1850s was producing 40% of the world's gold, followed by the establishment of large mines such as the Mount Morgan Mine, which ran for nearly a hundred years, Broken Hill ore deposit (one of the largest zinc-lead ore deposits), and the iron ore mines at Iron Knob. After declines in production, another boom in mining occurred in the 1960s. In the early 21st century, Australia remains a major world mineral producer.
-As the 21st century begins, a globalized mining industry dominated by large multinational corporations has emerged. Peak minerals and environmental impacts have also become a concern. Different elements, particularly rare-earth minerals, have begun to increase in demand as a result of new technologies.
-In 2023, 8.5 billion metric tons of coal were extracted from the Earth's crust. However, as the global economy transitions away from fossil fuels and toward a more sustainable future, the demand for metals is set to skyrocket. Between 2022 and 2050, an estimated 7 billion metric tons of metals will need to be extracted. Steel will account for the largest portion of this total at 5 billion tons, followed by aluminum at 950 million tons, copper at 650 million tons, graphite at 170 million tons, nickel at 100 million tons, and other metals. Notably, the energy expenditure required to extract these metals will soon surpass that of coal mining, highlighting the growing importance of sustainable metal extraction practices.
+Liming the acidic tailings to a suitable pH (>5.5) can significantly reduce the mobility of cationic PTEs. This requires large amount of lime.
+Application of clays or organic matter with high cation capacity, with goal of PTE absorption.
+Application of sesquioxides (M2O3) which would immobilize oxy-anionic PTEs.
+Application of hydroxides or phosphates,  similar effect of liming.
+Other than prevention and remediation, it has been proposed that to protect environments remaining tailings materials should be removed from TSFs if containment is not secure.
 
 
-== Mine development and life cycle ==
+== Seismicity ==
+Seismicity in mines is common as removing mass amounts of rock can change stress dynamics, especially if pre-existing faults exist. This seismicity is termed 'mining-induced seismicity', caused by the release of elastic strain but are often low moment magnitude. Reaching beyond 1,000 events a day, events of any size pose serious risk to mining operations and employees. It is not uncommon for equipment to be damaged, or have the collapse of drifts and stopes as a result of events.
+On 27 December 2007 a dyke within Mponeng experienced a 1.9 magnitude event caused by stress change due to excavation within the mine. In March 2020 Mponeng experienced a magnitude 2 earthquake in which 3 people were killed. In deep mines, vertical stress can reach 80–100 MPa, equivalent to roughly 10 km under water. Seismicity in deep gold mines is common, and is often induced by mining activities. Two events can be considered:
 
-The life of a mine is commonly divided into five stages: prospecting, exploration, development, exploitation, and reclamation. The stages often overlap, both in their tasks and in the professionals involved. The process begins with the discovery of an ore body through prospecting or exploration, which identifies and defines its extent, location, and value. This leads to a mathematical resource estimation of the deposit's size and grade.
-The resource estimate is used in a pre-feasibility study to determine the theoretical economics of the deposit. This shows early on whether further investment in estimation and engineering studies is warranted, and highlights key risks and areas for further work. A feasibility study then evaluates the project's financial viability, its technical and financial risks, and its robustness. Commodity price volatility tends to reduce the feasibility of mining.
-On the basis of the feasibility study, the mining company decides whether to develop the mine or abandon the project. Mine planning evaluates the economically recoverable portion of the deposit, the metallurgy and recoverability of the ore, the marketability and payability of the ore concentrates, engineering concerns, milling and infrastructure costs, and finance and equity requirements. It also analyses the proposed mine from initial excavation through to reclamation. The portion of a deposit counted as economically recoverable is set by its cutoff grade, the grade at which the cost of mining and processing the ore equals the expected selling price of the commodity. Material below the cutoff cannot be included in the reserve estimate.
-To gain access to the mineral deposit, it is often necessary to mine through or remove waste material that is not of immediate interest to the miner. The total movement of ore and waste makes up the mining process. Depending on the nature and location of the ore body, more waste than ore is often mined over the life of a mine. Waste removal and placement are major costs for the mine operator, so a detailed characterization of the waste material is an essential part of the geological exploration program.
-Once the analysis shows that an ore body is worth recovering, development begins to provide access to it. The mine buildings and processing plants are built, and the necessary equipment is obtained. If the outcomes of the feasibility and engineering studies are favourable and all approvals are in place, the company raises the money to build the mine; development is the most expensive phase of the mining cycle. Extraction of the ore then continues for as long as the operator finds it economical, and is typically the longest phase of the mine's life. Reclamation may begin while mining is still under way and typically lasts three to ten years after active mining ends. It is intended to make the land suitable for another use, rather than leaving the site as a public liability. In many jurisdictions, mines must have closure and reclamation plans from the start of a project.
-Technical and economic challenges notwithstanding, successful mine development must also address human factors. Working conditions are important to success, especially exposure to dust, radiation, noise, explosive hazards, and vibration, as well as lighting standards. Mining must increasingly address environmental and community impacts, including their psychological and sociological dimensions. Mining educator Frank T. M. White (1909–1971) broadened the focus to the "total environment of mining". This included community development around mines, and how mining is portrayed to an urban society that depends on the industry while seeming unaware of that dependency. He wrote: "[I]n the past, mining engineers have not been called upon to study the psychological, sociological, and personal problems of their own industry – aspects that nowadays are assuming tremendous importance. The mining engineer must rapidly expand his knowledge and his influence into these newer fields."
-
-
-== Techniques ==
-Mining techniques can be divided into two common excavation types: surface mining and sub-surface (underground) mining. Modern surface mining (also called open pit) is much more common and produces, for example, 85% of minerals (excluding petroleum and natural gas) in the United States, including 98% of metallic ores.
-Targets are divided into two general categories of materials: placer deposits, consisting of valuable minerals contained within river gravels, beach sands, and other unconsolidated materials; and lode deposits, where valuable minerals are found in veins, in layers, or in mineral grains generally distributed throughout a mass of actual rock. Both types of ore deposit, placer or lode, are mined by both surface and underground methods.
-Some mining, including much of the rare earth element and uranium mining, is done by less common methods, such as in-situ leaching. This technique involves neither digging at the surface nor underground. The extraction of target minerals by this technique requires that they be soluble, e.g., potash, potassium chloride, sodium chloride, sodium sulfate, which dissolve in water. Some minerals, such as copper minerals and uranium oxide, require acid or carbonate solutions to dissolve.
+Type A - low moment magnitude (<1), clustered in time and space, within 100m of mining surface.
+Induced by blasting, perturbation of excavating processes, closure of stopes.
+Type B - possible higher moment magnitude (>3), not clustered in time or space.
+associated with friction dominated existing shear, tectonic earthquakes.
+Most earthquakes at depth are mining related (Type A), typically associated with the beginning of a new stope.
 
 
-=== Explosives in mining ===
-Explosives have been used in surface mining and sub-surface mining to blast out rock and ore intended for processing. The most common explosive used in mining is ammonium nitrate. Between 1870 and 1920, in Queensland, Australia, an increase in mining accidents led to more safety measures surrounding the use of explosives for mining.  In the United States of America, between 1990 and 1999, about 22.3 billion kilograms of explosives were used in mining, quarrying, and other industries; Moreover "coal mining used 66.4%, nonmetal mining and quarrying 13.5%, metal mining 10.4%, construction 7.1%, and all other users 2.6%".
+=== Research ===
+One way to move forward is a better understanding of rock burst and excavation methods. A better understanding can provide better safety protocols. A prominent use of deep mines and their associated, often low magnitude, earthquakes is to connect laboratory scale experiments to real world situations. There is also considerable research trying to understand nucleation of said earthquakes, and whether they work the same as larger earthquakes. In Mponeng, JAGUARS (Japanese-German Acoustic Emissions Research in South Africa) has emplaced a network of accelerometers and piezoelectric acoustic emissions sensors. These sensors can record very small moment magnitude earthquakes, capable of recording events with frequencies from 0.7 kHz to 200 kHz (M<0.5). In a one-year period, 2007–2008,  nearly 500,000 events were recorded, most of which with low (sub 25 kHz) frequencies. The JAGUARS network is placed below the Ventersdorp Contact Reef, there are eight acoustic emissions sensors, two strainmeters, and one triaxial accelerometer that make up the network.
 
 
-=== Artisanal ===
+== See also ==
+
+Gold Mines
+Witwatersrand
+Seismicity
+Tailings
+Gauteng
+Acid mine drainage
 
 
-=== Surface ===
+== References ==
 
-Surface mining is done by removing surface vegetation, dirt, and bedrock to reach buried ore deposits. Techniques of surface mining include: open-pit mining, which is the recovery of materials from an open pit in the ground; quarrying, identical to open-pit mining except that it refers to sand, stone and clay; strip mining, which consists of stripping surface layers off to reveal ore underneath; and mountaintop removal, commonly associated with coal mining, which involves taking the top of a mountain off to reach ore deposits at depth. Most placer deposits, because they are shallowly buried, are mined by surface methods. Finally, landfill mining involves excavating and processing landfill sites. Landfill mining has been thought of as a long-term solution to methane emissions and local pollution.
+### SOURCE S2: Radiotrophic fungus
+https://en.wikipedia.org/wiki/Radiotrophic_fungus
+
+Radiotrophic fungus
+https://en.wikipedia.org/wiki/Radiotrophic_fungus
+
+Radiotrophic fungi are fungi that can perform the biological process called radiosynthesis, which means using ionizing radiation as a main energy source to drive metabolization. It has been claimed that radiotrophic fungi have been found in extreme environments such as in the Chernobyl Nuclear Power Plant.
+Most radiotrophic fungi use melanin in some capacity to survive. The process of using radiation and melanin for energy has been termed radiosynthesis, and is thought to be analogous to anaerobic respiration. However, it is not known if multi-step processes such as photosynthesis or chemosynthesis are used in radiosynthesis. 
 
 
-=== High wall ===
+== Discovery ==
 
-High-wall mining, which evolved from auger mining
+Many fungi have been isolated from the area around the destroyed Chernobyl Nuclear Power Plant, some of which have been observed directing their growth of hyphae toward radioactive graphite from the disaster, a phenomenon called "radiotropism". Study has ruled out the presence of carbon as the resource attracting the fungal colonies, and in fact concluded that some fungi will preferentially grow in the direction of the source of beta and gamma ionizing radiation, but were not able to identify the biological mechanism behind this effect. It has also been observed that other melanin-rich fungi were discovered in the cooling water from some other working nuclear reactors. The light-absorbing compound in the fungus cell membranes had the effect of turning the water black. While there are many cases of extremophiles (organisms that can live in severe conditions such as that of the radioactive power plant), a hypothetical radiotrophic fungus would grow because of the radiation, rather than in spite of it. 
+Further research conducted at the Albert Einstein College of Medicine showed that three melanin-containing fungi—Cladosporium sphaerospermum, Wangiella dermatitidis, and Cryptococcus neoformans—increased in biomass and accumulated acetate faster in an environment in which the radiation level was 500 times higher than in the normal environment. C. sphaerospermum in particular was chosen due to this species being found in the reactor at Chernobyl. Dadachova et al found that by exposing C. neoformans cells to these radiation levels, the organisms rapidly (within 20–40 minutes of exposure) altered the chemical properties of their melanin, and increased melanin-mediated rates of electron transfer (measured as reduction of ferricyanide by NADH) three- to four-fold compared with unexposed organisms. However, each culture was performed with at least limited nutrients provided to each fungus. The increase in biomass and other effects could be caused either by the cells directly deriving energy from ionizing radiation, or by the radiation allowing the cells to utilize traditional nutrients either more efficiently or more rapidly.
+Outside of the laboratory studies, similar effects on melanin electron-transport capability were observed by the authors after organism exposure to non-ionizing radiation. The authors did not conclude whether light or heat radiation would have a similar effect on the fungi.
 
-### SOURCE S2: Tread lightly: Aluminium attack
-https://www.theguardian.com/environment/2008/feb/22/pledges.waste
 
-Tread lightly: Aluminium attack
-https://www.theguardian.com/environment/2008/feb/22/pledges.waste
+== Role of melanin ==
+Melanins are a family of dark-colored, naturally occurring pigments with radiation-shielding properties. These pigments can absorb electromagnetic radiation due to their molecular structure, which results in their dark color; this quality suggests that melanin could help protect radiotropic fungi from ionizing radiation. It has been suggested that melanin's radiation-shielding properties are due to its ability to trap free radicals formed during radiolysis of water. Melanin production is also advantageous to the fungus in that it can aid survival in many extreme environments. Examples of these environments include the Chernobyl Nuclear Power Plant, the International Space Station, and the Transantarctic Mountains. Melanin may also be able to help the fungus metabolize radiation, but more evidence and research is still needed.
 
-Title: Tread lightly: Aluminium attack
 
-URL Source: https://www.theguardian.com/environment/2008/feb/22/pledges.waste
+== Comparisons with non-melanized fungi ==
+Melanization may come at some metabolic cost to the fungal cells. In the absence of radiation, some non-melanized fungi (that had been mutated in the melanin pathway) grew faster than their melanized counterparts. Limited uptake of nutrients due to the melanin molecules in the fungal cell wall or toxic intermediates formed in melanin biosynthesis have been suggested to contribute to this phenomenon. It is consistent with the observation that despite being capable of producing melanin, many fungi do not synthesize melanin constitutively (i.e., all the time), but often only in response to external stimuli or at different stages of their development. The exact biochemical processes in the suggested melanin-based synthesis of organic compounds or other metabolites for fungal growth, including the chemical intermediates (such as native electron donor and acceptor molecules) in the fungal cell and the location and chemical products of this process, are unknown. 
 
-Published Time: 2008-02-22T00:19:49.000Z
+
+== Use in human spaceflight ==
+
+It is hypothesized that radiotrophic fungi could potentially be used as a biological shield to attenuate ionizing radiation, specifically for the protection of astronauts in deep space. To test the potential of biotechnology for in situ resource utilization (ISRU) and radioprotection, an experiment was conducted aboard the International Space Station (ISS) from December 2018 through January 2019. The experiment cultivated the dematiaceous fungus Cladosporium sphaerospermum to observe its growth and attenuation capabilities over a period of approximately 26 days (622.5 hours). 
+The on-orbit results indicated a qualitative and quantitative growth advantage in the space environment compared to Earth-based ground controls, suggesting a possible radioadaptive response. Radiation levels measured directly beneath the approximately 1.67 mm-thick fungal growth layer were found to be lower than those beneath a no-growth negative control. In the initial phase of the experiment, before significant biomass had formed, there was no measurable difference in radiation counts between the two groups; however, a more significant reduction in recorded ionizing events correlated with the later stages of the experiment once the fungal biomass and melanin content had matured.
+Due to the limitations of the experimental hardware, specifically the use of photodiode sensors highly sensitive to low-energy wave radiation (X and gamma rays) rather than the highly energetic Galactic Cosmic Rays (GCR) dominant in deep space, macroscopic dosimetric extrapolations require further validation. Nonetheless, the study concluded that melanized biological compounds represent a promising passive shielding material against energized particles. Because natural melanin can be produced biotechnologically, it could be readily available through ISRU. To increase density for structural and shielding purposes, fungal biomass or melanin can be integrated with abundant in situ resources like Martian regolith, analogous to the concept of Martian "biolith". Additionally, layers of melanin can be incorporated into textiles, resins, or fibrous composites for application on EVA suits and inflatable spacecraft infrastructure to protect against surface damage from ultraviolet light.
+
+
+== See also ==
+
+Chernobyl disaster § Flora, fauna, and funga
+Radioresistance, the ability of an organism to withstand ionizing radiation
+Extremophile, an organism able to live in an extreme environment
+Nylon-eating bacteria
+Plastivore
+Project Hail Mary - a sci-fi novel where a fictional astrophage feeds on electromagnetic radiation
+
+
+== References ==
+
+
+== External links ==
+Einstein College of Medicine on radiotrophic fungi
+The blacker the better… especially in Chernobyl at Earthling Nature.
+
+[1] "This black fungus might be healing chernobyl by "drinking radiation" a biologist explains.
+
+### SOURCE S3: mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/
+https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/
+
+mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/
+https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/
+
+Title: The top ten deepest mines in the world
+
+URL Source: https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/
+
+Final URL: https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/?cf-view
+
+Published Time: 2019-06-11T12:45:00+00:00
 
 Markdown Content:
-[Skip to main content](https://www.theguardian.com/environment/2008/feb/22/pledges.waste#maincontent)[Skip to navigation](https://www.theguardian.com/environment/2008/feb/22/pledges.waste#navigation)
+[Skip to site menu](https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/?cf-view#menu)[Skip to page content](https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/?cf-view#page-content)
 
-[Print subscriptions](https://support.theguardian.com/subscribe/weekly?REFPVID=undefined&INTCMP=undefined&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22PrintSubscriptionsHeaderLink%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22referrerUrl%22%3A%22%22%7D)
+[![Image 1: MT](https://www.mining-technology.com/wp-content/uploads/sites/19/2017/09/MT.png)](https://www.mining-technology.com/)
 
-[Newsletters](https://www.theguardian.com/email-newsletters)
+[MT](https://www.mining-technology.com/)
 
-US - [x] 
-*   [US edition](https://www.theguardian.com/preference/edition/us)
-*   [UK edition](https://www.theguardian.com/preference/edition/uk)
-*   [Australia edition](https://www.theguardian.com/preference/edition/au)
-*   [Europe edition](https://www.theguardian.com/preference/edition/eur)
-*   [International edition](https://www.theguardian.com/preference/edition/int)
+[Login](https://www.mining-technology.com/member-login/?redirect_to=https%3A%2F%2Fwww.mining-technology.com%2Fmarketdata%2Ffeature-top-ten-deepest-mines-world-south-africa%2F)
 
-[The Guardian - Back to home The Guardian](https://www.theguardian.com/)
+Menu
 
-- [x] 
+Search
 
-*   [News](https://www.theguardian.com/)
-*   [Opinion](https://www.theguardian.com/commentisfree)
-*   [Sport](https://www.theguardian.com/sport)
-*   [Culture](https://www.theguardian.com/culture)
-*   [Lifestyle](https://www.theguardian.com/lifeandstyle)
+## Sections
 
-Show more Hide expanded menu 
+*   [Home](https://www.mining-technology.com/ "Home")
+*   [News](https://www.mining-technology.com/news/ "News")
+*   [Analysis](https://www.mining-technology.com/analysis/ "Analysis")- [x] 
+    *   [Features](https://www.mining-technology.com/features/ "Features")
 
-*   - [x] News 
-    *   [View all News](https://www.theguardian.com/)
-    *   [US news](https://www.theguardian.com/us-news)
-    *   [US politics](https://www.theguardian.com/us-news/us-politics)
-    *   [World news](https://www.theguardian.com/world)
-    *   [Climate crisis](https://www.theguardian.com/environment/climate-crisis)
-    *   [Middle East](https://www.theguardian.com/world/middleeast)
-    *   [Ukraine](https://www.theguardian.com/world/ukraine)
-    *   [US immigration](https://www.theguardian.com/us-news/usimmigration)
-    *   [Soccer](https://www.theguardian.com/us/soccer)
-    *   [Business](https://www.theguardian.com/us/business)
-    *   [Environment](https://www.theguardian.com/us/environment)
-    *   [Tech](https://www.theguardian.com/us/technology)
-    *   [Science](https://www.theguardian.com/science)
-    *   [Newsletters](https://www.theguardian.com/email-newsletters)
-    *   [The Filter](https://www.theguardian.com/thefilter-us)
-    *   [Wellness](https://www.theguardian.com/us/wellness)
+    *   [Comment & Opinion](https://www.mining-technology.com/comment/ "Comment & Opinion")
 
-*   - [x] Opinion 
-    *   [View all Opinion](https://www.theguardian.com/commentisfree)
-    *   [The Guardian view](https://www.theguardian.com/profile/editorial)
-    *   [Columnists](https://www.theguardian.com/us/columnists)
-    *   [Letters](https://www.theguardian.com/tone/letters)
-    *   [Opinion videos](https://www.theguardian.com/type/video+tone/comment)
-    *   [Cartoons](https://www.theguardian.com/tone/cartoons)
+    *   [Projects](https://www.mining-technology.com/projects/ "Projects")
 
-*   - [x] Sport 
-    *   [View all Sport](https://www.theguardian.com/sport)
-    *   [Soccer](https://www.theguardian.com/us/soccer)
-    *   [NFL](https://www.theguardian.com/sport/nfl)
-    *   [Tennis](https://www.theguardian.com/sport/tennis)
-    *   [MLB](https://www.theguardian.com/sport/mlb)
-    *   [MLS](https://www.theguardian.com/football/mls)
-    *   [NBA](https://www.theguardian.com/sport/nba)
-    *   [WNBA](https://www.theguardian.com/sport/wnba)
-    *   [NHL](https://www.theguardian.com/sport/nhl)
-    *   [F1](https://www.theguardian.com/sport/formulaone)
-    *   [Golf](https://www.theguardian.com/sport/golf)
+*   [Sectors](https://www.mining-technology.com/sector/industries/mining/ "Sectors")- [x] 
+    *   [Underground](https://www.mining-technology.com/sector/mining-services/underground/ "Underground")
 
-*   - [x] Culture 
-    *   [View all Culture](https://www.theguardian.com/culture)
-    *   [Film](https://www.theguardian.com/film)
-    *   [Books](https://www.theguardian.com/books)
-    *   [Music](https://www.theguardian.com/music)
-    *   [Art & design](https://www.theguardian.com/artanddesign)
-    *   [TV & radio](https://www.theguardian.com/tv-and-radio)
-    *   [Stage](https://www.theguardian.com/stage)
-    *   [Classical](https://www.theguardian.com/music/classicalmusicandopera)
-    *   [Games](https://www.theguardian.com/games)
-    *   [Design a better world](https://www.theguardian.com/artanddesign/series/design-a-better-world)
+    *   [Surface or Open Cast](https://www.mining-technology.com/sector/mining-services/surface/ "Surface or Open Cast")
 
-*   - [x] Lifestyle 
-    *   [View all Lifestyle](https://www.theguardian.com/lifeandstyle)
-    *   [The Filter](https://www.theguardian.com/thefilter-us)
-    *   [Wellness](https://www.theguardian.com/us/wellness)
-    *   [Fashion](https://www.theguardian.com/fashion)
-    *   [Food](https://www.theguardian.com/us/food)
-    *   [Recipes](https://www.theguardian.com/tone/recipes)
-    *   [Love & sex](https://www.theguardian.com/lifeandstyle/love-and-sex)
-    *   [Home & garden](https://www.theguardian.com/lifeandstyle/home-and-garden)
-    *   [Health & fitness](https://www.theguardian.com/lifeandstyle/health-and-wellbeing)
-    *   [Family](https://www.theguardian.com/lifeandstyle/family)
-    *   [Travel](https://www.theguardian.com/travel)
-    *   [Money](https://www.theguardian.com/money)
+    *   [Processing](https://www.mining-technology.com/sector/processing/ "Processing")
 
-*   Search input  google-search Search   
+    *   [Transportation](https://www.mining-technology.com/sector/mining-services/transportation/ "Transportation")
 
-    *   [Support us](https://support.theguardian.com/?acquisitionData=%7B%22source%22:%22GUARDIAN_WEB%22,%22componentType%22:%22ACQUISITIONS_HEADER%22,%22componentId%22:%22side_menu_support%22%7D&INTCMP=side_menu_support)
-    *   [Print subscriptions](https://support.theguardian.com/subscribe/weekly?REFPVID=undefined&INTCMP=undefined&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22PrintSubscriptionsHeaderLink%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22referrerUrl%22%3A%22%22%7D)
-    *   [Newsletters](https://www.theguardian.com/email-newsletters)
-    *   [Download the app](https://app.adjust.com/1hskf6nd?adgroup=USHeader)
+    *   [Health & Safety](https://www.mining-technology.com/sector/mining-services/health-safety/ "Health & Safety")
 
-*       *   [Digital Archive](https://theguardian.newspapers.com/)
-    *   [Guardian Licensing](https://licensing.theguardian.com/)
-    *   [Advertise with us](https://usadvertising.theguardian.com/)
-    *   [Live events](https://www.theguardian.com/guardian-live-events?INTCMP=live_us_header_dropdown)
-    *   [About Us](https://www.theguardian.com/about)
-    *   [The Guardian app](https://app.adjust.com/16xt6hai)
-    *   [Video](https://www.theguardian.com/video)
-    *   [Podcasts](https://www.theguardian.com/podcasts)
-    *   [Pictures](https://www.theguardian.com/inpictures)
-    *   [Inside the Guardian](https://www.theguardian.com/insidetheguardian)
-    *   [Guardian Weekly](https://www.theguardian.com/weekly?INTCMP=gdnwb_mawns_editorial_gweekly_GW_TopNav_US)
-    *   [Crosswords](https://www.theguardian.com/crosswords)
-    *   [Puzzles & games](https://www.theguardian.com/puzzles-and-games)
-    *   [Corrections](https://www.theguardian.com/theguardian/series/corrections-and-clarifications)
-    *   [Tips](https://www.theguardian.com/tips)
+    *   [Commodity](https://www.mining-technology.com/sector/commodity/ "Commodity")- [x] 
+        *   [Base Metals](https://www.mining-technology.com/sector/commodity/base-metals/ "Base Metals")
+        *   [Coal](https://www.mining-technology.com/sector/commodity/coal/ "Coal")
+        *   [Iron ore](https://www.mining-technology.com/sector/commodity/iron-ore/ "Iron ore")
+        *   [Minor metals](https://www.mining-technology.com/sector/commodity/minor-metals/ "Minor metals")
+        *   [Non-Metallic Mineral Mining and Quarrying](https://www.mining-technology.com/sector/commodity/non-metallic-minerals/ "Non-Metallic Mineral Mining and Quarrying")
+        *   [Precious Metals and Minerals](https://www.mining-technology.com/sector/commodity/precious-metals-and-minerals/ "Precious Metals and Minerals")
+        *   [Radioactive Metals](https://www.mining-technology.com/sector/commodity/radioactive-metals/ "Radioactive Metals")
+        *   [Rare Earth Metals](https://www.mining-technology.com/sector/commodity/rare-earth-metals/ "Rare Earth Metals")
 
-*   Search input  google-search Search   
-    *   [Digital Archive](https://theguardian.newspapers.com/)
-    *   [Guardian Licensing](https://licensing.theguardian.com/)
-    *   [Advertise with us](https://usadvertising.theguardian.com/)
-    *   [Live events](https://www.theguardian.com/guardian-live-events?INTCMP=live_us_header_dropdown)
-    *   [About Us](https://www.theguardian.com/about)
+*   [Themes](https://www.mining-technology.com/sector/theme/ "Themes")- [x] 
+    *   [Artificial Intelligence](https://www.mining-technology.com/sector/theme/technology/artificial-intelligence/ "Artificial Intelligence")
 
-*   [Environment](https://www.theguardian.com/environment)
-*   [Climate crisis](https://www.theguardian.com/environment/climate-crisis)
-*   [Wildlife](https://www.theguardian.com/environment/wildlife)
-*   [Energy](https://www.theguardian.com/environment/energy)
-*   [Pollution](https://www.theguardian.com/environment/pollution)
+    *   [Cloud](https://www.mining-technology.com/sector/theme/technology/cloud/ "Cloud")
 
-[Tread lightly](https://www.theguardian.com/environment/series/tread-lightly)[Waste](https://www.theguardian.com/environment/waste)
+    *   [Corporate Governance](https://www.mining-technology.com/sector/theme/macro/esg/governance/ "Corporate Governance")
 
-This article is more than **18 years old**
+    *   [Cybersecurity](https://www.mining-technology.com/sector/theme/technology/cybersecurity/ "Cybersecurity")
 
-# Tread lightly: Aluminium attack
+    *   [Environmental Sustainability](https://www.mining-technology.com/sector/theme/macro/esg/environment/ "Environmental Sustainability")
 
-This article is more than 18 years old
+    *   [Internet of Things](https://www.mining-technology.com/sector/theme/technology/internet-of-things/ "Internet of Things")
 
-This week's Tread lightly pledge is to recycle all your aluminium cans  
-  
-Sign up for this week's pledge [here](http://www.alupro.org.uk/site%20locator.htm)
+    *   [Robotics](https://www.mining-technology.com/sector/theme/technology/robotics/ "Robotics")
 
-Thu 21 Feb 2008 19.19 EST
+    *   [Social Responsibility](https://www.mining-technology.com/sector/theme/macro/esg/social/ "Social Responsibility")
 
-[Share](mailto:?subject=Tread%20lightly%3A%20Aluminium%20attack&body=https%3A%2F%2Fwww.theguardian.com%2Fenvironment%2F2008%2Ffeb%2F22%2Fpledges.waste%3FCMP%3Dshare_btn_url)
+*   [Companies](https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/?cf-view# "Companies")- [x] 
+    *   [Company A-Z](https://www.mining-technology.com/company-a-z/ "Company A-Z")
 
-[Prefer the Guardian on Google](https://www.google.com/preferences/source?q=theguardian.com)
+    *   [Company Categories](https://mining-technology.com/contractors/ "Company Categories")
 
-Aluminium has been recycled in the UK since it was first used commercially in the early 20th century. It made sense to recycle this metal from the outset as it can be melted and recast repeatedly without its quality diminishing.
+    *   [Products & Services](https://www.mining-technology.com/products/ "Products & Services")
 
-In recent decades climate change has provided another good reason for recycling it: 95% of the energy used to make aluminium from bauxite ore is saved by using recycled material.
+    *   [Company Releases](https://www.mining-technology.com/pressreleases/ "Company Releases")
 
-Aluminium is used to make car and bicycle components, window frames, electrical transmission lines and packaging. Of the 900,000 tonnes used in the UK each year, just over a fifth is used in packaging such as drinks cans, aerosols, yoghurt tops and foil trays.
+    *   [White Papers](https://www.mining-technology.com/whitepapers/ "White Papers")
 
-S
+    *   [Videos](https://www.mining-technology.com/videos/ "Videos")
 
-### SOURCE S3: Apple and Google named in US lawsuit over Congolese child cobalt mining deaths
-https://www.theguardian.com/global-development/2019/dec/16/apple-and-google-named-in-us-lawsuit-over-congolese-child-cobalt-mining-deaths
+    *   [Buyer's Guides](https://www.mining-technology.com/buyers-guide/ "Buyer's Guides")
 
-Apple and Google named in US lawsuit over Congolese child cobalt mining deaths
-https://www.theguardian.com/global-development/2019/dec/16/apple-and-google-named-in-us-lawsuit-over-congolese-child-cobalt-mining-deaths
+    *   [Partner Content](https://www.mining-technology.com/sponsored/ "Partner Content")
 
-Title: Apple and Google named in US lawsuit over Congolese child cobalt mining deaths
+*   [Webinar & Events](https://www.mining-technology.com/webinar-events/ "Webinar & Events")- [x] 
+    *   [Webinar & Events](https://www.mining-technology.com/webinar-events/ "Webinar & Events")
 
-URL Source: https://www.theguardian.com/global-development/2019/dec/16/apple-and-google-named-in-us-lawsuit-over-congolese-child-cobalt-mining-deaths
+    *   [All Webinars & Events](https://www.mining-technology.com/events/ "All Webinars & Events")
 
-Published Time: 2019-12-16T10:28:12.000Z
+    *   [Events](https://www.mining-technology.com/events/?post_type=events&type=arena "Events")
+
+    *   [Webinars](https://www.mining-technology.com/events/?post_type=events&type=webinar "Webinars")
+
+    *   [On-Demand Webinars](https://www.mining-technology.com/events/?post_type=events&type=webinar&is_on_demand=1 "On-Demand Webinars")
+
+*   [Buy Reports](https://www.mining-technology.com/buy-reports/?utm_source=verdict&utm_medium=website&utm_campaign=gd_curve&utm_content=buy_reports_top_navigation "Buy Reports")
+*   [Magazine](https://www.mining-technology.com/magazine/ "Magazine")
+*   [Newsletters](https://www.mining-technology.com/newsletters/ "Newsletters")
+*   [Jobs](https://www.mining-technology.com/job-listings/ "Jobs")
+
+## GlobalData
+
+*   [About us](https://www.mining-technology.com/about-us-online/)
+*   [Advertise With Us](https://www.mining-technology.com/advertise-with-us/)
+*   [Contact Us](https://www.mining-technology.com/contact-us/)
+*   [Our Marketing Solutions](https://www.verdictmediastrategies.com/)
+*   [GlobalData Reports](https://www.globaldata.com/store/)
+*   [Visit GlobalData](https://www.globaldata.com/)
+
+## From Our Partners
+
+*   [Advanced Lubrication Technologies for Mining](https://www.mining-technology.com/sector/partners/advanced-lubrication-technologies-for-mining/)
+*   [Critical Minerals: Queensland’s High-Value Investment Opportunities](https://www.mining-technology.com/sector/partners/critical-minerals-queenslands-high-value-investment-opportunities/)
+*   [Navigating the carbon conundrum: solutions for a changing energy sector](https://www.mining-technology.com/sector/partners/navigating-the-carbon-conundrum-solutions-for-a-changing-energy-sector/)
+*   [Next-Generation Mining Performance](https://www.mining-technology.com/sector/partners/next-generation-mining-performance/)
+*   [Driving seamless connectivity for critical industries](https://www.power-technology.com/sector/sponsored/driving-seamless-connectivity-for-critical-industries/)
+
+*   [News](https://www.mining-technology.com/news/ "News")
+*   [Analysis](https://www.mining-technology.com/analysis/ "Analysis")
+
+## Sections
+
+    *   [Features](https://www.mining-technology.com/features/ "Features")
+    *   [Comment & Opinion](https://www.mining-technology.com/comment/ "Comment & Opinion")
+    *   [Projects](https://www.mining-technology.com/projects/ "Projects")
+
+## Latest
+
+    *   [Q&A: EPC MINEEX on transforming West African blasting](https://www.mining-technology.com/features/qa-epc-mineex-on-transforming-west-african-blasting/)
+    *   [Mining in 2026: the trends that shaped the sector](https://www.mining-technology.com/features/mining-in-2026-the-trends-that-shaped-the-sector/)
+    *   [Copper’s growth story will not protect every margin](https://www.mining-technology.com/analysis/coppers-growth-story-will-not-protect-every-margin/)
+
+*   [Sectors](https://www.mining-technology.com/sector/industries/mining/ "Sectors")
+
+## Sections
+
+    *   [Underground](https://www.mining-technology.com/sector/mining-services/underground/ "Underground")
+    *   [Surface or Open Cast](https://www.mining-technology.com/sector/mining-services/surface/ "Surface or Open Cast")
+    *   [Processing](https://www.mining-technology.com/sector/processing/ "Processing")
+    *   [Transportation](https://www.mining-technology.com/sector/mining-services/transportation/ "Transportation")
+    *   [Health & Safety](https://www.mining-technology.com/sector/mining-services/health-safety/ "Health
+
+### SOURCE S4: harmony.co.za/operations/south-africa/underground/mponeng/
+https://www.harmony.co.za/operations/south-africa/underground/mponeng/
+
+harmony.co.za/operations/south-africa/underground/mponeng/
+https://www.harmony.co.za/operations/south-africa/underground/mponeng/
+
+Title: Mponeng Mine | South Africa | Underground | Harmony
+
+URL Source: https://www.harmony.co.za/operations/south-africa/underground/mponeng/
+
+Final URL: https://www.harmony.co.za/operations/south-africa/mponeng/
 
 Markdown Content:
-[Skip to main content](https://www.theguardian.com/global-development/2019/dec/16/apple-and-google-named-in-us-lawsuit-over-congolese-child-cobalt-mining-deaths#maincontent)[Skip to navigation](https://www.theguardian.com/global-development/2019/dec/16/apple-and-google-named-in-us-lawsuit-over-congolese-child-cobalt-mining-deaths#navigation)
+Manage Cookie Consent
 
-Close dialogue 1/3 Next image Previous image Toggle caption
+To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.
 
-[Print subscriptions](https://support.theguardian.com/subscribe/weekly?REFPVID=undefined&INTCMP=undefined&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22PrintSubscriptionsHeaderLink%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22referrerUrl%22%3A%22%22%7D)
+Functional- [x] Functional  Always active 
 
-[Newsletters](https://www.theguardian.com/email-newsletters)
+The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.
 
-US - [x] 
-*   [US edition](https://www.theguardian.com/preference/edition/us)
-*   [UK edition](https://www.theguardian.com/preference/edition/uk)
-*   [Australia edition](https://www.theguardian.com/preference/edition/au)
-*   [Europe edition](https://www.theguardian.com/preference/edition/eur)
-*   [International edition](https://www.theguardian.com/preference/edition/int)
+Preferences- [x] Preferences 
 
-[The Guardian - Back to home The Guardian](https://www.theguardian.com/)
+The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.
 
-- [x] 
+Statistics- [x] Statistics 
 
-*   [News](https://www.theguardian.com/)
-*   [Opinion](https://www.theguardian.com/commentisfree)
-*   [Sport](https://www.theguardian.com/sport)
-*   [Culture](https://www.theguardian.com/culture)
-*   [Lifestyle](https://www.theguardian.com/lifeandstyle)
+The technical storage or access that is used exclusively for statistical purposes.The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.
 
-Show more Hide expanded menu 
+Marketing- [x] Marketing 
 
-*   - [x] News 
-    *   [View all News](https://www.theguardian.com/)
-    *   [US news](https://www.theguardian.com/us-news)
-    *   [US politics](https://www.theguardian.com/us-news/us-politics)
-    *   [World news](https://www.theguardian.com/world)
-    *   [Climate crisis](https://www.theguardian.com/environment/climate-crisis)
-    *   [Middle East](https://www.theguardian.com/world/middleeast)
-    *   [Ukraine](https://www.theguardian.com/world/ukraine)
-    *   [US immigration](https://www.theguardian.com/us-news/usimmigration)
-    *   [Soccer](https://www.theguardian.com/us/soccer)
-    *   [Business](https://www.theguardian.com/us/business)
-    *   [Environment](https://www.theguardian.com/us/environment)
-    *   [Tech](https://www.theguardian.com/us/technology)
-    *   [Science](https://www.theguardian.com/science)
-    *   [Newsletters](https://www.theguardian.com/email-newsletters)
-    *   [The Filter](https://www.theguardian.com/thefilter-us)
-    *   [Wellness](https://www.theguardian.com/us/wellness)
+The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.
 
-*   - [x] Opinion 
-    *   [View all Opinion](https://www.theguardian.com/commentisfree)
-    *   [The Guardian view](https://www.theguardian.com/profile/editorial)
-    *   [Columnists](https://www.theguardian.com/us/columnists)
-    *   [Letters](https://www.theguardian.com/tone/letters)
-    *   [Opinion videos](https://www.theguardian.com/type/video+tone/comment)
-    *   [Cartoons](https://www.theguardian.com/tone/cartoons)
+*   [Manage options](https://www.harmony.co.za/cookie-policy/#cmplz-manage-consent-container)
+*   [Manage services](https://www.harmony.co.za/cookie-policy/#cmplz-cookies-overview)
+*   [Manage {vendor_count} vendors](https://www.harmony.co.za/cookie-policy/#cmplz-tcf-wrapper)
+*   [Read more about these purposes](https://cookiedatabase.org/tcf/purposes/)
 
-*   - [x] Sport 
-    *   [View all Sport](https://www.theguardian.com/sport)
-    *   [Soccer](https://www.theguardian.com/us/soccer)
-    *   [NFL](https://www.theguardian.com/sport/nfl)
-    *   [Tennis](https://www.theguardian.com/sport/tennis)
-    *   [MLB](https://www.theguardian.com/sport/mlb)
-    *   [MLS](https://www.theguardian.com/football/mls)
-    *   [NBA](https://www.theguardian.com/sport/nba)
-    *   [WNBA](https://www.theguardian.com/sport/wnba)
-    *   [NHL](https://www.theguardian.com/sport/nhl)
-    *   [F1](https://www.theguardian.com/sport/formulaone)
-    *   [Golf](https://www.theguardian.com/sport/golf)
+Accept Deny Preferences Save preferences[Preferences](https://www.harmony.co.za/cookie-policy/#cmplz-manage-consent-container)
 
-*   - [x] Culture 
-    *   [View all Culture](https://www.theguardian.com/culture)
-    *   [Film](https://www.theguardian.com/film)
-    *   [Books](https://www.theguardian.com/books)
-    *   [Music](https://www.theguardian.com/music)
-    *   [Art & design](https://www.theguardian.com/artanddesign)
-    *   [TV & radio](https://www.theguardian.com/tv-and-radio)
-    *   [Stage](https://www.theguardian.com/stage)
-    *   [Classical](https://www.theguardian.com/music/classicalmusicandopera)
-    *   [Games](https://www.theguardian.com/games)
-    *   [Design a better world](https://www.theguardian.com/artanddesign/series/design-a-better-world)
+*   [Cookie Policy](https://www.harmony.co.za/cookie-policy/)
+*   [Privacy Policy](https://www.harmony.co.za/privacy-policy/)
+*   [{title}](https://www.harmony.co.za/operations/south-africa/mponeng/#)
 
-*   - [x] Lifestyle 
-    *   [View all Lifestyle](https://www.theguardian.com/lifeandstyle)
-    *   [The Filter](https://www.theguardian.com/thefilter-us)
-    *   [Wellness](https://www.theguardian.com/us/wellness)
-    *   [Fashion](https://www.theguardian.com/fashion)
-    *   [Food](https://www.theguardian.com/us/food)
-    *   [Recipes](https://www.theguardian.com/tone/recipes)
-    *   [Love & sex](https://www.theguardian.com/lifeandstyle/love-and-sex)
-    *   [Home & garden](https://www.theguardian.com/lifeandstyle/home-and-garden)
-    *   [Health & fitness](https://www.theguardian.com/lifeandstyle/health-and-wellbeing)
-    *   [Family](https://www.theguardian.com/lifeandstyle/family)
-    *   [Travel](https://www.theguardian.com/travel)
-    *   [Money](https://www.theguardian.com/money)
+[Skip to content](https://www.harmony.co.za/operations/south-africa/mponeng/#wp--skip-link--target)
 
-*   Search input  google-search Search   
+…
 
-    *   [Support us](https://support.theguardian.com/?acquisitionData=%7B%22source%22:%22GUARDIAN_WEB%22,%22componentType%22:%22ACQUISITIONS_HEADER%22,%22componentId%22:%22side_menu_support%22%7D&INTCMP=side_menu_support)
-    *   [Print subscriptions](https://support.theguardian.com/subscribe/weekly?REFPVID=undefined&INTCMP=undefined&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22PrintSubscriptionsHeaderLink%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22referrerUrl%22%3A%22%22%7D)
-    *   [Newsletters](https://www.theguardian.com/email-newsletters)
-    *   [Download the app](https://app.adjust.com/1hskf6nd?adgroup=USHeader)
+JSE:HAR: R255.63 ▲0.97%
 
-*       *   [Digital Archive](https://theguardian.newspapers.com/)
-    *   [Guardian Licensing](https://licensing.theguardian.com/)
-    *   [Advertise with us](https://usadvertising.theguardian.com/)
-    *   [Live events](https://www.theguardian.com/guardian-live-events?INTCMP=live_us_header_dropdown)
-    *   [About Us](https://www.theguardian.com/about)
-    *   [The Guardian app](https://app.adjust.com/16xt6hai)
-    *   [Video](https://www.theguardian.com/video)
-    *   [Podcasts](https://www.theguardian.com/podcasts)
-    *   [Pictures](https://www.theguardian.com/inpictures)
-    *   [Inside the Guardian](https://www.theguardian.com/insidetheguardian)
-    *   [Guardian Weekly](https://www.theguardian.com/weekly?INTCMP=gdnwb_mawns_editorial_gweekly_GW_TopNav_US)
-    *   [Crosswords](https://www.theguardian.com/crosswords)
-    *   [Puzzles & games](https://www.theguardian.com/puzzles-and-games)
-    *   [Corrections](https://www.theguardian.com/theguardian/series/corrections-and-clarifications)
-    *   [Tips](https://www.theguardian.com/tips)
+NYSE:HMY: $14.06 ▲2.03%
 
-*   Search input  google-search Search   
-    *   [Digital Archive](https://theguardian.newspapers.com/)
-    *   [Guardian Licensing](https://licensing.theguardian.com/)
-    *   [Advertise with us](https://usadvertising.theguardian.com/)
-    *   [Live events](https://www.theguardian.com/guardian-live-events?INTCMP=live_us_header_dropdown)
-    *   [About Us](https://www.theguardian.com/about)
+ZAR:US$: R18.06 ▲0.11%
 
-*   [World](https://www.theguardian.com/world)
-*   [Europe](https://www.theguardian.com/world/europe-news)
-*   [US news](https://www.theguardian.com/us-news)
-*   [Americas](https://www.theguardian.com/world/americas)
-*   [Asia](https://www.theguardian.com/world/asia)
-*   [Australia](https://www.theguardian.com/australia-news)
-*   [Middle East](https://www.theguardian.com/world/middleeast)
-*   [Africa](https://www.theguardian.com/world/africa)
-*   [Inequality](https://www.theguardian.com/inequality)
-*   [Global development](https://www.theguardian.com/global-development)
+GOLD: $3 577.17/oz ▲0.00%
 
-![Image 2: An 11-year-old boy ferrying sacks of cobalt to a depot in the DRC.](https://i.guim.co.uk/img/media/7de810f715289e26e7ddddeda437c1dde2be6f48/0_0_5760_3456/master/5760.jpg?width=465&dpr=1&s=none&crop=none)
+GOLD: R2 077 057/kg ▲0.11%
 
-- [x] 
+COPPER: $6.03/lb ▲0%
 
-Cobalt extraction in DRC has been linked to child labour. Photograph: Sebastian Meyer/Corbis via Getty Images
+*   [Honesty Hotline](https://www.harmony.co.za/sustainability/ethics-grievances/)
+*   [ReConnect](https://www.harmony.co.za/sustainability/social/old-claims/)
+*   [Suppliers](https://www.harmonyprocure.com/)
 
-[View image in fullscreen](https://www.theguardian.com/global-development/2019/dec/16/apple-and-google-named-in-us-lawsuit-over-congolese-child-cobalt-mining-deaths#img-1)
+[![Image 1: Harmony Gold](https://www.harmony.co.za/wp-content/uploads/2021/11/logo.svg)](https://www.harmony.co.za/)
 
-Cobalt extraction in DRC has been linked to child labour. Photograph: Sebastian Meyer/Corbis via Getty Images
+*   [About us](https://www.harmony.co.za/about/)Open menu
 
-[Exploitation in focus](https://www.theguardian.com/global-development/
+Go back
 
-### SOURCE S4: The deepest hole we have ever dug
-https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug
+## About us
 
-The deepest hole we have ever dug
-https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug
+Harmony is a gold mining specialist with a growing copper footprint.
 
-Title: The deepest hole we have ever dug
+[Explore About us](https://www.harmony.co.za/about/) 
 
-URL Source: https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug
+![Image 2](https://www.harmony.co.za/wp-content/uploads/2026/12/HMY-260623-1802-e1795023469215.jpg)
+    *   [Harmony at a glance](https://www.harmony.co.za/about/corporate-profile/)
+    *   [History](https://www.harmony.co.za/about/history/)
+    *   [Board](https://www.harmony.co.za/about/board/)
+    *   [Executive](https://www.harmony.co.za/about/executive/)
+    *   [Corporate governance](https://www.harmony.co.za/about/corporate-governance/)Open menu
 
-Published Time: 2019-05-06T10:27:24.000Z
+Go back
+        *   ### [Corporate governance](https://www.harmony.co.za/about/corporate-governance/)
+
+        *   [Board and committees](https://www.harmony.co.za/about/corporate-governance/board-committees/)
+        *   [Risk management](https://www.harmony.co.za/about/corporate-governance/risk-management/)
+
+    *   [Policies and procedures](https://www.harmony.co.za/about/policies/)
+
+*   [What we do](https://www.harmony.co.za/what-we-do/)Open menu
+
+Go back
+
+## What we do
+
+Harmony is a gold mining specialist with a growing international copper footprint.
+
+[Explore What we do](https://www.harmony.co.za/what-we-do/) 
+
+![Image 3](https://www.harmony.co.za/wp-content/uploads/2026/12/HMY-260618-0407-e1794918004369.jpg)
+    *   [Products](https://www.harmony.co.za/what-we-do/products/)Open menu
+
+Go back
+        *   ### [Products](https://www.harmony.co.za/what-we-do/products/)
+
+        *   [Gold](https://www.harmony.co.za/what-we-do/products/gold/)
+        *   [Copper](https://www.harmony.co.za/what-we-do/products/copper/)
+
+    *   [Operations](https://www.harmony.co.za/operations/)Open menu
+
+Go back
+        *   ### [Operations](https://www.harmony.co.za/operations/)
+
+        *   [Australia](https://www.harmony.co.za/operations/australia/)Open menu
+
+Go back
+            *   ### [Australia](https://www.harmony.co.za/operations/australia/)
+
+            *   [CSA copper mine](https://www.harmony.co.za/operations/australia/csa-copper-mine/)
+            *   [Eva Copper Project](https://www.harmony.co.za/operations/australia/eva-copper-project/)
+            *   [– EPBC Act Referral](https://www.harmony.co.za/operations/australia/eva-copper-project/eva-copper-epbc-act/)
+
+        *   [Papua New Guinea](https://www.harmony.co.za/operations/png/)Open menu
+
+Go back
+            *   ### [Papua New Guinea](https://www.harmony.co.za/operations/png/)
+
+            *   [Hidden Valley](https://www.harmony.co.za/operations/png/hidden-valley/)
+            *   [Wafi-Golpu project](https://www.harmony.co.za/operations/png/wafi-golpu-project/)
+
+        *   [South Africa](https://www.harmony.co.za/operations/south-africa/)Open menu
+
+Go back
+            *   ### [South Africa](https://www.harmony.co.za/operations/south-africa/)
+
+            *   [Underground](https://www.harmony.co.za/operations/south-africa/mponeng/#)
+            *   [Doornkop](https://www.harmony.co.za/operations/south-africa/doornkop/)
+            *   [Joel](https://www.harmony.co.za/operations/south-africa/joel/)
+            *   [Kusasalethu](https://www.harmony.co.za/operations/south-africa/kusasalethu/)
+            *   [Masimong](https://www.harmony.co.za/operations/south-africa/masimong/)
+            *   [Moab Khotsong](https://www.harmony.co.za/operations/south-africa/moab-khotsong/)
+            *   [Mponeng](https://www.harmony.co.za/operations/south-africa/mponeng/)
+            *   [Target 1](https://www.harmony.co.za/operations/south-africa/target-1/)
+            *   [Tshepong North](https://www.harmony.co.za/operations/south-africa/tshepong-north/)
+            *   [Tshepong South](https://www.harmony.co.za/operations/south-africa/tshepong-south/)
+            *   [Open pit / surface](https://www.harmony.co.za/operations/south-africa/mponeng/#)
+            *   [Central Plant Reclamation](https://www.harmony.co.za/operations/south-africa/central-plant-reclamation/)
+            *   [Kalgold](https://www.harmony.co.za/operations/south-africa/kalgold/)
+            *   [Mine Waste Solutions](https://www.harmony.co.za/operations/south-africa/mine-waste-solutions/)
+            *   [Phoenix](https://www.harmony.co.za/operations/south-africa/phoenix/)
+            *   [Savuka](https://www.harmony.co.za/operations/south-africa/savuka/)
+            *   [Waste rock dumps](https://www.harmony.co.za/operations/south-africa/waste-rock-dumps/)
+
+    *   [Mineral Resources and Mineral Reserves](https://www.harmony.co.za/operations/mineral-resources-mineral-reserves/)
+
+*   [Sustainability](https://www.harmony.co.za/sustainability/)Open menu
+
+Go back
+
+## Sustainability
+
+Harmony cares.
+
+[Explore Sustainability](https://www.harmony.co.za/sustainability/) 
+
+![Image 4](https://www.harmony.co.za/wp-content/uploads/2022/02/Yanta-Proposed-Road-Inspection-4.jpg)
+    *   [Our approach to sustainability](https://www.harmony.co.za/sustainability/our-approach/)Open menu
+
+Go back
+        *   ### [Our approach to sustainability](https://www.harmony.co.za/sustainability/our-approach/)
+
+        *   [Sustainability framework](https://www.harmony.co.za/sustainability/our-approach/sustainability-framework/)
+        *   [Contributing to the UN SDGs](https://www.harmony.co.za/sustainability/our-approach/contributing-to-the-sdgs/)
+        *   [Our material matters](https://www.harmony.co.za/sustainability/our-approach/material-issues/)
+
+    *   [Sustainability reports](https://www.harmony.co.za/sustainability/sustainability-reporting/)
+    *   [Workplace safety](https://www.harmony.co.za/sustainability/social/safety/)
+    *   [Social](https://www.harmony.co.za/sustainability/social/)Open menu
+
+Go back
+        *   ### [Social](https://www.harmony.co.za/sustainability/social/)
+
+        *   [Health and wellness]
+
+### SOURCE S5: nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
+https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
+
+nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
+https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
+
+Title: Strange life forms found deep in a mine point to vast 'underground Galapagos'
+
+URL Source: https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906
+
+Published Time: 2019-09-07T08:30:00.000Z
 
 Markdown Content:
-[Skip to content](https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug#bbc-main)
+IE 11 is not supported. For an optimal experience visit our site on another browser.
 
-[Watch Live](https://www.bbc.com/watch-live-news/)
+Skip to Content
 
-[](https://www.bbc.com/)
+*   [News](https://www.nbcnews.com/)
+*   [NBC News NOW](https://www.nbcnews.com/now)
+*   [Nightly News](https://www.nbcnews.com/nightly-news)
+*   [Meet the Press](https://www.nbcnews.com/meet-the-press)
+*   [Dateline](https://www.nbcnews.com/dateline)
+*   [MSNBC](https://www.msnbc.com/)
+*   [TODAY](https://www.today.com/)
 
-Subscribe
+[](https://mach.nbcnews.com/)
 
-[Sign In](https://session.bbc.com/session?userOrigin=BBCS_BBC&ptrt=https%3A%2F%2Fwww.bbc.com%2Ffuture%2Farticle%2F20190503-the-deepest-hole-we-have-ever-dug)
+Sponsored By
 
-*   [Home](https://www.bbc.com/) 
-*   [News](https://www.bbc.com/news) 
-*   [Sport](https://www.bbc.com/sport) 
-*   [Business](https://www.bbc.com/business) 
-*   [Technology](https://www.bbc.com/technology) 
-*   [Health](https://www.bbc.com/health) 
-*   [Culture](https://www.bbc.com/culture) 
-*   [Arts](https://www.bbc.com/arts) 
-*   [Travel](https://www.bbc.com/travel) 
-*   [Earth](https://www.bbc.com/future-planet) 
-*   [Audio](https://www.bbc.com/audio) 
-*   [Video](https://www.bbc.com/video) 
-*   [Live](https://www.bbc.com/live) 
-*   [Documentaries](https://www.bbc.com/video/docs) 
+*   [Space](https://nbcnews.com/mach/space)
+*   [Science](https://www.nbcnews.com/mach/science)
+*   [Technology](https://nbcnews.com/mach/technology)
+*   [Environment](https://nbcnews.com/mach/environment)
+*   [Innovation](https://www.nbcnews.com/mach/innovation)
+*   [Powering the Future](https://www.nbcnews.com/mach/poweringthefuture)
 
-Site search 
+Strange life forms found deep in a mine point to vast 'underground Galapagos'
 
-[Home](https://www.bbc.com/)
+*   Share this—
+*   [](https://www.facebook.com/sharer/sharer.php?u=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_facebook)
+*   [](https://twitter.com/intent/tweet?text=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&via=nbcnews&url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&original_referer=URL&cid=article_share_twitter)
+*   [](mailto:?subject=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20'underground%20Galapagos'&body=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906)
+*   [](sms:?body=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20'underground%20Galapagos'%20via%20nbcnews%20-%20https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906)
 
-News
+[](https://mach.nbcnews.com/)
 
-[Sport](https://www.bbc.com/sport)
+*   [SIGN UP FOR THE MACH NEWSLETTER](https://link.nbcnews.com/join/5cj/mach-signup)
+*   [ENVIRONMENT](https://www.nbcnews.com/mach/environment)
+*   [INNOVATION](https://www.nbcnews.com/mach/innovation)
+*   [MAKING OF AN ASTRONAUT](https://www.nbcnews.com/mach/making-of-an-astronaut)
+*   [MAKING OF AN OLYMPIAN](https://www.nbcnews.com/mach/making-of-an-olympian)
+*   [POWERING THE FUTURE](https://www.nbcnews.com/mach/powering-the-future)
+*   [SCIENCE](https://www.nbcnews.com/mach/science)
+*   [SPACE](https://www.nbcnews.com/mach/space)
+*   [TECHNOLOGY](https://www.nbcnews.com/mach/technology)
+*   [THE BIG QUESTIONS](https://www.nbcnews.com/mach/the-big-questions)
+*   [THE FUTURE OF TRAVEL](https://www.nbcnews.com/mach/the-future-of-travel)
 
-Business
+More from NBC
 
-Technology
+*   [News](https://www.nbcnews.com/)
+*   [Better](https://better.nbcnews.com/)
+*   [Think](https://think.nbcnews.com/)
 
-[Health](https://www.bbc.com/health)
+*   [About](https://www.nbcnews.com/pages/about-nbc-news-digital)
+*   [Help](https://nbcnews.zendesk.com/hc/en-us)
+*   [Careers](https://www.nbcunicareers.com/)
+*   [Ad Choices](https://www.nbcuniversal.com/privacy/cookies#accordionheader2)
+*   [Privacy policy](https://www.nbcuniversal.com/privacy/?intake=NBC_News)
+*   [Do Not Sell My Personal Information](https://www.nbcuniversal.com/privacy/notrtoo/?intake=NBC_News)
+*   [CA Notice](https://www.nbcuniversal.com/privacy/california-consumer-privacy-act?intake=NBC_News)
+*   [Terms of Service](https://www.nbcnews.com/pages/terms-of-service)
+*   [NBC NEWS SITEMAP](https://www.nbcnews.com/archive)
+*   [Advertise](https://together.nbcuni.com/)
 
-Culture
+© 2022 NBCNEWS.COM
 
-Arts
+Search 
 
-Travel
+*   [Facebook](https://www.facebook.com/sharer/sharer.php?u=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_facebook)
+*   [Twitter](https://twitter.com/intent/tweet?text=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&via=nbcnews&url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&original_referer=URL&cid=article_share_twitter)
+*   [Email](mailto:?subject=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20'underground%20Galapagos'&body=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906)
+*   [SMS](sms:?body=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20'underground%20Galapagos'%20via%20nbcnews%20-%20https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906)
+*   [Print](javascript:if%28window.print%29window.print%28%29)
+*   [Whatsapp](https://api.whatsapp.com/send?phone=&text=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27%20https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_whatsapp)
+*   [Reddit](http://www.reddit.com/submit?url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&title=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&cid=article_share_reddit)
+*   [Pocket](https://getpocket.com/save?url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&title=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&cid=article_share_pocket)
+*   [Flipboard](https://share.flipboard.com/bookmarklet/popout?v=2&title=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_flipboard)
+*   [Pinterest](http://pinterest.com/pin/create/link/?url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&cid=article_share_pinterest)
+*   [Linkedin](https://www.linkedin.com/shareArticle?mini=true&url=https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906&title=Strange%20life%20forms%20found%20deep%20in%20a%20mine%20point%20to%20vast%20%27underground%20Galapagos%27&cid=article_share_linkedin)
 
-Earth
+[Science](https://www.nbcnews.com/mach/science)
 
-Audio
+# Strange life forms found deep in a mine point to vast 'underground Galapagos'
 
-Video
+The rock-eating, sulfur-breathing microbes have scientists wondering what other strange creatures dwell deep below Earth's surface.
 
-Live
+![Image 1: Image: Nematode](https://media-cldnry.s-nbcnews.com/image/upload/t_fit-560w,f_avif,q_auto:best/newscms/2019_36/2995711/190903-nematode-ac-1024p.jpg)
 
-Documentaries
+A nematode in a biofilm of microorganisms. This unidentified species from Kopanang gold mine in South Africa lives 4,600 feet below the surface.Courtesy Gaetan Borgonie / Extreme Life Isyensya
 
-[Weather](https://www.bbc.com/weather)
+Sept. 7, 2019, 4:30 AM EDT
 
-[Newsletters](https://www.bbc.com/newsletters)
+By Corey S. Powell
 
-[Watch Live](https://www.bbc.com/watch-live-news/)
+Something odd is stirring in the depths of Canada's Kidd Mine. The zinc and copper mine, 350 miles northwest of Toronto, is the deepest spot ever explored on land and the reservoir of the oldest known water. And yet 7,900 feet below the surface, in perpetual darkness and in waters that have remained undisturbed for up to two billion years, the mine is teeming with life.
 
-# The deepest hole we have ever dug
+Many scientists had doubted that anything could live under such extreme conditions. But in July, a team led by University of Toronto geologist Barbara Sherwood Lollar reported that the [mine’s dark, deep water harbors a population of remarkable microbes](https://deepcarbon.net/worlds-oldest-groundwater-supports-life-through-water-rock-chemistry).
 
-6 May 2019
+The single-celled organisms don’t need oxygen because they breathe sulfur compounds. Nor do they need sunlight. Instead, they live off chemicals in the surrounding rock — in particular, the glittery mineral pyrite, commonly known as fool’s gold.
 
-Share
+“It's a fascinating system where the organisms are literally eating fool's gold to survive,” Sherwood Lollar said. “What we are finding is so exciting — like ‘being a kid again’ level exciting.”
 
-Save
+![Image 2: Image: Barbara Sherwood Lollar at work in the mine.](https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_avif,q_auto:best/newscms/2019_36/3000621/190906-barbara-sherwood-l
 
-[Add as preferred on Google](https://www.google.com/preferences/source?q=bbc.com)
+### SOURCE S6: miningweekly.com/article/mponeng-mine-south-africa-2016-07-08
+https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08
 
-Mark Piesing
+miningweekly.com/article/mponeng-mine-south-africa-2016-07-08
+https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08
 
-![Image 1: Getty Images Oil borehole in China (Credit: Getty Images)](https://ichef.bbci.co.uk/images/ic/480xn/p0782ym2.jpg.webp)Getty Images
+Title: Mponeng mine, South Africa
 
-**During the Cold War, the US and Soviets both created ambitious projects to drill deeper than ever before.**
+URL Source: https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08
 
-The lakes, forests, mists and snow of the Kola Peninsula, deep in the Arctic Circle, can make this corner of Russia seem like a scene from a fairy tale. Yet amidst the natural beauty stand the ruins of an abandoned Soviet scientific research station. In the middle of the crumbling building is a heavy, rusty metal cap embedded in the concrete floor, secured by a ring of thick and equally rusty metal bolts.
-
-According to some, this is the entrance to hell.
-
-This is the Kola Superdeep Borehole, the deepest manmade hole on Earth and deepest artificial point on Earth. The 40,230ft-deep (12.2km) construction is so deep that locals swear you can hear the screams of souls tortured in hell. It took the Soviets almost 20 years to drill this far, but the drill bit was still only about one-third of the way through the crust to the Earth’s mantle when the project came grinding to a halt in the chaos of post-Soviet Russia.
-
-The Soviets’ superdeep borehole isn’t alone. During the Cold War, there was a race by the superpowers to drill as deep as possible into the Earth’s crust – and even to reach the mantle of the planet itself.
-
-Now the Japanese want to have a go.
-
-_You might also like:_
-
-*   [The ghostly radio station no-one claims to run](http://www.bbc.com/future/story/20170801-the-ghostly-radio-station-that-no-one-claims-to-run)
-*   [What was it like to work in the world's biggest building](https://www.bbc.com/future/article/20181211-what-its-like-to-work-in-the-biggest-building-in-the-world)
-*   [The giant hangar built for an Arctic airship](http://www.bbc.com/future/story/20180911-the-giant-hangar-built-for-an-arctic-airship)
-
-“It was in the time of the Iron Curtain when the drilling was started,” says Uli Harms of the International Continental Scientific Drilling Program, who as a young scientist worked on the German rival to the Kola borehole. “And there was certainly competition between us. One of the main motivations was that the Russians were simply not really open with their data.
-
-“When the Russians started to drill they claimed they had found free water – and that was simply not believed by most scientists. There used to be common understanding among Western scientists that the crust was so dense 5km down that water could not permeate through it.”
-
-“The ultimate goal of the \[new\] project is to get actual living samples of the mantle as it exists right now,” says Sean Toczko, programme manager for the Japan Agency for Marine-Earth Science. “In places like Oman you can find mantle close to the surface, but that’s mantle as it was millions of years ago.
-
-![Image 2: Getty Images The borehole is located in the wilds of Russia's northern Kola Peninsula (Credit: Getty Images)](https://ichef.bbci.co.uk/images/ic/480xn/p0782xx0.jpg.webp)Getty Images
-
-The borehole is located in the wilds of Russia's northern Kola Peninsula (Credit: Getty Images)
-
-“It’s the difference between having a live dinosaur and a fossilised dinosaur bone.”
-
-If the Earth is like an onion, then the crust is like the thin skin of the planet. It is only 25 (40km) miles thick. Beyond this, is the 1,800-mile deep mantle and beyond that, right at the center of the Earth, is the core.
-
-Like the space race, the race to the explore this unknown “deep frontier” was a demonstration of engineering prowess, cutting-edge technology and the “right stuff”. The scientists were going where no human had gone before. The rock samples these super-deep boreholes could supply were potentially as important for science as anything Nasa brought back from the moon. The only difference was that this time the Americans didn’t win the race. In fact, no-one really did. (_Read about_[_how a switch saved the race to the Moon from disaster._](https://www.bbc.com/future/article/20191108-the-switch-that-saved-a-moon-mission-from-disaster))
-
-&nbsp;The Soviets started to drill in the Arctic Circle in 1970
-
-The US had fired up the first drill in the race to explore the deep frontier. In the late 1950s, the wonderfully named American Miscellaneous Society came up with the first serious plan to drill down to the mantle. The society-turned-drinking-club was an informal group made up of the leading lights of the US scientific community. Their crack at drilling through the Earth’s crust to the mantle was called Project Mohole, named after the [Mohorovičić discontinuity](https://en.wikipedia.org/wiki/Mohorovi%C4%8Di%C4%87_discontinuity), which separates the crust from the mantle.
-
-Rather than drill a very, very deep hole, the US expedition – observed by novelist John Steinbeck – decided to take a short cut through the Pacific Ocean floor off Guadalupe, Mexico.
-
-The advantage of drilling through the ocean floor is that the Earth’s crust is thinner there; the disadvantage is that the thinnest areas of crust is usually where the ocean is at its deepest.
-
-![Image 3: Rakot13/CC BY-SA 3.0 The borehole still exists - but the entrance has been welded shut (Credit: Rakot13/CC BY-SA 3.0)](https://ichef.bbci.co.uk/images/ic/480xn/p0782xr4.jpg.webp)Rakot13/CC BY-SA 3.0
-
-The borehole still exists - but the entrance has been welded shut (Credit: Rakot13/CC BY-SA 3.0)
-
-The Soviets started to drill in the Arctic Circle in 1970. And finally, in 1990, the German Continental Deep Drilling Program (KTB) began in Bavaria – and eventually drilled down to 5.6 miles (9km).
-
-As with the mission to the Moon, the problem was that the technologies needed for the success of these expeditions had to be invented from scratch.
-
-When in 1961 Project Mohole began to drill into the seabed, deep-sea drilling for oil and gas was still far off. No one had yet invented now essential technologies such as dynamic positioning, which allows a drill ship to stay in its position over the well. Instead, the engineers had to improvise. They installed a system of propellers along the sides of their drill ship to keep it steady over the hole.
-
-Two years before Neil Armstrong walked on the moon, US Congress cancelled the funding for Project Mohole when costs began to spiral out of control
-
-One of the biggest challenges the German engineers faced was the need to drill a hole that is as vertical as possible. The solution they came up with is now a standard technology in the oil and gas fields of the world.
-
-“What was clear for the experience of the Russians was that you have to drill as vertical as possible because otherwise you increase torque on the drills and kinks in the hole,” says Uli Harms. “The solution was to develop vertical drilling systems. These are now an industry standard, but they were originally developed for KTB – and they worked until 7.5kms (4.7 miles). Then for the last 1.5–2km (.9 to 1.25 miles) the hole was off the vertical line for almost 200m.
-
-![Image 4](https://static.files.bbci.co.uk/bbcdotcom/web/20261214-134836-85fa41079a-web-3.33.0-1/grey-placeholder.png)![Image 5: Jochem Kueck The Germans began their own superdeep borehole project in 1990 (Credit: J
-
-### SOURCE S5: Indigenous warrior women take fight to save ancestral lands to Brazilian capital
-https://www.theguardian.com/world/2021/sep/10/indigenous-warrior-women-brazil-ancestral-lands-protest
-
-Indigenous warrior women take fight to save ancestral lands to Brazilian capital
-https://www.theguardian.com/world/2021/sep/10/indigenous-warrior-women-brazil-ancestral-lands-protest
-
-Title: Indigenous warrior women take fight to save ancestral lands to Brazilian capital
-
-URL Source: https://www.theguardian.com/world/2021/sep/10/indigenous-warrior-women-brazil-ancestral-lands-protest
-
-Published Time: 2021-09-10T15:42:48.000Z
+Published Time: 2016-07-08T00:00:00+02:00
 
 Markdown Content:
-[Skip to main content](https://www.theguardian.com/world/2021/sep/10/indigenous-warrior-women-brazil-ancestral-lands-protest#maincontent)[Skip to navigation](https://www.theguardian.com/world/2021/sep/10/indigenous-warrior-women-brazil-ancestral-lands-protest#navigation)
+![Image 1](https://www.miningweekly.com/count.php?a_id=417845&rep_id=6030&)
 
-Close dialogue 1/4 Next image Previous image Toggle caption
+https://www.miningweekly.com
 
-[Print subscriptions](https://support.theguardian.com/subscribe/weekly?REFPVID=undefined&INTCMP=undefined&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22PrintSubscriptionsHeaderLink%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22referrerUrl%22%3A%22%22%7D)
+Search
 
-[Newsletters](https://www.theguardian.com/email-newsletters)
+Enter your search term
 
-US - [x] 
-*   [US edition](https://www.theguardian.com/preference/edition/us)
-*   [UK edition](https://www.theguardian.com/preference/edition/uk)
-*   [Australia edition](https://www.theguardian.com/preference/edition/au)
-*   [Europe edition](https://www.theguardian.com/preference/edition/eur)
-*   [International edition](https://www.theguardian.com/preference/edition/int)
+*Limited to most recent 250 articles   
+ Use advanced search to set an earlier date range
 
-[The Guardian - Back to home The Guardian](https://www.theguardian.com/)
+Where?
 
-- [x] 
+- [x]  anywhere in the article 
 
-*   [News](https://www.theguardian.com/)
-*   [Opinion](https://www.theguardian.com/commentisfree)
-*   [Sport](https://www.theguardian.com/sport)
-*   [Culture](https://www.theguardian.com/culture)
-*   [Lifestyle](https://www.theguardian.com/lifeandstyle)
+- [x]  search headings only 
 
-Show more Hide expanded menu 
+- [x]  in the first paragraph 
 
-*   - [x] News 
-    *   [View all News](https://www.theguardian.com/)
-    *   [US news](https://www.theguardian.com/us-news)
-    *   [US politics](https://www.theguardian.com/us-news/us-politics)
-    *   [World news](https://www.theguardian.com/world)
-    *   [Climate crisis](https://www.theguardian.com/environment/climate-crisis)
-    *   [Middle East](https://www.theguardian.com/world/middleeast)
-    *   [Ukraine](https://www.theguardian.com/world/ukraine)
-    *   [US immigration](https://www.theguardian.com/us-news/usimmigration)
-    *   [Soccer](https://www.theguardian.com/us/soccer)
-    *   [Business](https://www.theguardian.com/us/business)
-    *   [Environment](https://www.theguardian.com/us/environment)
-    *   [Tech](https://www.theguardian.com/us/technology)
-    *   [Science](https://www.theguardian.com/science)
-    *   [Newsletters](https://www.theguardian.com/email-newsletters)
-    *   [The Filter](https://www.theguardian.com/thefilter-us)
-    *   [Wellness](https://www.theguardian.com/us/wellness)
+With?
 
-*   - [x] Opinion 
-    *   [View all Opinion](https://www.theguardian.com/commentisfree)
-    *   [The Guardian view](https://www.theguardian.com/profile/editorial)
-    *   [Columnists](https://www.theguardian.com/us/columnists)
-    *   [Letters](https://www.theguardian.com/tone/letters)
-    *   [Opinion videos](https://www.theguardian.com/type/video+tone/comment)
-    *   [Cartoons](https://www.theguardian.com/tone/cartoons)
+ all these words 
 
-*   - [x] Sport 
-    *   [View all Sport](https://www.theguardian.com/sport)
-    *   [Soccer](https://www.theguardian.com/us/soccer)
-    *   [NFL](https://www.theguardian.com/sport/nfl)
-    *   [Tennis](https://www.theguardian.com/sport/tennis)
-    *   [MLB](https://www.theguardian.com/sport/mlb)
-    *   [MLS](https://www.theguardian.com/football/mls)
-    *   [NBA](https://www.theguardian.com/sport/nba)
-    *   [WNBA](https://www.theguardian.com/sport/wnba)
-    *   [NHL](https://www.theguardian.com/sport/nhl)
-    *   [F1](https://www.theguardian.com/sport/formulaone)
-    *   [Golf](https://www.theguardian.com/sport/golf)
+ any of these words 
 
-*   - [x] Culture 
-    *   [View all Culture](https://www.theguardian.com/culture)
-    *   [Film](https://www.theguardian.com/film)
-    *   [Books](https://www.theguardian.com/books)
-    *   [Music](https://www.theguardian.com/music)
-    *   [Art & design](https://www.theguardian.com/artanddesign)
-    *   [TV & radio](https://www.theguardian.com/tv-and-radio)
-    *   [Stage](https://www.theguardian.com/stage)
-    *   [Classical](https://www.theguardian.com/music/classicalmusicandopera)
-    *   [Games](https://www.theguardian.com/games)
-    *   [Design a better world](https://www.theguardian.com/artanddesign/series/design-a-better-world)
+ this exact phrase 
 
-*   - [x] Lifestyle 
-    *   [View all Lifestyle](https://www.theguardian.com/lifeandstyle)
-    *   [The Filter](https://www.theguardian.com/thefilter-us)
-    *   [Wellness](https://www.theguardian.com/us/wellness)
-    *   [Fashion](https://www.theguardian.com/fashion)
-    *   [Food](https://www.theguardian.com/us/food)
-    *   [Recipes](https://www.theguardian.com/tone/recipes)
-    *   [Love & sex](https://www.theguardian.com/lifeandstyle/love-and-sex)
-    *   [Home & garden](https://www.theguardian.com/lifeandstyle/home-and-garden)
-    *   [Health & fitness](https://www.theguardian.com/lifeandstyle/health-and-wellbeing)
-    *   [Family](https://www.theguardian.com/lifeandstyle/family)
-    *   [Travel](https://www.theguardian.com/travel)
-    *   [Money](https://www.theguardian.com/money)
+When?
 
-*   Search input  google-search Search   
+-
 
-    *   [Support us](https://support.theguardian.com/?acquisitionData=%7B%22source%22:%22GUARDIAN_WEB%22,%22componentType%22:%22ACQUISITIONS_HEADER%22,%22componentId%22:%22side_menu_support%22%7D&INTCMP=side_menu_support)
-    *   [Print subscriptions](https://support.theguardian.com/subscribe/weekly?REFPVID=undefined&INTCMP=undefined&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22PrintSubscriptionsHeaderLink%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22referrerUrl%22%3A%22%22%7D)
-    *   [Newsletters](https://www.theguardian.com/email-newsletters)
-    *   [Download the app](https://app.adjust.com/1hskf6nd?adgroup=USHeader)
+[ADVANCED SEARCH](https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08)
 
-*       *   [Digital Archive](https://theguardian.newspapers.com/)
-    *   [Guardian Licensing](https://licensing.theguardian.com/)
-    *   [Advertise with us](https://usadvertising.theguardian.com/)
-    *   [Live events](https://www.theguardian.com/guardian-live-events?INTCMP=live_us_header_dropdown)
-    *   [About Us](https://www.theguardian.com/about)
-    *   [The Guardian app](https://app.adjust.com/16xt6hai)
-    *   [Video](https://www.theguardian.com/video)
-    *   [Podcasts](https://www.theguardian.com/podcasts)
-    *   [Pictures](https://www.theguardian.com/inpictures)
-    *   [Inside the Guardian](https://www.theguardian.com/insidetheguardian)
-    *   [Guardian Weekly](https://www.theguardian.com/weekly?INTCMP=gdnwb_mawns_editorial_gweekly_GW_TopNav_US)
-    *   [Crosswords](https://www.theguardian.com/crosswords)
-    *   [Puzzles & games](https://www.theguardian.com/puzzles-and-games)
-    *   [Corrections](https://www.theguardian.com/theguardian/series/corrections-and-clarifications)
-    *   [Tips](https://www.theguardian.com/tips)
+[Clear Search](javascript:clearSearch%28%29;)SEARCH
 
-*   Search input  google-search Search   
-    *   [Digital Archive](https://theguardian.newspapers.com/)
-    *   [Guardian Licensing](https://licensing.theguardian.com/)
-    *   [Advertise with us](https://usadvertising.theguardian.com/)
-    *   [Live events](https://www.theguardian.com/guardian-live-events?INTCMP=live_us_header_dropdown)
-    *   [About Us](https://www.theguardian.com/about)
+Sponsored by
 
-*   [World](https://www.theguardian.com/world)
-*   [Europe](https://www.theguardian.com/world/europe-news)
-*   [US news](https://www.theguardian.com/us-news)
-*   [Americas](https://www.theguardian.com/world/americas)
-*   [Asia](https://www.theguardian.com/world/asia)
-*   [Australia](https://www.theguardian.com/australia-news)
-*   [Middle East](https://www.theguardian.com/world/middleeast)
-*   [Africa](https://www.theguardian.com/world/africa)
-*   [Inequality](https://www.theguardian.com/inequality)
-*   [Global development](https://www.theguardian.com/global-development)
+Saving articles
 
-![Image 2: An indigenous woman from the Pataxo tribe is seen during a demonstration for the demarcation of indigenous land in Brasília on Thursday.](https://i.guim.co.uk/img/media/c4dd899ac1d0f9b31b37f5354ba1eaa553558396/0_0_5568_3712/master/5568.jpg?width=465&dpr=1&s=none&crop=none)
+Articles can be saved for quick future reference. This is a subscriber benefit. If you are already a subscriber, please log in to save this article. If you are not a subscriber, click on the View Subscription Options button to subscribe.
 
-- [x] 
+[VIEW SUBSCRIPTION OPTIONS](https://store.creamermedia.co.za/collections/magazine-subscriptions)[LOGIN](javascript:showHideDialog%28'login'%29;)
 
-An indigenous woman from the Pataxo tribe is seen during a demonstration for the demarcation of indigenous land in Brasília on Thursday. Photograph: Carl de Souza/AFP/Getty Images
+Article Saved
 
-[View image in fullscreen](https://www.theguardian.com/world/2021/sep/10/indigenous-warrior-women-brazil-ancestral-lands-protest#img-1)
+[Go to saved articles](https://www.miningweekly.com/page/saved-articles)
 
-An indigenous woman from the Pataxo tribe is seen during a demonstration for the demarcation of indigenous land in Brasília on Thursday. Photograph: Carl de Souza/AFP/Getty Images
+Article Removed
 
-[Brazil](https://www.theguardian.com/
+[Go to saved articles](https://www.miningweekly.com/page/saved-articles)
+
+Login
+
+Username:  
+
+Password:  
+
+[Subscribe](https://store.creamermedia.co.za/collections/magazine-subscriptions)
+
+Contact us at [subscriptions@creamermedia.co.za](mailto:subscriptions@creamermedia.co.za)
+
+Forgot Password
+
+Please enter the email address that you used to subscribe on Engineering News. Your password will be sent to this address.
+
+[Forgot your username or password?](javascript:forgotPassword%28%29;)
+
+Content Restricted
+
+This content is only available to subscribers
+
+[VIEW SUBSCRIPTION OPTIONS](https://store.creamermedia.co.za/collections/magazine-subscriptions)[LOGIN](javascript:showHideDialog%28'login'%29;)
+
+Early Access Content Restricted
+
+Subscribers enjoy immediate access to the complete video series. Registered viewers will receive email access to each episode as it is released.
+
+[LOGIN](javascript:showHideDialog%28'login'%29;)[Subscribe today at a discounted rate](https://store.creamermedia.co.za/products/magazine-online-1-year-electra-mining-special-offer-copy)[Register to receive email access to upcoming episodes](https://creamer.forms-db.com/view.php?id=214905)
+
+Set Default Regional Edition
+
+Select your default regional edition of MiningWeekly.com
+
+Africa 
+
+International 
+
+Default to my location 
+
+[Set Now](javascript:void%280%29;)[Clear Saved Region](javascript:void%280%29;)
+
+Note: When you select a default region you will be directed to the MiningWeekly.com home page of your choice whenever you visit miningweekly.com. This setting is controlled by cookies and should your cookies be re-set you will then be directed to the regional edition associated with the geographic location of our IP address. Should your cookies be reset then you may again use the menu to select a default region.
+
+* * *
+
+[Cookie Policy](https://www.miningweekly.com/page/cookie-policy)
+
+[![Image 2: X](https://cisp.cachefly.net/template/en2022/includes/images/twitter1.png)](https://twitter.com/MiningWeekly)[](https://www.instagram.com/creamermedia/)[](https://www.facebook.com/miningweekly/)[](https://www.linkedin.com/company/miningweekly1/)[](https://www.youtube.com/miningweekly)[](https://www.tiktok.com/discover/creamermedia)
+
+[](javascript:showHideDialog%28'search'%29;)
+sponsored by
+
+[![Image 3](https://servedby.miningweekly.com/avw.php?zoneid=1168)](https://servedby.miningweekly.com/cl.php?zoneid=1168)
+
+[](https://www.miningweekly.com/)
+
+[NEWS](https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08#)
+*   [LATEST NEWS](https://www.miningweekly.com/page/latest-news)
+*   [MULTIMEDIA](https://www.miningweekly.com/page/multimedia)[LATEST VIDEOS](https://www.miningweekly.com/page/latest-videos)[RESOURCES WATCH](https://www.miningweekly.com/page/resources-watch)[SECOND TAKE](https://www.miningweekly.com/page/second-take)[AUDIO ARTICLES](https://www.miningweekly.com/page/audio-articles)[CREAMER MEDIA ON SAFM](https://www.miningweekly.com/page/safm)[WEBINARS](https://www.miningweekly.com/page/webinars)[YOUTUBE](https://www.youtube.com/miningweekly)   
+*   [IN FOCUS](https://www.miningweekly.com/page/in-focus)
+*   [SECTORS](https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08#)[BASE METALS](https://www.miningweekly.com/page/base-metals)[CHEMICALS](https://www.miningweekly.com/page/chemicals)[COAL](https://www.miningweekly.com/page/coal)[CORPORATE SOCIAL RESPONSIBILITY](https://www.miningweekly.com/page/csr)[CRITICAL MINERALS](https://www.miningweekly.com/page/critical-minerals)[DIAMONDS](https://www.miningweekly.com/page/diamonds)[DIVERSIFIED MINERS](https://www.miningweekly.com/page/diversified-miners) [ENVIRONMENTAL](https://www.miningweekly.com/page/environmental)[EXPLORATION](https://www.miningweekly.com/page/exploration)[FERROUS METALS](https://www.miningweekly.com/page/ferrous-metals)[FLUORSPAR](https://www.miningweekly.com/page/fluorspar)[GEMSTONES](https://www.miningweekly.com/page/gemstones)[GOLD](https://www.miningweekly.com/page/gold)[GRAPHITE](https://www.miningweekly.com/page/graphite) [HEALTH & SAFETY](https://www.miningweekly.com/page/health-safety)[HYDROGEN](https://www.miningweekly.com/page/hydrogen)[LEGISLATIVE ENVIRONMENT](https://www.miningweekly.com/page/legislative-environment)[LITHIUM](https://www.miningweekly.com/page/lithium)[MINERAL SANDS](https://www.miningweekly.com/page/mineral-sands)[MINING SERVICES](https://www.miningweekly.com/page/mining-services)[OIL & GAS](https://www.miningweekly.com/page/oil-gas-1) [PLATINUM GROUP METALS](https://www.miningweekly.com/page/platinum-group-metals)[POTASH & PHOSPHATES](https://www.miningweekly.com/page/potash-phosphates)[PROJECT MANAGEMENT](https://www.miningweekly.com/page/project-management)[RARE-EARTH MINERALS](https://www.miningweekly.com/page/rare-earth-minerals)[SILVER](https://www.miningweekly.com/page/silver)[TECHNOLOGY](https://www.miningweekly.com/page/technology)[URANIUM](https://www.miningweekly.com/page/uranium)[VANADIUM](https://www.miningweekly.com/page/vanadium)   
+*   [WORLD NEWS](https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08#)[AFRICA](https://www.miningweekly.com/page/africa)[ASIA](https://www.miningweekly.com/page/asia)[AUSTRALASIA](https://www.miningweekly.com/page/australasia)[EUROPE](https://www.miningweekly.com/page/europe)[MIDDLE EAST](https://www.miningweekly.com/page/middle-east)[NORTH AMERICA](https://www.miningweekly.com/page/north-america)[SOUTH AMERICA](https://www.miningweekly.com/page/south-america)   
+*   [SPONSORED POSTS](https://www.miningweekly.com/page/sponsored-posts)
+*   [AT TOP LEVEL](https://www.miningweekly.com/page/at-top-level)
+*   [ANNOUNCEMENTS](https://www.miningweekly.com/page/announcements)
+*   [BUSINESS THOUGHT LEADERSHIP](https://www.miningweekly.com/page/business-thought-leadership)
+*   [LOADSHEDDING](https://www.miningweekly.com/page/loadshedding)
+*   [ENGINEERING NEWS](https://www.engineeringnews.co.za/)
+*   [POLITY](https://www.polity.org.za/)
+*   [TRENDING NEWS TOPICS](https://www.miningweekly.com/topics)
+
+[PORTALS](https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08#)
+*   [AFRICA EDITION](https://www.miningweekly.com/page/africa-edition)
+*   [SHOWROOM PLUS](https://www.creamermedia.co.za/page/showroom/event:creamer-media-showroom-2020-06-10)
+*   [PRODUCT PORTAL](https://www.miningweekly.com/page/product-portal)
+*   [PRESS OFFICE](https://www.miningweekly.com/page/press-office)
+*   [WEBINAR RECORDINGS](https://www.youtube.com/@CreamerMediaWebinars)
+*   [YOUTUBE](https://www.youtube.com/miningweekly)
+*   [WHAT'S ON](https://www.miningweekly.com/page/whats-on)
+*   [TOPICS](https://www.miningweekly.com/page/topics)
+*   [COMPANY PROFILES](https://www.miningweekly.com/page/company-profiles)
+*   [ELECTRA MINING](https://www.miningweekly.com/page/electra-mining)
+*   [MINING INDABA](https://www.miningweekly.com/page/mining-indaba)
+*   [JOBS](https://www.miningweekly.com/page/jobs)
+*   [CREAMER MEDIA](https://www.creamermedia.co.za/)
+*   [MINE PROFILES](https://www.researchchannel.co.za/searchadvanced_rc_main.php?ms=mining&ss=profiles)
+
+[MAGAZINE](https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08#)
+*   [BACK COPIES](https://www.miningweekly.com/page/back-copies)
+*   [BUSINESS LEADER](https://www.miningweekly.com/page/business-leader)
+*   [OPINION](https://www.miningweekly.com/page/opinion)
+*   [CARTOON](https://www.miningweekly.com/page/cartoon)
+*   [SUPPLEMENTS](https://www.miningweekly.com/page/supplements)
+*   [FEATURES LIBRARY](https://www.miningweekly.com/page/features

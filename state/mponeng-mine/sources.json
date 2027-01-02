@@ -2,36 +2,43 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Mining",
-  "url": "https://en.wikipedia.org/wiki/Mining",
-  "file": "wiki-Mining.txt"
+  "title": "Mponeng Gold Mine",
+  "url": "https://en.wikipedia.org/wiki/Mponeng_Gold_Mine",
+  "file": "more-26.txt"
  },
  {
   "id": "S2",
-  "kind": "web",
-  "title": "Tread lightly: Aluminium attack",
-  "url": "https://www.theguardian.com/environment/2008/feb/22/pledges.waste",
-  "file": "web-2.md"
+  "kind": "wikipedia",
+  "title": "Radiotrophic fungus",
+  "url": "https://en.wikipedia.org/wiki/Radiotrophic_fungus",
+  "file": "more-30.txt"
  },
  {
   "id": "S3",
   "kind": "web",
-  "title": "Apple and Google named in US lawsuit over Congolese child cobalt mining deaths",
-  "url": "https://www.theguardian.com/global-development/2019/dec/16/apple-and-google-named-in-us-lawsuit-over-congolese-child-cobalt-mining-deaths",
-  "file": "web-3.md"
+  "title": "mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/",
+  "url": "https://www.mining-technology.com/features/feature-top-ten-deepest-mines-world-south-africa/",
+  "file": "more-38.md"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "The deepest hole we have ever dug",
-  "url": "https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug",
-  "file": "web-4.md"
+  "title": "harmony.co.za/operations/south-africa/underground/mponeng/",
+  "url": "https://www.harmony.co.za/operations/south-africa/underground/mponeng/",
+  "file": "more-40.md"
  },
  {
   "id": "S5",
   "kind": "web",
-  "title": "Indigenous warrior women take fight to save ancestral lands to Brazilian capital",
-  "url": "https://www.theguardian.com/world/2021/sep/10/indigenous-warrior-women-brazil-ancestral-lands-protest",
-  "file": "web-5.md"
+  "title": "nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906",
+  "url": "https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906",
+  "file": "more-41.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "miningweekly.com/article/mponeng-mine-south-africa-2016-07-08",
+  "url": "https://www.miningweekly.com/article/mponeng-mine-south-africa-2016-07-08",
+  "file": "more-42.md"
  }
 ]

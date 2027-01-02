@@ -9,15 +9,36 @@
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Geomicrobiology",
-  "url": "https://en.wikipedia.org/wiki/Geomicrobiology",
-  "file": "wiki-Geomicrobiology.txt"
+  "title": "Barbara Sherwood Lollar",
+  "url": "https://en.wikipedia.org/wiki/Barbara_Sherwood_Lollar",
+  "file": "more-82.txt"
  },
  {
   "id": "S3",
-  "kind": "wikipedia",
-  "title": "Australia",
-  "url": "https://en.wikipedia.org/wiki/Australia",
-  "file": "wiki-Australia.txt"
+  "kind": "web",
+  "title": "thescienceexplorer.com/nature/oldest-water-earth-found-deep-within-canadian-shield",
+  "url": "http://thescienceexplorer.com/nature/oldest-water-earth-found-deep-within-canadian-shield",
+  "file": "more-95.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906",
+  "url": "https://www.nbcnews.com/mach/science/strange-life-forms-found-deep-mine-point-vast-underground-galapagos-ncna1050906",
+  "file": "more-98.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "bbc.com/earth/story/20151124-meet-the-strange-creatures-that-live-in-solid-rock-deep-underground",
+  "url": "http://www.bbc.com/earth/story/20151124-meet-the-strange-creatures-that-live-in-solid-rock-deep-underground",
+  "file": "more-99.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "northernontariobusiness.com/regional-news/timmins/is-there-new-life-for-kidd-mine-1510179",
+  "url": "https://www.northernontariobusiness.com/regional-news/timmins/is-there-new-life-for-kidd-mine-1510179",
+  "file": "more-100.md"
  }
 ]
