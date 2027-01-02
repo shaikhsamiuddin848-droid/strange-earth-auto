@@ -1,0 +1,37 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Mining",
+  "url": "https://en.wikipedia.org/wiki/Mining",
+  "file": "wiki-Mining.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "web",
+  "title": "Tread lightly: Aluminium attack",
+  "url": "https://www.theguardian.com/environment/2008/feb/22/pledges.waste",
+  "file": "web-2.md"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Apple and Google named in US lawsuit over Congolese child cobalt mining deaths",
+  "url": "https://www.theguardian.com/global-development/2019/dec/16/apple-and-google-named-in-us-lawsuit-over-congolese-child-cobalt-mining-deaths",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "The deepest hole we have ever dug",
+  "url": "https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Indigenous warrior women take fight to save ancestral lands to Brazilian capital",
+  "url": "https://www.theguardian.com/world/2021/sep/10/indigenous-warrior-women-brazil-ancestral-lands-protest",
+  "file": "web-5.md"
+ }
+]
