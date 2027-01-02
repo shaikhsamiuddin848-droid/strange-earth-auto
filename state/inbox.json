@@ -797,5 +797,14 @@
   "url": "",
   "at": "2027-01-02T06:38:18.018Z",
   "from": "network-hq"
+ },
+ {
+  "id": "12eccb9d-97a5-4b77-8030-6b0eb5e08e1f",
+  "type": "start",
+  "slug": "kidd-mine-water",
+  "note": "",
+  "url": "",
+  "at": "2027-01-02T07:15:41.989Z",
+  "from": "network-hq"
  }
 ]
