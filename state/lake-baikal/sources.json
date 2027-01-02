@@ -2,36 +2,58 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Orders of magnitude (length)",
-  "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
-  "file": "wiki-Orders_of_magnitude_length_.txt"
+  "title": "Lake Baikal",
+  "url": "https://en.wikipedia.org/wiki/Lake_Baikal",
+  "file": "more-6.txt"
  },
  {
   "id": "S2",
-  "kind": "web",
-  "title": "Imagine the Universe!",
-  "url": "http://imagine.gsfc.nasa.gov/docs/ask_astro/answers/980317b.html",
-  "file": "web-2.md"
+  "kind": "wikipedia",
+  "title": "Baikal seal",
+  "url": "https://en.wikipedia.org/wiki/Baikal_seal",
+  "file": "more-7.txt"
  },
  {
   "id": "S3",
+  "kind": "wikipedia",
+  "title": "Baikal Deep Underwater Neutrino Telescope",
+  "url": "https://en.wikipedia.org/wiki/Baikal_Deep_Underwater_Neutrino_Telescope",
+  "file": "more-8.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Ice road",
+  "url": "https://en.wikipedia.org/wiki/Ice_road",
+  "file": "more-11.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "wikipedia",
+  "title": "Comephorus",
+  "url": "https://en.wikipedia.org/wiki/Comephorus",
+  "file": "more-23.txt"
+ },
+ {
+  "id": "S6",
   "kind": "web",
   "title": "BBC NEWS | World | Europe | Russians in landmark Baikal dive",
   "url": "http://news.bbc.co.uk/2/hi/europe/7530230.stm",
   "file": "web-3.md"
  },
  {
-  "id": "S4",
+  "id": "S7",
   "kind": "web",
-  "title": "BBC NEWS | Science/Nature | Hubble finds mass of white dwarf",
-  "url": "http://news.bbc.co.uk/2/hi/science/nature/4528586.stm",
-  "file": "web-4.md"
+  "title": "cerncourier.com/a-new-neutrino-telescope-for-lake-baikal/",
+  "url": "https://cerncourier.com/a-new-neutrino-telescope-for-lake-baikal/",
+  "file": "more-25.md"
  },
  {
-  "id": "S5",
-  "kind": "web",
-  "title": "About the Planets",
-  "url": "http://solarsystem.nasa.gov/planets/profile.cfm?Display=Facts&Object=Moon",
-  "file": "web-5.md"
+  "id": "S8",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Neutrino detector",
+  "url": "https://en.wikipedia.org/wiki/Neutrino_detector",
+  "file": "answer-8.txt"
  }
 ]
