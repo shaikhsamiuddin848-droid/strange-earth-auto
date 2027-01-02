@@ -1,0 +1,1136 @@
+You are the writer and fact checker for the faceless YouTube documentary channel STRANGE EARTH (@StrangeEarth99).
+TOPIC: What They Found at the Bottom of the World's Deepest Lake (Baikal, seals, neutrino telescope, ice roads)
+Below are the channel rules and the RAW SOURCES (Wikipedia articles and the news/science pages they cite).
+
+YOUR JOB: write the full narration of a 9–11 minute documentary, using ONLY facts from the RAW SOURCES.
+- 10 or 11 scenes. Each scene is ONE paragraph of spoken narration, about 130–160 words; the last scene about 70 words. Total 1,380–1,640 words: the video must stay UNDER 12 minutes.
+- Format "one place, deep": the strangest concrete fact as the hook (first 15 seconds) + a question → how it formed / works → the people it affected (deaths, accidents, rescues, human stories) → the science → what it is like today → what happens next.
+- Every number, date and name must be in the sources. Say "scientists think" / "by some estimates" where it is not settled. Attribute disputed claims. No invented quotes, people or details.
+- No "This Is Real", "Welcome to Strange Earth", "in this video", no hype words; American spelling; miles/feet/°F first, metric after; numbers written so they read well aloud; no lists, headings or stage directions inside the narration.
+- Title: under 60 characters: a discovery format ("What They Found Under ___", "The ___ That Shouldn't Exist", "We Were Wrong About ___", "Why Scientists Are Drilling Into ___") or a concrete claim/number + tension; honest, never "NASA CONFIRMED" / "SHOCKING" / "BREAKING". Hook: 2 sentences for the YouTube description.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<HOOK>>>
+two sentences
+<<<PIN>>>
+PLACE NAME | REGION · COUNTRY | latitude (decimal, e.g. 44.4280) | longitude (decimal, e.g. -110.5885)
+<<<TAGS>>>
+10–14 YouTube search tags, comma separated
+<<<PHOTOS>>>
+1: 3 short Wikimedia Commons search phrases for REAL photos of what scene 1 shows, separated by ;
+2: …
+(one line per scene)
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports the key numbers (e.g. "S1: 1,000 hot springs"), and anything you left out because the sources disagree
+
+========== CHANNEL RULES ==========
+# Strange Earth: channel rules
+
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
+The user's own existing channel (@StrangeEarth99, 50 videos before it joined this system on 2026-11-24). Keep its name, badge and topic family; fix what kept views at 1–30 per video.
+
+## What went wrong before (don't repeat)
+- **Footage didn't show the real place.** The Devil's Kettle video ran a random dark stock waterfall and a forest stream. The thumbnail promises a spectacular place, the video shows something generic → viewers leave.
+- **Videos got shorter** (8–10 min → 4–6 min) while the two best ones were 8+ min.
+- **"Pretty place" topics** (pink lake, chocolate hills, salt mirror) got 1–3 views. Danger / human story / insane scale got the views (jungle cave 231, catacombs 127).
+- **Titles**: "This Is Real" on half of them, some read like keyword lists ("The Chocolate Hills Hundreds of Matching Hills").
+- **Thumbnails**: all one formula, text repeats the title, fantasy AI picture.
+- **No chapters, no sources** in descriptions; 50 videos in 2 months (quantity over quality).
+
+## Look (what makes it a Strange Earth video)
+- 1920×1080, natural rich colour. Feel: an explorer's field journal — wonder first, then the danger.
+- **At least half of every video is the real place**: archive photos (`npm run archive`), NASA/Landsat/Sentinel satellite views, maps, licensed footage of that exact place. Every still gets a slow push/pan.
+- AI stills (`npm run kaggle`) only for what no camera can show: under the ground, cut-aways, the past, the "what would happen" moments. Never present an AI image as a photo of the place.
+- Never stock footage of a *different* place pretending to be this one. If a generic clip is used (e.g. lava, fog), the narration must be general at that moment.
+- First 30 s: globe/map zoom down to the place + a **location pin tag** (name, country, coordinates, Bebas Neue + DM Mono, sulphur yellow on dark soil).
+- **Big numbers** on 5–8 key facts (sulphur yellow Bebas count-up + parchment unit).
+- **Cut-away diagrams** when the mystery is about how it works (where the water goes, why the lake explodes): simple field-journal style drawings on parchment.
+- Cut every 4–6 s; vary shot types (map, photo, satellite, diagram, number, AI cut-away) — no two alike in a row.
+- Look must stay distinct from Decoded Planet (dark news cards), Last Light (cold teal film), Mega Machines (warm gold), Impact Desk (paper case file). See `channels/STYLES.md`.
+
+## Script
+- **Length: aim for 20–30 min (~3,000–4,500 words)**; the hard floor stays 12 min (~2,000 words). Top Earth-discovery channels (New Nature, Astrum Earth, Mr. Science: ~1M+ median views, research in `channels/_research/discovery-niche.md`) run 18–40 min. Only go long when the topic really has the story; never pad.
+- **Discovery structure (default for one-place videos):**
+  1. **Cold open (0:00–0:30)**: straight onto the real place (globe zoom + pin tag) and ONE "impossible" fact that makes the viewer ask how ("a lake under 2 miles of ice that never froze", "a hole so deep the rock flowed like plastic"). End on the question the video answers. No "Welcome to Strange Earth".
+  2. **The story of how we found out**: the history/expedition thread in order, with real people and dates (e.g. HMS Challenger 1875 → Trieste 1960 → Cameron 2012) — **or a layer-by-layer descent** (surface → 1 mile → the bottom), each layer a new strange fact and a new danger.
+  3. **Today's risk / race**: what is happening there now — who is drilling, mining, racing, what could go wrong, what the newest evidence says. End with one last strange thought, not a subscribe request.
+- Other format options still fine: **One place, deep** (mystery → people it affected → theories → answer → what next) and **Compilation** "N places where …" (5–7 places, each with its own pin tag) — good for pretty-place topics that would be thin alone.
+- Keep the danger / human-story angle in every video: someone died, nearly died, risked everything, or lives there now.
+- Every claim true and sourced; list sources in the description. Say "scientists think" where it's not settled. A discovery must be a real published finding, never "NASA confirmed" hype.
+- Narration: ai33 ElevenLabs **Adam** voice (profile.json; since video #2), calm documentary tone, second person sometimes ("If you stood here…"). Fallback edge-tts `en-GB-RyanNeural` -4%.
+
+## Titles
+- A concrete claim, number or contradiction + tension. Under ~60 characters.
+- **Discovery formats that win (use when they fit, rotate them):**
+  - "What They Found Under ___" / "What They Found at the Bottom of ___"
+  - "The ___ That Shouldn't Exist"
+  - "We Were Wrong About ___"
+  - "Why Scientists Are Drilling Into ___"
+  - plus the existing claim/number style ("This Lake Killed 1,746 People in One Night").
+- **Honest-title rule:** the title and thumbnail must be true to what the video shows. Never "NASA CONFIRMED", "SHOCKING", "BREAKING", "UNREAL", "WATCH NOW", ALL-CAPS hype, fake news bars, fake LIVE tags or other organisations' logos (NASA, CNN…). Channels doing that sit at 1–3K views; the honest-curiosity ones get millions.
+- Never "This Is Real", "Mystery No One Agrees", or the place name dumped at the end.
+- Good: "Scientists Threw Dye Into This Waterfall. Nothing Came Out." · "This Lake Killed 1,746 People in One Night" · "A Cave So Big It Makes Its Own Clouds" · "The Lakes Under Antarctica That Shouldn't Exist".
+
+## Thumbnails
+- Keep the gold STRANGE EARTH badge top-right.
+- 2–4 heavy words in yellow/white that add to the title, never repeat it ("WHERE DOES IT GO?" is OK, "THE CHOCOLATE HILLS" is not).
+- One focal object, big. Prefer a real photo pushed in colour + red circle/arrow; AI scene allowed only if it shows something that really exists there.
+- Premium look: one big cinematic visual of the real place (or a true cut-away of it). No fake news bars, LIVE tags or other organisations' logos.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Publishing
+- Description: 2-line hook, chapters, sources, photo/footage credits (`projects/strange-earth/<video>/footage/credits.json`), music credit, footer from profile.json.
+- 1–2 videos a week, better ones, instead of one a day.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Orders of magnitude (length)
+https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)
+
+Orders of magnitude (length)
+https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)
+
+The following are examples of orders of magnitude for different lengths.
+
+
+== Overview ==
+
+
+== Detailed list ==
+To help compare different orders of magnitude, the following list describes various lengths between 1.6×10−35 metres and 101010122metres. Metres are used in these tables to provide a common reference point, but metric prefixes above "k" are not commonly used with metres. So for example, 1.21 Gm would more commonly be written as 1.21 million km or (in scientific notation) 1.21 × 106 km. Interplanetary distances are also commonly measured in astronomical units. Distances on the interstellar or larger scale are typically measured in light-years or parsecs.
+
+
+=== Subatomic scale ===
+
+
+=== Atomic to cellular scale ===
+
+
+=== Cellular to human scale ===
+
+
+=== Human to astronomical scale ===
+
+
+=== Astronomical scale ===
+
+
+== 1 quectometre and less ==
+The quectometre (SI symbol: qm) is a unit of length in the metric system equal to 10−30 metres. 
+To help compare different orders of magnitude, this section lists lengths equal to or shorter than 10−30 m (1 qm).
+
+0 quectometres (0 metres) – gravitational singularity
+1.6 × 10−5 quectometres (1.6 × 10−35 metres) – the Planck length (Measures of distance shorter than this do not make physical sense, according to current theories of physics.)
+1 qm – 1 quectometre, the smallest named subdivision of the metre in the SI base unit of length, one nonillionth of a metre.
+
+
+== 1 rontometre ==
+The rontometre (SI symbol: rm) is a unit of length in the metric system equal to 10−27 metres.
+
+
+== 10 rontometres ==
+10 rm – the length of one side of a square whose area is one shed, a unit of target cross section used in nuclear physics
+
+
+== 1 yoctometre ==
+The yoctometre (SI symbol: ym) is a unit of length in the metric system equal to 10−24 metres. 
+
+2 ym – the effective cross-section radius of 1 MeV neutrinos as measured by Clyde Cowan and Frederick Reines.
+
+
+== 1 zeptometre ==
+The zeptometre (SI symbol: zm) is a unit of length in the metric system equal to 10−21 metres. 
+To help compare different orders of magnitude, this section lists lengths between 10−21 m and 10−20 m (1 zm and 10 zm).
+
+2 zm – the upper bound for the width of a cosmic string in string theory.
+2 zm – radius of effective cross section for a 20 GeV neutrino scattering off a nucleon
+7 zm – radius of effective cross section for a 250 GeV neutrino scattering off a nucleon
+
+
+== 100 zeptometres ==
+To help compare different orders of magnitude, this section lists lengths between 10−19 m and 10−18 m (100 zm and 1 am).
+
+177 zm – de Broglie wavelength of protons at the Large Hadron Collider (7 TeV as of 2010)
+
+
+== 1 attometre ==
+The attometre (SI symbol: am) is a unit of length in the metric system equal to 10−18 metres. 
+To help compare different orders of magnitude, this section lists lengths between 10−18 m and 10−17 m (1 am and 10 am).
+
+1 am – sensitivity of the LIGO detector for gravitational waves
+1 am – upper limit for the size of quarks and electrons
+
+
+== 10 attometres ==
+To help compare different orders of magnitude, this section lists lengths between 10−17 m and 10−16 m (10 am and 100 am).
+
+10–100 am – range of the weak force
+86 am – charge radius of a Bottom eta meson
+
+
+== 100 attometres ==
+To help compare different orders of magnitude, this section lists lengths between 10−16 m and 10−15 m (100 am and 1 fm).
+
+831 am – approximate proton radius
+
+
+== 1 femtometre (or 1 fermi) ==
+The femtometre (SI symbol: fm) is a unit of length in the metric system equal to 10−15 metres. 
+In particle physics, this unit is sometimes called a fermi, also with abbreviation "fm". To help compare different orders of magnitude, this section lists lengths between 10−15 metres and 10−14 metres (1 femtometre and 10 fm).
+
+1 fm – diameter of a neutron, approximate range-limit of the color force carried between quarks by gluons
+1.5 fm – diameter of the scattering cross section of an 11 MeV proton with a target proton
+1.75 fm – the effective charge diameter of a proton
+2.81794 fm – classical electron radius
+3 fm – approximate range-limit of the nuclear binding force mediated by mesons
+7 fm – the radius of the effective scattering cross section for a gold nucleus scattering a 6 MeV alpha particle over 140 degrees
+
+
+== 10 femtometres ==
+To help compare different orders of magnitude, this section lists lengths between 10−14 m and 10−13 m (10 fm and 100 fm).
+
+1.75 to 15 fm – diameter range of the atomic nucleus
+10 fm – the length of one side of a square whose area is one barn (10−28 m2), a unit of target cross section used in nuclear physics
+30.8568 fm – 1 quectoparsec (10−30 parsecs)
+
+
+== 100 femtometres ==
+
+To help compare different orders of magnitude, this section lists lengths between 10−13 m and 10−12 m (100 fm and 1 pm).
+
+570 fm – typical distance from the atomic nucleus of the two innermost electrons (electrons in the 1s shell) in the uranium atom, the heaviest naturally occurring atom
+
+
+== 1 picometre ==
+The picometre (SI symbol: pm) is a unit of length in the metric system equal to 10−12 metres (⁠1/1000000000000⁠ m = 0.000000000001 m). 
+To help compare different orders of magnitude this section lists lengths between 10−12 and 10−11 m (1 pm and 10 pm).
+
+1 pm – distance between atomic nuclei in a white dwarf
+1 pm – reference value of particle displacement in acoustics
+2.4 pm – the Compton wavelength of an electron
+5 pm – shorter X-ray wavelengths (approx.)
+
+
+== 10 picometres ==
+To help compare different orders of magnitude this section lists lengths between 10−11 and 10−10 m (10 pm and 100 pm).
+
+25 pm – approximate radius of a helium atom, the smallest neutral atom
+30.8568 pm – 1 rontoparsec
+50 pm – Bohr radius: approximate radius of a hydrogen atom
+~50 pm – best resolution of a high-resolution transmission electron microscope
+60 pm – radius of a carbon atom
+93 pm – length of a diatomic carbon molecule
+96 pm – H–O bond length in a water molecule
+
+
+== 100 picometres ==
+To help compare different orders of magnitude this section lists lengths between 10−10 and 10−9 m (100 pm and 1 nm; 1 Å and 10 Å).
+
+100 pm – 1 ångström
+100 pm – covalent radius of sulfur atom
+120 pm – van der Waals radius of a neutral hydrogen atom
+120 pm – radius of a gold atom
+126 pm – covalent radius of ruthenium atom
+135 pm – covalent radius of technetium atom
+150 pm – length of a typical covalent bond (C–C)
+153 pm – covalent radius of silver atom
+155 pm – covalent radius of zirconium atom
+175 pm – covalent radius of thulium atom
+200 pm – highest resolution of a typical electron microscope
+225 pm – covalent radius of caesium atom
+280 pm – average size of the water molecule
+298 pm – radius of a caesium atom, calculated to be the largest atomic radius
+340 pm – thickness of single layer graphene
+356.68 pm – width of diamond unit cell
+403 pm – width of lithium fluoride unit cell
+500 pm – width of protein α helix
+543 pm – silicon lattice spacing
+560 pm – width of sodium chloride unit cell
+700 pm – width of glucose molecule
+700 pm – diameter of a buckyball
+780 pm – mean width of quartz unit cell
+820 pm – mean width of ice unit cell
+900 pm – mean width of coesite unit cell
+
+
+== 1 nanometre ==
+The nanometre (SI symbol: nm) is a unit of length in the metric system equal to 10−9 metres (⁠1/1000000000⁠ m = 0.000000001 m). 
+To help compare different orders of magnitude, this section lists lengths between 10−9 and 10−8 m (1 nm and 10 nm).
+
+1 nm – diameter of a carbon nanotube
+1 nm – roughly the length of a sucrose molecule, calculated by Albert Einstein
+2.3 nm – length of a phospholipid
+2.3 nm – smallest gate oxide thickness in microprocessors
+3 nm – width of a DNA helix
+3 nm – flying height of the head of a hard disk
+3 nm – the average half-pitch of a memory cell manufactured circa 2022
+3.4 nm – length of a DNA turn (10 bp)
+3.8 nm – size of an albumin molecule
+5 nm – size of the gate length of a 16 nm processor
+5 nm – the average half-pitch of a memory cell manufactured circa 2019–2020
+6 nm – length of a phospholipid bilayer
+6–10 nm – thickness of cell membrane
+6.8 nm – width of a hemoglobin molecule
+7 nm – diameter of actin filaments
+7 nm – the average half-pitch of a memory cell manufactured circa 2018
+10 nm – thickness of cell wall in Gram-negative bacteria
+
+
+== 10 nanometres ==
+
+To help compare different orders of magnitude this section lists lengths between 10−8 and 10−7 m (10 nm and 100 nm).
+
+10 nm – shortest extreme ultraviolet wavelength or longest X-ray wavelength
+10 nm – the average length of a nanowire
+10 nm – lower size of tobacco smoke
+10 nm – the average half-pitch of a memory cell manufactured circa 2016 –2017
+13 nm – the length of the wavelength that is used for EUV lithography
+14 nm – length of a porcine circovirus
+14 nm – the average half-pitch of a memory cell manufactured circa 2013
+15 nm – length of an antibody
+18 nm – diameter of tobacco mosaic virus (Generally, viruses range in size from 20 nm to 450 nm.)
+20 nm – length of a nanobe, could be one of the smallest forms of life
+20–80 nm – thickness of cell wall in Gram-positive bacteria
+20 nm – thickness of bacterial flagellum
+22 nm – the average half-pitch of a memory cell manufactured circa 2011–2012
+22 nm – smallest feature size of production microprocessors in September 2009
+25 nm – diameter of a microtubule
+30 nm – lower size of cooking oil smoke
+30.8568 nm – 1 yoctoparsec
+32 nm – the average half-pitch of a memory cell manufactured circa 2009–2010
+40 nm – extreme ultraviolet wavelength
+45 nm – the average half-pitch of a memory cell manufactured circa 2007–2008
+50 nm – upper size for airborne virus particles
+50 nm – flying height of the head of a hard disk
+65 nm – the average half-pitch of a memory cell manufactured circa 2005–2006
+58 nm – height of a T7 bacteriophage
+90 nm – human immunodeficiency virus (HIV) (generally, viruses range in size from 20 nm to 450 nm)
+90 nm – the average half-pitch of a memory cell manufactured circa 2002–2003
+100 nm – length of a mesoporous silica nanoparticle
+
+
+== 100 nanometres ==
+
+To help compare different orders of magnitude, this section lists lengths between 10−7 and 10−6 m (100 nm and 1 μm).
+
+100 nm – greatest particle size that can fit through a surgical mask
+100 nm – 90% of particles in wood smoke are smaller than this.
+120 nm – greatest particle size that can fit through a ULPA filter
+120 nm – diameter of a human immunodeficiency virus (HIV)
+120 nm – approximate diameter of SARS-CoV-2
+125 nm – standard depth of pits on compact discs (width: 500 nm, length: 850 nm to 3.5 μm)
+180 nm – typical length of the rabies virus
+200 nm – typical diameter of the chickenpox virus
+200 nm – typical size of a Mycoplasma bacterium, among the smallest bacteria
+300 nm – greatest particle size that can fit through a HEPA (high efficiency particulate air) filter (N100 removes up to 99.97% at 300 nm, N95 removes up to 95% at 300 nm)
+300–400 nm – near ultraviolet wavelength
+400 nm – length of the capsid of a Mimivirus, one of the largest and most complex viruses.
+400–420 nm – wavelength of violet light (see Color and Visible spectrum)
+420–440 nm – wavelength of indigo light
+440–500 nm – wavelength of blue light
+500–520 nm – wavelength of cyan light
+520–565 nm – wavelength of green light
+565–590 nm – wavelength of yellow light
+590–625 nm – wavelength of orange light
+625–700 nm – wavelength of red light
+700 nm–1.4 μm – wavelength of near-infrared radiation
+
+
+== 1 micrometre (or 1 micron) ==
+
+The micrometre (SI symbol: μm) is a unit of length in the metric system equal to 10−6 metres (⁠1/1000000⁠ m = 0.000001 m). 
+To help compare different orders of magnitude, this section lists some items with lengths between 10−6 and 10−5 m (between 1 and 10 micrometres, or μm).
+
+~0.7–300 μm – wavelength of infrared radiation
+1 μm – the side of a square of area 10−12 m2
+1 μm – edge of cube of volume 10−18 m3 (1 fL)
+1–10 μm – diameter of a typical bacterium
+1 μm – length of a lysosome
+1 μm – diameter of aerosol
+1–2 μm – anthrax spore
+2 μm – length of an average E. coli bacteria
+3–4 μm – size of a typical yeast cell
+5 μm – length of a typical human spermatozoon's head
+6 μm – thickness of the tape in a 120-minute (C120) compact cassette
+7 μm – diameter of the nucleus of a typical eukaryotic cell
+about 7 μm – diameter of human red blood cells
+3–8 μm – width of strand of spider web silk
+5–10 μm – width of a chloroplast
+8–11 μm – size of a ground-level fog or mist droplet
+7–12 μm – the diameter of human white blood cells
+8–10 μm – the diameter of human macrophages
+8.4 μm – the diameter of a human neutrophil
+
+
+== 10 micrometres ==
+
+To help compare different orders of magnitude, this section lists lengths between 10−5 m and 10−4 m (10 μm and 100 μm).
+
+10 μm – width of cotton fibre
+10 μm – tolerance of the mold used to manufacture a Lego brick
+10 μm – transistor width of the Intel 4004, the world's first commercial microprocessor
+10 μm – mean longest dimension of a human red blood cell
+5–20 μm – dust mite excreta
+10.6 μm – wavelength of light emitted by a carbon dioxide laser
+15 μm – width of silk fibre
+17 μm – minimum width of a strand of human hair
+17.6 μm – one twip, a unit of length in typography
+10 to 55 μm – width of wool fibre
+20 μm – diameter of a cloud droplet
+25 μm – diameter of grass pollen
+25.4 μm – 1/1,000 inch, commonly referred to as 1 mil in the U.S. and 1 thou in the U.K.
+30 μm – length of a human skin cell
+30.8568 μm – 1 zeptoparsec
+50 μm – typical length of Euglena gracilis, a flagellate protist
+50 μm – typical length of a human liver cell, an average-sized body cell
+50 μm – length of a silt particle
+60 μm – length of a human sperm cell
+78 μm – width of a pixel on the display of the iPhone 4, marketed as Retina Display
+70 to 180 μm – thickness of paper
+
+
+== 100 micrometres ==
+
+To help compare different orders of magnitude, this section lists lengths between 10−4 m and 10−3 m (100 μm and 1 mm). The term myriometre (abbr. mom, equivalent to 100 micrometres; frequently confused with the myriametre, 10 kilometres) is deprecated; the decimal metric prefix myrio- is obsolete and was not included among the prefixes when the International System of Units was introduced in 1960.
+
+100 μm – 1/10 of a millimetre
+100 μm – 0.00394 inches
+100 μm – smallest distance that can be seen with the naked eye
+100 μm – average diameter of a strand of human hair
+100 μm – thickness of a coat of paint
+100 μm – length of a dust particle
+120 μm – the geometric mean of the Planck length and the diameter of the observable universe: √8.8 × 1026 m × 1.6 × 10−35 m
+120 μm – diameter of a human ovum
+139 µm - the size of Dicopomorpha echmepterygis, the smallest insect
+170 μm – length of the largest mammalian sperm cell (rat)
+170 μm – length of the largest sperm cell in nature, belonging to the Drosophila bifurca fruit fly
+181 μm – maximum width of a strand of human hair
+100–400 μm – length of Demodex mites living in human hair follicles
+175–200 μm – typical thickness of a solar cell.
+200 μm – typical length of Paramecium caudatum, a ciliate protist
+200 μm – nominal width of the smallest commonly available mechanical pencil lead (0.2 mm)
+250–300 μm – length of a dust mite
+340 μm – length of a pixel on a 17-inch monitor with a resolution of 1024×768
+500 μm – typical length of Amoeba proteus, an amoeboid protist
+500 μm – length of a tardigrade
+500 μm – MEMS micro-engine
+500 μm – average length of a grain of sand
+500 μm – average length of a grain of salt
+500 μm – average length of a grain of sugar
+560 μm – thickness of the central area of a human cornea
+750 μm – diameter of a Thiomargarita namibiensis, which used to be considered the largest bacteria known
+760 μm – thickness of an identification card
+
+
+== 1 millimetre ==
+
+The millimetre (SI symbol: mm) is a unit of length in the metric system equal to 10−3 metres (⁠1/1000⁠ m = 0.001 m). 
+To help compare different orders of magnitude, this section lists lengths between 10−3 m and 10−2 m (1 mm and 1 cm).
+
+1.0 mm – 1/1,000 of a metre
+1.0 mm – 0.03937 inches or 5/127 (exactly)
+1.0 mm – side of a square of area 1 mm²
+1.0 mm – diameter of a pinhead
+1.5 mm – average length of a flea
+2 mm – diameter of an average rain droplet
+2.54 mm – distance between pins on old dual in-line package (DIP) electronic components
+5 mm – length of an average red ant
+5 mm – diameter of an average grain of rice
+5.56×45 mm NATO – standard ammunition size
+6 mm – approximate width of a pencil
+7 mm – length of a Paedophryne amauensis, the smallest-known vertebrate
+7 mm – length of a human tooth
+7.1 mm – length of a sunflower seed
+7.62×51 mm NATO – common military ammunition size
+8 mm – width of old-format home movie film
+8 mm – length of a Paedocypris progenetica, the smallest-known fish
+
+
+== 1 centimetre ==
+
+The centimetre (SI symbol: cm) is a unit of length in the metric system equal to 10−2 metres (⁠1/100⁠ m = 0.01 m). 
+To help compare different orders of magnitude, this section lists lengths between 10−2 m and 10−1 m (1 cm and 1 dm).
+
+1 cm – 10 millimetres
+1 cm – 0.39 inches
+1 cm – edge of a square of area 1 cm2
+1 cm – edge of a cube of volume 1 mL
+1 cm – length of a coffee bean
+1 cm – approximate width of average fingernail
+1.2 cm – length of a bee
+1.2 cm – diameter of a die
+1.5 cm – length of a very large mosquito
+1.6 cm – length of a Jaragua Sphaero, a very small reptile
+1.7 cm – length of a Thorius arboreus, the smallest salamander
+1.77 cm – approximate diameter of a black hole the mass of earth.
+2 cm – approximate width of an adult human finger
+2 cm – upper bound of the length of the largest bacteria, the Thiomargarita magnifica.
+2.4 cm – diameter of a human eye
+2.54 cm – 1 inch
+3.08568 cm – 1 attoparsec
+3.4 cm – length of a quail egg
+3.5 cm – width of film commonly used in motion pictures and still photography
+3.78 cm – amount of distance the Moon moves away from Earth each year
+4.3 cm – minimum diameter of a golf ball
+5 cm – usual diameter of a chicken egg
+5 cm – height of a Etruscan shrew, the smallest-known mammal
+5.08 cm – 2 inches,
+5.5 cm – height of a hummingbird, the smallest-known bird
+5.5 × 5.5 × 5.5 cm – dimensions of a standard 3x3x3 Rubik's cube
+6.1 cm – average height of an apple
+7.3–7.5 cm – diameter of a baseball
+8.6 cm × 5.4 cm – dimensions of a standard credit card (also called CR80)
+9 cm – length of a speckled padloper, the smallest-known turtle
+
+
+== 1 decimetre ==
+
+The decimetre (SI symbol: dm) is a unit of length in the metric system equal to 10−1 metres (⁠1/10⁠ m = 0.1 m). 
+To help compare different orders of magnitude, this section lists lengths between 10 centimetres and 100 centimetres (10−1 metre and 1 metre).
+
+
+=== Conversions ===
+10 centimetres (abbreviated to 10 cm) is equal to:
+
+1 decimetre (dm), a term not in common use (1 L = 1 dm3.)
+100 millimetres
+3.9 inches
+a side of a square of area 0.01 m2
+the edge of a cube with a volume of 1×10−3 m3 (1 L)
+
+
+=== Wavelengths ===
+10 cm = 1.0 dm – wavelength of the highest UHF radio frequency, 3 GHz
+12 cm = 1.2 dm – wavelength of the 2.45 GHz ISM radio band
+21 cm = 2.1 dm – wavelength of the 1.4 GHz hydrogen emission line, a hyperfine transition of the hydrogen atom
+100 cm = 10 dm – wavelength of the lowest UHF radio frequency, 300 MHz
+
+
+=== Human-defined scales and structures ===
+10 cm = 1 dm – length of a kazoo instrument
+10.16 cm = 1.016 dm – 1 hand used in measuring height of horses (4 inches)
+12 cm = 1.2 dm – diameter of a compact disc (CD) (120 mm)
+9–12 cm = 0.9-1.2 dm – average height of a soda can
+15 cm = 1.5 dm – length of a Bic pen with cap on
+20 cm = 2 dm – height of a water bottle
+22 cm = 2.2 dm – diameter of a typical association football (soccer ball)
+30 cm = 3 dm – typical school-use ruler length (300 mm)
+30.48 cm = 3.048 dm – 1 foot (measure)
+60 cm = 6 dm – standard depth (front to back) of a domestic kitchen worktop in Europe (600 mm)
+60 cm = 6 dm – diameter of the LAGEOS satellite
+90 cm = 9 dm – average length of a rapier, a fencing sword
+91 cm = 9.1 dm – length of a shopping cart
+91.44 cm = 9.144 dm – one yard (measure)
+
+
+=== Nature ===
+10 cm = 1 dm – diameter of the human cervix upon entering the second stage of labour
+11 cm = 1.1 dm – length of an average potato in the U.S.
+13 cm = 1.3 dm – body length of a Goliath birdeater
+18.1 cm = 1.81 dm – Maximum overall length of the Hercules beetle, one of the largest beetle species
+19 cm = 1.9 dm – length of an average male human hand
+19 cm = 1.9 dm – length of a banana
+20 cm = 2 dm – diameter of the Syringammina, one of the largest single-celled organisms
+20 cm = 2 dm - average height of the Venus flytrap
+26.3 cm = 2.6 dm – length of an average male human foot
+29.98 cm = 2.998 dm – distance light in vacuum travels in one nanosecond
+30 cm = 3.0 dm – maximum leg length of a Goliath birdeater
+31 cm = 3.1 dm – wingspan of largest butterfly species Ornithoptera alexandrae
+32 cm – length of the Goliath frog, the world's largest frog
+46 cm = 4.6 dm – length of an average domestic cat
+46 cm = 4.6 dm – skull length of a Kelenken, a terror bird
+50 to 65 cm = 5 to 6.5 dm – a coati's tail
+66 cm = 6.6 dm – length of the longest pine cones (produced by the sugar pine)
+80 cm = 8 dm - height of a chimpanzee
+90 cm = 9 dm – length of a capybara, the largest rodent
+
+
+=== Astronomical ===
+84 cm = 8.4 dm – approximate diameter of 2008 TS26, a meteoroid
+
+
+== 1 metre ==
+
+To help compare different orders of magnitude, this section lists lengths between one metre and ten metres.
+Light, in vacuum, travels 1 metre in 1⁄299,792,458, or 3.3356409519815E-9 of a second.
+
+
+=== Conversions ===
+1 metre is:
+
+10 decimetres
+100 centimetres
+1,000 millimetres
+39.37 inches
+3.28 feet
+1.1 yards
+side of square with area 1 m2
+edge of cube with surface area 6 m2 and volume 1 m3
+radius of circle with area π m2
+radius of sphere with surface area 4π m2 and volume 4/3π m3
+
+
+=== Human-defined scales and structures ===
+1 m – approximate height to the top part of a doorknob on a door
+1 m – diameter of a very large beach ball
+1 m – height of a typical washing machine
+1.29 m – length of the Cross Island Chapel, the smallest church in the world
+1.4 m – length of a Peel P50, the world's smallest car
+1.4 m – length of a pool noodle
+1.435 m – standard gauge of railway track used by about 60% of railways in the world = 4 ft 81⁄2 in
+1.5 m – height of the Lasko pedestal fan
+1.8 m – height of an average refrigerator
+1.9 m – height of a vending machine
+2 m – typical height of an average door
+2.5 m – distance from the floor to the ceiling in an average residential house
+2.7 m – length of the Starr Bumble Bee II, the smallest plane
+2.77–3.44 m – wavelength of the broadcast radio FM band 87–108 MHz
+2.8 m – height of a telephone booth
+3.05 m – the length of an old Mini
+6 m – height of an average typical house
+8 m – length of the Tsar Bomba, the largest bomb ever detonated
+8.38 m – the length of a London Bus (AEC Routemaster)
+
+
+=== Sports ===
+2.44 m – height of an association football goal
+2.45 m – highest high jump by a human (Javier Sotomayor)
+3.05 m – (10 feet) height of the basket in basketball
+8.95 m – longest long jump by a human (Mike Powell)
+
+
+=== Nature ===
+1 m – length of Rafflesia arnoldii, the largest flower in the world
+1 m – height of Homo floresiensis (the "Hobbit")
+1 m – length of an ocelot, a type of cat
+1.06 m – length of a goat
+1.1 m – length of a pig
+1.15 m – a pizote (mammal)
+1.5 m – height of an okapi
+1.5 m – height of an orangutan
+1.63 m – (5 feet 4 inches, or 64 inches) – height of average US female human as of 2002
+1.75 m – (5 feet 8 inches) – height of average US male human as of 2002 (source: US Centers for Disease Control and Prevention)
+1.8 m – height of a gorilla
+2 m – height of a kangaroo
+2.1 m – average height of a moose, the largest type of deer
+2.2 m - height of a gaur, the largest living wild bovid
+2.4 m – wingspan of a mute swan
+2.5 m – height of a sunflower
+2.5 m – average length of a black mamba, the second longest venomous snake and the longest venomous snake in Africa
+2.5 m - length of a polar bear, the largest living bear
+2.7 m – length of a leatherback sea turtle, the largest living turtle
+2.8 m - length of a tiger, largest living feline
+2.72 m – (8 feet 11 inches) – tallest-known human (Robert Wadlow)
+3 m – length of a giant Gippsland earthworm
+3 m – length of an Komodo dragon, the largest living lizard
+3.3 m – wingspan of an Andean condor
+3.5 m – typical wingspan of a wandering albatross, the bird with the longest wingspan today
+3.63 m – the record wingspan for living birds (a wandering albatross individual)
+3.7 m – leg span of a Japanese spider crab
+3.7 m – length of a southern elephant seal, the largest living pinniped
+4 m – average length of an king cobra, the longest venomous snake
+4 m – length of a hippopotamus
+4.4 m – length of an Asian elephant
+5 m - average length of a Nile crocodile, the second largest living reptile
+5 m – length of an African bush elephant
+5.2 m – height of a giraffe
+5.21 m – length of a gr
+
+### SOURCE S2: Imagine the Universe!
+http://imagine.gsfc.nasa.gov/docs/ask_astro/answers/980317b.html
+
+Imagine the Universe!
+http://imagine.gsfc.nasa.gov/docs/ask_astro/answers/980317b.html
+
+Title: Imagine the Universe!
+
+URL Source: http://imagine.gsfc.nasa.gov/docs/ask_astro/answers/980317b.html
+
+Final URL: https://imagine.gsfc.nasa.gov/ask_astro/index.html
+
+Markdown Content:
+[Skip navigation and go straight to page content.](https://imagine.gsfc.nasa.gov/ask_astro/index.html#content)
+
+[![Image 1: NASA Insignia](https://imagine.gsfc.nasa.gov/includes/img/nasa_insignia.png)](https://www.nasa.gov/)
+
+# [National Aeronautics and Space Administration](https://www.nasa.gov/)
+
+## [Goddard Space Flight Center](https://www.nasa.gov/goddard)
+
+[![Image 2: Menu](https://imagine.gsfc.nasa.gov/includes/img/hamburger_menu_icon.png)](https://imagine.gsfc.nasa.gov/ask_astro/index.html#mobile_nav "Menu")
+
+[![Image 3: Imagine the Universe!](https://imagine.gsfc.nasa.gov/includes/img/imagine_banner.png)](https://imagine.gsfc.nasa.gov/)![Image 4: Imagine the Universe!](https://imagine.gsfc.nasa.gov/includes/img/imagine_logo.png)
+
+*   [Home](https://imagine.gsfc.nasa.gov/)
+*   [Science](https://imagine.gsfc.nasa.gov/science/)
+    *   [Astronomer's Toolbox](https://imagine.gsfc.nasa.gov/science/toolbox/)
+    *   [Cosmic Objects](https://imagine.gsfc.nasa.gov/science/objects/)
+    *   [Big Questions](https://imagine.gsfc.nasa.gov/science/questions/)
+    *   [Featured Science](https://imagine.gsfc.nasa.gov/science/featured_science/)
+
+*   [Observatories](https://imagine.gsfc.nasa.gov/observatories/)
+    *   [Learning Centers](https://imagine.gsfc.nasa.gov/observatories/learning/)
+    *   [Satellite Showcase](https://imagine.gsfc.nasa.gov/observatories/satellite/)
+    *   [How Scientists Get Data](https://imagine.gsfc.nasa.gov/observatories/data/)
+    *   [Detection Technology](https://imagine.gsfc.nasa.gov/observatories/technology/)
+    *   [History of High Energy Observatories](https://imagine.gsfc.nasa.gov/observatories/history/)
+
+*   [Special Exhibits](https://imagine.gsfc.nasa.gov/features/)
+    *   [Coloring Pages](https://imagine.gsfc.nasa.gov/features/coloring_pages/)
+    *   [Scientist Profiles](https://imagine.gsfc.nasa.gov/features/bios/)
+    *   [You Be the Astrophysicist](https://imagine.gsfc.nasa.gov/features/yba/)
+    *   [Cosmic Distance Scale](https://imagine.gsfc.nasa.gov/features/cosmic/)
+
+*   [Educators](https://imagine.gsfc.nasa.gov/educators/)
+    *   [Lesson Plans](https://imagine.gsfc.nasa.gov/educators/lesson_plans.html)
+    *   [Materials](https://imagine.gsfc.nasa.gov/educators/materials.html)
+    *   [Programs](https://imagine.gsfc.nasa.gov/educators/programs/)
+
+*   [Ask An Astrophysicist](https://imagine.gsfc.nasa.gov/ask_astro/)
+*   [Resources](https://imagine.gsfc.nasa.gov/resources/)
+    *   [Other Resources](https://imagine.gsfc.nasa.gov/resources/)
+    *   [Dictionary](https://imagine.gsfc.nasa.gov/resources/dictionary.html)
+
+*   [Search](https://imagine.gsfc.nasa.gov/cgi-bin/search/search.pl)
+
+# Ask an Astrophysicist
+
+This is the "Ask an Astrophysicist" service of the Imagine the Universe! web site. We are a small group of volunteers who work on space-based astronomical observations, including cosmic-ray, gamma-ray, and X-ray astrophysics. Our research subjects are often exotic, like black holes, dark matter, and the origin of the universe.
+
+We have already answered many questions, and have an extensive archive of past questions and answers. Please consult the archive first to see if your question has already been answered. We attempt to answer as many questions as possible, but we are a small group of volunteers and cannot afford the time to answer all the incoming questions.
+
+We will not respond to questions whose answers may be found in our archive or on our site, or questions unrelated to space-based astrophysics.
+
+*   We do not accept more than **1 question per email** and no more than **1 question per week (Monday to Sunday US East Coast time)** from an individual user.
+*   Educators, please see [Special Guidelines for Teachers](https://imagine.gsfc.nasa.gov/ask_astro/teachers.html).
+*   It usually takes 1-2 weeks for our volunteers to answer a question.
+
+### Which topic area are you interested in?
+
+(Please select one to search for the answer to your question)
+
+♦ [General Astronomy & Astrophysics](https://imagine.gsfc.nasa.gov/ask_astro/general.html)*****
+
+*   [Astronomy as a Profession](https://imagine.gsfc.nasa.gov/ask_astro/profession.html)
+*   [Binary Star Systems](https://imagine.gsfc.nasa.gov/ask_astro/binary.html)
+*   [Black Holes](https://imagine.gsfc.nasa.gov/ask_astro/black_holes.html)
+*   [Cosmic Rays](https://imagine.gsfc.nasa.gov/ask_astro/cosmic.html)
+*   [Cosmology](https://imagine.gsfc.nasa.gov/ask_astro/cosmology.html)
+*   [Dark Matter and Dark Energy](https://imagine.gsfc.nasa.gov/ask_astro/dark_matter.html)
+*   [Earth and Moon](https://imagine.gsfc.nasa.gov/ask_astro/earth.html) (also calendars) *****
+*   [Exoplanets](https://imagine.gsfc.nasa.gov/ask_astro/exoplanet.html)
+*   [Gamma-ray Bursts](https://imagine.gsfc.nasa.gov/ask_astro/grb.html)
+*   [Milky Way and other Galaxies](https://imagine.gsfc.nasa.gov/ask_astro/galaxies.html)*   [Neutron Stars/Pulsars](https://imagine.gsfc.nasa.gov/ask_astro/neutron_star.html)
+*   [Night Sky](https://imagine.gsfc.nasa.gov/ask_astro/night_sky.html) (stars, planets & more)*****
+*   [Physics of Stars](https://imagine.gsfc.nasa.gov/ask_astro/stars.html)
+*   [Quasars & Active Galaxies](https://imagine.gsfc.nasa.gov/ask_astro/quasar.html)
+*   [Relativity](https://imagine.gsfc.nasa.gov/ask_astro/relativity.html)
+*   [Satellites & Space Technology](https://imagine.gsfc.nasa.gov/ask_astro/satellites.html)*****
+*   [Solar System](https://imagine.gsfc.nasa.gov/ask_astro/solar_system.html)*****
+*   [Space Travel & Exploration](https://imagine.gsfc.nasa.gov/ask_astro/space_travel.html)*****
+*   [Supernovae and Their Remnants](https://imagine.gsfc.nasa.gov/ask_astro/snr.html)
+*   [X-ray/Gamma-ray Astronomy](https://imagine.gsfc.nasa.gov/ask_astro/xrays.html)
+
+**Please Note:** Topic links with ***** next to them take you to an archive of questions & answers and other resources, but will not allow you to submit new questions.
+
+**Not sure where your question fits in?** If so,
+
+*   Read an explanation of these [topic areas](https://imagine.gsfc.nasa.gov/ask_astro/sub.html).
+*   Or type a key word or phrase into our [LIBRARY SEARCH ENGINE](https://imagine.gsfc.nasa.gov/cgi-bin/search/search.pl?swindex=ask_astro) --- your question may already have been answered on our site.
+
+If your question does **not** fall onto one of the above areas, it means we are not the appropriate resource for your question.
+
+*   Check out the ["Who are we"](https://imagine.gsfc.nasa.gov/ask_astro/whoarewe.html) page, which explains what we study, what questions we'd most like to answer, and how we fit in with the rest of NASA.
+*   You can find other similar services by doing a web search for them or you could try doing a general web search for your question --- a lot of the things are on the web, if only you knew where to look. Here is [an explanation](https://imagine.gsfc.nasa.gov/ask_astro/web_search.html) of how to do a web search.
+
+[Ask Astro Links](https://imagine.gsfc.nasa.gov/ask_astro/ask_astro_links.html)
+
+*   [Home](https://imagine.gsfc.nasa.gov/)
+*   [Science](https://imagine.gsfc.nasa.gov/science/)
+    *   [Astronomer's Toolbox](https://imagine.gsfc.nasa.gov/science/toolbox/)
+    *   [Cosmic Objects](https://imagine.gsfc.nasa.gov/science/objects/)
+    *   [Big Questions](https://imagine.gsfc.nasa.gov/science/questions/)
+    *   [Featured Science](https://imagine.gsfc.nasa.gov/science/featured_science/)
+
+*   [Observatories](https://imagine.gsfc.nasa.gov/observatories/)
+    *   [Learning Centers](https://imagine.gsfc.nasa.gov/observatories/learning/)
+    *   [Satellite Showcase](https://imagine.gsfc.nasa.gov/observatories/satellite/)
+    *   [How Scientists Get Data](https://imagine.gsfc.nasa.gov/observatories/data/)
+    *   [Detection Technology](https://imagine.gsfc.nasa.gov/observatories/technology/)
+    *   [History of High Energy Observatories](https://imagine.gsfc.nasa.gov/observatories/history/)
+
+*   [Special Exhibits](https://imagine.gsfc.nasa.gov/features/)
+    *   [Coloring Pages](https://imagine.gsfc.nasa.gov/features/coloring_pages/)
+    *   [Scientist Profiles](https://imagine.gsfc.nasa.gov/features/bios/)
+    *   [You Be the Astrophysicist](https://imagine.gsfc.nasa.gov/features/yba/)
+    *   [Cosmic Distance Scale](https://imagine.gsfc.nasa.gov/features/cosmic/)
+
+*   [Educators](https://imagine.gsfc.nasa.gov/educators/)
+    *   [Lesson Plans](https://imagine.gsfc.nasa.gov/educators/lesson_plans.html)
+    *   [Materials](https://imagine.gsfc.nasa.gov/educators/materials.html)
+    *   [Programs](https://imagine.gsfc.nasa.gov/educators/programs/)
+
+*   [Ask An Astrophysicist](https://imagine.gsfc.nasa.gov/ask_astro/)
+*   [Resources](https://imagine.gsfc.nasa.gov/resources/)
+    
+
+### SOURCE S3: BBC NEWS | World | Europe | Russians in landmark Baikal dive
+http://news.bbc.co.uk/2/hi/europe/7530230.stm
+
+BBC NEWS | World | Europe | Russians in landmark Baikal dive
+http://news.bbc.co.uk/2/hi/europe/7530230.stm
+
+Title: BBC NEWS | World | Europe | Russians in landmark Baikal dive
+
+URL Source: http://news.bbc.co.uk/2/hi/europe/7530230.stm
+
+Final URL: http://news.bbc.co.uk/1/hi/world/europe/7530230.stm
+
+Markdown Content:
+[](http://news.bbc.co.uk/1/hi/world/europe/7530230.stm)
+
+[BBC News Updated every minute of every day](http://news.bbc.co.uk/)
+
+[![Image 1](http://newsimg.bbc.co.uk/nol/shared/img/v4/icons/video_live.gif) BBC NEWS CHANNEL](http://news.bbc.co.uk/1/hi/uk/7459669.stm)
+
+![Image 2](http://stats.bbc.co.uk/o.gif?~RS~s~RS~News~RS~t~RS~HighWeb_Legacy~RS~i~RS~7530230~RS~p~RS~38259~RS~u~RS~/1/hi/world/europe/7530230.stm~RS~r~RS~%28none%29~RS~a~RS~Domestic~RS~q~RS~~RS~z~RS~10~RS~)  
+
+[News Front Page](http://news.bbc.co.uk/1/hi/default.stm)
+
+[World](http://news.bbc.co.uk/1/hi/world/default.stm)
+
+![Image 3](http://news.bbcimg.co.uk/nol/shared/img/nav/v3_map_europe_rb.gif)
+
+[Africa](http://news.bbc.co.uk/1/hi/world/africa/default.stm)
+
+[Americas](http://news.bbc.co.uk/1/hi/world/americas/default.stm)
+
+[Asia-Pacific](http://news.bbc.co.uk/1/hi/world/asia-pacific/default.stm)
+
+[Europe](http://news.bbc.co.uk/1/hi/world/europe/default.stm)
+
+[Middle East](http://news.bbc.co.uk/1/hi/world/middle_east/default.stm)
+
+[South Asia](http://news.bbc.co.uk/1/hi/world/south_asia/default.stm)
+
+[UK](http://news.bbc.co.uk/1/hi/uk/default.stm)
+
+[England](http://news.bbc.co.uk/1/hi/england/default.stm)
+
+[Northern Ireland](http://news.bbc.co.uk/1/hi/northern_ireland/default.stm)
+
+[Scotland](http://news.bbc.co.uk/1/hi/scotland/default.stm)
+
+[Wales](http://news.bbc.co.uk/1/hi/wales/default.stm)
+
+[Business](http://news.bbc.co.uk/1/hi/business/default.stm)
+
+[Politics](http://news.bbc.co.uk/1/hi/uk_politics/default.stm)
+
+[Health](http://news.bbc.co.uk/1/hi/health/default.stm)
+
+[Education](http://news.bbc.co.uk/1/hi/education/default.stm)
+
+[Science & Environment](http://news.bbc.co.uk/1/hi/sci/tech/default.stm)
+
+[Technology](http://news.bbc.co.uk/1/hi/technology/default.stm)
+
+[Entertainment](http://news.bbc.co.uk/1/hi/entertainment/default.stm)
+
+[Also in the news](http://news.bbc.co.uk/1/hi/also_in_the_news/default.stm)
+
+-----------------
+
+[Video and Audio](http://news.bbc.co.uk/1/hi/video_and_audio/default.stm)
+
+-----------------
+
+[Have Your Say](http://news.bbc.co.uk/1/hi/talking_point/default.stm)
+
+[Magazine](http://news.bbc.co.uk/1/hi/magazine/default.stm)
+
+[In Pictures](http://news.bbc.co.uk/1/hi/in_pictures/default.stm)
+
+[Country Profiles](http://news.bbc.co.uk/1/hi/country_profiles/default.stm)
+
+[Special Reports](http://news.bbc.co.uk/1/hi/in_depth/default.stm)
+
+### Related BBC sites
+
+*   [Sport](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http://news.bbc.co.uk/sport1/hi/default.stm "Home of BBC Sport on the internet")
+*   [Weather](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http:/www.bbc.co.uk/weather "Weather information from around the world")
+*   [Democracy Live](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http://news.bbc.co.uk/democracylive/hi/ "Democracy Live")
+*   [Radio 1 Newsbeat](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http://www.bbc.co.uk/newsbeat "Radio 1 Newsbeat")
+*   [CBBC Newsround](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http://news.bbc.co.uk/cbbcnews/default.stm "CBBC Newsround")
+*   [On This Day](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http://www.bbc.co.uk/onthisday "BBC On This Day")
+*   [Editors' Blog](http://news.bbc.co.uk/go/news/int/relatedlinks/-/http://www.bbc.co.uk/blogs/theeditors/ "Editors' Blog")
+
+Languages
+
+*   [Russian](http://www.bbc.co.uk/russian "BBCRussian.com")
+*   [Turkish](http://www.bbc.co.uk/turkish "BBCTurkish.com")
+*   [More](http://www.bbc.co.uk/worldservice/languages/ "More languages from the BBC")
+
+![Image 4](http://stats.bbc.co.uk/o.gif?~RS~s~RS~News~RS~t~RS~HighWeb_Story~RS~i~RS~7530230~RS~p~RS~38259~RS~a~RS~Domestic~RS~u~RS~/1/hi/world/europe/7530230.stm~RS~r~RS~%28none%29~RS~q~RS~~RS~z~RS~10~RS~)[](http://news.bbc.co.uk/1/hi/world/europe/7530230.stm) Page last updated at 14:33 GMT, Tuesday, 29 July 2008 15:33 UK [![Image 5](http://newsimg.bbc.co.uk/nol/shared/img/v3/email.gif) E-mail this to a friend](http://newsvote.bbc.co.uk/mpapps/pagetools/email/news.bbc.co.uk/1/hi/world/europe/7530230.stm)[![Image 6](http://newsimg.bbc.co.uk/nol/shared/img/v3/print.gif) Printable version](http://newsvote.bbc.co.uk/mpapps/pagetools/print/news.bbc.co.uk/1/hi/world/europe/7530230.stm) # Russians in landmark Baikal dive ![Image 7: Mir submersible being lowered into Lake Baikal, 29/07](http://newsimg.bbc.co.uk/media/images/44872000/jpg/_44872146_a57f7272-022f-4dc7-ad42-eb5c193f7e92.jpg) The probes have already set world records **Russian scientists say they have reached the bottom of the world's deepest body of fresh water - Lake Baikal in Siberia.** However, they did not break the record for the deepest freshwater dive, as was originally reported. The Mir-1 submarine descended 1,580m (5,184ft), organisers said, and not a record 1,680m as was earlier claimed. The mission is part of a research project at Lake Baikal, which contains about 20% of the world's fresh water. The lake was declared a Unesco World Heritage site in 1996. [](http://news.bbc.co.uk/1/hi/world/europe/7530230.stm) [**See map of region**](http://news.bbc.co.uk/1/hi/world/europe/7530230.stm#map) Russia's Interfax and Itar-Tass news agencies cited expedition organisers as saying that the Mir I and Mir II mini-submarines had touched the bottom of the lake. "This is a world record for a submarine diving in fresh water," Interfax quoted an organiser as saying. However, it was later confirmed that the dive did not go as deep as first thought. "There was no record... We'll try again," expedition leader Artur Chilingarov, a Russian parliamentarian and celebrated Arctic explorer, said after the dive. One of the submarines is lowered into the water, ready for the mission The mission team plan to make up to 60 dives in total. The current record of 1,637m was set in Lake Baikal in the 1990s. The Mir capsules are already in the record books for their undersea expeditions - descending to depths greater than 4,000m. **'Confident Russia'** Before the expedition set off, Mr Chilingarov described it as a complex one. "There are technological problems, fickle weather conditions. Fresh water dictates its own special conditions," he said. ![Image 9: Dives graphic](http://newsimg.bbc.co.uk/media/images/44872000/gif/_44872879_baikal_dive_226in_4.gif) The two 18-tonne mini-submarines were designed to operate in seawater - but have shed hundreds of kilos to make them buoyant enough in less dense fresh water. Mr Chilingarov also led a team of scientists to the North Pole in August last year - where they controversially staked Russia's claim by planting a flag on the seabed. The BBC's James Rodgers, at Lake Baikal, says the latest expedition is another sign of the Kremlin's desire to show the world the kind of feat a newly confident Russia is capable of. Environmentalists had expressed concern that Russia intended to exploit the lake's mineral wealth, but expedition leaders insisted the mission was for research and conservation purposes only. Mr Chilingarov said his team would put together "a package of practical measures and recommendations" to promote conservation of the lake. Lake Baikal, formed 25 million years ago, is home to hundreds of species of flora and fauna. One of the most unusual animals unique to the lake is the Baikal seal - one of the few seals to spend its life in fresh water. [](http://news.bbc.co.uk/1/hi/world/europe/7530230.stm) ![Image 10: Baikal map](http://newsimg.bbc.co.uk/media/images/44872000/gif/_44872352_russ_baikal2_466map.gif) [**Back to link**](http://news.bbc.co.uk/1/hi/world/europe/7530230.stm#link) [![Image 11](http://newsimg.bbc.co.uk/nol/shared/img/v3/email.gif) E-mail this to a friend](http://newsvote.bbc.co.uk/mpapps/pagetools/email/news.bbc.co.uk/1/hi/world/europe/7530230.stm)[![Image 12](http://newsimg.bbc.co.uk/nol/shared/img/v3/print.gif) Printable version](http://newsvote.bbc.co.uk/mpapps/pagetools/print/news.bbc.co.uk/1/hi/world/europe/7530230.stm) ### Bookmark with: * [Delicious](http://del.icio.us/post?url=http://news.bbc.co.uk/1/hi/world/europe/7530230.stm&title=Russians%20in%20landmark%20Baikal%20dive "Post this story to Delicious") * [Digg](http://digg.com/submit?url=http://news.bbc.co.uk/1/hi/world/europe/7530230.stm&title=Russians%20in%20landmark%20Baikal%20dive "Post this story to Digg") * [reddit](http://reddit.com/submit?url=http://news.bbc.co.uk/1/hi/world/europe/7530230.stm&title=Russians%20in%20landmark%20Baikal%20dive "Post this story to reddit") * [Facebook](http://www.facebook.com/sharer.php?u=http://news.bbc.co.uk/1/hi/world/europe/7530230.stm "Post this story to Facebook") * [StumbleUpon](http://www.stumbleupon.com/submit?url=http://news.bbc.co.uk/1/hi/world/europe/7530230.s
+
+### SOURCE S4: BBC NEWS | Science/Nature | Hubble finds mass of white dwarf
+http://news.bbc.co.uk/2/hi/science/nature/4528586.stm
+
+BBC NEWS | Science/Nature | Hubble finds mass of white dwarf
+http://news.bbc.co.uk/2/hi/science/nature/4528586.stm
+
+Title: BBC NEWS | Science/Nature | Hubble finds mass of white dwarf
+
+URL Source: http://news.bbc.co.uk/2/hi/science/nature/4528586.stm
+
+Final URL: http://news.bbc.co.uk/1/hi/sci/tech/4528586.stm
+
+Markdown Content:
+[](http://news.bbc.co.uk/1/hi/sci/tech/4528586.stm)
+*   [Skip to main content](http://news.bbc.co.uk/1/hi/sci/tech/4528586.stm#startcontent)
+*   [Low Graphics](http://news.bbc.co.uk/text_only.stm)
+*   [Access keys help](http://www.bbc.co.uk/accessibility/accesskeys/keys.shtml)
+
+[![Image 1: BBC](http://newsimg.bbc.co.uk/shared/img/v3/masthead/bbc.gif) Home](http://www.bbc.co.uk/go/toolbar/-/home/d/)[Explore the BBC](http://www.bbc.co.uk/go/toolbar/-/a-z/)
+
+[Low graphics](http://news.bbc.co.uk/text_only.stm)|[Accessibility help](http://www.bbc.co.uk/accessibility/)
+
+[![Image 3: BBC News](http://newsimg.bbc.co.uk/nol/shared/img/v3/bbc_logo.gif)](http://news.bbc.co.uk/)[![Image 4: Launch console](http://newsimg.bbc.co.uk/nol/shared/img/v3/icons/video_live.gif)BBC NEWS CHANNEL](http://www.bbc.co.uk/mediaselector/check/player/nol/newsid_7350000/newsid_7352600?redirect=7352691.stm&news=1&nbram=1&bbram=1&nbwm=1&bbwm=1&asb=1)[![Image 5: mobiles](http://newsimg.bbc.co.uk/nol/shared/img/v3/icons/services_gen.gif)**News services** Your news when you want it](http://news.bbc.co.uk/go/news/int/banner/story/services/-/1/hi/help/products_and_services/default.stm)
+
+[News Front Page](http://news.bbc.co.uk/1/hi/default.stm)
+
+[World](http://news.bbc.co.uk/1/hi/world/default.stm)
+
+[UK](http://news.bbc.co.uk/1/hi/uk/default.stm)
+
+[England](http://news.bbc.co.uk/1/hi/england/default.stm)
+
+[Northern Ireland](http://news.bbc.co.uk/1/hi/northern_ireland/default.stm)
+
+[Scotland](http://news.bbc.co.uk/1/hi/scotland/default.stm)
+
+[Wales](http://news.bbc.co.uk/1/hi/wales/default.stm)
+
+[Business](http://news.bbc.co.uk/1/hi/business/default.stm)
+
+[Politics](http://news.bbc.co.uk/1/hi/uk_politics/default.stm)
+
+[Health](http://news.bbc.co.uk/1/hi/health/default.stm)
+
+[Education](http://news.bbc.co.uk/1/hi/education/default.stm)
+
+[Science & Environment](http://news.bbc.co.uk/1/hi/sci/tech/default.stm)
+
+[Technology](http://news.bbc.co.uk/1/hi/technology/default.stm)
+
+[Entertainment](http://news.bbc.co.uk/1/hi/entertainment/default.stm)
+
+[Also in the news](http://news.bbc.co.uk/1/hi/also_in_the_news/default.stm)
+
+-----------------
+
+[Video and Audio](http://news.bbc.co.uk/1/hi/video_and_audio/default.stm)
+
+-----------------
+
+[Have Your Say](http://news.bbc.co.uk/1/hi/talking_point/default.stm)
+
+[Magazine](http://news.bbc.co.uk/1/hi/magazine/default.stm)
+
+[In Pictures](http://news.bbc.co.uk/1/hi/in_pictures/default.stm)
+
+[Country Profiles](http://news.bbc.co.uk/1/hi/country_profiles/default.stm)
+
+[Special Reports](http://news.bbc.co.uk/1/hi/in_depth/default.stm)
+
+RELATED BBC SITES
+
+*   [SPORT](http://news.bbc.co.uk/sport1/hi/default.stm "Home of BBC Sport on the internet")
+*   [WEATHER](http://www.bbc.co.uk/weather/d/ "Weather information from around the world")
+*   [CBBC NEWSROUND](http://news.bbc.co.uk/cbbcnews/default.stm "CBBC News")
+*   [ON THIS DAY](http://www.bbc.co.uk/onthisday "BBC On This Day")
+*   [EDITORS' BLOG](http://www.bbc.co.uk/blogs/theeditors/ "Editors' Blog")![Image 6](http://newsimg.bbc.co.uk/shared/img/o.gif)[](http://news.bbc.co.uk/1/hi/sci/tech/4528586.stm)Last Updated: Wednesday, 14 December 2005, 16:09 GMT![Image 7](http://newsimg.bbc.co.uk/shared/img/o.gif) ![Image 8](http://newsimg.bbc.co.uk/nol/shared/img/v3/dot_629.gif) [![Image 9](http://newsimg.bbc.co.uk/nol/shared/img/v3/email.gif) E-mail this to a friend](http://newsvote.bbc.co.uk/mpapps/pagetools/email/news.bbc.co.uk/1/hi/sci/tech/4528586.stm)[![Image 10](http://newsimg.bbc.co.uk/nol/shared/img/v3/print.gif) Printable version](http://newsvote.bbc.co.uk/mpapps/pagetools/print/news.bbc.co.uk/1/hi/sci/tech/4528586.stm) Hubble finds mass of white dwarf By Christine McGourty BBC Science Correspondent ![Image 11](http://newsimg.bbc.co.uk/shared/img/999999.gif) ![Image 12](http://newsimg.bbc.co.uk/shared/img/o.gif)![Image 13: The Hubble tescope in orbit. Image: Nasa](http://newsimg.bbc.co.uk/media/images/41121000/jpg/_41121494_hubblenasa203.jpg) ![Image 14](http://newsimg.bbc.co.uk/nol/shared/img/v3/start_quote_rb.gif)**Only with Hubble have we at last been able to obtain the observations we need**![Image 15](http://newsimg.bbc.co.uk/nol/shared/img/v3/end_quote_rb.gif) Professor Martin Barstow **The mass of the nearest white dwarf star to Earth has been measured accurately for the first time.** Sirius B is just 12,000km (7,500 miles) in diameter, similar to Earth, but its mass is 98% that of the Sun. Studying Sirius B has been difficult because of the bright light coming from its neighbour, Sirius A, or the "Dog Star". The results, published in the Monthly Notices of the Royal Astronomical Society, come from astronomers using the Hubble Space Telescope. The international team used Hubble's imaging spectrograph to analyse light from Sirius B. The mass calculations are based on how the star's light is distorted by its neighbour's intense gravitational field. The gravitational field of Sirius B is about 350,000 times greater than the Earth's. **140 years of frustration** Professor Martin Barstow of Leicester University in the UK, who led the observing team, said they were delighted with the results. ![Image 16: Sirius A and Sirius B. Image: Nasa/Esa/H. Bond/M. Barstow](http://newsimg.bbc.co.uk/media/images/41121000/jpg/_41121498_starnasaesa203.jpg) Sirius B (bottom left) is swamped by its much brighter neighbour "We're absolutely thrilled, after over 140 years of frustration, to finally get the information we need about this star so that we can work out whether our theory of white dwarfs is actually correct," he said. Sirius B was discovered in 1862; but studying it in detail has proved difficult because of the intense light from Sirius A, the brightest star in the night sky. "Only with Hubble have we at last been able to obtain the observations we need, uncontaminated by the light from Sirius, in order to measure its change in wavelengths," said Professor Barstow. Determining the mass of white dwarfs is important to understanding the evolution of stars like our own Sun, which will become a white dwarf itself in about five billion years. White dwarfs are stars which have run out of fuel for the nuclear fusion reactions which keep them burning. Unable to generate heat and outward pressure, they collapse under their own gravitational field, but remain glowing until all the material in them has cooled. [![Image 17](http://newsimg.bbc.co.uk/nol/shared/img/v3/email.gif) E-mail this to a friend](http://newsvote.bbc.co.uk/mpapps/pagetools/email/news.bbc.co.uk/1/hi/sci/tech/4528586.stm)[![Image 18](http://newsimg.bbc.co.uk/nol/shared/img/v3/print.gif) Printable version](http://newsvote.bbc.co.uk/mpapps/pagetools/print/news.bbc.co.uk/1/hi/sci/tech/4528586.stm)![Image 19](http://newsimg.bbc.co.uk/shared/img/o.gif)SEE ALSO: [Two new moons found around Pluto](http://news.bbc.co.uk/1/hi/sci/tech/4396546.stm) 01 Nov 05| Science/Nature [Appeal to save Hubble telescope](http://news.bbc.co.uk/1/hi/sci/tech/4483261.stm) 25 Apr 05| Science/Nature [Nasa plans to bring down Hubble](http://news.bbc.co.uk/1/hi/sci/tech/4244451.stm) 07 Feb 05| Science/Nature [Hubble pics 'like romantic art'](http://news.bbc.co.uk/1/hi/sci/tech/4278949.stm) 18 Feb 05| Science/Nature ![Image 20](http://newsimg.bbc.co.uk/nol/shared/img/v3/line_seealso.gif) ![Image 21](http://newsimg.bbc.co.uk/shared/img/o.gif) RELATED INTERNET LINKS: [Hubble Space Telescope](http://hubblesite.org/) [Nasa](http://www.nasa.gov/) [Royal Astronomical Society](http://www.ras.org.uk/) [Leicester University](http://www.le.ac.uk/external/) The BBC is not responsible for the content of external internet sites ![Image 22](http://newsimg.bbc.co.uk/shared/img/o.gif) [TOP SCIENCE & ENVIRONMENT STORIES](http://news.bbc.co.uk/1/hi/sci/tech/default.stm) [Night-sky image is biggest ever](http://www.bbc.co.uk/news/science-environment-12167011) [Phantom Eye 'spy plane' unveiled](http://www.bbc.co.uk/news/10617075) [Higgs discovery rumour is denied](http://www.bbc.co.uk/news/10625172) ![Image 23](http://newsimg.bbc.co.uk/shared/img/o.gif)
+
+#### PRODUCTS AND SERVICES
+
+*   [E-mail news](http://newsvote.bbc.co.uk/email/news)
+*   [Mobiles](http://news.bbc.co.uk/1/hi/help/3304673.stm)
+*   [Alerts](http://news.bbc.co.uk/1/hi/help/4735697.stm)
+*   [News feeds](http://news.bbc.co.uk/1/hi/help/rss/3223484.stm)
+*   [Interactive TV](http://news.bbc.co.uk/1/hi/help/5092618.stm)
+*   [Podcasts](http://www.bbc.co.uk/radio/podcasts/directory/genre/newscurrentaffairs/)
+
+![Image 24](http://stats.bbc.co.uk/o.gif?~RS~s~RS~News~RS~t~RS~HighWeb_Legacy~RS~i~RS~4528586~RS~p~RS~0~RS~a~RS~Domestic~RS~u~RS~/1/hi/sci/tech/4528586.stm~RS~r~RS~%28none%29~RS~q~RS~~RS~z~RS~49~RS~
+
+### SOURCE S5: About the Planets
+http://solarsystem.nasa.gov/planets/profile.cfm?Display=Facts&Object=Moon
+
+About the Planets
+http://solarsystem.nasa.gov/planets/profile.cfm?Display=Facts&Object=Moon
+
+Title: About the Planets
+
+URL Source: http://solarsystem.nasa.gov/planets/profile.cfm?Display=Facts&Object=Moon
+
+Final URL: https://science.nasa.gov/solar-system/planets/
+
+Published Time: 2023-07-10T16:29:50-04:00
+
+Markdown Content:
+[![Image 1: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/)
+
+*   Explore
+
+Search 
+
+[![Image 2: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/)
+
+*   News & Events
+    ### [News & Events](https://www.nasa.gov/news/)
+    *   [Recently Published](https://www.nasa.gov/news/recently-published/)
+    *   [Video Series on NASA+](https://www.nasa.gov/plus/)
+    *   [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/)
+    *   [Blogs](https://www.nasa.gov/nasa-blogs/)
+    *   [Newsletters](https://www.nasa.gov/newsletters/)
+    *   [Social Media](https://www.nasa.gov/socialmedia/)
+    *   [Media Resources](https://www.nasa.gov/news/nasa-media-contacts/)
+
+*   Multimedia
+    ### [Multimedia](https://www.nasa.gov/multimedia/)
+    *   [NASA+](https://plus.nasa.gov/)
+    *   [Images](https://www.nasa.gov/images/)
+    *   [NASA Live](https://www.nasa.gov/live)
+    *   [NASA Apps](https://www.nasa.gov/apps/)
+    *   [Podcasts](https://www.nasa.gov/podcasts/)
+    *   [Image of the Day](https://www.nasa.gov/image-of-the-day/)
+    *   [e-Books](https://www.nasa.gov/ebooks/)
+    *   [3D Resources](https://science.nasa.gov/3d-resources/)
+    *   [Interactives](https://www.nasa.gov/nasa-interactive-features/)
+    *   [STEM Multimedia](https://www.nasa.gov/learning-resources/search/?terms=8058%2C8059%2C8061%2C8062%2C8068)
+    *   [NASA Brand & Usage Guidelines](https://www.nasa.gov/nasa-brand-center/)
+
+*   [NASA+](https://plus.nasa.gov/)
+
+Search 
+
+## Suggested Searches
+
+*   [Artemis](https://science.nasa.gov/?search=Artemis)
+*   [ISS](https://science.nasa.gov/?search=ISS)
+*   [Roman](https://science.nasa.gov/?search=Roman)
+*   [Webb](https://science.nasa.gov/?search=Webb)
+*   [Quesst](https://science.nasa.gov/?search=Quesst)
+*   [Moon Base](https://science.nasa.gov/?search=Moon%20Base)
+*   [View All Topics A-Z](https://science.nasa.gov/a-to-z-topics-listing/)
+
+*   [Home](https://science.nasa.gov/)
+*   [Missions](https://science.nasa.gov/nasa-missions/)
+*   [Humans in Space](https://science.nasa.gov/humans-in-space/)
+*   [Earth](https://science.nasa.gov/earth/)
+*   [The Solar System](https://science.nasa.gov/solar-system/)
+*   [The Universe](https://science.nasa.gov/universe/)
+*   [Science](https://science.nasa.gov/)
+*   [Aeronautics](https://science.nasa.gov/aeronautics/)
+*   [Technology](https://science.nasa.gov/technology/)
+*   [Learning Resources](https://science.nasa.gov/learning-resources/)
+*   [About NASA](https://science.nasa.gov/about/)
+*   [Español](https://science.nasa.gov/es/)
+
+* * *
+
+*   [News & Events](https://science.nasa.gov/solar-system/planets/#)
+*   [Multimedia](https://science.nasa.gov/solar-system/planets/#)
+*   [NASA+](https://plus.nasa.gov/)
+
+### Highlights
+
+[![Image 3: NASA’s Golden Age: Historic 2026, From Moon to Mars](https://images-assets.nasa.gov/image/NHQ20260401_admin_0013/NHQ20260401_admin_0013~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint) 31 min read ### NASA’s Golden Age: Historic 2026, From Moon to Mars article 1 week ago](https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/)[![Image 4: Astronauts Complete Spacewalk, Restore Station Cooling Functionality](https://images-assets.nasa.gov/image/iss075e0330129/iss075e0330129~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint) 1 min read ### Astronauts Complete Spacewalk, Restore Station Cooling Functionality article 4 days ago](https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/)[![Image 5: NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission](https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=150&h=150&crop=1) 3 min read ### NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission article 1 week ago](https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/)
+
+Back
+
+* * *
+
+### [Missions](https://science.nasa.gov/nasa-missions/)
+*   [Search All NASA Missions](https://www.nasa.gov/missions/)
+*   [A to Z List of Missions](https://www.nasa.gov/a-to-z-of-nasa-missions/)
+*   [Upcoming Launches and Landings](https://www.nasa.gov/events/)
+*   [Spaceships and Rockets](https://www.nasa.gov/humans-in-space/spaceships-and-rockets/)
+*   [Communicating with Missions](https://www.nasa.gov/communicating-with-missions/)
+*   [Artemis](https://www.nasa.gov/humans-in-space/artemis/)
+*   [James Webb Space Telescope](https://science.nasa.gov/mission/webb/)
+*   [Hubble Space Telescope](https://science.nasa.gov/mission/hubble/)
+*   [International Space Station](https://www.nasa.gov/international-space-station/)
+*   [OSIRIS-REx](https://science.nasa.gov/mission/osiris-rex/)
+
+### [Humans in Space](https://science.nasa.gov/humans-in-space/)
+*   [Why Go to Space](https://www.nasa.gov/humans-in-space/why-go-to-space/)
+*   [Astronauts](https://www.nasa.gov/humans-in-space/astronauts/)
+*   [Commercial Space](https://www.nasa.gov/humans-in-space/commercial-space/)
+*   [Destinations](https://www.nasa.gov/humans-in-space/destinations/)
+*   [Spaceships and Rockets](https://www.nasa.gov/humans-in-space/spaceships-and-rockets/)
+*   [Living in Space](https://www.nasa.gov/humans-in-space/living-in-space/)
+
+### [Earth](https://science.nasa.gov/earth/)
+*   [Explore Earth Science](https://science.nasa.gov/earth/explore/)
+*   [Climate Change](https://science.nasa.gov/climate-change/)
+*   [Earth, Our Planet](https://science.nasa.gov/earth/facts/)
+*   [Earth Science in Action](https://science.nasa.gov/earth/in-action/)
+*   [Earth Multimedia](https://science.nasa.gov/earth/multimedia/)
+*   [Earth Data](https://science.nasa.gov/earth/data/)
+*   [Earth Science Researchers](https://science.nasa.gov/earth-science/)
+
+### [The Solar System](https://science.nasa.gov/solar-system/)
+*   [The Sun](https://science.nasa.gov/sun/)
+*   [Mercury](https://science.nasa.gov/mercury/)
+*   [Venus](https://science.nasa.gov/venus/)
+*   [Earth](https://science.nasa.gov/earth/)
+*   [The Moon](https://science.nasa.gov/moon/)
+*   [Mars](https://science.nasa.gov/mars/)
+*   [Jupiter](https://science.nasa.gov/jupiter/)
+*   [Saturn](https://science.nasa.gov/saturn/)
+*   [Uranus](https://science.nasa.gov/uranus/)
+*   [Neptune](https://science.nasa.gov/neptune/)
+*   [Pluto & Dwarf Planets](https://science.nasa.gov/dwarf-planets/)
+*   [Asteroids, Comets & Meteors](https://science.nasa.gov/asteroids-comets-meteors/)
+*   [The Kuiper Belt](https://science.nasa.gov/solar-system/kuiper-belt/)
+*   [The Oort Cloud](https://science.nasa.gov/solar-system/oort-cloud/)
+*   [Skywatching](https://science.nasa.gov/skywatching/)
+
+### [The Universe](https://science.nasa.gov/universe/)
+*   [Exoplanets](https://science.nasa.gov/exoplanets/)
+*   [The Search for Life in the Universe](https://science.nasa.gov/universe/search-for-life/)
+*   [Stars](https://science.nasa.gov/universe/stars/)
+*   [Galaxies](https://science.nasa.gov/universe/galaxies/)
+*   [Black Holes](https://science.nasa.gov/universe/black-holes/)
+*   [The Big Bang](https://science.nasa.gov/universe/the-big-bang/)
+*   [Dark Matter](https://science.nasa.gov/dark-matter/)
+*   [Dark Energy](https://science.nasa.gov/dark-energy/)
+
+### [Science](https://science.nasa.gov/)
+*   [Earth Science](https://science.nasa.gov/earth-science/)
+*   [Planetary Science](https://science.nasa.gov/planetary-science/)
+*   [Astrophysics & Space Science](https://science.nasa.gov/astrophysics/)
+*   [The Sun & Heliophysics](https://science.nasa.gov/heliophysics/)
+*   [Biological & Physical Sciences](https://science.nasa.gov/biological-physical/)
+*   [Lunar Science](https://science.nasa.gov/lunar-science/)
+*   [Citizen Science](https://science.nasa.gov/citizen-science/)
+*   [Astromaterials](https://science.nasa.gov/astromaterials/)
+*   [Aeronautics Research](https://www.nasa.gov/aeronautics-research/)
+*   [Human Space Travel Research](https://www.nasa.gov/human-space-travel-research/)
+
+### [Aeronautics](https://science.nasa.gov/aeronautics/)
+*   [Science in the Air](https://www.nasa.gov/aeronautics/science-in-the-air/)
+*   [NASA Aircraft](https://www.nasa.gov/aeronautics/aircraft/)
+*   [Flight Innovation](https://www.nasa.gov/aeronautics/flight-innovation/)
+*   [Supersonic Flight](https://www.nasa.gov/aeronautics/supersonic-flight/)
+*   [Air Traffic Solutions](https://www.nasa.gov/aeronautics/air-traffic-solutions/)
+*   [Green Aviation Tech](https://www.nasa.gov/aeronautics/green-aero-tech/)
+*   [Drones & You]

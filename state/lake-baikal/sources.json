@@ -1,0 +1,37 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Orders of magnitude (length)",
+  "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+  "file": "wiki-Orders_of_magnitude_length_.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "web",
+  "title": "Imagine the Universe!",
+  "url": "http://imagine.gsfc.nasa.gov/docs/ask_astro/answers/980317b.html",
+  "file": "web-2.md"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "BBC NEWS | World | Europe | Russians in landmark Baikal dive",
+  "url": "http://news.bbc.co.uk/2/hi/europe/7530230.stm",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "BBC NEWS | Science/Nature | Hubble finds mass of white dwarf",
+  "url": "http://news.bbc.co.uk/2/hi/science/nature/4528586.stm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "About the Planets",
+  "url": "http://solarsystem.nasa.gov/planets/profile.cfm?Display=Facts&Object=Moon",
+  "file": "web-5.md"
+ }
+]

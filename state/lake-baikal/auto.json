@@ -1,0 +1,59 @@
+{
+ "slug": "lake-baikal",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T08:41:07.827Z",
+   "at": "2027-01-02T08:41:55.117Z",
+   "result": {
+    "sources": 5,
+    "facts": false
+   },
+   "seconds": 47
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T08:41:55.117Z",
+   "at": "2027-01-02T08:41:55.121Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T08:41:55.121Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T08:41:55.121Z"
+}
