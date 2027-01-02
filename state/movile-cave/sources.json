@@ -2,64 +2,71 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Movile Cave",
+  "title": "Movile Cave, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Movile_Cave",
   "file": "wiki-Movile_Cave.txt"
  },
  {
   "id": "S2",
   "kind": "web",
-  "title": "BBC Earth | Environment, Climate Change, AI, Food, Health, Social, & Technology",
-  "url": "http://www.bbc.com/earth/story/20150904-the-bizarre-beasts-living-in-romanias-poison-cave",
-  "file": "web-3.md"
+  "title": "The bizarre beasts living in Romania's poison cave, BBC Earth, 2015",
+  "url": "https://web.archive.org/web/2020id_/http://www.bbc.com/earth/story/20150904-the-bizarre-beasts-living-in-romanias-poison-cave",
+  "file": "w-bbc.txt"
  },
  {
   "id": "S3",
   "kind": "web",
-  "title": "scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/",
-  "url": "https://scitechdaily.com/new-centipede-discovered-on-top-of-food-chain-in-hellish-ecosystem-of-a-sulfur-soaked-romanian-cave/",
-  "file": "more-19.md"
+  "title": "What lies beneath: the Movile Cave's dark secrets, Times Higher Education",
+  "url": "https://www.timeshighereducation.com/node/112441",
+  "file": "w-the.txt"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "digitaljournal.com/science/movile-cave-in-romania-has-an-ecosystem-unlike-any-other-on-earth/article/466274",
-  "url": "http://www.digitaljournal.com/science/movile-cave-in-romania-has-an-ecosystem-unlike-any-other-on-earth/article/466274",
-  "file": "more-20.md"
+  "title": "Life thrives in bizarre ecosystem, Discover Wildlife, 2026",
+  "url": "https://www.discoverwildlife.com/environment/movile-cave",
+  "file": "w-wild.txt"
  },
  {
   "id": "S5",
   "kind": "web",
-  "title": "worldatlas.com/articles/movile-cave-an-oddity-of-romania.html",
-  "url": "https://www.worldatlas.com/articles/movile-cave-an-oddity-of-romania.html",
-  "file": "more-21.md"
- },
- {
-  "id": "S6",
-  "kind": "web",
-  "title": "sciencealert.com/this-toxic-underground-ecosystem-is-like-nothing-else-on-earth-today-and-we-just-found-its-largest-inha",
+  "title": "Meet the 'King' of a toxic underground ecosystem, ScienceAlert, 2020",
   "url": "https://www.sciencealert.com/this-toxic-underground-ecosystem-is-like-nothing-else-on-earth-today-and-we-just-found-its-largest-inhabitant",
   "file": "more-22.md"
  },
  {
-  "id": "S7",
+  "id": "S6",
   "kind": "web",
-  "title": "gesslab.org/movile-cave",
+  "title": "Movile Cave, GESS Lab, Mangalia",
   "url": "https://www.gesslab.org/movile-cave",
   "file": "more-23.md"
  },
  {
+  "id": "S7",
+  "kind": "web",
+  "title": "Spectacular creatures in a poisonous sulphidic atmosphere, GeoERA, 2019",
+  "url": "https://geoera.eu/blog/movile-cave-romania/",
+  "file": "w-geoera.txt"
+ },
+ {
   "id": "S8",
   "kind": "web",
-  "title": "geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark_region:RO-CT_source:",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark_region:RO-CT_source:enwiki",
-  "file": "more-24.md"
+  "title": "A Romanian Cave of Wonders, 3 Seas Europe",
+  "url": "https://3seaseurope.com/?p=2537",
+  "file": "w-seas.txt"
  },
  {
   "id": "S9",
   "kind": "web",
-  "title": "geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark",
-  "url": "https://geohack.toolforge.org/geohack.php?pagename=Movile_Cave&params=43.825694_N_28.560556_E_type:landmark",
-  "file": "more-25.md"
+  "title": "Movile Cave, showcaves.com",
+  "url": "https://showcaves.com/english/ro/caves/Movile.html",
+  "file": "w-sarbu.txt"
+ },
+ {
+  "id": "S10",
+  "kind": "web",
+  "title": "Movile Cave: an oddity of Romania, WorldAtlas",
+  "url": "https://www.worldatlas.com/articles/movile-cave-an-oddity-of-romania.html",
+  "file": "more-21.md"
  }
 ]

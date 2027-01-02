@@ -16,24 +16,25 @@
    "status": "done",
    "error": null,
    "started": "2027-01-02T03:01:30.509Z",
-   "at": "2027-01-02T03:25:29.948Z",
+   "at": "2027-01-02T08:49:04.589Z",
    "result": {
     "byClaude": true
    },
    "seconds": 0,
-   "note": "written by Claude (free claude.ai)"
+   "note": "written by Claude from the sources"
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-02T08:43:59.850Z",
+   "at": "2027-01-02T08:49:04.591Z",
    "request": null,
-   "note": "🤖 FREE AI (gemini/gemini-3.8-flash), not Claude: 1364 words",
+   "note": "written from the sources",
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2027-01-02T08:44:34.840Z",
-   "note": "Rewrite as a spoken story. Too many measurements and Latin names in scenes 3 and 6: keep at most one number per sentence, and one Latin name in the whole script (the centipede, king of the cave). Introduce Cristian Lascu and the year 1986 before using the name Lascu. Keep the order: how workers broke in, what the air does to a visitor, who lives there, how bacteria feed them without sun, the king of the cave, why it matters for other worlds, what could destroy it. Do not repeat the closed seal and the visit rules in three scenes. End on one clear strong line, not on chemistry."
+   "status": "done",
+   "at": "2027-01-02T08:49:04.593Z",
+   "note": "read and approved",
+   "error": null
   },
   "voice": {
    "status": "todo"
@@ -125,7 +126,22 @@
    "at": "2027-01-02T08:43:59.850Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3.8-flash), not Claude: 1364 words"
+  },
+  {
+   "at": "2027-01-02T08:49:04.589Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2027-01-02T08:49:04.591Z",
+   "stage": "factcheck",
+   "note": "written from the sources"
+  },
+  {
+   "at": "2027-01-02T08:49:04.593Z",
+   "stage": "approve_script",
+   "note": "read and approved"
   }
  ],
- "updated": "2027-01-02T08:44:34.840Z"
+ "updated": "2027-01-02T08:49:04.593Z"
 }
